@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados do Garimpo — Ofertas</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, sans-serif; background: #141414; color: #fff; }
+  header { text-align: center; padding: 24px 16px 12px; }
+  h1 { color: #e8b648; font-size: 1.5rem; letter-spacing: .05em; }
+  header p { color: #aaa; font-size: .9rem; margin-top: 4px; }
+  .busca { display: block; width: calc(100% - 32px); max-width: 560px; margin: 12px auto;
+           padding: 12px 16px; border-radius: 999px; border: 0; font-size: 1rem; }
+  main { display: grid; gap: 12px; padding: 12px 16px 40px; max-width: 600px; margin: 0 auto; }
+  .card { display: flex; gap: 12px; background: #222; border-radius: 14px; overflow: hidden;
+          color: inherit; text-decoration: none; }
+  .foto { position: relative; flex: 0 0 120px; background: #fff; }
+  .foto img { width: 120px; height: 100%; min-height: 120px; object-fit: cover; display: block; }
+  .selo { position: absolute; top: 6px; left: 6px; background: #dc2d2d; font-weight: 700;
+          font-size: .8rem; padding: 2px 6px; border-radius: 6px; }
+  .info { padding: 10px 12px 12px 0; display: flex; flex-direction: column; gap: 4px; }
+  .cod { color: #e8b648; font-weight: 700; font-size: .85rem; }
+  .nome { font-size: .9rem; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical; overflow: hidden; }
+  .de { color: #888; text-decoration: line-through; font-size: .8rem; margin-right: 6px; }
+  .preco strong { color: #e8b648; font-size: 1.1rem; }
+  .btn { align-self: flex-start; background: #e8b648; color: #141414; font-weight: 700;
+         font-size: .8rem; padding: 6px 12px; border-radius: 999px; margin-top: 2px; }
+  footer { text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ACHADOS DO GARIMPO</h1>
+  <p>Viu no @achadosdogarimpopromo? Procure pelo código do post 👇</p>
+</header>
+<input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Digite o código (ex: 12)">
+<main id="lista">
+</main>
+<footer>Atualizado em 30/11/2026 07:12 · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
+<script>
+  const b = document.getElementById('busca');
+  b.addEventListener('input', () => {
+    const q = b.value.replace('#', '').trim();
+    document.querySelectorAll('.card').forEach(c => {
+      c.style.display = !q || c.dataset.cod === q ? '' : 'none';
+    });
+  });
+</script>
+</body>
+</html>

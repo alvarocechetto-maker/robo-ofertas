@@ -1,0 +1,37 @@
+# ============================================
+#  Configuração do robô Achados do Garimpo
+#  Edite aqui sem mexer no código
+# ============================================
+
+# Palavras buscadas na Shopee (o robô sorteia entre elas a cada rodada)
+palavras_chave:
+  - air fryer
+  - organizador cozinha
+  - fone bluetooth
+  - perfume
+  - kit maquiagem
+  - jogo de panelas
+  - garrafa térmica
+  - smartwatch
+  - luminária led
+  - escova secadora
+
+# Filtros de qualidade
+desconto_minimo: 20        # % mínimo de desconto
+nota_minima: 4.5           # avaliação mínima (0 a 5)
+vendas_minimas: 100        # produtos já vendidos
+preco_maximo: 500          # R$ (0 = sem limite)
+
+# Quantos posts por rodada (o agendamento roda a cada 3 horas)
+posts_por_rodada: 1
+
+# Não repetir o mesmo produto antes de X dias
+dias_sem_repetir: 15
+
+# Marca
+nome_loja: "Achados do Garimpo"
+instagram: "@achadosdogarimpopromo"
+hashtags: "#achadosdogarimpo #ofertas #promoção #shopee #achadinhos #descontos #achadosshopee"
+
+# Endereço da página de links (GitHub Pages). Troque SEU_USUARIO pelo seu usuário do GitHub.
+pagina_links: "https://alvarocechetto-maker.github.io/robo-ofertas/"
