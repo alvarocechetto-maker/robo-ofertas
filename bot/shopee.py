@@ -36,8 +36,8 @@ def _assinatura(app_id: str, segredo: str, payload: str, ts: int) -> str:
 
 
 def buscar(palavra: str, limite: int = 50) -> list[dict]:
-    app_id = os.environ["SHOPEE_APP_ID"]
-    segredo = os.environ["SHOPEE_SECRET"]
+    app_id = os.environ["SHOPEE_APP_ID"].strip()
+    segredo = os.environ["SHOPEE_SECRET"].strip()
     corpo = {
         "query": QUERY,
         # sortType 2 = mais vendidos

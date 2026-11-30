@@ -75,11 +75,13 @@ def escolher_ofertas(cfg, estado, buscar):
     palavras = cfg["palavras_chave"][:]
     random.shuffle(palavras)
     escolhidas = []
+    erros = []
     for p in palavras:
         try:
             candidatos = [o for o in buscar(p) if passa_filtro(o, cfg) and o["id"] not in ja]
         except Exception as e:  # uma palavra com erro não derruba a rodada
             print(f"Falha ao buscar '{p}': {e}")
+            erros.append(str(e))
             continue
         candidatos.sort(key=lambda o: (o["desconto"], o["vendas"]), reverse=True)
         if candidatos:
@@ -87,6 +89,9 @@ def escolher_ofertas(cfg, estado, buscar):
             ja.add(candidatos[0]["id"])
         if len(escolhidas) >= cfg["posts_por_rodada"]:
             break
+    # se TODAS as buscas falharam, é problema de credencial/API: deixa a execução ficar vermelha
+    if erros and not escolhidas and len(erros) == len(palavras):
+        raise RuntimeError(f"Todas as buscas na Shopee falharam. Primeiro erro: {erros[0]}")
     return escolhidas
 
 
