@@ -104,7 +104,7 @@ def gerar_story(arte: Path, codigo: int, destino: Path, link: str = ""):
     img.paste(post, (0, 120))
     # no story o selo do post muda: a ação lá é responder o story, não comentar
     d.rounded_rectangle((140, 1330, 940, 1420), radius=45, fill=DOURADO)
-    d.text((540, 1375), f"OFERTA #{codigo}  •  ACHADOS DO GARIMPO", font=_fonte(40), fill=FUNDO, anchor="mm")
+    d.text((540, 1375), f"OFERTA #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
     d.rounded_rectangle((60, 1540, 1020, 1810), radius=40, fill=DOURADO)
     d.text((540, 1610), "RESPONDA ESTE STORY COM", font=_fonte(44), fill=FUNDO, anchor="mm")
     d.text((540, 1685), "PROMO", font=_fonte(84), fill=FUNDO, anchor="mm")
