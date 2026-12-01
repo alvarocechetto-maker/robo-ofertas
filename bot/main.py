@@ -109,7 +109,7 @@ def preparar(buscar, fotos=None):
         o["data"] = datetime.now().isoformat(timespec="seconds")
         foto = fotos(o) if fotos else None
         imagem.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "img" / f"{o['codigo']}.jpg", foto)
-        imagem.gerar_story(DOCS / "img" / f"{o['codigo']}.jpg", o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg")
+        imagem.gerar_story(DOCS / "img" / f"{o['codigo']}.jpg", o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", cfg["pagina_links"])
         estado["ofertas"].insert(0, o)
         pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg)})
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")

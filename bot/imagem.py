@@ -96,13 +96,15 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
     return destino
 
 
-def gerar_story(arte: Path, codigo: int, destino: Path):
-    """Story 1080x1920: a arte do post + chamada para o link da bio e o código da oferta."""
+def gerar_story(arte: Path, codigo: int, destino: Path, link: str = ""):
+    """Story 1080x1920: a arte do post + código da oferta + endereço da página de links."""
     img = Image.new("RGB", (1080, 1920), FUNDO)
     d = ImageDraw.Draw(img)
     post = Image.open(arte).convert("RGB")
-    img.paste(post, (0, 150))
-    d.rounded_rectangle((90, 1580, 990, 1760), radius=40, fill=DOURADO)
-    d.text((540, 1640), "LINK NA BIO", font=_fonte(64), fill=FUNDO, anchor="mm")
-    d.text((540, 1708), f"Procure o código #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
+    img.paste(post, (0, 120))
+    d.rounded_rectangle((60, 1560, 1020, 1790), radius=40, fill=DOURADO)
+    d.text((540, 1620), "ACESSE O LINK DA OFERTA:", font=_fonte(44), fill=FUNDO, anchor="mm")
+    link = link.replace("https://", "").replace("http://", "").rstrip("/")
+    d.text((540, 1695), link, font=_fonte(34), fill=FUNDO, anchor="mm")
+    d.text((540, 1750), f"e digite o código #{codigo}", font=_fonte(32, False), fill=FUNDO, anchor="mm")
     img.save(destino, "JPEG", quality=92)
