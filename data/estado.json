@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 8,
+  "proximo_codigo": 9,
   "ofertas": [
+    {
+      "id": "58255240163",
+      "nome": "Garrafa Térmica Preta para Mesa e Decoração",
+      "preco": 23.9,
+      "preco_original": 99.58,
+      "desconto": 76,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m3-mqypgguswjr982",
+      "link": "https://s.shopee.com.br/5fqjxOAWmT",
+      "vendas": 1252,
+      "nota": 4.6,
+      "loja": "Tudo_Express",
+      "codigo": 8,
+      "data": "2026-12-01T01:44:36"
+    },
     {
       "id": "58267606349",
       "nome": "Novo Smartwatch S9 Ultra Max Novo Inteligente Watch 9 Ultra  Série 9 Homens Disponível para: Sistemas Android e iOS",
