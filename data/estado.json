@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 12,
+  "proximo_codigo": 13,
   "ofertas": [
+    {
+      "id": "22593614484",
+      "nome": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
+      "preco": 19.3,
+      "preco_original": 40.21,
+      "desconto": 52,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rffv-m43cb4hjqxjrce",
+      "link": "https://s.shopee.com.br/8VAvKgsqir",
+      "vendas": 5962,
+      "nota": 4.6,
+      "loja": "TOP LOJA ELETRONICO",
+      "codigo": 12,
+      "data": "2026-12-01T03:20:28"
+    },
     {
       "id": "22797599385",
       "nome": "Fone De Ouvido Bluetooth TWS E6s / A6s Sem Fio Intra-auricular com Microfone",
