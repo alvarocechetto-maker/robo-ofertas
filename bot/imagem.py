@@ -89,7 +89,7 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
 
     # Rodapé com código
     d.rounded_rectangle((140, 1210, 940, 1300), radius=45, fill=DOURADO)
-    d.text((L // 2, 1255), f"OFERTA #{codigo}  •  ACHADOS DO GARIMPO", font=_fonte(40), fill=FUNDO, anchor="mm")
+    d.text((L // 2, 1255), f"COMENTE PROMO  •  OFERTA #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
 
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
@@ -102,9 +102,11 @@ def gerar_story(arte: Path, codigo: int, destino: Path, link: str = ""):
     d = ImageDraw.Draw(img)
     post = Image.open(arte).convert("RGB")
     img.paste(post, (0, 120))
-    d.rounded_rectangle((60, 1560, 1020, 1790), radius=40, fill=DOURADO)
-    d.text((540, 1620), "COMPRE POR ESTE LINK:", font=_fonte(44), fill=FUNDO, anchor="mm")
-    link = link.replace("https://", "").replace("http://", "").rstrip("/") + f"/?o={codigo}"
-    d.text((540, 1695), link, font=_fonte(34), fill=FUNDO, anchor="mm")
-    d.text((540, 1750), "abre direto na Shopee", font=_fonte(32, False), fill=FUNDO, anchor="mm")
+    # no story o selo do post muda: a ação lá é responder o story, não comentar
+    d.rounded_rectangle((140, 1330, 940, 1420), radius=45, fill=DOURADO)
+    d.text((540, 1375), f"OFERTA #{codigo}  •  ACHADOS DO GARIMPO", font=_fonte(40), fill=FUNDO, anchor="mm")
+    d.rounded_rectangle((60, 1540, 1020, 1810), radius=40, fill=DOURADO)
+    d.text((540, 1610), "RESPONDA ESTE STORY COM", font=_fonte(44), fill=FUNDO, anchor="mm")
+    d.text((540, 1685), "PROMO", font=_fonte(84), fill=FUNDO, anchor="mm")
+    d.text((540, 1760), "e receba o link da oferta no seu direct", font=_fonte(36, False), fill=FUNDO, anchor="mm")
     img.save(destino, "JPEG", quality=92)
