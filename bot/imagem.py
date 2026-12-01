@@ -89,7 +89,7 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
 
     # Rodapé com código
     d.rounded_rectangle((140, 1210, 940, 1300), radius=45, fill=DOURADO)
-    d.text((L // 2, 1255), f"LINK NA BIO  •  CÓDIGO #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
+    d.text((L // 2, 1255), f"OFERTA #{codigo}  •  ACHADOS DO GARIMPO", font=_fonte(40), fill=FUNDO, anchor="mm")
 
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
