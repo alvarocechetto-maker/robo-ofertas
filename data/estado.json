@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 6,
+  "proximo_codigo": 7,
   "ofertas": [
+    {
+      "id": "20497723525",
+      "nome": "Fone De Ouvido Earcuffs Condução De Ossos Sem Fio Bluetooth Auriculares TWS Earbuds",
+      "preco": 24.88,
+      "preco_original": 146.35,
+      "desconto": 83,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lyz7v0ak0ev5a6",
+      "link": "https://s.shopee.com.br/5LDtZxLQOx",
+      "vendas": 3272,
+      "nota": 4.5,
+      "loja": "yiyiyi",
+      "codigo": 6,
+      "data": "2026-12-01T00:48:05"
+    },
     {
       "id": "22294726823",
       "nome": "Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganchos",
