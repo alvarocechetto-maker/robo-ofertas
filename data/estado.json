@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 2,
+  "proximo_codigo": 3,
   "ofertas": [
+    {
+      "id": "22099191110",
+      "nome": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
+      "preco": 27.98,
+      "preco_original": 116.58,
+      "desconto": 76,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
+      "link": "https://s.shopee.com.br/qlUCVSvZz",
+      "vendas": 4703,
+      "nota": 5.0,
+      "loja": "Watersy Store",
+      "codigo": 2,
+      "data": "2026-12-01T00:30:54"
+    },
     {
       "id": "21997150349",
       "nome": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
