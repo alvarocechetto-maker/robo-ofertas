@@ -19,7 +19,7 @@ Tudo grátis: API Shopee Afiliados + API do Instagram + GitHub (Actions e Pages)
    (botão *Add file → Upload files* e arraste a pasta inteira, inclusive `.github`).
 3. Em **Settings → Pages**: *Source* = `Deploy from a branch`, *Branch* = `main`, pasta `/docs`.
    Anote o endereço que aparece (ex.: `https://seuusuario.github.io/robo-ofertas/`).
-4. (Já configurado: `pagina_links` aponta para alvarocechetto-maker.github.io.)
+4. (Já configurado: `pagina_links` aponta para achadosdogarimpo.github.io.)
 
 ### 2. Shopee (você já tem acesso)
 No painel do Shopee Afiliados → *Open API*, copie o **App ID** e o **Secret**.
