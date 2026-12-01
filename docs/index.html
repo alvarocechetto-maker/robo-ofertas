@@ -15,8 +15,8 @@
   main { display: grid; gap: 12px; padding: 12px 16px 40px; max-width: 600px; margin: 0 auto; }
   .card { display: flex; gap: 12px; background: #222; border-radius: 14px; overflow: hidden;
           color: inherit; text-decoration: none; }
-  .foto { position: relative; flex: 0 0 120px; background: #fff; }
-  .foto img { width: 120px; height: 100%; min-height: 120px; object-fit: cover; display: block; }
+  .foto { position: relative; flex: 0 0 130px; background: #fff; }
+  .foto img { width: 130px; height: 100%; min-height: 140px; object-fit: cover; display: block; }
   .selo { position: absolute; top: 6px; left: 6px; background: #dc2d2d; font-weight: 700;
           font-size: .8rem; padding: 2px 6px; border-radius: 6px; }
   .info { padding: 10px 12px 12px 0; display: flex; flex-direction: column; gap: 4px; }
@@ -26,24 +26,33 @@
   .de { color: #888; text-decoration: line-through; font-size: .8rem; margin-right: 6px; }
   .preco strong { color: #e8b648; font-size: 1.1rem; }
   .btn { align-self: flex-start; background: #e8b648; color: #141414; font-weight: 700;
-         font-size: .8rem; padding: 6px 12px; border-radius: 999px; margin-top: 2px; }
+         font-size: .95rem; padding: 9px 16px; border-radius: 999px; margin-top: 4px; }
   footer { text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }
 </style>
 </head>
 <body>
 <header>
   <h1>ACHADOS DO GARIMPO</h1>
-  <p>Viu no @achadosdogarimpopromo? Procure pelo código do post 👇</p>
+  <p>Toque na oferta para comprar na Shopee 👇</p>
 </header>
-<input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Digite o código (ex: 12)">
+<input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">
+      <a class="card" href="https://s.shopee.com.br/2LaHzMGKEi" target="_blank" rel="noopener" data-cod="10">
+        <div class="foto"><img src="img/10.jpg" alt="" loading="lazy"><span class="selo">-74%</span></div>
+        <div class="info">
+          <span class="cod">#10</span>
+          <p class="nome">Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada</p>
+          <p class="preco"><span class="de">R$ 192,23</span><strong>R$ 49,98</strong></p>
+          <span class="btn">COMPRAR AGORA ›</span>
+        </div>
+      </a>
       <a class="card" href="https://s.shopee.com.br/60TaRCJyjJ" target="_blank" rel="noopener" data-cod="9">
         <div class="foto"><img src="img/9.jpg" alt="" loading="lazy"><span class="selo">-83%</span></div>
         <div class="info">
           <span class="cod">#9</span>
           <p class="nome">Kit Viagem para Cosméticos - Frascos de Spray, Shampoo, Loção, Creme e Perfume - Portátil e Prático!&quot;-S1</p>
           <p class="preco"><span class="de">R$ 99,94</span><strong>R$ 16,99</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/5fqjxOAWmT" target="_blank" rel="noopener" data-cod="8">
@@ -52,7 +61,7 @@
           <span class="cod">#8</span>
           <p class="nome">Garrafa Térmica Preta para Mesa e Decoração</p>
           <p class="preco"><span class="de">R$ 99,58</span><strong>R$ 23,90</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/7pvEXSvO5K" target="_blank" rel="noopener" data-cod="7">
@@ -61,7 +70,7 @@
           <span class="cod">#7</span>
           <p class="nome">Novo Smartwatch S9 Ultra Max Novo Inteligente Watch 9 Ultra  Série 9 Homens Disponível para: Sistemas Android e iOS</p>
           <p class="preco"><span class="de">R$ 199,96</span><strong>R$ 47,99</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/5LDtZxLQOx" target="_blank" rel="noopener" data-cod="6">
@@ -70,7 +79,7 @@
           <span class="cod">#6</span>
           <p class="nome">Fone De Ouvido Earcuffs Condução De Ossos Sem Fio Bluetooth Auriculares TWS Earbuds</p>
           <p class="preco"><span class="de">R$ 146,35</span><strong>R$ 24,88</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/30pynExE4A" target="_blank" rel="noopener" data-cod="5">
@@ -79,7 +88,7 @@
           <span class="cod">#5</span>
           <p class="nome">Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganchos</p>
           <p class="preco"><span class="de">R$ 11,81</span><strong>R$ 1,89</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/40iVyQ9yrO" target="_blank" rel="noopener" data-cod="4">
@@ -88,7 +97,7 @@
           <span class="cod">#4</span>
           <p class="nome">2025 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D&#x27;água T800 Ultra2 MAXHomens Mulheres Relógio</p>
           <p class="preco"><span class="de">R$ 158,29</span><strong>R$ 37,99</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/4LLMN28iBQ" target="_blank" rel="noopener" data-cod="3">
@@ -97,7 +106,7 @@
           <span class="cod">#3</span>
           <p class="nome">Relogio Smartwatch Feminino Masculino  Series 10 Para Android ios Faz Recebe Chamada</p>
           <p class="preco"><span class="de">R$ 204,30</span><strong>R$ 46,99</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/qlUCVSvZz" target="_blank" rel="noopener" data-cod="2">
@@ -106,7 +115,7 @@
           <span class="cod">#2</span>
           <p class="nome">Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️</p>
           <p class="preco"><span class="de">R$ 116,58</span><strong>R$ 27,98</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/80Eefg9QkG" target="_blank" rel="noopener" data-cod="1">
@@ -115,11 +124,11 @@
           <span class="cod">#1</span>
           <p class="nome">Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha</p>
           <p class="preco"><span class="de">R$ 69,39</span><strong>R$ 12,49</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
 </main>
-<footer>Atualizado em 01/12/2026 01:46 · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
+<footer>Atualizado em 01/12/2026 02:57 · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
   // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
   const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');

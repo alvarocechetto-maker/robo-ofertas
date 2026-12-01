@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 10,
+  "proximo_codigo": 11,
   "ofertas": [
+    {
+      "id": "58262895607",
+      "nome": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
+      "preco": 49.98,
+      "preco_original": 192.23,
+      "desconto": 74,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mpp5kpuip537a4",
+      "link": "https://s.shopee.com.br/2LaHzMGKEi",
+      "vendas": 2234,
+      "nota": 4.9,
+      "loja": "benedo",
+      "codigo": 10,
+      "data": "2026-12-01T02:57:50"
+    },
     {
       "id": "23098373231",
       "nome": "Kit Viagem para Cosméticos - Frascos de Spray, Shampoo, Loção, Creme e Perfume - Portátil e Prático!\"-S1",
