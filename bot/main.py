@@ -64,7 +64,7 @@ def legenda(o, cfg):
         f"💰 {de}{reais(o['preco'])}"
         + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
         f"⭐ Nota {o['nota']:.1f} · {o['vendas']}+ vendidos\n\n"
-        f"💬 Comente PROMO e receba o link no seu direct!\n"
+        f"💬 Mande PROMO no nosso direct e receba o link na hora!\n"
         f"🛒 Ou acesse: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/?o={o['codigo']}\n"
         f"(abre direto na Shopee · oferta #{o['codigo']})\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
