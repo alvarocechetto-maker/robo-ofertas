@@ -66,12 +66,36 @@ def deve_reel(cfg) -> bool:
     return hora_brt in cfg.get("reel_horas", [])
 
 
+def reais(v):
+    return "R$ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+GANCHOS = [
+    "🔥 ACHADO DO DIA", "😱 OLHA ESSE PREÇO", "⚡ CORRE QUE ACABA", "💎 GARIMPEI PRA VOCÊ",
+    "🤑 PREÇO DE QUEIMA", "🚨 ALERTA DE OFERTA", "👀 VOCÊ PRECISA VER ISSO",
+]
+
+
+def hashtags(cfg, tema=None):
+    """Mistura fixas + do tema + algumas sorteadas (evita repetir sempre as mesmas)."""
+    if "hashtags_base" not in cfg:
+        return cfg.get("hashtags", "")
+    tags = list(cfg["hashtags_base"])
+    tags += (cfg.get("hashtags_por_tema") or {}).get(tema, [])
+    extras = [t for t in cfg.get("hashtags_extra", []) if t not in tags]
+    tags += random.sample(extras, min(cfg.get("hashtags_sorteadas", 4), len(extras)))
+    vistos = []
+    for t in tags:
+        if t not in vistos:
+            vistos.append(t)
+    return " ".join(vistos[:15])
+
+
 def legenda(o, cfg):
-    def reais(v):
-        return "R$ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
     de = f"De {reais(o['preco_original'])} por " if o.get("preco_original") else "Por "
     return (
-        f"🔥 {o['nome']}\n\n"
+        f"{random.choice(GANCHOS)}\n"
+        f"{o['nome']}\n\n"
         f"💰 {de}{reais(o['preco'])}"
         + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
         f"⭐ Nota {o['nota']:.1f} · {o['vendas']}+ vendidos\n\n"
@@ -79,8 +103,65 @@ def legenda(o, cfg):
         f"🛒 Ou acesse: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/?o={o['codigo']}\n"
         f"(abre direto na Shopee · oferta #{o['codigo']})\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
-        f"{cfg['hashtags']}"
+        f"{hashtags(cfg, o.get('tema'))}"
     )
+
+
+def hoje_brt() -> str:
+    return (datetime.utcnow() - timedelta(hours=3)).date().isoformat()
+
+
+def deve_carrossel(cfg, estado) -> bool:
+    if os.environ.get("FORCAR_CARROSSEL", "").lower() in ("1", "true"):
+        return True
+    hora_brt = (datetime.utcnow() - timedelta(hours=3)).hour
+    return hora_brt == cfg.get("carrossel_hora", -1) and estado.get("ultimo_carrossel") != hoje_brt()
+
+
+def preparar_carrossel(cfg, estado, fotos=None):
+    """Carrossel diário "TOP N ACHADOS DO DIA" com as ofertas das últimas 24 h."""
+    limite = datetime.now() - timedelta(hours=24)
+    ofertas = [o for o in estado["ofertas"]
+               if datetime.fromisoformat(o["data"]) > limite
+               and (DOCS / "img" / f"{o['codigo']}.jpg").exists()][: cfg.get("carrossel_itens", 5)]
+    if len(ofertas) < 3:
+        print(f"Carrossel: só {len(ofertas)} ofertas nas últimas 24 h (mínimo 3); fica para amanhã.")
+        return None
+    ofertas.sort(key=lambda o: o["desconto"], reverse=True)
+    marca = datetime.now().strftime("%Y%m%d%H%M")
+    pasta = DOCS / "carrossel"
+    lista_fotos = [fotos(o) for o in ofertas] if fotos else None
+    imagem.gerar_capa_carrossel(ofertas, cfg["nome_loja"], pasta / f"{marca}_capa.jpg", lista_fotos)
+    imagem.gerar_fim_carrossel(len(ofertas), pasta / f"{marca}_fim.jpg")
+    # guarda só os 3 carrosséis mais recentes
+    marcas = sorted({f.name.split("_")[0] for f in pasta.glob("*.jpg")})
+    for velha in marcas[:-3]:
+        for f in pasta.glob(f"{velha}_*.jpg"):
+            f.unlink()
+    numeros = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣"]
+    linhas = []
+    for n, o in enumerate(ofertas):
+        nome = o["nome"] if len(o["nome"]) <= 48 else o["nome"][:47].rstrip() + "…"
+        linhas.append(f"{numeros[n]} {nome}\n     {reais(o['preco'])} ({o['desconto']}% OFF) · oferta #{o['codigo']}")
+    site = cfg["pagina_links"].rstrip("/").replace("https://", "")
+    leg = (
+        f"🏆 TOP {len(ofertas)} ACHADOS DO DIA\n"
+        f"Arraste para o lado e veja tudo 👉\n\n"
+        + "\n".join(linhas) + "\n\n"
+        f"💬 Comente PROMO e receba os links no direct!\n"
+        f"🛒 Ou acesse {site} e toque no número da oferta.\n"
+        f"📌 Salve este post e envie para quem vai gostar.\n"
+        f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
+        f"{hashtags(cfg, ofertas[0].get('tema'))}"
+    )
+    estado["ultimo_carrossel"] = hoje_brt()
+    print(f"Carrossel preparado com {len(ofertas)} ofertas.")
+    return {
+        "tipo": "carrossel",
+        "imagens": [f"carrossel/{marca}_capa.jpg"] + [f"img/{o['codigo']}.jpg" for o in ofertas]
+                   + [f"carrossel/{marca}_fim.jpg"],
+        "legenda": leg,
+    }
 
 
 def escolher_ofertas(cfg, estado, buscar):
@@ -98,6 +179,7 @@ def escolher_ofertas(cfg, estado, buscar):
             continue
         candidatos.sort(key=lambda o: o["vendas"] * o["nota"], reverse=True)  # mais confiáveis primeiro
         if candidatos:
+            candidatos[0]["tema"] = p
             escolhidas.append(candidatos[0])
             ja.add(candidatos[0]["id"])
         if len(escolhidas) >= cfg["posts_por_rodada"]:
@@ -111,10 +193,6 @@ def escolher_ofertas(cfg, estado, buscar):
 def preparar(buscar, fotos=None):
     cfg, estado = carregar_cfg(), carregar_estado()
     novas = escolher_ofertas(cfg, estado, buscar)
-    if not novas:
-        print("Nenhuma oferta nova passou nos filtros.")
-        salvar(PENDENTE, [])
-        return
     pend = []
     for o in novas:
         o["codigo"] = estado["proximo_codigo"]
@@ -150,6 +228,15 @@ def preparar(buscar, fotos=None):
         arq.unlink()
         arq.with_suffix(".jpg").unlink(missing_ok=True)
     estado["ofertas"] = estado["ofertas"][:500]
+    if deve_carrossel(cfg, estado):
+        try:
+            item = preparar_carrossel(cfg, estado, fotos)
+            if item:
+                pend.append(item)
+        except Exception as e:  # o carrossel nunca derruba o post normal
+            print(f"AVISO: carrossel não gerado: {e}")
+    if not pend:
+        print("Nenhuma oferta nova passou nos filtros.")
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
     salvar(DADOS, estado)
@@ -162,6 +249,21 @@ def publicar():
     pend = json.loads(PENDENTE.read_text(encoding="utf-8")) if PENDENTE.exists() else []
     base = cfg["pagina_links"].rstrip("/")
     for item in pend:
+        if item.get("tipo") == "carrossel":
+            try:
+                urls = [f"{base}/{c}" for c in item["imagens"]]
+                for u in urls:
+                    for _ in range(30):
+                        if requests.head(u, timeout=15).status_code == 200:
+                            break
+                        time.sleep(10)
+                    else:
+                        raise RuntimeError(f"Imagem não ficou disponível: {u}")
+                cid = instagram.publicar_carrossel(urls, item["legenda"])
+                print(f"Carrossel publicado (id {cid})")
+            except Exception as e:
+                print(f"AVISO: carrossel não publicado: {e}")
+            continue
         url = f"{base}/img/{item['codigo']}.jpg"
         # espera o GitHub Pages publicar a imagem (até ~5 min)
         for _ in range(30):

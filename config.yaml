@@ -35,7 +35,38 @@ dias_sem_repetir: 15
 # Marca
 nome_loja: "Achados do Garimpo"
 instagram: "@achadosdogarimpopromo"
-hashtags: "#achadosdogarimpo #ofertas #promoção #shopee #achadinhos #descontos #achadosshopee"
+# Hashtags: fixas + do tema da busca + algumas sorteadas a cada post (variar ajuda o alcance)
+hashtags_base: ["#achadosdogarimpo", "#achadosshopee", "#shopeebrasil", "#ofertasdodia"]
+hashtags_sorteadas: 4
+hashtags_extra:
+  - "#achadinhos"
+  - "#achadinhosshopee"
+  - "#promoção"
+  - "#promocoes"
+  - "#descontos"
+  - "#ofertas"
+  - "#comprasonline"
+  - "#shopee"
+  - "#achadosdasemana"
+  - "#economia"
+  - "#precobaixo"
+  - "#dicasdecompras"
+  - "#blackfriday"
+hashtags_por_tema:
+  air fryer: ["#airfryer", "#cozinhapratica", "#utilidadesdomesticas"]
+  organizador cozinha: ["#organizacao", "#cozinhaorganizada", "#casaorganizada"]
+  fone bluetooth: ["#fonebluetooth", "#eletronicos", "#tecnologia"]
+  perfume: ["#perfume", "#perfumaria", "#perfumesimportados"]
+  kit maquiagem: ["#maquiagem", "#make", "#beleza"]
+  jogo de panelas: ["#panelas", "#cozinha", "#utilidadesdomesticas"]
+  garrafa térmica: ["#garrafatermica", "#casaedecoracao", "#cafe"]
+  smartwatch: ["#smartwatch", "#relogiointeligente", "#tecnologia"]
+  luminária led: ["#luminaria", "#decoracao", "#led"]
+  escova secadora: ["#escovasecadora", "#cabelo", "#beleza"]
+
+# Carrossel diário "TOP 5 ACHADOS DO DIA" (hora de Brasília; precisa ser um dos horários do agendamento)
+carrossel_hora: 21
+carrossel_itens: 5
 
 # Endereço da página de links (GitHub Pages). Troque SEU_USUARIO pelo seu usuário do GitHub.
 pagina_links: "https://alvarocechetto-maker.github.io/robo-ofertas/"

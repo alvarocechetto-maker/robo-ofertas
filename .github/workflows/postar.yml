@@ -10,6 +10,10 @@ on:
         description: "Publicar também um Reels agora?"
         type: boolean
         default: false
+      carrossel:
+        description: "Publicar também o carrossel TOP 5 do dia agora?"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,6 +42,7 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
           FORCAR_REEL: ${{ inputs.reel }}
+          FORCAR_CARROSSEL: ${{ inputs.carrossel }}
         run: python bot/main.py preparar
 
       - name: Salvar arte e página
