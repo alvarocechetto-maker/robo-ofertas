@@ -7,14 +7,18 @@ import requests
 API = "https://graph.facebook.com/v21.0"
 
 
-def publicar(url_imagem: str, legenda: str) -> str:
+def publicar(url_imagem: str, legenda: str, story: bool = False) -> str:
     token = os.environ["IG_TOKEN"]
     user = os.environ["IG_USER_ID"]
 
     # 1) cria o contêiner da mídia
     r = requests.post(
         f"{API}/{user}/media",
-        data={"image_url": url_imagem, "caption": legenda, "access_token": token},
+        data=(
+            {"image_url": url_imagem, "media_type": "STORIES", "access_token": token}
+            if story
+            else {"image_url": url_imagem, "caption": legenda, "access_token": token}
+        ),
         timeout=60,
     )
     if not r.ok:
@@ -41,6 +45,10 @@ def publicar(url_imagem: str, legenda: str) -> str:
     if not r.ok:
         raise RuntimeError(f"Instagram (publicar): {r.text}")
     return r.json()["id"]
+
+
+def publicar_story(url_imagem: str) -> str:
+    return publicar(url_imagem, "", story=True)
 
 
 def renovar_token(token: str) -> str:

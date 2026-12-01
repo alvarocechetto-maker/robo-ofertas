@@ -94,3 +94,15 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
     return destino
+
+
+def gerar_story(arte: Path, codigo: int, destino: Path):
+    """Story 1080x1920: a arte do post + chamada para o link da bio e o código da oferta."""
+    img = Image.new("RGB", (1080, 1920), FUNDO)
+    d = ImageDraw.Draw(img)
+    post = Image.open(arte).convert("RGB")
+    img.paste(post, (0, 150))
+    d.rounded_rectangle((90, 1580, 990, 1760), radius=40, fill=DOURADO)
+    d.text((540, 1640), "LINK NA BIO", font=_fonte(64), fill=FUNDO, anchor="mm")
+    d.text((540, 1708), f"Procure o código #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
+    img.save(destino, "JPEG", quality=92)

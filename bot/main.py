@@ -109,13 +109,14 @@ def preparar(buscar, fotos=None):
         o["data"] = datetime.now().isoformat(timespec="seconds")
         foto = fotos(o) if fotos else None
         imagem.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "img" / f"{o['codigo']}.jpg", foto)
+        imagem.gerar_story(DOCS / "img" / f"{o['codigo']}.jpg", o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg")
         estado["ofertas"].insert(0, o)
         pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg)})
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")
 
     # página mostra só as mais recentes; apaga artes antigas
     na_pagina = estado["ofertas"][:MAX_NA_PAGINA]
-    manter = {f"{o['codigo']}.jpg" for o in na_pagina}
+    manter = {f"{o['codigo']}.jpg" for o in na_pagina} | {f"{o['codigo']}_story.jpg" for o in na_pagina}
     for arq in (DOCS / "img").glob("*.jpg"):
         if arq.name not in manter:
             arq.unlink()
@@ -141,6 +142,11 @@ def publicar():
             raise RuntimeError(f"Imagem não ficou disponível: {url}")
         pid = instagram.publicar(url, item["legenda"])
         print(f"Publicado #{item['codigo']} no Instagram (id {pid})")
+        try:
+            sid = instagram.publicar_story(f"{base}/img/{item['codigo']}_story.jpg")
+            print(f"Story #{item['codigo']} publicado (id {sid})")
+        except Exception as e:  # o story nunca deve derrubar o post do feed
+            print(f"AVISO: story não publicado: {e}")
         time.sleep(20)
     salvar(PENDENTE, [])
 
