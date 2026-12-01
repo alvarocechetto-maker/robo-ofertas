@@ -30,6 +30,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Instalar ffmpeg (para o Reels)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
       - name: Buscar oferta e gerar arte
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
