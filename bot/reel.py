@@ -121,3 +121,9 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
         rc = p.wait()
     if rc != 0:
         raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+
+
+def capa(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image):
+    """Capa do Reels (JPEG): quadro em que o gancho, o selo e o produto aparecem juntos."""
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    _quadro(oferta, codigo, loja, foto, int(1.9 * FPS)).save(destino, quality=88)

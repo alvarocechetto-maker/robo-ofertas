@@ -127,6 +127,8 @@ def preparar(buscar, fotos=None):
                 import reel
                 reel.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.mp4",
                            foto or imagem.baixar_foto(o["imagem"]))
+                reel.capa(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.jpg",
+                          foto or imagem.baixar_foto(o["imagem"]))
                 com_reel = True
             except Exception as e:  # o Reels nunca derruba o post do feed
                 print(f"AVISO: Reels não gerado: {e}")
@@ -144,6 +146,7 @@ def preparar(buscar, fotos=None):
     reels = sorted((DOCS / "reels").glob("*.mp4"), key=lambda f: int(f.stem)) if (DOCS / "reels").exists() else []
     for arq in reels[:-10]:
         arq.unlink()
+        arq.with_suffix(".jpg").unlink(missing_ok=True)
     estado["ofertas"] = estado["ofertas"][:500]
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     salvar(DADOS, estado)
@@ -180,7 +183,7 @@ def publicar():
                     time.sleep(10)
                 else:
                     raise RuntimeError(f"Vídeo não ficou disponível: {vurl}")
-                rid = instagram.publicar_reel(vurl, item["legenda"])
+                rid = instagram.publicar_reel(vurl, item["legenda"], f"{base}/reels/{item['codigo']}.jpg")
                 print(f"Reels #{item['codigo']} publicado (id {rid})")
             except Exception as e:
                 print(f"AVISO: Reels não publicado: {e}")

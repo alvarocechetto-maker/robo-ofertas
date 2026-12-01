@@ -47,19 +47,22 @@ def publicar(url_imagem: str, legenda: str, story: bool = False) -> str:
     return r.json()["id"]
 
 
-def publicar_reel(url_video: str, legenda: str) -> str:
+def publicar_reel(url_video: str, legenda: str, url_capa: str = "") -> str:
     """Publica um Reels (vídeo MP4 9:16 hospedado em URL pública)."""
     token = os.environ["IG_TOKEN"]
     user = os.environ["IG_USER_ID"]
+    dados = {
+        "media_type": "REELS",
+        "video_url": url_video,
+        "caption": legenda,
+        "share_to_feed": "true",
+        "access_token": token,
+    }
+    if url_capa:
+        dados["cover_url"] = url_capa
     r = requests.post(
         f"{API}/{user}/media",
-        data={
-            "media_type": "REELS",
-            "video_url": url_video,
-            "caption": legenda,
-            "share_to_feed": "true",
-            "access_token": token,
-        },
+        data=dados,
         timeout=60,
     )
     if not r.ok:

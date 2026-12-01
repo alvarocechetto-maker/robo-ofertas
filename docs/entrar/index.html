@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados do Garimpo — Ofertas da Shopee todo dia</title>
+<meta property="og:title" content="Achados do Garimpo — ofertas da Shopee todo dia">
+<meta property="og:description" content="Achadinhos com desconto, links diretos e cupons. Grátis.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,sans-serif;background:#141414;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:28px 18px}
+  .marca{color:#e8b648;font-weight:800;letter-spacing:.08em;font-size:1.1rem}
+  h1{font-size:1.65rem;line-height:1.2;text-align:center;margin:14px 0 6px;max-width:420px}
+  h1 em{color:#e8b648;font-style:normal}
+  p.sub{color:#aaa;text-align:center;margin-bottom:22px;max-width:380px}
+  .botoes{display:grid;gap:12px;width:100%;max-width:420px}
+  a.b,button.b{display:block;text-align:center;text-decoration:none;font:inherit;font-weight:800;font-size:1.1rem;padding:18px 16px;border-radius:16px;border:0;cursor:pointer}
+  .ouro{background:#e8b648;color:#141414}
+  .verde{background:#25d366;color:#0b2e17}
+  .insta{background:#222;color:#fff;border:2px solid #e8b648}
+  .leve{background:transparent;color:#aaa;font-weight:600;font-size:.95rem}
+  small{display:block;font-weight:500;font-size:.8rem;opacity:.8;margin-top:3px}
+  footer{margin-top:auto;padding-top:28px;color:#666;font-size:.75rem;text-align:center;max-width:420px}
+</style>
+</head>
+<body>
+  <div class="marca">ACHADOS DO GARIMPO</div>
+  <h1>Ofertas da Shopee com <em>desconto de verdade</em>, todo dia</h1>
+  <p class="sub">Escolha como quer receber. Leva 5 segundos e é grátis.</p>
+  <div class="botoes">
+    <a class="b ouro" href="../">🛒 Ver as ofertas de hoje<small>toque na oferta e já compra na Shopee</small></a>
+    <a class="b verde" href="https://chat.whatsapp.com/LF0D3VdwRRoEqGZE2Qdv7Y">💬 Receber no WhatsApp<small>grupo gratuito, só ofertas</small></a>
+    <a class="b insta" href="https://www.instagram.com/achadosdogarimpopromo/">📸 Seguir no Instagram<small>comente PROMO e receba o link no direct</small></a>
+    <button class="b leve" id="compartilhar">↗ Mandar para um amigo</button>
+  </div>
+  <footer>Links de afiliado: podemos receber comissão sem custo extra para você. Preços e estoque podem mudar.</footer>
+<script>
+  document.getElementById('compartilhar').addEventListener('click', function () {
+    var dados = {title: 'Achados do Garimpo', text: 'Olha esse perfil de achadinhos da Shopee com desconto 👇', url: location.href};
+    if (navigator.share) { navigator.share(dados).catch(function () {}); }
+    else { location.href = 'https://wa.me/?text=' + encodeURIComponent(dados.text + ' ' + dados.url); }
+  });
+</script>
+</body>
+</html>
