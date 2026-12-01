@@ -6,6 +6,7 @@ Robô Achados do Garimpo
 """
 import json
 import random
+import os
 import sys
 import time
 from datetime import datetime, timedelta
@@ -53,6 +54,14 @@ def passa_filtro(o, cfg):
 def recentes(estado, dias):
     limite = datetime.now() - timedelta(days=dias)
     return {o["id"] for o in estado["ofertas"] if datetime.fromisoformat(o["data"]) > limite}
+
+
+def deve_reel(cfg) -> bool:
+    """Reels só em alguns horários (config 'reel_horas', horário de Brasília) ou se forçado."""
+    if os.environ.get("FORCAR_REEL", "").lower() in ("1", "true"):
+        return True
+    hora_brt = (datetime.utcnow() - timedelta(hours=3)).hour
+    return hora_brt in cfg.get("reel_horas", [])
 
 
 def legenda(o, cfg):
@@ -112,8 +121,17 @@ def preparar(buscar, fotos=None):
         foto = fotos(o) if fotos else None
         imagem.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "img" / f"{o['codigo']}.jpg", foto)
         imagem.gerar_story(DOCS / "img" / f"{o['codigo']}.jpg", o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", cfg["pagina_links"])
+        com_reel = False
+        if deve_reel(cfg):
+            try:
+                import reel
+                reel.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.mp4",
+                           foto or imagem.baixar_foto(o["imagem"]))
+                com_reel = True
+            except Exception as e:  # o Reels nunca derruba o post do feed
+                print(f"AVISO: Reels não gerado: {e}")
         estado["ofertas"].insert(0, o)
-        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg)})
+        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg), "reel": com_reel})
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")
 
     # página mostra só as mais recentes; apaga artes antigas
@@ -122,6 +140,10 @@ def preparar(buscar, fotos=None):
     for arq in (DOCS / "img").glob("*.jpg"):
         if arq.name not in manter:
             arq.unlink()
+    # guarda só os 10 Reels mais recentes (economiza espaço no repositório)
+    reels = sorted((DOCS / "reels").glob("*.mp4"), key=lambda f: int(f.stem)) if (DOCS / "reels").exists() else []
+    for arq in reels[:-10]:
+        arq.unlink()
     estado["ofertas"] = estado["ofertas"][:500]
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     salvar(DADOS, estado)
@@ -149,6 +171,19 @@ def publicar():
             print(f"Story #{item['codigo']} publicado (id {sid})")
         except Exception as e:  # o story nunca deve derrubar o post do feed
             print(f"AVISO: story não publicado: {e}")
+        if item.get("reel"):
+            try:
+                vurl = f"{base}/reels/{item['codigo']}.mp4"
+                for _ in range(30):
+                    if requests.head(vurl, timeout=15).status_code == 200:
+                        break
+                    time.sleep(10)
+                else:
+                    raise RuntimeError(f"Vídeo não ficou disponível: {vurl}")
+                rid = instagram.publicar_reel(vurl, item["legenda"])
+                print(f"Reels #{item['codigo']} publicado (id {rid})")
+            except Exception as e:
+                print(f"AVISO: Reels não publicado: {e}")
         time.sleep(20)
     salvar(PENDENTE, [])
 

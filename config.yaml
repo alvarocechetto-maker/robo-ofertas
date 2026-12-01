@@ -22,6 +22,9 @@ nota_minima: 4.5           # avaliação mínima (0 a 5)
 vendas_minimas: 100        # produtos já vendidos
 preco_maximo: 500          # R$ (0 = sem limite)
 
+# Reels (vídeo): em quais horas de Brasília a rodada também publica um Reels
+reel_horas: [12, 18, 21]
+
 # Quantos posts por rodada (o agendamento roda a cada 3 horas)
 posts_por_rodada: 1
 

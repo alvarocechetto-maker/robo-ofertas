@@ -47,6 +47,45 @@ def publicar(url_imagem: str, legenda: str, story: bool = False) -> str:
     return r.json()["id"]
 
 
+def publicar_reel(url_video: str, legenda: str) -> str:
+    """Publica um Reels (vídeo MP4 9:16 hospedado em URL pública)."""
+    token = os.environ["IG_TOKEN"]
+    user = os.environ["IG_USER_ID"]
+    r = requests.post(
+        f"{API}/{user}/media",
+        data={
+            "media_type": "REELS",
+            "video_url": url_video,
+            "caption": legenda,
+            "share_to_feed": "true",
+            "access_token": token,
+        },
+        timeout=60,
+    )
+    if not r.ok:
+        raise RuntimeError(f"Instagram (criar reel): {r.text}")
+    cid = r.json()["id"]
+    for _ in range(60):  # vídeo demora mais: até ~5 min
+        st = requests.get(
+            f"{API}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=30
+        ).json()
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram recusou o vídeo: {st}")
+        time.sleep(5)
+    else:
+        raise RuntimeError("Instagram não terminou de processar o vídeo a tempo")
+    r = requests.post(
+        f"{API}/{user}/media_publish",
+        data={"creation_id": cid, "access_token": token},
+        timeout=60,
+    )
+    if not r.ok:
+        raise RuntimeError(f"Instagram (publicar reel): {r.text}")
+    return r.json()["id"]
+
+
 def publicar_story(url_imagem: str) -> str:
     return publicar(url_imagem, "", story=True)
 

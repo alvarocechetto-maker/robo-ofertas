@@ -23,7 +23,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
           <span class="cod">#{o['codigo']}</span>
           <p class="nome">{html.escape(o['nome'])}</p>
           <p class="preco">{de}<strong>{_reais(o['preco'])}</strong></p>
-          <span class="btn">Comprar na Shopee</span>
+          <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>""")
 
@@ -45,8 +45,8 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
   main {{ display: grid; gap: 12px; padding: 12px 16px 40px; max-width: 600px; margin: 0 auto; }}
   .card {{ display: flex; gap: 12px; background: #222; border-radius: 14px; overflow: hidden;
           color: inherit; text-decoration: none; }}
-  .foto {{ position: relative; flex: 0 0 120px; background: #fff; }}
-  .foto img {{ width: 120px; height: 100%; min-height: 120px; object-fit: cover; display: block; }}
+  .foto {{ position: relative; flex: 0 0 130px; background: #fff; }}
+  .foto img {{ width: 130px; height: 100%; min-height: 140px; object-fit: cover; display: block; }}
   .selo {{ position: absolute; top: 6px; left: 6px; background: #dc2d2d; font-weight: 700;
           font-size: .8rem; padding: 2px 6px; border-radius: 6px; }}
   .info {{ padding: 10px 12px 12px 0; display: flex; flex-direction: column; gap: 4px; }}
@@ -56,16 +56,16 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
   .de {{ color: #888; text-decoration: line-through; font-size: .8rem; margin-right: 6px; }}
   .preco strong {{ color: #e8b648; font-size: 1.1rem; }}
   .btn {{ align-self: flex-start; background: #e8b648; color: #141414; font-weight: 700;
-         font-size: .8rem; padding: 6px 12px; border-radius: 999px; margin-top: 2px; }}
+         font-size: .95rem; padding: 9px 16px; border-radius: 999px; margin-top: 4px; }}
   footer {{ text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }}
 </style>
 </head>
 <body>
 <header>
   <h1>{html.escape(cfg['nome_loja'].upper())}</h1>
-  <p>Viu no {html.escape(cfg['instagram'])}? Procure pelo código do post 👇</p>
+  <p>Toque na oferta para comprar na Shopee 👇</p>
 </header>
-<input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Digite o código (ex: 12)">
+<input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">{''.join(cards)}
 </main>
 <footer>Atualizado em {atualizado} · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
