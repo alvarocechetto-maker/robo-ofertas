@@ -4,7 +4,7 @@ import time
 
 import requests
 
-API = "https://graph.instagram.com/v21.0"
+API = "https://graph.facebook.com/v21.0"
 
 
 def publicar(url_imagem: str, legenda: str) -> str:
