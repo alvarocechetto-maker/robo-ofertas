@@ -23,7 +23,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
           <span class="cod">#{o['codigo']}</span>
           <p class="nome">{html.escape(o['nome'])}</p>
           <p class="preco">{de}<strong>{_reais(o['preco'])}</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>""")
 
@@ -70,6 +70,12 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
 </main>
 <footer>Atualizado em {atualizado} · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
+  // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
+  const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');
+  if (alvo) {{
+    const c = document.querySelector('.card[data-cod="' + alvo + '"]');
+    if (c) location.replace(c.href);
+  }}
   const b = document.getElementById('busca');
   b.addEventListener('input', () => {{
     const q = b.value.replace('#', '').trim();

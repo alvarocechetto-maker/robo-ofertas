@@ -103,8 +103,8 @@ def gerar_story(arte: Path, codigo: int, destino: Path, link: str = ""):
     post = Image.open(arte).convert("RGB")
     img.paste(post, (0, 120))
     d.rounded_rectangle((60, 1560, 1020, 1790), radius=40, fill=DOURADO)
-    d.text((540, 1620), "ACESSE O LINK DA OFERTA:", font=_fonte(44), fill=FUNDO, anchor="mm")
-    link = link.replace("https://", "").replace("http://", "").rstrip("/")
+    d.text((540, 1620), "COMPRE POR ESTE LINK:", font=_fonte(44), fill=FUNDO, anchor="mm")
+    link = link.replace("https://", "").replace("http://", "").rstrip("/") + f"/?o={codigo}"
     d.text((540, 1695), link, font=_fonte(34), fill=FUNDO, anchor="mm")
-    d.text((540, 1750), f"e digite o código #{codigo}", font=_fonte(32, False), fill=FUNDO, anchor="mm")
+    d.text((540, 1750), "abre direto na Shopee", font=_fonte(32, False), fill=FUNDO, anchor="mm")
     img.save(destino, "JPEG", quality=92)
