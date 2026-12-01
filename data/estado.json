@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 11,
+  "proximo_codigo": 12,
   "ofertas": [
+    {
+      "id": "22797599385",
+      "nome": "Fone De Ouvido Bluetooth TWS E6s / A6s Sem Fio Intra-auricular com Microfone",
+      "preco": 16.88,
+      "preco_original": 99.29,
+      "desconto": 83,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mofsfdh6t79c91",
+      "link": "https://s.shopee.com.br/40iVzVQV6p",
+      "vendas": 2600,
+      "nota": 4.7,
+      "loja": "yiyiyi",
+      "codigo": 11,
+      "data": "2026-12-01T03:00:08"
+    },
     {
       "id": "58262895607",
       "nome": "Smartwatch WL23 PRO(46mm)2026 3 Pulseiras inteligente GPS unisex Esportes Faz Recebe Chamada",
