@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 9,
+  "proximo_codigo": 10,
   "ofertas": [
+    {
+      "id": "23098373231",
+      "nome": "Kit Viagem para Cosméticos - Frascos de Spray, Shampoo, Loção, Creme e Perfume - Portátil e Prático!\"-S1",
+      "preco": 16.99,
+      "preco_original": 99.94,
+      "desconto": 83,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m85z4p1grr4hc9",
+      "link": "https://s.shopee.com.br/60TaRCJyjJ",
+      "vendas": 2390,
+      "nota": 5.0,
+      "loja": " KODI",
+      "codigo": 9,
+      "data": "2026-12-01T01:46:34"
+    },
     {
       "id": "58255240163",
       "nome": "Garrafa Térmica Preta para Mesa e Decoração",
