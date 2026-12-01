@@ -1,6 +1,20 @@
 {
-  "proximo_codigo": 4,
+  "proximo_codigo": 5,
   "ofertas": [
+    {
+      "id": "23698527944",
+      "nome": "2025 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D'água T800 Ultra2 MAXHomens Mulheres Relógio",
+      "preco": 37.99,
+      "preco_original": 158.29,
+      "desconto": 76,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh30sxa9b2th6d",
+      "link": "https://s.shopee.com.br/40iVyQ9yrO",
+      "vendas": 1006,
+      "nota": 4.7,
+      "loja": "SANSIL.ECOMMERCE",
+      "codigo": 4,
+      "data": "2026-12-01T00:33:50"
+    },
     {
       "id": "58204541630",
       "nome": "Relogio Smartwatch Feminino Masculino  Series 10 Para Android ios Faz Recebe Chamada",
