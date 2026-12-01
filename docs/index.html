@@ -37,13 +37,22 @@
 </header>
 <input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Digite o código (ex: 12)">
 <main id="lista">
+      <a class="card" href="https://s.shopee.com.br/7pvEXSvO5K" target="_blank" rel="noopener" data-cod="7">
+        <div class="foto"><img src="img/7.jpg" alt="" loading="lazy"><span class="selo">-76%</span></div>
+        <div class="info">
+          <span class="cod">#7</span>
+          <p class="nome">Novo Smartwatch S9 Ultra Max Novo Inteligente Watch 9 Ultra  Série 9 Homens Disponível para: Sistemas Android e iOS</p>
+          <p class="preco"><span class="de">R$ 199,96</span><strong>R$ 47,99</strong></p>
+          <span class="btn">Comprar na Shopee</span>
+        </div>
+      </a>
       <a class="card" href="https://s.shopee.com.br/5LDtZxLQOx" target="_blank" rel="noopener" data-cod="6">
         <div class="foto"><img src="img/6.jpg" alt="" loading="lazy"><span class="selo">-83%</span></div>
         <div class="info">
           <span class="cod">#6</span>
           <p class="nome">Fone De Ouvido Earcuffs Condução De Ossos Sem Fio Bluetooth Auriculares TWS Earbuds</p>
           <p class="preco"><span class="de">R$ 146,35</span><strong>R$ 24,88</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/30pynExE4A" target="_blank" rel="noopener" data-cod="5">
@@ -52,7 +61,7 @@
           <span class="cod">#5</span>
           <p class="nome">Gancho Adesivo para Parede Transparente Cozinha Sem Costura Gancho Adesivos Banheiro Organizado Pegajoso Ganchos</p>
           <p class="preco"><span class="de">R$ 11,81</span><strong>R$ 1,89</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/40iVyQ9yrO" target="_blank" rel="noopener" data-cod="4">
@@ -61,7 +70,7 @@
           <span class="cod">#4</span>
           <p class="nome">2025 Nova Série 8 Relógio T800 Ultra Smart Watch Esportivo Sem Fio À Prova D&#x27;água T800 Ultra2 MAXHomens Mulheres Relógio</p>
           <p class="preco"><span class="de">R$ 158,29</span><strong>R$ 37,99</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/4LLMN28iBQ" target="_blank" rel="noopener" data-cod="3">
@@ -70,7 +79,7 @@
           <span class="cod">#3</span>
           <p class="nome">Relogio Smartwatch Feminino Masculino  Series 10 Para Android ios Faz Recebe Chamada</p>
           <p class="preco"><span class="de">R$ 204,30</span><strong>R$ 46,99</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/qlUCVSvZz" target="_blank" rel="noopener" data-cod="2">
@@ -79,7 +88,7 @@
           <span class="cod">#2</span>
           <p class="nome">Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️</p>
           <p class="preco"><span class="de">R$ 116,58</span><strong>R$ 27,98</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
       <a class="card" href="https://s.shopee.com.br/80Eefg9QkG" target="_blank" rel="noopener" data-cod="1">
@@ -88,12 +97,18 @@
           <span class="cod">#1</span>
           <p class="nome">Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha</p>
           <p class="preco"><span class="de">R$ 69,39</span><strong>R$ 12,49</strong></p>
-          <span class="btn">Ver na Shopee</span>
+          <span class="btn">Comprar na Shopee</span>
         </div>
       </a>
 </main>
-<footer>Atualizado em 01/12/2026 00:48 · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
+<footer>Atualizado em 01/12/2026 00:50 · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
+  // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
+  const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');
+  if (alvo) {
+    const c = document.querySelector('.card[data-cod="' + alvo + '"]');
+    if (c) location.replace(c.href);
+  }
   const b = document.getElementById('busca');
   b.addEventListener('input', () => {
     const q = b.value.replace('#', '').trim();
