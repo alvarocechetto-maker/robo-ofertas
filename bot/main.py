@@ -16,6 +16,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import divulgar  # noqa: E402
 import imagem  # noqa: E402
 import pagina  # noqa: E402
 
@@ -45,6 +46,7 @@ def passa_filtro(o, cfg):
     return (
         o["link"] and o["imagem"]
         and o["desconto"] >= cfg["desconto_minimo"]
+        and o["desconto"] <= cfg.get("desconto_maximo", 100)
         and o["nota"] >= cfg["nota_minima"]
         and o["vendas"] >= cfg["vendas_minimas"]
         and (not cfg["preco_maximo"] or o["preco"] <= cfg["preco_maximo"])
@@ -94,7 +96,7 @@ def escolher_ofertas(cfg, estado, buscar):
             print(f"Falha ao buscar '{p}': {e}")
             erros.append(str(e))
             continue
-        candidatos.sort(key=lambda o: (o["desconto"], o["vendas"]), reverse=True)
+        candidatos.sort(key=lambda o: o["vendas"] * o["nota"], reverse=True)  # mais confiáveis primeiro
         if candidatos:
             escolhidas.append(candidatos[0])
             ja.add(candidatos[0]["id"])
@@ -149,6 +151,7 @@ def preparar(buscar, fotos=None):
         arq.with_suffix(".jpg").unlink(missing_ok=True)
     estado["ofertas"] = estado["ofertas"][:500]
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
+    divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
     salvar(DADOS, estado)
     salvar(PENDENTE, pend)
 
