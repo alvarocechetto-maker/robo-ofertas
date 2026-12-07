@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 15,
+  "proximo_codigo": 16,
   "ofertas": [
+    {
+      "id": "58208889792",
+      "nome": "Fone de Ouvido Bluetooth 5.0 Sem Fio Headset Bateria de Longa Duração Fone Corrida Academia",
+      "preco": 46.99,
+      "preco_original": 79.64,
+      "desconto": 41,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mozd89yz0xdx96",
+      "link": "https://s.shopee.com.br/2VtsyhnLDG",
+      "vendas": 10422,
+      "nota": 4.9,
+      "loja": "Escolha Simples",
+      "tema": "fone bluetooth",
+      "codigo": 15,
+      "data": "2026-12-07T22:42:31"
+    },
     {
       "id": "22094238842",
       "nome": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
