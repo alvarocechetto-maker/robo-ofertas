@@ -247,7 +247,8 @@ def publicar():
     import instagram
     cfg = carregar_cfg()
     pend = json.loads(PENDENTE.read_text(encoding="utf-8")) if PENDENTE.exists() else []
-    base = cfg["pagina_links"].rstrip("/")
+    # Endereço técnico das imagens/vídeos enviado ao Instagram (só a API vê; precisa de HTTPS válido)
+    base = (cfg.get("midia_base") or cfg["pagina_links"]).rstrip("/")
     for item in pend:
         if item.get("tipo") == "carrossel":
             try:

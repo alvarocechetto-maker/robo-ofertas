@@ -70,3 +70,6 @@ carrossel_itens: 5
 
 # Endereço da página de ofertas (GitHub Pages com domínio próprio, sem nome do dono)
 pagina_links: "https://ofertas.achadosdogarimpo.com.br/"
+
+# Endereço técnico das imagens enviadas ao Instagram (só a API do Instagram usa; não aparece para ninguém)
+midia_base: "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/docs/"
