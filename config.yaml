@@ -68,5 +68,5 @@ hashtags_por_tema:
 carrossel_hora: 21
 carrossel_itens: 5
 
-# Endereço da página de links (GitHub Pages). Troque SEU_USUARIO pelo seu usuário do GitHub.
-pagina_links: "https://alvarocechetto-maker.github.io/robo-ofertas/"
+# Endereço da página de ofertas (GitHub Pages com domínio próprio, sem nome do dono)
+pagina_links: "https://ofertas.achadosdogarimpo.com.br/"
