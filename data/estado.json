@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 13,
+  "proximo_codigo": 14,
   "ofertas": [
+    {
+      "id": "22494456015",
+      "nome": "Fone de ouvido Bluetooth Sem Fio Headphone Bluetooth Recarregável P9 Air Top Casual Esportivo",
+      "preco": 24.87,
+      "preco_original": 46.92,
+      "desconto": 47,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824gf-mf8cvs3kgwela4",
+      "link": "https://s.shopee.com.br/30q9ZclRCJ",
+      "vendas": 12306,
+      "nota": 4.7,
+      "loja": "TOP LOJA ELETRONICO",
+      "tema": "fone bluetooth",
+      "codigo": 13,
+      "data": "2026-12-07T18:54:33"
+    },
     {
       "id": "22593614484",
       "nome": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
