@@ -46,21 +46,21 @@ def reais(v: float) -> str:
 
 # ---------------- preços ----------------
 Q_ITEM = """
-query Item($shopId: Int64, $itemId: Int64) {
-  productOfferV2(shopId: $shopId, itemId: $itemId, page: 1, limit: 1) {
+query {
+  productOfferV2(shopId: %d, itemId: %d, page: 1, limit: 1) {
     nodes { itemId productName price priceMin priceMax imageUrl offerLink shopName sales ratingStar }
   }
 }
 """
 Q_LINK = """
-mutation Link($url: String!, $subs: [String]) {
-  generateShortLink(input: {originUrl: $url, subIds: $subs}) { shortLink }
+mutation {
+  generateShortLink(input: {originUrl: %s, subIds: ["", "instagramcomparacao"]}) { shortLink }
 }
 """
 
 
 def preco_shopee(cfg: dict) -> dict | None:
-    d = shopee.consulta(Q_ITEM, {"shopId": cfg["shop_id"], "itemId": cfg["item_id"]})
+    d = shopee.consulta(Q_ITEM % (int(cfg["shop_id"]), int(cfg["item_id"])), {})
     nos = d["productOfferV2"]["nodes"] or []
     if not nos:
         return None
@@ -72,7 +72,7 @@ def preco_shopee(cfg: dict) -> dict | None:
 def link_afiliado(cfg: dict, reserva: str | None) -> str:
     url = f"https://shopee.com.br/product/{cfg['shop_id']}/{cfg['item_id']}"
     try:
-        d = shopee.consulta(Q_LINK, {"url": url, "subs": ["", "instagramcomparacao"]})
+        d = shopee.consulta(Q_LINK % json.dumps(url), {})
         return d["generateShortLink"]["shortLink"]
     except Exception as e:
         print(f"AVISO: link curto não gerado ({e}); usando o link da oferta")
