@@ -175,6 +175,12 @@ ESTILO = """
   .guias a.card span { display: block; font-size: .85rem; color: #666; }
   .guias a.card em { display: inline-block; margin-top: 10px; background: #e8b648; color: #141414; font-style: normal;
                      font-weight: 700; font-size: .9rem; padding: 7px 16px; border-radius: 999px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 8px; }
+  .chips a.chip { background: #141414; color: #e8b648; text-decoration: none; font-weight: 700; font-size: .9rem;
+                  padding: 8px 14px; border-radius: 999px; }
+  .depto { scroll-margin-top: 12px; }
+  .depto h2 { border-bottom: 2px solid #e8b648; padding-bottom: 6px; }
+  .depto h2 small { font-size: .8rem; color: #888; font-weight: 500; }
   footer { text-align: center; font-size: .75rem; color: #888; padding: 24px 16px 32px; }
   @media (max-width: 480px) { .prod img { width: 96px; height: 96px; flex-basis: 96px; } h1 { font-size: 1.35rem; } }
 """
@@ -295,19 +301,47 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
 """ + RODAPE
 
 
+# Departamentos (a ordem aqui é a ordem na página). Guia com categoria nova entra no fim.
+DEPARTAMENTOS = {
+    "Casa e Cozinha": "🍳",
+    "Beleza e Perfumes": "💄",
+}
+WHATSAPP = "https://chat.whatsapp.com/LF0D3VdwRRoEqGZE2Qdv7Y"
+
+
 def gerar_indice(guias: list[dict], base: str) -> str:
-    cards = "".join(
-        f'<a class="card" href="/guias/{g["slug"]}/"><strong>{html.escape(g["titulo_curto"])}</strong>'
-        f'<span>{html.escape(g["descricao"])}</span><em>Ver o guia ›</em></a>' for g in guias
+    grupos: dict[str, list] = {}
+    for g in sorted(guias, key=lambda g: g["titulo_curto"]):
+        grupos.setdefault(g.get("categoria") or "Outros", []).append(g)
+    ordem = [d for d in DEPARTAMENTOS if d in grupos] + [d for d in grupos if d not in DEPARTAMENTOS]
+
+    atalhos = "".join(
+        f'<a class="chip" href="#{re.sub(r"[^a-z0-9]+", "-", d.lower())}">{DEPARTAMENTOS.get(d, "🛍️")} {html.escape(d)}</a>'
+        for d in ordem
     )
+    secoes = ""
+    for d in ordem:
+        ancora = re.sub(r"[^a-z0-9]+", "-", d.lower())
+        cards = "".join(
+            f'<a class="card" href="/guias/{g["slug"]}/"><strong>{html.escape(g["titulo_curto"])}</strong>'
+            f'<span>{html.escape(g["descricao"])}</span><em>Ver o guia ›</em></a>' for g in grupos[d]
+        )
+        n = len(grupos[d])
+        secoes += (f'<section class="depto" id="{ancora}"><h2>{DEPARTAMENTOS.get(d, "🛍️")} {html.escape(d)}'
+                   f' <small>{n} guia{"s" if n > 1 else ""}</small></h2>{cards}</section>\n')
+
     titulo = "Guias de compra: os melhores achados da Shopee | Achados do Garimpo"
-    desc = "Guias com os produtos mais bem avaliados da Shopee, atualizados todo dia, e dicas para escolher sem errar."
+    desc = "Guias com os produtos mais bem avaliados da Shopee por departamento, atualizados todo dia, e dicas para escolher sem errar."
     return cabeca(titulo, desc, f"{base}/guias/", []) + f"""
 <main class="wrap guias">
   <nav class="trilha"><a href="/">Início</a> › Guias de compra</nav>
   <h1>Guias de compra</h1>
-  <p>Listas dos produtos mais bem avaliados da Shopee, com preço atualizado todo dia e dicas para escolher sem errar.</p>
-  {cards}
+  <p>Os produtos mais bem avaliados da Shopee, separados por departamento, com preço atualizado todo dia.</p>
+  <nav class="chips">{atalhos}</nav>
+  {secoes}
+  <div class="cta">Quer receber ofertas assim todo dia?<br>
+    <a href="{WHATSAPP}" rel="noopener">Entre no grupo do WhatsApp (grátis)</a>
+    ou veja as <a href="/">ofertas do dia</a>.</div>
 </main>
 """ + RODAPE
 
