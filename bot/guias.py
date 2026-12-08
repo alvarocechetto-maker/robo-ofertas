@@ -170,8 +170,11 @@ ESTILO = """
   .cta a { color: #e8b648; font-weight: 700; }
   .guias a.card { display: block; background: #fff; border: 1px solid #eadfca; border-radius: 12px; padding: 14px 16px;
                   margin-bottom: 10px; text-decoration: none; color: #222; }
-  .guias a.card strong { display: block; color: #141414; }
-  .guias a.card span { font-size: .85rem; color: #666; }
+  .guias a.card { box-shadow: 0 3px 0 #eadfca; }
+  .guias a.card strong { display: block; color: #141414; font-size: 1.05rem; }
+  .guias a.card span { display: block; font-size: .85rem; color: #666; }
+  .guias a.card em { display: inline-block; margin-top: 10px; background: #e8b648; color: #141414; font-style: normal;
+                     font-weight: 700; font-size: .9rem; padding: 7px 16px; border-radius: 999px; }
   footer { text-align: center; font-size: .75rem; color: #888; padding: 24px 16px 32px; }
   @media (max-width: 480px) { .prod img { width: 96px; height: 96px; flex-basis: 96px; } h1 { font-size: 1.35rem; } }
 """
@@ -245,7 +248,7 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
     if rel:
         relacionados = "<h2>Veja também</h2><div class=\"guias\">" + "".join(
             f'<a class="card" href="/guias/{r["slug"]}/"><strong>{html.escape(r["titulo_curto"])}</strong>'
-            f'<span>{html.escape(r["descricao"])}</span></a>' for r in rel
+            f'<span>{html.escape(r["descricao"])}</span><em>Ver o guia ›</em></a>' for r in rel
         ) + "</div>"
 
     jsonld = [
@@ -295,7 +298,7 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
 def gerar_indice(guias: list[dict], base: str) -> str:
     cards = "".join(
         f'<a class="card" href="/guias/{g["slug"]}/"><strong>{html.escape(g["titulo_curto"])}</strong>'
-        f'<span>{html.escape(g["descricao"])}</span></a>' for g in guias
+        f'<span>{html.escape(g["descricao"])}</span><em>Ver o guia ›</em></a>' for g in guias
     )
     titulo = "Guias de compra: os melhores achados da Shopee | Achados do Garimpo"
     desc = "Guias com os produtos mais bem avaliados da Shopee, atualizados todo dia, e dicas para escolher sem errar."
