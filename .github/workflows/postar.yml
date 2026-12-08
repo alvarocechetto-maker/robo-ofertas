@@ -36,7 +36,14 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Instalar ffmpeg (para o Reels)
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+        timeout-minutes: 4
+        continue-on-error: true
+        run: |
+          if command -v ffmpeg >/dev/null; then echo "ffmpeg já instalado"; exit 0; fi
+          pip install -q imageio-ffmpeg
+          ln -sf "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg 2>/dev/null \
+            || sudo ln -sf "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+          ffmpeg -version | head -1
 
       - name: Buscar oferta e gerar arte
         env:
