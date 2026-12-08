@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 18,
+  "proximo_codigo": 19,
   "ofertas": [
+    {
+      "id": "22298001914",
+      "nome": "Aromatizador de Carro com Clipe para Ar Condicionado - Perfume, Aromaterapia e Purificação de Ar",
+      "preco": 23.99,
+      "preco_original": 35.81,
+      "desconto": 33,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261f-mlopfkdy4mbl6c",
+      "link": "https://s.shopee.com.br/5VXUkHdLfy",
+      "vendas": 9619,
+      "nota": 4.5,
+      "loja": "Explora Fit",
+      "tema": "perfume",
+      "codigo": 18,
+      "data": "2026-12-08T18:46:30"
+    },
     {
       "id": "58258562285",
       "nome": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
