@@ -75,5 +75,313 @@
       }
     ],
     "atualizado": "2026-12-08"
+  },
+  "escova-secadora": {
+    "produtos": [
+      {
+        "id": "22392646521",
+        "nome": "Escova Secadora Britânia 4 em 1 Nanocerâmica 1300W BELLA01",
+        "preco": 89.9,
+        "preco_original": 140.47,
+        "desconto": 36,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mw7fwg6g4cgae1",
+        "link": "https://s.shopee.com.br/7pvQWVao6D",
+        "vendas": 11050,
+        "nota": 4.9,
+        "loja": "Britânia Oficial"
+      },
+      {
+        "id": "23694347564",
+        "nome": "GOKOCO Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional De Alta Velocidade Dupla voltagem 110V-240V",
+        "preco": 465.0,
+        "preco_original": 1010.87,
+        "desconto": 54,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
+        "link": "https://s.shopee.com.br/3VmRMXrItX",
+        "vendas": 2211,
+        "nota": 4.9,
+        "loja": "GOKOCO Offical Shop.BR"
+      },
+      {
+        "id": "58269340387",
+        "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
+        "preco": 149.99,
+        "preco_original": 499.97,
+        "desconto": 70,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
+        "link": "https://s.shopee.com.br/50bF9Ilaqu",
+        "vendas": 2298,
+        "nota": 4.8,
+        "loja": "vipcasa"
+      },
+      {
+        "id": "58219341014",
+        "nome": "Escova Secadora Mondial ES-02-BI 1200W",
+        "preco": 105.16,
+        "preco_original": 118.16,
+        "desconto": 11,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
+        "link": "https://s.shopee.com.br/1156Nx0oyG",
+        "vendas": 1902,
+        "nota": 4.9,
+        "loja": "Magalu"
+      },
+      {
+        "id": "18397633096",
+        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1 110v e 220v",
+        "preco": 82.99,
+        "preco_original": 197.6,
+        "desconto": 58,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
+        "link": "https://s.shopee.com.br/3g5rYqqfYW",
+        "vendas": 1881,
+        "nota": 4.7,
+        "loja": "Vancron"
+      },
+      {
+        "id": "22191598761",
+        "nome": "Escova Secadora Britânia Cerâmica 1300W Infrared BEC07R",
+        "preco": 116.27,
+        "preco_original": 129.19,
+        "desconto": 10,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
+        "link": "https://s.shopee.com.br/40ihxSpOso",
+        "vendas": 1465,
+        "nota": 4.9,
+        "loja": "Britânia Oficial"
+      }
+    ],
+    "atualizado": "2026-12-08"
+  },
+  "jogo-de-panelas": {
+    "produtos": [
+      {
+        "id": "53750943172",
+        "nome": "Jogo De Panelas 10 Peças Antiaderente Conjunto Frigideira Fervedor tampa de vidro Cor Coffee Cappuccino Kit Talheres",
+        "preco": 209.9,
+        "preco_original": 308.68,
+        "desconto": 32,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
+        "link": "https://s.shopee.com.br/2BH3m8lt41",
+        "vendas": 10047,
+        "nota": 4.7,
+        "loja": "ARARAS ONLINE"
+      },
+      {
+        "id": "22499789817",
+        "nome": "Jogo de Panelas Brinox Revestimento Cerâmico Preto 5 Peças Carbon Ceramic Life",
+        "preco": 438.5,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
+        "link": "https://s.shopee.com.br/8Krh7TOPYI",
+        "vendas": 5816,
+        "nota": 5.0,
+        "loja": "Magalu"
+      },
+      {
+        "id": "23294925206",
+        "nome": "Jogo de Panela Pressão Antiaderente 4,5 Litros e 3 Litros Cozillar",
+        "preco": 189.8,
+        "preco_original": 301.27,
+        "desconto": 37,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mmkfyhrc9a868b",
+        "link": "https://s.shopee.com.br/80EqirPgEC",
+        "vendas": 3400,
+        "nota": 4.9,
+        "loja": "Cozillar - Panelas Frigideiras"
+      },
+      {
+        "id": "9211748912",
+        "nome": "Jogo Panelas Antiaderente 5 Peças Caçarola Teflon Antiaderente com Tampa de Vidro",
+        "preco": 163.8,
+        "preco_original": 309.06,
+        "desconto": 47,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
+        "link": "https://s.shopee.com.br/8AYGvAP2tF",
+        "vendas": 3352,
+        "nota": 4.8,
+        "loja": "Cozillar - Panelas Frigideiras"
+      },
+      {
+        "id": "25745811858",
+        "nome": "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro",
+        "preco": 319.6,
+        "preco_original": 523.93,
+        "desconto": 39,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
+        "link": "https://s.shopee.com.br/8pnxiOMVXR",
+        "vendas": 2440,
+        "nota": 4.9,
+        "loja": "Na Web Group De Marcas"
+      },
+      {
+        "id": "22491152565",
+        "nome": "Jogo de Panelas Caçarolas Alumínio 3 Peças com Tampa 5L 6L 8L Feijoada Caldos",
+        "preco": 99.9,
+        "preco_original": 120.36,
+        "desconto": 17,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
+        "link": "https://s.shopee.com.br/2VtuAkkcO7",
+        "vendas": 2938,
+        "nota": 4.6,
+        "loja": "Galacto Doces"
+      }
+    ],
+    "atualizado": "2026-12-08"
+  },
+  "perfume-arabe": {
+    "produtos": [
+      {
+        "id": "58261784784",
+        "nome": "Perfume Árabe Feminino From By Sabah Arabic Collection 25 ml Alta Fixação Eau de Parfum Intenso Oriental",
+        "preco": 78.99,
+        "preco_original": 141.05,
+        "desconto": 44,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
+        "link": "https://s.shopee.com.br/3qPHlDWL80",
+        "vendas": 961,
+        "nota": 4.9,
+        "loja": "Caufê Beauty"
+      },
+      {
+        "id": "58217469243",
+        "nome": "Perfume Árabe Atheeri 100ml Mel Floral Feminino Eau de Parfum",
+        "preco": 179.99,
+        "preco_original": 599.97,
+        "desconto": 70,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
+        "link": "https://s.shopee.com.br/80EqisGTgK",
+        "vendas": 517,
+        "nota": 4.8,
+        "loja": "Aura Dourada Beauty"
+      },
+      {
+        "id": "22598544943",
+        "nome": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
+        "preco": 132.1,
+        "preco_original": 240.18,
+        "desconto": 45,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
+        "link": "https://s.shopee.com.br/7VIZ7xVjcQ",
+        "vendas": 361,
+        "nota": 4.8,
+        "loja": "A.star"
+      },
+      {
+        "id": "49262442447",
+        "nome": "Berermei  100ML Perfume Feminino Árabe Yara Eau de Parfum",
+        "preco": 78.0,
+        "preco_original": 312.0,
+        "desconto": 75,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mq8hgrveufiac6",
+        "link": "https://s.shopee.com.br/9fN4hwo8rW",
+        "vendas": 332,
+        "nota": 4.8,
+        "loja": "BEIERMEI"
+      },
+      {
+        "id": "58212578615",
+        "nome": "Perfume Arabe Original Feminino Sabah Al Ward Eau de Parfum 100ml",
+        "preco": 149.0,
+        "preco_original": 198.67,
+        "desconto": 25,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpj2dr1bery8b8",
+        "link": "https://s.shopee.com.br/7AfjjLxewJ",
+        "vendas": 247,
+        "nota": 4.8,
+        "loja": "SW02SHOP"
+      },
+      {
+        "id": "50062404733",
+        "nome": "BEIERMEI Perfume Árabe Yara Feminino 100ml Eau de Parfum Doce Sofisticado Longa Duração",
+        "preco": 78.0,
+        "preco_original": 325.0,
+        "desconto": 76,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqijmovdcm4g93",
+        "link": "https://s.shopee.com.br/80EqisuUFI",
+        "vendas": 221,
+        "nota": 4.9,
+        "loja": "BEIERMEI Skincare Lojas Oficiais"
+      }
+    ],
+    "atualizado": "2026-12-08"
+  },
+  "potes-hermeticos": {
+    "produtos": [
+      {
+        "id": "22998524934",
+        "nome": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 12 Unidades",
+        "preco": 92.9,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
+        "link": "https://s.shopee.com.br/3B9ay1U9OH",
+        "vendas": 9737,
+        "nota": 5.0,
+        "loja": "Electrolux"
+      },
+      {
+        "id": "58267485793",
+        "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
+        "preco": 44.51,
+        "preco_original": 98.91,
+        "desconto": 55,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
+        "link": "https://s.shopee.com.br/30qAliUmjE",
+        "vendas": 9165,
+        "nota": 4.8,
+        "loja": "Invention Hunters"
+      },
+      {
+        "id": "58204057552",
+        "nome": "Kit 10 Marmitas com Travas 900ml BPAFREE Pote Plástico Freezer Microondas Fitness Refeição Alimento",
+        "preco": 34.9,
+        "preco_original": 79.32,
+        "desconto": 56,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
+        "link": "https://s.shopee.com.br/2qWkZPVQ4F",
+        "vendas": 5942,
+        "nota": 4.9,
+        "loja": "GL MIX Utilidades Oficial"
+      },
+      {
+        "id": "46360468172",
+        "nome": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
+        "preco": 39.99,
+        "preco_original": 99.97,
+        "desconto": 60,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
+        "link": "https://s.shopee.com.br/2gDKN6W3PC",
+        "vendas": 8094,
+        "nota": 4.5,
+        "loja": "SELLNEEDS"
+      },
+      {
+        "id": "41401579365",
+        "nome": "Kit 3 Potes De Vidro Hermético P, M e G Refratário",
+        "preco": 41.99,
+        "preco_original": 51.84,
+        "desconto": 19,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
+        "link": "https://s.shopee.com.br/4LLYMAPi1c",
+        "vendas": 4851,
+        "nota": 4.9,
+        "loja": "SELLNEEDS"
+      },
+      {
+        "id": "41234837860",
+        "nome": "Kit 10 Pote Vidro Hermético Marmita 370ml Micro-ondas Freezer Forno Organização Geladeira",
+        "preco": 89.9,
+        "preco_original": 130.29,
+        "desconto": 31,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mtoomzh1ksu9b7",
+        "link": "https://s.shopee.com.br/4qHox5No0h",
+        "vendas": 4169,
+        "nota": 5.0,
+        "loja": "Usual Mix"
+      }
+    ],
+    "atualizado": "2026-12-08"
   }
 }
