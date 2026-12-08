@@ -77,6 +77,8 @@ def escolher_produtos(guia: dict, buscar) -> list[dict]:
                 continue
             if p["nota"] < f.get("nota_minima", 4.5) or p["vendas"] < f.get("vendas_minimas", 100):
                 continue
+            if p["preco"] < f.get("preco_minimo", 0):
+                continue
             if f.get("preco_maximo") and p["preco"] > f["preco_maximo"]:
                 continue
             vistos.add(p["id"])

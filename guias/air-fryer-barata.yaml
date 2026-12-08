@@ -15,9 +15,11 @@ buscas:
 filtros:
   incluir: ["air fryer", "fritadeira", "airfryer"]     # o nome precisa ter uma destas
   excluir: ["forma", "papel", "tapete", "capa", "acessório", "acessorio", "kit forma",
-            "grelha", "suporte", "silicone", "cesto reserva"]
+            "grelha", "suporte", "silicone", "cesto reserva",
+            "borrifador", "spray", "pulverizador", "pinça", "pinca", "luva"]
   nota_minima: 4.5
   vendas_minimas: 100
+  preco_minimo: 80          # abaixo disso quase sempre é acessório
   preco_maximo: 600
 quantidade: 6
 
