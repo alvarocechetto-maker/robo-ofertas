@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 21,
+  "proximo_codigo": 22,
   "ofertas": [
+    {
+      "id": "58254975674",
+      "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
+      "preco": 11.99,
+      "preco_original": 32.41,
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82620-mkjr5fqpg26e40",
+      "link": "https://s.shopee.com.br/6L6dHijHSA",
+      "vendas": 11885,
+      "nota": 4.8,
+      "loja": "LUCKY BAZAR",
+      "tema": "kit maquiagem",
+      "codigo": 21,
+      "data": "2026-12-08T21:06:46"
+    },
     {
       "id": "22192647025",
       "nome": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
