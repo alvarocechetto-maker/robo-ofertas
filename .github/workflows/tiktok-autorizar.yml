@@ -1,0 +1,46 @@
+name: Conectar TikTok (uma vez)
+
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Código mostrado na página ofertas.achadosdogarimpo.com.br/tiktok depois de autorizar"
+        required: true
+
+jobs:
+  autorizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trocar o código pelo token e guardar como segredo
+        env:
+          CK: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          CS: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          CODE: ${{ inputs.code }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, urllib.parse, urllib.request
+          code = urllib.parse.unquote(os.environ["CODE"].strip())
+          dados = urllib.parse.urlencode({
+              "client_key": os.environ["CK"], "client_secret": os.environ["CS"], "code": code,
+              "grant_type": "authorization_code",
+              "redirect_uri": "https://ofertas.achadosdogarimpo.com.br/tiktok/",
+          }).encode()
+          req = urllib.request.Request("https://open.tiktokapis.com/v2/oauth/token/", data=dados,
+                                       headers={"Content-Type": "application/x-www-form-urlencoded"})
+          try:
+              j = json.load(urllib.request.urlopen(req, timeout=30))
+          except urllib.error.HTTPError as e:
+              j = json.load(e)
+          rt = j.get("refresh_token")
+          if not rt:
+              raise SystemExit(f"Falhou: {j.get('error')} {j.get('error_description')}")
+          print(f"::add-mask::{rt}")
+          print("Escopos autorizados:", j.get("scope"))
+          if not os.environ.get("GH_TOKEN"):
+              raise SystemExit("Falta o segredo GH_PAT (token do GitHub com permissão de Secrets) para salvar o token.")
+          subprocess.run(["gh", "secret", "set", "TIKTOK_REFRESH_TOKEN", "--repo", os.environ["REPO"]],
+                         input=rt.encode(), check=True)
+          print("TIKTOK_REFRESH_TOKEN salvo. TikTok conectado!")
+          PY

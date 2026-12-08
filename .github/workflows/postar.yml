@@ -1,4 +1,4 @@
-name: Postar ofertas no Instagram
+name: Postar ofertas no Instagram e TikTok
 
 on:
   # Religado em 07/12/2026, com o link novo (ofertas.achadosdogarimpo.com.br)
@@ -60,7 +60,17 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841422993403629' }}
         run: python bot/main.py publicar
 
+      - name: Enviar para o TikTok
+        if: always()
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+          TIKTOK_MODO: ${{ vars.TIKTOK_MODO || 'rascunho' }}
+        run: python bot/main.py tiktok
+
       - name: Limpar pendências
+        if: always()
         run: |
           git add -A
           git diff --cached --quiet || git commit -m "Publicado"

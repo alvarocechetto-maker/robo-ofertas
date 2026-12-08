@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conectar TikTok · Achados do Garimpo</title><meta name="robots" content="noindex">
+<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:40px auto;padding:0 18px;color:#1f2a2e}
+a.btn,button{display:inline-block;background:#0f4c4a;color:#fff;border:0;border-radius:10px;padding:14px 20px;font-size:17px;text-decoration:none;cursor:pointer}
+code{display:block;word-break:break-all;background:#f1f4f4;padding:12px;border-radius:8px;margin:12px 0}</style></head>
+<body>
+<h1>Conectar o TikTok ao robô</h1>
+<div id="sem-codigo">
+  <p>Toque no botão, entre com a conta <b>@achadosdogarimpopromo</b> e autorize.</p>
+  <p><a class="btn" id="conectar" href="#">Conectar TikTok</a></p>
+</div>
+<div id="com-codigo" hidden>
+  <p>✅ Autorizado! Copie o código abaixo:</p>
+  <code id="codigo"></code>
+  <button onclick="navigator.clipboard.writeText(document.getElementById('codigo').textContent);this.textContent='Copiado!'">Copiar código</button>
+  <p>Depois cole em GitHub → Actions → <b>Conectar TikTok (uma vez)</b> → Run workflow. O código vale poucos minutos.</p>
+</div>
+<script>
+const CLIENT_KEY = "COLOQUE_O_CLIENT_KEY";
+const REDIRECT = "https://ofertas.achadosdogarimpo.com.br/tiktok/";
+const p = new URLSearchParams(location.search);
+if (p.get("code")) {
+  document.getElementById("sem-codigo").hidden = true;
+  document.getElementById("com-codigo").hidden = false;
+  document.getElementById("codigo").textContent = p.get("code");
+} else if (p.get("error")) {
+  document.getElementById("sem-codigo").insertAdjacentHTML("beforeend", "<p>Não autorizado: " + p.get("error") + "</p>");
+}
+document.getElementById("conectar").href = "https://www.tiktok.com/v2/auth/authorize/?" + new URLSearchParams({
+  client_key: CLIENT_KEY, response_type: "code", scope: "user.info.basic,video.upload,video.publish",
+  redirect_uri: REDIRECT, state: Math.random().toString(36).slice(2)
+});
+</script>
+</body></html>

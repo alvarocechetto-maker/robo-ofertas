@@ -23,6 +23,7 @@ import pagina  # noqa: E402
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data" / "estado.json"
 PENDENTE = RAIZ / "data" / "pendente.json"
+PENDENTE_TT = RAIZ / "data" / "pendente_tiktok.json"
 DOCS = RAIZ / "docs"
 MAX_NA_PAGINA = 60
 
@@ -107,6 +108,20 @@ def legenda(o, cfg):
     )
 
 
+def legenda_tiktok(o, cfg):
+    """TikTok não tem link clicável na legenda: a pessoa digita o endereço curto ou usa o link do perfil."""
+    site = cfg["pagina_links"].rstrip("/").replace("https://", "")
+    de = f"De {reais(o['preco_original'])} por " if o.get("preco_original") else "Por "
+    tags = " ".join(t for t in hashtags(cfg, o.get("tema")).split()[:6])
+    return (
+        f"{random.choice(GANCHOS)} {o['nome'][:80]}\n"
+        f"💰 {de}{reais(o['preco'])}" + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
+        f"🛒 Oferta #{o['codigo']}: {site}/?o={o['codigo']}\n"
+        f"👉 Endereço também no perfil\n"
+        f"⚠️ Preço pode mudar. {tags}"
+    )
+
+
 def hoje_brt() -> str:
     return (datetime.utcnow() - timedelta(hours=3)).date().isoformat()
 
@@ -156,7 +171,15 @@ def preparar_carrossel(cfg, estado, fotos=None):
     )
     estado["ultimo_carrossel"] = hoje_brt()
     print(f"Carrossel preparado com {len(ofertas)} ofertas.")
+    leg_tt = (
+        f"Top {len(ofertas)} achados de hoje 👉 arraste\n\n"
+        + "\n".join(f"#{o['codigo']} · {reais(o['preco'])} ({o['desconto']}% OFF)" for o in ofertas)
+        + f"\n\n🛒 Digite {site} e toque no número da oferta (endereço no perfil).\n"
+        f"⚠️ Preço pode mudar. #achadosshopee #achadinhos #ofertasdodia #shopeebrasil"
+    )
     return {
+        "titulo_tiktok": f"TOP {len(ofertas)} ACHADOS DO DIA 🔥",
+        "legenda_tiktok": leg_tt,
         "tipo": "carrossel",
         "imagens": [f"carrossel/{marca}_capa.jpg"] + [f"img/{o['codigo']}.jpg" for o in ofertas]
                    + [f"carrossel/{marca}_fim.jpg"],
@@ -213,7 +236,8 @@ def preparar(buscar, fotos=None):
             except Exception as e:  # o Reels nunca derruba o post do feed
                 print(f"AVISO: Reels não gerado: {e}")
         estado["ofertas"].insert(0, o)
-        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg), "reel": com_reel})
+        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg), "reel": com_reel,
+                     "legenda_tiktok": legenda_tiktok(o, cfg)})
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")
 
     # página mostra só as mais recentes; apaga artes antigas
@@ -241,6 +265,8 @@ def preparar(buscar, fotos=None):
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
     salvar(DADOS, estado)
     salvar(PENDENTE, pend)
+    antigos = json.loads(PENDENTE_TT.read_text(encoding="utf-8")) if PENDENTE_TT.exists() else []
+    salvar(PENDENTE_TT, (antigos + [i for i in pend if i.get("reel") or i.get("tipo") == "carrossel"])[-4:])
 
 
 def publicar():
@@ -297,6 +323,45 @@ def publicar():
     salvar(PENDENTE, [])
 
 
+def publicar_tiktok():
+    """Manda Reels e carrossel também para o TikTok (etapa separada: falha de um não afeta o outro)."""
+    cfg = carregar_cfg()
+    pend = json.loads(PENDENTE_TT.read_text(encoding="utf-8")) if PENDENTE_TT.exists() else []
+    salvar(PENDENTE_TT, [])
+    if not pend:
+        print("TikTok: nada novo para enviar.")
+        return
+    # fotos do TikTok precisam vir do domínio verificado no app (não do raw.githubusercontent)
+    base = cfg["pagina_links"].rstrip("/")
+    try:
+        import tiktok
+    except Exception as e:
+        print(f"AVISO: módulo TikTok indisponível: {e}")
+        return
+    if not tiktok.configurado():
+        print("TikTok ainda não configurado (faltam os segredos TIKTOK_*); pulando.")
+        return
+    print(f"TikTok: modo {tiktok.modo()}")
+    for item in pend:
+        try:
+            if item.get("tipo") == "carrossel":
+                urls = [f"{base}/{c}" for c in item["imagens"]]
+                for u in urls:  # espera o GitHub Pages publicar as imagens
+                    for _ in range(30):
+                        if requests.head(u, timeout=15).status_code == 200:
+                            break
+                        time.sleep(10)
+                st = tiktok.publicar_fotos(urls, item.get("titulo_tiktok", "Achados do dia"),
+                                           item.get("legenda_tiktok", item["legenda"]))
+                print(f"TikTok carrossel: {st}")
+            elif item.get("reel"):
+                arq = DOCS / "reels" / f"{item['codigo']}.mp4"
+                st = tiktok.publicar_video(arq, item.get("legenda_tiktok", item["legenda"]))
+                print(f"TikTok vídeo #{item['codigo']}: {st}")
+        except Exception as e:
+            print(f"AVISO: TikTok não publicou: {e}")
+
+
 def teste():
     """Simula uma rodada com produtos fictícios e fotos geradas localmente."""
     from PIL import Image, ImageDraw
@@ -324,5 +389,7 @@ if __name__ == "__main__":
         preparar(lambda p: [shopee.normalizar(x) for x in shopee.buscar(p)])
     elif etapa == "publicar":
         publicar()
+    elif etapa == "tiktok":
+        publicar_tiktok()
     else:
         teste()
