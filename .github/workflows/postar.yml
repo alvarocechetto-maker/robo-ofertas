@@ -63,6 +63,7 @@ jobs:
 
       - name: Publicar no Instagram
         env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841422993403629' }}
         run: python bot/main.py publicar

@@ -269,9 +269,55 @@ def preparar(buscar, fotos=None):
     salvar(PENDENTE_TT, (antigos + [i for i in pend if i.get("reel") or i.get("tipo") == "carrossel"])[-4:])
 
 
+def publicar_instagram_buffer(pend, base):
+    """Instagram pelo Buffer (sem token da Meta). Nunca derruba a rodada."""
+    import buffer
+    for item in pend:
+        try:
+            if item.get("tipo") == "carrossel":
+                urls = [f"{base}/{c}" for c in item["imagens"]]
+                for u in urls:
+                    esperar_url(u)
+                print(f"IG carrossel (Buffer): {buffer.publicar_instagram(urls, item['legenda'])}")
+                continue
+            url = f"{base}/img/{item['codigo']}.jpg"
+            esperar_url(url)
+            print(f"IG post #{item['codigo']} (Buffer): {buffer.publicar_instagram([url], item['legenda'])}")
+            try:
+                surl = f"{base}/img/{item['codigo']}_story.jpg"
+                esperar_url(surl)
+                print(f"IG story #{item['codigo']} (Buffer): {buffer.publicar_instagram([surl], '', 'story')}")
+            except Exception as e:
+                print(f"AVISO: story não enviado: {e}")
+            if item.get("reel"):
+                try:
+                    vurl = f"{base}/reels/{item['codigo']}.mp4"
+                    esperar_url(vurl)
+                    print(f"IG reel #{item['codigo']} (Buffer): {buffer.publicar_instagram([vurl], item['legenda'], 'reel', video=True)}")
+                except Exception as e:
+                    print(f"AVISO: reel não enviado: {e}")
+        except Exception as e:
+            print(f"AVISO: Instagram (Buffer) não publicou: {e}")
+    salvar(PENDENTE, [])
+
+
+def esperar_url(u):
+    for _ in range(30):
+        if requests.head(u, timeout=15).status_code == 200:
+            return
+        time.sleep(10)
+    raise RuntimeError(f"Arquivo não ficou disponível: {u}")
+
+
 def publicar():
-    import instagram
     cfg = carregar_cfg()
+    import buffer
+    if buffer.tem_instagram():
+        pend = json.loads(PENDENTE.read_text(encoding="utf-8")) if PENDENTE.exists() else []
+        print("Instagram via Buffer")
+        publicar_instagram_buffer(pend, cfg["pagina_links"].rstrip("/"))
+        return
+    import instagram
     pend = json.loads(PENDENTE.read_text(encoding="utf-8")) if PENDENTE.exists() else []
     # Endereço técnico das imagens/vídeos enviado ao Instagram (só a API vê; precisa de HTTPS válido)
     base = (cfg.get("midia_base") or cfg["pagina_links"]).rstrip("/")

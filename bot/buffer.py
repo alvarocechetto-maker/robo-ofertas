@@ -48,17 +48,34 @@ def organizacao() -> str:
     return _cache["org"]
 
 
+def _canais() -> list:
+    if "canais" not in _cache:
+        _cache["canais"] = _gql('query { channels(input: {organizationId: %s}) { id service } }'
+                                % json.dumps(organizacao()))["channels"]
+    return _cache["canais"]
+
+
+def canal(servico: str) -> str | None:
+    env = os.environ.get(f"BUFFER_{servico.upper()}_CHANNEL")
+    if env:
+        return env
+    achados = [c for c in _canais() if (c.get("service") or "").lower().startswith(servico)]
+    return achados[0]["id"] if achados else None
+
+
 def canal_tiktok() -> str:
-    if os.environ.get("BUFFER_TIKTOK_CHANNEL"):
-        return os.environ["BUFFER_TIKTOK_CHANNEL"]
-    if "canal" not in _cache:
-        canais = _gql('query { channels(input: {organizationId: %s}) { id service } }'
-                      % json.dumps(organizacao()))["channels"]
-        tt = [c for c in canais if (c.get("service") or "").lower() == "tiktok"]
-        if not tt:
-            raise ErroBuffer("Nenhum canal TikTok conectado no Buffer")
-        _cache["canal"] = tt[0]["id"]
-    return _cache["canal"]
+    c = canal("tiktok")
+    if not c:
+        raise ErroBuffer("Nenhum canal TikTok conectado no Buffer")
+    return c
+
+
+def tem_instagram() -> bool:
+    try:
+        return configurado() and canal("instagram") is not None
+    except Exception as e:
+        print(f"AVISO: não consegui listar canais do Buffer: {e}")
+        return False
 
 
 def enviar_midia(url: str, nome: str) -> str:
@@ -74,7 +91,7 @@ def enviar_midia(url: str, nome: str) -> str:
     return asset["id"]
 
 
-def _criar(texto: str, assets: list[dict]) -> str:
+def _criar(texto: str, assets: list[dict], canal_id: str | None = None, meta: str = "") -> str:
     quando = (datetime.now(timezone.utc) + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     def lit_asset(a):
         if "image" in a:
@@ -86,7 +103,7 @@ def _criar(texto: str, assets: list[dict]) -> str:
       createPost(input: {
         text: %s
         channelId: %s
-        schedulingType: automatic
+        schedulingType: automatic%s
         mode: customScheduled
         dueAt: %s
         assets: [%s]
@@ -94,7 +111,8 @@ def _criar(texto: str, assets: list[dict]) -> str:
         ... on PostActionSuccess { post { id } }
         ... on MutationError { message }
       }
-    }""" % (json.dumps(texto[:2200], ensure_ascii=False), json.dumps(canal_tiktok()), json.dumps(quando),
+    }""" % (json.dumps(texto[:2200], ensure_ascii=False), json.dumps(canal_id or canal_tiktok()),
+            ("\n        metadata: " + meta) if meta else "", json.dumps(quando),
             ", ".join(lit_asset(a) for a in assets))
     ultimo = ""
     for tentativa in range(6):  # vídeo pode ainda estar processando no Buffer
@@ -116,3 +134,16 @@ def publicar_video(url_video: str, legenda: str) -> str:
 def publicar_fotos(urls: list[str], legenda: str) -> str:
     ids = [enviar_midia(u, u.rsplit("/", 1)[-1]) for u in urls[:10]]  # Buffer aceita até 10 fotos no TikTok
     return _criar(legenda, [{"image": {"id": i}} for i in ids])
+
+
+def publicar_instagram(urls: list[str], legenda: str, tipo: str = "post", video: bool = False) -> str:
+    """tipo: post (foto ou carrossel), story ou reel. Publica pelo canal Instagram do Buffer."""
+    cid = canal("instagram")
+    if not cid:
+        raise ErroBuffer("Nenhum canal Instagram conectado no Buffer")
+    if video:
+        assets = [{"video": {"id": enviar_midia(urls[0], urls[0].rsplit("/", 1)[-1]), "metadata": {"thumbnailOffset": 1500}}}]
+    else:
+        assets = [{"image": {"id": enviar_midia(u, u.rsplit("/", 1)[-1])}} for u in urls[:10]]
+    meta = "{ instagram: { type: %s, shouldShareToFeed: true } }" % tipo
+    return _criar("" if tipo == "story" else legenda, assets, cid, meta)
