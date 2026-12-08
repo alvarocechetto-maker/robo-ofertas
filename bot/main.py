@@ -333,15 +333,16 @@ def publicar_tiktok():
         return
     # fotos do TikTok precisam vir do domínio verificado no app (não do raw.githubusercontent)
     base = cfg["pagina_links"].rstrip("/")
-    try:
+    import buffer
+    usar_buffer = buffer.configurado()
+    if not usar_buffer:
         import tiktok
-    except Exception as e:
-        print(f"AVISO: módulo TikTok indisponível: {e}")
-        return
-    if not tiktok.configurado():
-        print("TikTok ainda não configurado (faltam os segredos TIKTOK_*); pulando.")
-        return
-    print(f"TikTok: modo {tiktok.modo()}")
+        if not tiktok.configurado():
+            print("TikTok: sem BUFFER_API_KEY e sem segredos TIKTOK_*; pulando.")
+            return
+        print(f"TikTok (API própria): modo {tiktok.modo()}")
+    else:
+        print("TikTok via Buffer")
     for item in pend:
         try:
             if item.get("tipo") == "carrossel":
@@ -351,12 +352,23 @@ def publicar_tiktok():
                         if requests.head(u, timeout=15).status_code == 200:
                             break
                         time.sleep(10)
-                st = tiktok.publicar_fotos(urls, item.get("titulo_tiktok", "Achados do dia"),
-                                           item.get("legenda_tiktok", item["legenda"]))
+                leg = item.get("legenda_tiktok", item["legenda"])
+                if usar_buffer:
+                    st = buffer.publicar_fotos(urls, leg)
+                else:
+                    st = tiktok.publicar_fotos(urls, item.get("titulo_tiktok", "Achados do dia"), leg)
                 print(f"TikTok carrossel: {st}")
             elif item.get("reel"):
-                arq = DOCS / "reels" / f"{item['codigo']}.mp4"
-                st = tiktok.publicar_video(arq, item.get("legenda_tiktok", item["legenda"]))
+                leg = item.get("legenda_tiktok", item["legenda"])
+                if usar_buffer:
+                    vurl = f"{base}/reels/{item['codigo']}.mp4"
+                    for _ in range(30):
+                        if requests.head(vurl, timeout=15).status_code == 200:
+                            break
+                        time.sleep(10)
+                    st = buffer.publicar_video(vurl, leg)
+                else:
+                    st = tiktok.publicar_video(DOCS / "reels" / f"{item['codigo']}.mp4", leg)
                 print(f"TikTok vídeo #{item['codigo']}: {st}")
         except Exception as e:
             print(f"AVISO: TikTok não publicou: {e}")
