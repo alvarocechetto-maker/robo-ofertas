@@ -2,6 +2,54 @@
   "air-fryer-barata": {
     "produtos": [
       {
+        "id": "58204705757",
+        "nome": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
+        "preco": 315.9,
+        "preco_original": 478.64,
+        "desconto": 34,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
+        "link": "https://s.shopee.com.br/20xdRSpNs8",
+        "vendas": 13558,
+        "nota": 5.0,
+        "loja": "Philco Oficial"
+      },
+      {
+        "id": "57205646686",
+        "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
+        "preco": 179.87,
+        "preco_original": 227.68,
+        "desconto": 21,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
+        "link": "https://s.shopee.com.br/1LhweErvE4",
+        "vendas": 3597,
+        "nota": 4.9,
+        "loja": "BESTBYBRASILGOLD"
+      },
+      {
+        "id": "23598236187",
+        "nome": "Air Fryer Oven Kitchen Art 16L 4 em 1 com Rotisserie KAF16A",
+        "preco": 489.9,
+        "preco_original": 653.2,
+        "desconto": 25,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtr5jr84tfk73b",
+        "link": "https://s.shopee.com.br/2gDKEgmqWi",
+        "vendas": 3338,
+        "nota": 5.0,
+        "loja": "Philco Oficial"
+      },
+      {
+        "id": "18199069887",
+        "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
+        "preco": 207.9,
+        "preco_original": 218.84,
+        "desconto": 5,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
+        "link": "https://s.shopee.com.br/1gKn2qqeYA",
+        "vendas": 2782,
+        "nota": 4.9,
+        "loja": "Le biscuit®"
+      },
+      {
         "id": "23892742244",
         "nome": "Fritadeira Elétrica Sem Óleo Air Fryer 5.5L Gaabor Jumbo Family 1400w 127V ou 220V Vintage",
         "preco": 329.0,
@@ -14,64 +62,16 @@
         "loja": "Gaabor oficial"
       },
       {
-        "id": "20799892548",
-        "nome": "Fritadeira Elétrica Sem Óleo Air Fryer Mondial 5L Grand Family AFN-50 Timer 1900W",
-        "preco": 313.47,
-        "preco_original": 803.77,
-        "desconto": 61,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-meuhtq1ymm879d",
-        "link": "https://s.shopee.com.br/2gDKEh0O9X",
-        "vendas": 779,
-        "nota": 4.9,
-        "loja": "TECNOLAR OFICIAL"
-      },
-      {
-        "id": "58251794105",
-        "nome": "Fritadeira Air Fryer 12 Litros Family Oven Fry Elgin 1900W",
-        "preco": 484.99,
-        "preco_original": 646.65,
-        "desconto": 25,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv65f96xbdvke8",
-        "link": "https://s.shopee.com.br/9fN4Zbpmd2",
-        "vendas": 538,
-        "nota": 4.9,
-        "loja": "POLEX FULL"
-      },
-      {
-        "id": "20999264352",
-        "nome": "Fritadeira Air Fryer Family Oven Fry Elgin 12 Litros 1900W",
-        "preco": 468.88,
-        "preco_original": 651.22,
-        "desconto": 28,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv65f96xbdvke8",
-        "link": "https://s.shopee.com.br/AAJLAWnsc7",
-        "vendas": 532,
-        "nota": 4.9,
-        "loja": "Global Comercial"
-      },
-      {
-        "id": "44427027388",
-        "nome": "Fritadeira Air Fryer Family Oven Fry Elgin 12 Litros 1900W - Frita e Assa",
-        "preco": 499.0,
-        "preco_original": 648.05,
-        "desconto": 23,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mv65f96xbdvke8",
-        "link": "https://s.shopee.com.br/9zzuyDoVx4",
-        "vendas": 473,
-        "nota": 4.9,
-        "loja": "Global Comercial"
-      },
-      {
-        "id": "58253107457",
-        "nome": "Gaabor 220V Air Fryer 2,8L Cozimento Uniforme Ar Timer 200°C Multiplas Funcoes Antiaderente AF35M",
-        "preco": 229.0,
-        "preco_original": 693.94,
-        "desconto": 67,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mucy2lqpdssi60",
-        "link": "https://s.shopee.com.br/7fc0BshM0X",
-        "vendas": 351,
+        "id": "58219288599",
+        "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
+        "preco": 536.72,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
+        "link": "https://s.shopee.com.br/3VmREDjfpp",
+        "vendas": 2281,
         "nota": 5.0,
-        "loja": "AVELLAR STORE_"
+        "loja": "Magalu"
       }
     ],
     "atualizado": "2026-12-08"
