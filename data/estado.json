@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 20,
+  "proximo_codigo": 21,
   "ofertas": [
+    {
+      "id": "22192647025",
+      "nome": "caneca Kit Garrafa Térmica Vacuum Bottle Inox 500ml + 3 Xícaras Bebidas Fria ou Quente",
+      "preco": 29.98,
+      "preco_original": 59.96,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
+      "link": "https://s.shopee.com.br/8VB7numMkD",
+      "vendas": 12665,
+      "nota": 4.7,
+      "loja": "XIXI-STORE3",
+      "tema": "garrafa térmica",
+      "codigo": 20,
+      "data": "2026-12-08T20:11:37"
+    },
     {
       "id": "22593614460",
       "nome": "Smartwatch D20 - Relógio Inteligente y68 Esportivo Bluetooth Android/iOS - Com foto Na Tela",
