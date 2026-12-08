@@ -30,7 +30,11 @@
         "loja": 56.02,
         "loja_cartao": 59.9
       },
-      "referencia_api": null
+      "referencia_api": {
+        "data": "2026-12-08",
+        "shopee": 41.0,
+        "loja": 56.02
+      }
     },
     {
       "id": "100-whey-max-titanium-900g",
@@ -61,7 +65,11 @@
         "loja": 204.08,
         "loja_cartao": 210.39
       },
-      "referencia_api": null
+      "referencia_api": {
+        "data": "2026-12-08",
+        "shopee": 177.98,
+        "loja": 204.08
+      }
     }
   ],
   "candidatos": [
@@ -112,6 +120,14 @@
     {
       "data": "2026-12-08",
       "acao": "Criados os posts da creatina e do whey Max Titanium (comparação com o site oficial)."
+    },
+    {
+      "data": "2026-12-08",
+      "acao": "creatina-max-titanium-300g: referência de preços registrada."
+    },
+    {
+      "data": "2026-12-08",
+      "acao": "100-whey-max-titanium-900g: referência de preços registrada."
     }
   ]
 }
