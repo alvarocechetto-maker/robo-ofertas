@@ -14,7 +14,7 @@ filtros:
             "jogo panela", "conjunto panela", "kit com", "jogo com"]
   excluir: ["utensílio", "utensilio", "colher", "espátula", "espatula", "tampa avulsa",
             "suporte", "organizador", "infantil", "brinquedo", "miniatura", "pegador",
-            "descanso", "luva"]
+            "descanso", "luva", "pressão", "pressao"]
   nota_minima: 4.5
   vendas_minimas: 100
   preco_minimo: 90

@@ -69,14 +69,33 @@ def buscar_com_retentativa(buscar, termo, tentativas=3):
             time.sleep(8 * (n + 1))
 
 
-def escolher_produtos(guia: dict, buscar) -> tuple[list[dict], bool]:
-    """Retorna (produtos, completo). completo=False se alguma busca falhou."""
+def _passa(p: dict, f: dict, incluir: list, excluir: list) -> bool:
+    nome = p["nome"].lower()
+    if not p.get("link") or not p.get("imagem"):
+        return False
+    if incluir and not any(w in nome for w in incluir):
+        return False
+    if any(w in nome for w in excluir):
+        return False
+    if p["nota"] < f.get("nota_minima", 4.5) or p["vendas"] < f.get("vendas_minimas", 100):
+        return False
+    if p["preco"] < f.get("preco_minimo", 0):
+        return False
+    if f.get("preco_maximo") and p["preco"] > f["preco_maximo"]:
+        return False
+    return True
+
+
+def escolher_produtos(guia: dict, buscar, anteriores: list | None = None) -> list[dict]:
+    """Junta as buscas, filtra e ordena. Se alguma busca falhar, completa com a lista
+    anterior (só itens que ainda passam nos filtros)."""
     f = guia.get("filtros", {})
-    completo = True
-    incluir = [p.lower() for p in f.get("incluir", [])]
-    excluir = [p.lower() for p in f.get("excluir", [])]
-    vistos, candidatos = set(), []
-    for termo in guia["buscas"]:
+    incluir = [w.lower() for w in f.get("incluir", [])]
+    excluir = [w.lower() for w in f.get("excluir", [])]
+    vistos, candidatos, completo = set(), [], True
+    for i, termo in enumerate(guia["buscas"]):
+        if i:
+            time.sleep(4)  # espaçar as chamadas reduz o "System Error" da Shopee
         try:
             achados = buscar_com_retentativa(buscar, termo)
         except Exception as e:  # um termo com erro não derruba o guia
@@ -84,24 +103,16 @@ def escolher_produtos(guia: dict, buscar) -> tuple[list[dict], bool]:
             completo = False
             continue
         for p in achados:
-            nome = p["nome"].lower()
-            if p["id"] in vistos or not p.get("link") or not p.get("imagem"):
-                continue
-            if incluir and not any(w in nome for w in incluir):
-                continue
-            if any(w in nome for w in excluir):
-                continue
-            if p["nota"] < f.get("nota_minima", 4.5) or p["vendas"] < f.get("vendas_minimas", 100):
-                continue
-            if p["preco"] < f.get("preco_minimo", 0):
-                continue
-            if f.get("preco_maximo") and p["preco"] > f["preco_maximo"]:
-                continue
-            vistos.add(p["id"])
-            candidatos.append(p)
+            if p["id"] not in vistos and _passa(p, f, incluir, excluir):
+                vistos.add(p["id"])
+                candidatos.append(p)
+    if not completo and anteriores:
+        extras = [p for p in anteriores if p["id"] not in vistos and _passa(p, f, incluir, excluir)]
+        print(f"  completando com {len(extras)} itens da lista anterior")
+        candidatos += extras
     # mais aprovados primeiro: vendas pesam, mas nota alta vale mais
     candidatos.sort(key=lambda p: p["vendas"] * (p["nota"] - 3.5), reverse=True)
-    return candidatos[: guia.get("quantidade", 6)], completo
+    return candidatos[: guia.get("quantidade", 6)]
 
 
 def selos(produtos: list[dict]) -> dict:
@@ -322,10 +333,8 @@ def rodar(buscar):
 
     for g in no_ar:
         print(f"Guia {g['slug']}:")
-        produtos, completo = escolher_produtos(g, buscar)
-        if produtos and not completo and g["slug"] in cache:
-            print("  alguma busca falhou; mantendo a lista anterior (mais completa)")
-        elif produtos:
+        produtos = escolher_produtos(g, buscar, cache.get(g["slug"], {}).get("produtos"))
+        if produtos:
             cache[g["slug"]] = {"produtos": produtos, "atualizado": hoje.isoformat()}
         elif g["slug"] in cache:
             print("  nenhum produto novo; mantendo a lista anterior")

@@ -14,7 +14,7 @@ filtros:
   incluir: ["perfume", "eau de parfum", "edp"]
   excluir: ["decant", "amostra", "miniatura", "essência", "essencia", "óleo", "oleo",
             "difusor", "aromatizador", "home spray", "body splash", "creme", "sabonete",
-            "chaveiro", "porta perfume", "frasco vazio", "inspirado", "contratipo"]
+            "chaveiro", "porta perfume", "frasco vazio", "inspirado", "contratipo", "berermei", "beiermei"]
   nota_minima: 4.6
   vendas_minimas: 100
   preco_minimo: 60
