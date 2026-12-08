@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 22,
+  "proximo_codigo": 23,
   "ofertas": [
+    {
+      "id": "23397600706",
+      "nome": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
+      "preco": 11.8,
+      "preco_original": 21.45,
+      "desconto": 45,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
+      "link": "https://s.shopee.com.br/AKckhPLqpQ",
+      "vendas": 6415,
+      "nota": 4.9,
+      "loja": "ES Official Shop",
+      "tema": "organizador cozinha",
+      "codigo": 22,
+      "data": "2026-12-08T21:43:18"
+    },
     {
       "id": "58254975674",
       "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
