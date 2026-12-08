@@ -332,7 +332,7 @@ def rodar(buscar):
         dados = cache.get(g["slug"], {"produtos": [], "atualizado": hoje.isoformat()})
         destino = DOCS / "guias" / g["slug"] / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        destino.write_text(gerar_guia(g, dados["produtos"], dados["atualizado"], base, todos), encoding="utf-8")
+        destino.write_text(gerar_guia(g, dados["produtos"], dados["atualizado"], base, {x["slug"]: x for x in no_ar}), encoding="utf-8")
         print(f"  {len(dados['produtos'])} produtos -> {destino.relative_to(RAIZ)}")
 
     (DOCS / "guias").mkdir(parents=True, exist_ok=True)

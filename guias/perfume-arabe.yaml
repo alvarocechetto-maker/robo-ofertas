@@ -1,0 +1,68 @@
+slug: perfume-arabe
+publicar_a_partir: 2026-12-08
+titulo: "Perfume árabe barato na Shopee: os mais vendidos e bem avaliados (atualizado todo dia)"
+titulo_curto: "Perfume árabe"
+descricao: "Perfumes árabes bem avaliados na Shopee, com preço atualizado todo dia. Como fugir de falsificação, o que significa EDP e como fazer o perfume durar mais na pele."
+categoria: "Beleza e Perfumes"
+
+buscas:
+  - perfume árabe
+  - perfume árabe original
+  - perfume árabe feminino
+  - perfume árabe masculino
+filtros:
+  incluir: ["perfume", "eau de parfum", "edp"]
+  excluir: ["decant", "amostra", "miniatura", "essência", "essencia", "óleo", "oleo",
+            "difusor", "aromatizador", "home spray", "body splash", "creme", "sabonete",
+            "chaveiro", "porta perfume", "frasco vazio", "inspirado", "contratipo"]
+  nota_minima: 4.6
+  vendas_minimas: 100
+  preco_minimo: 60
+  preco_maximo: 450
+quantidade: 6
+
+introducao: |
+  Os perfumes árabes ficaram famosos por durarem muito na pele e terem cheiro marcante,
+  muitas vezes por um preço bem menor que o das marcas importadas mais conhecidas.
+
+  Por ser um produto muito falsificado, esta lista é mais exigente: só mostra perfumes com
+  **nota 4,6 ou mais** e **pelo menos 100 unidades vendidas**, na ordem do que os compradores
+  mais aprovaram. Ela é atualizada todo dia, então os preços são os mais recentes.
+
+como_escolher:
+  - titulo: "Como fugir de falsificação"
+    texto: |
+      Prefira **lojas oficiais ou com selo de loja indicada** e leia as avaliações com
+      foto, principalmente as que mostram a caixa, o lote e o frasco. **Desconfie de preço
+      muito abaixo dos outros anúncios do mesmo perfume.** Se a fragrância não durar nada ou
+      vier com cheiro de álcool forte, peça reembolso pela própria Shopee.
+  - titulo: "EDP, EDT e concentração"
+    texto: |
+      **EDP (eau de parfum)** tem mais concentração e costuma durar mais que **EDT (eau de
+      toilette)**. A maioria dos perfumes árabes vendidos aqui é EDP, mas confira no anúncio.
+  - titulo: "Tamanho do frasco"
+    texto: |
+      O tamanho mais comum é **100 ml**. Compare o preço por mililitro entre os anúncios:
+      às vezes o frasco maior sai bem mais barato por uso.
+  - titulo: "Escolha pela família olfativa"
+    texto: |
+      **Doces e gourmand** (baunilha, caramelo) agradam muito no frio e à noite. **Amadeirados
+      e com oud** são intensos e marcantes. **Frescos e cítricos** são melhores para o calor e
+      para o dia. Na descrição, procure as notas de topo, coração e fundo.
+  - titulo: "Como fazer o perfume durar mais"
+    texto: |
+      Aplique na **pele hidratada**, logo depois do banho, nos pulsos, pescoço e atrás das
+      orelhas. Não esfregue os pulsos depois de aplicar e guarde o frasco longe do sol e do
+      calor.
+
+perguntas:
+  - pergunta: "Perfume árabe da Shopee é original?"
+    resposta: "Muitos são, mas existem falsificações. Prefira lojas oficiais, com nota alta e muitas avaliações com foto da caixa e do frasco, e desconfie de preços muito abaixo da média."
+  - pergunta: "Por que o perfume árabe dura tanto?"
+    resposta: "Muitos são eau de parfum, com concentração alta de fragrância, e usam notas de fundo intensas, como oud, âmbar e baunilha, que ficam mais tempo na pele."
+  - pergunta: "Qual a diferença entre EDP e EDT?"
+    resposta: "EDP (eau de parfum) tem mais concentração e costuma durar mais. EDT (eau de toilette) é mais leve e dura menos."
+  - pergunta: "Como saber se vou gostar do cheiro sem sentir antes?"
+    resposta: "Leia as notas olfativas na descrição e as avaliações de quem já comprou. Se você já gosta de perfumes doces ou amadeirados, escolha um da mesma família."
+
+relacionados: [escova-secadora]

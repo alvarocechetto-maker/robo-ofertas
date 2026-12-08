@@ -1,0 +1,66 @@
+slug: potes-hermeticos
+publicar_a_partir: 2026-12-08
+titulo: "Potes herméticos na Shopee: os kits mais bem avaliados (atualizado todo dia)"
+titulo_curto: "Potes herméticos"
+descricao: "Kits de potes herméticos bem avaliados na Shopee, com preço atualizado todo dia. Vidro ou plástico, o que vai ao micro-ondas e como saber se a vedação é boa."
+categoria: "Casa e Cozinha"
+
+buscas:
+  - potes herméticos
+  - kit potes herméticos vidro
+  - potes organizadores mantimentos
+filtros:
+  incluir: ["pote", "potes"]
+  excluir: ["ração", "racao", "vela", "etiqueta", "adesivo", "tampa avulsa",
+            "slime", "tinta", "creme", "cosmético", "cosmetico", "maquiagem"]
+  nota_minima: 4.5
+  vendas_minimas: 100
+  preco_minimo: 20
+  preco_maximo: 300
+quantidade: 6
+
+introducao: |
+  Potes herméticos deixam a despensa organizada e fazem arroz, café, farinha e biscoito
+  durarem mais, porque a tampa com vedação segura a umidade e os bichinhos do lado de fora.
+
+  A lista abaixo mostra só kits com **nota 4,5 ou mais** e **pelo menos 100 unidades
+  vendidas**, na ordem do que os compradores mais aprovaram. Ela é atualizada todo dia,
+  então os preços são os mais recentes.
+
+como_escolher:
+  - titulo: "Vidro ou plástico"
+    texto: |
+      **Vidro** não pega cheiro nem mancha, dura muito e deixa ver o conteúdo, mas é mais
+      pesado e pode quebrar. **Plástico** é leve, mais barato e bom para a despensa. Se for
+      de plástico, prefira os que dizem **livre de BPA**.
+  - titulo: "Vai ao micro-ondas, freezer ou forno?"
+    texto: |
+      Só confie no que estiver escrito no anúncio. O vidro **borossilicato** costuma
+      aguentar micro-ondas e forno, mas quase sempre **só o pote, sem a tampa**. Para o
+      freezer, deixe um espaço vazio em cima, porque o alimento aumenta de volume ao congelar.
+  - titulo: "Como saber se a vedação é boa"
+    texto: |
+      Procure tampa com **anel de silicone** e, de preferência, **travas nos quatro lados**.
+      Nas avaliações, veja se alguém comenta que vazou líquido ou que a tampa ficou frouxa
+      com o tempo.
+  - titulo: "Tamanho e quantidade"
+    texto: |
+      Para a despensa, potes de **1 a 2 litros** servem bem para arroz, feijão e farinha;
+      os menores ficam para temperos e grãos. Confira na foto as medidas de cada pote, porque
+      "kit 10 peças" às vezes inclui potes bem pequenos.
+  - titulo: "Formato"
+    texto: |
+      Potes **quadrados ou retangulares** aproveitam melhor o espaço do armário do que os
+      redondos, e os **empilháveis** ajudam quem tem pouco espaço.
+
+perguntas:
+  - pergunta: "Pote hermético conserva por quanto tempo?"
+    resposta: "Depende do alimento. O pote não muda a validade do produto, mas protege da umidade, do ar e de insetos, o que ajuda grãos e farinhas a durarem até a data indicada na embalagem original."
+  - pergunta: "Posso lavar na lava-louças?"
+    resposta: "A maioria dos potes de vidro vai à lava-louças. As tampas e os anéis de silicone duram mais se lavados à mão. Confira a indicação no anúncio."
+  - pergunta: "Como tirar o cheiro do pote de plástico?"
+    resposta: "Lave com água morna e bicarbonato de sódio e deixe secar aberto, de preferência no sol. Potes de vidro não pegam cheiro."
+  - pergunta: "Vale a pena comprar kit na Shopee?"
+    resposta: "Sim, os kits costumam sair bem mais baratos que em lojas físicas. Prefira os que têm nota alta, muitas vendas e avaliações com foto, como os desta lista."
+
+relacionados: [jogo-de-panelas, air-fryer-barata]

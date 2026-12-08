@@ -1,0 +1,68 @@
+slug: escova-secadora
+publicar_a_partir: 2026-12-08
+titulo: "Escova secadora na Shopee: as mais vendidas e bem avaliadas (atualizado todo dia)"
+titulo_curto: "Escova secadora"
+descricao: "Escovas secadoras bem avaliadas na Shopee, com preço atualizado todo dia. Voltagem, potência, temperatura certa para o seu cabelo e como usar sem estragar os fios."
+categoria: "Beleza e Perfumes"
+
+buscas:
+  - escova secadora
+  - escova secadora rotativa
+  - escova secadora 3 em 1
+filtros:
+  incluir: ["escova secadora", "escova rotativa", "escova alisadora", "secadora e modeladora",
+            "escova modeladora", "escova elétrica", "escova eletrica"]
+  excluir: ["refil", "peça", "peca", "cerda", "bolsa", "case", "suporte", "pente",
+            "capa", "bico", "difusor avulso"]
+  nota_minima: 4.5
+  vendas_minimas: 100
+  preco_minimo: 50
+  preco_maximo: 500
+quantidade: 6
+
+introducao: |
+  A escova secadora seca e modela ao mesmo tempo, então dá para fazer escova em casa em
+  bem menos tempo do que com secador e escova separados.
+
+  A lista abaixo mostra só modelos com **nota 4,5 ou mais** e **pelo menos 100 unidades
+  vendidas**, na ordem do que as compradoras mais aprovaram. Ela é atualizada todo dia,
+  então os preços são os mais recentes.
+
+como_escolher:
+  - titulo: "Voltagem: 110 V ou 220 V"
+    texto: |
+      Quase todas são vendidas em versões separadas para cada voltagem. **Escolha a
+      variação certa antes de pagar.** Ligar uma escova 110 V numa tomada 220 V queima o
+      aparelho, e uma 220 V numa tomada 110 V fica fraca.
+  - titulo: "Potência"
+    texto: |
+      Modelos entre **1.000 W e 1.300 W** secam bem a maioria dos cabelos. Cabelo grosso,
+      comprido ou volumoso pede potência maior; para cabelo curto ou fino, uma mais simples
+      já resolve.
+  - titulo: "Níveis de temperatura"
+    texto: |
+      Prefira as que têm **pelo menos duas temperaturas e opção de ar frio**. Cabelo fino,
+      com química ou descolorido deve ser secado em temperatura mais baixa. O jato frio no
+      final ajuda a fixar a escova.
+  - titulo: "Revestimento e tipo de cerda"
+    texto: |
+      Muitos anúncios falam em **cerâmica, turmalina ou íons**. Os fabricantes dizem que
+      isso distribui melhor o calor e reduz o frizz; nas avaliações, veja se as compradoras
+      com cabelo parecido com o seu confirmam. Cerdas mistas (nylon e mais macias) ajudam a
+      não puxar os fios.
+  - titulo: "Fixa ou rotativa"
+    texto: |
+      A **rotativa** gira sozinha e facilita para quem ainda não tem prática. A **fixa** é
+      mais simples, mais barata e dá mais controle a quem já sabe fazer escova.
+
+perguntas:
+  - pergunta: "Escova secadora estraga o cabelo?"
+    resposta: "Qualquer aparelho de calor pode ressecar se usado todo dia em temperatura alta. Use protetor térmico, comece no cabelo úmido (não encharcado) e prefira a temperatura média ou baixa."
+  - pergunta: "Posso usar no cabelo molhado?"
+    resposta: "O ideal é tirar o excesso de água com a toalha ou secar um pouco antes. Usar no cabelo encharcado demora mais e expõe os fios ao calor por mais tempo."
+  - pergunta: "Escova secadora alisa o cabelo?"
+    resposta: "Ela deixa o cabelo mais liso e com volume controlado, como uma escova de salão. Para cabelos muito crespos ou cacheados, o resultado é mais suave que o de uma prancha."
+  - pergunta: "Qual potência escolher?"
+    resposta: "Para a maioria dos cabelos, entre 1.000 W e 1.300 W. Cabelos longos e grossos aproveitam melhor modelos mais potentes."
+
+relacionados: [perfume-arabe]

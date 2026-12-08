@@ -75,4 +75,4 @@ perguntas:
   - pergunta: "Posso usar papel-alumínio ou forma de papel?"
     resposta: "Sim, desde que não cubra todo o cesto, porque o ar quente precisa circular. As formas de papel próprias para air fryer ajudam a manter o cesto limpo."
 
-relacionados: []   # slugs de outros guias para indicar no fim da página
+relacionados: [jogo-de-panelas, potes-hermeticos]
