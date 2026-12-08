@@ -14,13 +14,25 @@
         "loja": "Philco Oficial"
       },
       {
+        "id": "20199206047",
+        "nome": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
+        "preco": 199.0,
+        "preco_original": 248.75,
+        "desconto": 20,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
+        "link": "https://s.shopee.com.br/6VQ2wIi8uQ",
+        "vendas": 12583,
+        "nota": 4.9,
+        "loja": "Britânia Oficial"
+      },
+      {
         "id": "57205646686",
         "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
         "preco": 179.87,
         "preco_original": 227.68,
         "desconto": 21,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
-        "link": "https://s.shopee.com.br/1LhweErvE4",
+        "link": "https://s.shopee.com.br/5LE5Y9maHF",
         "vendas": 3597,
         "nota": 4.9,
         "loja": "BESTBYBRASILGOLD"
@@ -32,7 +44,7 @@
         "preco_original": 653.2,
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtr5jr84tfk73b",
-        "link": "https://s.shopee.com.br/2gDKEgmqWi",
+        "link": "https://s.shopee.com.br/1Lhwmo1oOr",
         "vendas": 3338,
         "nota": 5.0,
         "loja": "Philco Oficial"
@@ -44,7 +56,7 @@
         "preco_original": 218.84,
         "desconto": 5,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
-        "link": "https://s.shopee.com.br/1gKn2qqeYA",
+        "link": "https://s.shopee.com.br/5fqvwllJbL",
         "vendas": 2782,
         "nota": 4.9,
         "loja": "Le biscuit®"
@@ -60,18 +72,6 @@
         "vendas": 2781,
         "nota": 4.9,
         "loja": "Gaabor oficial"
-      },
-      {
-        "id": "58219288599",
-        "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
-        "preco": 536.72,
-        "preco_original": null,
-        "desconto": 0,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
-        "link": "https://s.shopee.com.br/3VmREDjfpp",
-        "vendas": 2281,
-        "nota": 5.0,
-        "loja": "Magalu"
       }
     ],
     "atualizado": "2026-12-08"
@@ -180,18 +180,6 @@
         "loja": "Magalu"
       },
       {
-        "id": "23294925206",
-        "nome": "Jogo de Panela Pressão Antiaderente 4,5 Litros e 3 Litros Cozillar",
-        "preco": 189.8,
-        "preco_original": 301.27,
-        "desconto": 37,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-mmkfyhrc9a868b",
-        "link": "https://s.shopee.com.br/80EqirPgEC",
-        "vendas": 3400,
-        "nota": 4.9,
-        "loja": "Cozillar - Panelas Frigideiras"
-      },
-      {
         "id": "9211748912",
         "nome": "Jogo Panelas Antiaderente 5 Peças Caçarola Teflon Antiaderente com Tampa de Vidro",
         "preco": 163.8,
@@ -226,6 +214,18 @@
         "vendas": 2938,
         "nota": 4.6,
         "loja": "Galacto Doces"
+      },
+      {
+        "id": "47550807236",
+        "nome": "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg  Pfoa Free Vanila Premium",
+        "preco": 352.9,
+        "preco_original": 653.52,
+        "desconto": 46,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
+        "link": "https://s.shopee.com.br/9KkEJJKbWa",
+        "vendas": 1834,
+        "nota": 4.9,
+        "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
     "atualizado": "2026-12-08"
@@ -269,18 +269,6 @@
         "loja": "A.star"
       },
       {
-        "id": "49262442447",
-        "nome": "Berermei  100ML Perfume Feminino Árabe Yara Eau de Parfum",
-        "preco": 78.0,
-        "preco_original": 312.0,
-        "desconto": 75,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mq8hgrveufiac6",
-        "link": "https://s.shopee.com.br/9fN4hwo8rW",
-        "vendas": 332,
-        "nota": 4.8,
-        "loja": "BEIERMEI"
-      },
-      {
         "id": "58212578615",
         "nome": "Perfume Arabe Original Feminino Sabah Al Ward Eau de Parfum 100ml",
         "preco": 149.0,
@@ -293,16 +281,28 @@
         "loja": "SW02SHOP"
       },
       {
-        "id": "50062404733",
-        "nome": "BEIERMEI Perfume Árabe Yara Feminino 100ml Eau de Parfum Doce Sofisticado Longa Duração",
-        "preco": 78.0,
-        "preco_original": 325.0,
-        "desconto": 76,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqijmovdcm4g93",
-        "link": "https://s.shopee.com.br/80EqisuUFI",
-        "vendas": 221,
-        "nota": 4.9,
-        "loja": "BEIERMEI Skincare Lojas Oficiais"
+        "id": "58268146349",
+        "nome": "Perfume Sabah Al Ward/Sugar EDP Árabe Feminino 100ml",
+        "preco": 129.9,
+        "preco_original": 351.08,
+        "desconto": 63,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-munamx7psfsya8",
+        "link": "https://s.shopee.com.br/8AYGvBtquL",
+        "vendas": 237,
+        "nota": 4.8,
+        "loja": "Moon Sillage"
+      },
+      {
+        "id": "22898475530",
+        "nome": "Kit 4 Perfumes Árabes Masculinos Amadeirados 100ml Alta Fixação",
+        "preco": 60.9,
+        "preco_original": 99.84,
+        "desconto": 39,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mp9hz4tmc2yrd1",
+        "link": "https://s.shopee.com.br/qlgBihpyc",
+        "vendas": 232,
+        "nota": 4.6,
+        "loja": "Carmina Essencial"
       }
     ],
     "atualizado": "2026-12-08"
