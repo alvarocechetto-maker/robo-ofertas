@@ -1,0 +1,54 @@
+name: Conferir comparações de preço (a cada 4 dias)
+
+on:
+  schedule:
+    # dias 1, 5, 9, 13, 17, 21, 25 e 29 de cada mês, 19h30 de Brasília = 22h30 UTC
+    - cron: "30 22 */4 * *"
+  workflow_dispatch:      # botão "Run workflow" para conferir na hora
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: postar           # nunca roda junto com o robô de ofertas
+  cancel-in-progress: false
+
+jobs:
+  comparacoes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Conferir preços e preparar artes
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python bot/comparacoes.py verificar
+
+      - name: Salvar artes e estado
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A data docs/comparacoes
+          git diff --cached --quiet || git commit -m "Comparações conferidas"
+          git pull --rebase -q && git push
+
+      - name: Publicar no Instagram (Buffer)
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python bot/comparacoes.py publicar
+
+      - name: Limpar fila
+        run: |
+          git add -A data
+          git diff --cached --quiet || git commit -m "Fila de comparações publicada"
+          git pull --rebase -q && git push

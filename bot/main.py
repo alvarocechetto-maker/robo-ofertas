@@ -191,6 +191,10 @@ def escolher_ofertas(cfg, estado, buscar):
     ja = recentes(estado, cfg["dias_sem_repetir"])
     palavras = cfg["palavras_chave"][:]
     random.shuffle(palavras)
+    # mescla segmentos: temas já usados hoje vão para o fim da fila
+    hoje = (datetime.utcnow() - timedelta(hours=3)).date().isoformat()
+    usados_hoje = {o.get("tema") for o in estado["ofertas"] if str(o.get("data", "")).startswith(hoje)}
+    palavras.sort(key=lambda p: p in usados_hoje)
     escolhidas = []
     erros = []
     for p in palavras:

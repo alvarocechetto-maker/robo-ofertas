@@ -1,0 +1,54 @@
+{
+  "_leia": "Comparações de preço do Instagram. Regra do dono: comparar a Shopee só com lojas que NÃO são de afiliado (site oficial da marca, Magazine Luiza, Casas Bahia...). Nunca Mercado Livre, Amazon, Shein ou outra loja de afiliado. Mesmo produto/modelo. Segmentos diferentes entre os posts ativos. bot/comparacoes.py confere a cada 4 dias.",
+  "ativos": [
+    {
+      "id": "creatina-max-titanium-300g",
+      "segmento": "suplementos",
+      "titulo": ["Creatina Max Titanium", "300g Monohidratada"],
+      "nota": "Mesmo produto: Creatina Max Titanium pote 300g",
+      "hashtags": "#creatina #maxtitanium #suplementos #academia #shopee #ofertas #achadosdogarimpo #promocao",
+      "post": "https://www.instagram.com/p/Dgs_11KOat9/",
+      "foto": "docs/comparacoes/fotos/creatina-max-titanium-300g.png",
+      "shopee": {"shop_id": 338537405, "item_id": 9511754133, "link": "https://s.shopee.com.br/AUwCGq12w0"},
+      "loja": {"nome": "Site oficial", "dominio": "maxtitanium.com.br", "base": "https://www.maxtitanium.com.br", "busca": "creatina", "nome_produto": "Creatina 300 g"},
+      "publicado": {"data": "2026-12-08", "shopee": 41.00, "loja": 56.02, "loja_cartao": 59.90},
+      "referencia_api": null
+    },
+    {
+      "id": "100-whey-max-titanium-900g",
+      "segmento": "suplementos",
+      "titulo": ["100% Whey Max Titanium", "Pote 900g"],
+      "nota": "Mesmo produto: 100% Whey Max Titanium pote 900g",
+      "hashtags": "#whey #wheyprotein #maxtitanium #suplementos #academia #shopee #ofertas #achadosdogarimpo",
+      "post": "https://www.instagram.com/p/DgtAF30OFuc/",
+      "foto": "docs/comparacoes/fotos/100-whey-max-titanium-900g.png",
+      "shopee": {"shop_id": 338537405, "item_id": 47158771460, "link": "https://s.shopee.com.br/AKcm4X1gGz"},
+      "loja": {"nome": "Site oficial", "dominio": "maxtitanium.com.br", "base": "https://www.maxtitanium.com.br", "busca": "whey", "nome_produto": "100% Whey Pote 900G"},
+      "publicado": {"data": "2026-12-08", "shopee": 169.09, "loja": 204.08, "loja_cartao": 210.39},
+      "referencia_api": null
+    }
+  ],
+  "candidatos": [
+    {
+      "id": "escova-secadora-philco-pes25sr",
+      "segmento": "beleza",
+      "titulo": ["Escova Secadora Philco", "PES25SR Advance 4 em 1"],
+      "nota": "Mesmo modelo: Philco PES25SR Advance 1300W Bivolt",
+      "hashtags": "#escovasecadora #philco #cabelo #beleza #shopee #ofertas #achadosdogarimpo #promocao",
+      "shopee": {"shop_id": 1512106181, "item_id": 22094060336},
+      "loja": {"nome": "Site oficial", "dominio": "philco.com.br", "base": "https://www.philco.com.br", "busca": "PES25SR", "nome_produto": "PES25SR"}
+    },
+    {
+      "id": "air-fryer-oven-philco-paf11b",
+      "segmento": "cozinha",
+      "titulo": ["Air Fryer Oven Philco", "11L PAF11B"],
+      "nota": "Mesmo modelo: Air Fryer Oven Philco 11L PAF11B",
+      "hashtags": "#airfryer #philco #cozinha #utilidadesdomesticas #shopee #ofertas #achadosdogarimpo #promocao",
+      "shopee": {"shop_id": 811034337, "item_id": 58204705757},
+      "loja": {"nome": "Site oficial", "dominio": "philco.com.br", "base": "https://www.philco.com.br", "busca": "PAF11B", "nome_produto": "PAF11B"}
+    }
+  ],
+  "historico": [
+    {"data": "2026-12-08", "acao": "Criados os posts da creatina e do whey Max Titanium (comparação com o site oficial)."}
+  ]
+}

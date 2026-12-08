@@ -60,6 +60,25 @@ def buscar(palavra: str, limite: int = 50) -> list[dict]:
     return dados["data"]["productOfferV2"]["nodes"] or []
 
 
+def consulta(query: str, variaveis: dict) -> dict:
+    """Consulta genérica na API de afiliados (usada pelas comparações)."""
+    app_id = os.environ["SHOPEE_APP_ID"].strip()
+    segredo = os.environ["SHOPEE_SECRET"].strip()
+    payload = json.dumps({"query": query, "variables": variaveis}, separators=(",", ":"), ensure_ascii=False)
+    ts = int(time.time())
+    headers = {
+        "Content-Type": "application/json",
+        "Authorization": (f"SHA256 Credential={app_id}, Timestamp={ts}, "
+                          f"Signature={_assinatura(app_id, segredo, payload, ts)}"),
+    }
+    r = requests.post(URL, data=payload.encode("utf-8"), headers=headers, timeout=30)
+    r.raise_for_status()
+    dados = r.json()
+    if dados.get("errors"):
+        raise RuntimeError(f"Erro da Shopee: {dados['errors']}")
+    return dados["data"]
+
+
 def normalizar(p: dict) -> dict:
     """Converte o produto da Shopee para o formato usado pelo robô."""
     preco = float(p.get("priceMin") or p.get("price") or 0)

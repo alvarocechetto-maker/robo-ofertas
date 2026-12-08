@@ -15,6 +15,10 @@ palavras_chave:
   - smartwatch
   - luminária led
   - escova secadora
+  - comedouro pet
+  - jogo de ferramentas
+  - creatina
+  - bolsa feminina
 
 # Filtros de qualidade
 desconto_minimo: 30        # % mínimo de desconto
@@ -63,6 +67,10 @@ hashtags_por_tema:
   smartwatch: ["#smartwatch", "#relogiointeligente", "#tecnologia"]
   luminária led: ["#luminaria", "#decoracao", "#led"]
   escova secadora: ["#escovasecadora", "#cabelo", "#beleza"]
+  comedouro pet: ["#pet", "#cachorro", "#gato"]
+  jogo de ferramentas: ["#ferramentas", "#facavocemesmo", "#casa"]
+  creatina: ["#creatina", "#suplementos", "#academia"]
+  bolsa feminina: ["#bolsa", "#moda", "#acessorios"]
 
 # Carrossel diário "TOP 5 ACHADOS DO DIA" (hora de Brasília; precisa ser um dos horários do agendamento)
 carrossel_hora: 21
