@@ -57,6 +57,8 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
   .preco strong {{ color: #e8b648; font-size: 1.1rem; }}
   .btn {{ align-self: flex-start; background: #e8b648; color: #141414; font-weight: 700;
          font-size: .95rem; padding: 9px 16px; border-radius: 999px; margin-top: 4px; }}
+  .guias {{ display: inline-block; margin-top: 10px; color: #e8b648; font-size: .9rem; font-weight: 600;
+            text-decoration: none; border: 1px solid #e8b648; border-radius: 999px; padding: 6px 14px; }}
   footer {{ text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }}
 </style>
 </head>
@@ -64,6 +66,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
 <header>
   <h1>{html.escape(cfg['nome_loja'].upper())}</h1>
   <p>Toque na oferta para comprar na Shopee 👇</p>
+  <a class="guias" href="guias/">📖 Guias de compra: os mais bem avaliados</a>
 </header>
 <input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">{''.join(cards)}

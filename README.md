@@ -63,6 +63,15 @@ Pronto: a partir daí ele posta sozinho às 9h, 12h, 15h, 18h e 21h.
 - `posts_por_rodada`: posts a cada horário (recomendado 1; muitos posts seguidos cansam o seguidor).
 - Horários: linha `cron` em `.github/workflows/postar.yml` (horário UTC = Brasília + 3h).
 
+## Guias de compra (site para o Google)
+Cada arquivo em `guias/*.yaml` vira uma página em `ofertas.achadosdogarimpo.com.br/guias/<slug>/`.
+O texto (introdução, "como escolher", perguntas) fica no YAML; os produtos, preços e links de
+afiliado são buscados na Shopee todo dia às 3h10 pelo workflow **"Atualizar guias de compra"**.
+- **Novo guia:** copie `guias/air-fryer-barata.yaml`, troque `slug`, textos e `buscas`.
+  Use `publicar_a_partir` para deixar guias prontos que entram no ar um por dia.
+- **Testar sem API:** `python bot/guias.py teste` (não suba o resultado do teste).
+- O robô também gera `docs/sitemap.xml` e `docs/robots.txt` para o Google achar as páginas.
+
 ## Se algo der errado
 Aba **Actions** → clique na execução com ❌ → a mensagem diz se o problema foi na Shopee,
 na imagem ou no Instagram. Os erros mais comuns são token vencido e uma conta que não é Profissional.

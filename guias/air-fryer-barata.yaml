@@ -1,0 +1,76 @@
+# Guia de compra. O robô (bot/guias.py) busca os produtos na Shopee todo dia
+# e mantém esta página atualizada. O texto abaixo é fixo: revise à vontade.
+slug: air-fryer-barata
+publicar_a_partir: 2026-12-08        # a página só vai ao ar a partir desta data
+titulo: "Air fryer barata na Shopee: as mais vendidas e bem avaliadas (atualizado todo dia)"
+titulo_curto: "Air fryer barata"
+descricao: "Air fryers bem avaliadas e baratas na Shopee, com preço atualizado todo dia. Veja qual tamanho escolher, cuidados com a voltagem e quanto gasta de energia."
+categoria: "Casa e Cozinha"
+
+# Busca na Shopee (o robô junta os resultados e escolhe os melhores)
+buscas:
+  - air fryer
+  - fritadeira elétrica sem óleo
+  - air fryer 4 litros
+filtros:
+  incluir: ["air fryer", "fritadeira", "airfryer"]     # o nome precisa ter uma destas
+  excluir: ["forma", "papel", "tapete", "capa", "acessório", "acessorio", "kit forma",
+            "grelha", "suporte", "silicone", "cesto reserva"]
+  nota_minima: 4.5
+  vendas_minimas: 100
+  preco_maximo: 600
+quantidade: 6
+
+introducao: |
+  Uma air fryer faz batata, frango e pão de queijo sem óleo (ou com bem pouco), e hoje
+  dá para encontrar modelos bons por um preço bem menor do que nas lojas físicas.
+  O problema é que a Shopee tem centenas de opções parecidas.
+
+  Para facilitar, esta página mostra só air fryers com **nota 4,5 ou mais** e **pelo menos
+  100 unidades vendidas**, ordenadas pelo que outros compradores mais aprovaram. A lista é
+  atualizada automaticamente todo dia, então os preços abaixo são os mais recentes.
+
+como_escolher:
+  - titulo: "Tamanho (litros)"
+    texto: |
+      É a escolha mais importante. Como referência: **2 a 3 litros** servem 1 ou 2 pessoas;
+      **4 a 5 litros** servem uma família de 3 ou 4; **6 litros ou mais** para famílias
+      maiores ou para assar um frango inteiro. Na dúvida, 4 litros é o tamanho que mais agrada.
+  - titulo: "Voltagem: 110 V ou 220 V"
+    texto: |
+      Muita air fryer da Shopee é vendida em versões separadas para cada voltagem e quase
+      nenhuma é bivolt. **Confira a voltagem da sua tomada e escolha a variação certa antes de
+      pagar.** Ligar um aparelho 110 V numa tomada 220 V queima o aparelho na hora.
+  - titulo: "Potência"
+    texto: |
+      A maioria fica entre 1.200 W e 1.700 W. Mais potência aquece mais rápido, mas a
+      diferença no dia a dia é pequena. Para modelos grandes (5 litros ou mais), prefira
+      1.500 W ou mais.
+  - titulo: "Digital ou analógica (botões de girar)"
+    texto: |
+      As analógicas são mais baratas e simples, com menos coisa para quebrar. As digitais
+      têm tela, receitas prontas e controle mais preciso de temperatura. As duas fritam igual.
+  - titulo: "Limpeza"
+    texto: |
+      Prefira cesto removível com revestimento antiaderente. Antes de comprar, leia nas
+      avaliações se o revestimento descasca com o tempo. É a reclamação mais comum em
+      modelos muito baratos.
+  - titulo: "Como comprar com segurança na Shopee"
+    texto: |
+      Olhe a nota da **loja**, não só a do produto, e leia as avaliações com foto. Desconfie
+      de preço muito abaixo dos outros. Confirme na página o prazo de entrega e a variação
+      (voltagem e cor) que está selecionada antes de pagar.
+
+perguntas:
+  - pergunta: "Air fryer gasta muita energia?"
+    resposta: "Menos do que um forno elétrico. Uma air fryer de 1.500 W usada 30 minutos por dia consome cerca de 0,75 kWh por dia, uns 22 kWh por mês. O valor em reais depende da tarifa da sua cidade."
+  - pergunta: "Qual o melhor tamanho de air fryer?"
+    resposta: "Para 1 ou 2 pessoas, 2 a 3 litros. Para família de 3 ou 4 pessoas, 4 a 5 litros. Acima disso, 6 litros ou mais."
+  - pergunta: "Air fryer barata da Shopee é boa?"
+    resposta: "Pode ser, desde que tenha nota alta e muitas vendas. Por isso esta lista só mostra modelos com nota 4,5 ou mais e pelo menos 100 vendidos. Mesmo assim, leia as avaliações mais recentes antes de comprar."
+  - pergunta: "Precisa colocar óleo na air fryer?"
+    resposta: "Não é obrigatório. Para batata e legumes, um fio de óleo ou um spray deixa mais crocante. Alimentos com gordura própria, como frango com pele e linguiça, saem bem sem nada."
+  - pergunta: "Posso usar papel-alumínio ou forma de papel?"
+    resposta: "Sim, desde que não cubra todo o cesto, porque o ar quente precisa circular. As formas de papel próprias para air fryer ajudam a manter o cesto limpo."
+
+relacionados: []   # slugs de outros guias para indicar no fim da página
