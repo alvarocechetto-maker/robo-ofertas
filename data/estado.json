@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 17,
+  "proximo_codigo": 18,
   "ofertas": [
+    {
+      "id": "58258562285",
+      "nome": "Suporte Organizador De Ovos Dispenser Para Geladeira Prático Anti-Queda Utensílios De Cozinha Original",
+      "preco": 19.95,
+      "preco_original": 41.56,
+      "desconto": 52,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
+      "link": "https://s.shopee.com.br/9KkDVZPerC",
+      "vendas": 7102,
+      "nota": 4.9,
+      "loja": "BORASHOP1",
+      "tema": "organizador cozinha",
+      "codigo": 17,
+      "data": "2026-12-08T15:52:08"
+    },
     {
       "id": "46360468172",
       "nome": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
