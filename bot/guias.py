@@ -11,6 +11,7 @@ import html
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone, date
 from pathlib import Path
 
@@ -56,16 +57,31 @@ def texto_puro(t: str) -> str:
 
 # ---------------------------------------------------------------- produtos
 
-def escolher_produtos(guia: dict, buscar) -> list[dict]:
+def buscar_com_retentativa(buscar, termo, tentativas=3):
+    """A API da Shopee às vezes responde 'System Error' à toa; tenta de novo."""
+    for n in range(tentativas):
+        try:
+            return buscar(termo)
+        except Exception as e:
+            if n == tentativas - 1:
+                raise
+            print(f"  '{termo}' falhou ({e}); tentando de novo")
+            time.sleep(8 * (n + 1))
+
+
+def escolher_produtos(guia: dict, buscar) -> tuple[list[dict], bool]:
+    """Retorna (produtos, completo). completo=False se alguma busca falhou."""
     f = guia.get("filtros", {})
+    completo = True
     incluir = [p.lower() for p in f.get("incluir", [])]
     excluir = [p.lower() for p in f.get("excluir", [])]
     vistos, candidatos = set(), []
     for termo in guia["buscas"]:
         try:
-            achados = buscar(termo)
+            achados = buscar_com_retentativa(buscar, termo)
         except Exception as e:  # um termo com erro não derruba o guia
             print(f"  falha na busca '{termo}': {e}")
+            completo = False
             continue
         for p in achados:
             nome = p["nome"].lower()
@@ -85,7 +101,7 @@ def escolher_produtos(guia: dict, buscar) -> list[dict]:
             candidatos.append(p)
     # mais aprovados primeiro: vendas pesam, mas nota alta vale mais
     candidatos.sort(key=lambda p: p["vendas"] * (p["nota"] - 3.5), reverse=True)
-    return candidatos[: guia.get("quantidade", 6)]
+    return candidatos[: guia.get("quantidade", 6)], completo
 
 
 def selos(produtos: list[dict]) -> dict:
@@ -306,8 +322,10 @@ def rodar(buscar):
 
     for g in no_ar:
         print(f"Guia {g['slug']}:")
-        produtos = escolher_produtos(g, buscar)
-        if produtos:
+        produtos, completo = escolher_produtos(g, buscar)
+        if produtos and not completo and g["slug"] in cache:
+            print("  alguma busca falhou; mantendo a lista anterior (mais completa)")
+        elif produtos:
             cache[g["slug"]] = {"produtos": produtos, "atualizado": hoje.isoformat()}
         elif g["slug"] in cache:
             print("  nenhum produto novo; mantendo a lista anterior")
@@ -339,7 +357,7 @@ def teste():
             ("Airfryer Compacta 2L 1000W", 159.9, 229.9, 2400, 4.5),
         ], 1)
     ]
-    rodar(lambda termo: falsos)
+    rodar(lambda termo: falsos)  # noqa
 
 
 if __name__ == "__main__":
