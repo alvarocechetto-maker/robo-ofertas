@@ -26,18 +26,6 @@
         "loja": "Britânia Oficial"
       },
       {
-        "id": "57205646686",
-        "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
-        "preco": 179.87,
-        "preco_original": 227.68,
-        "desconto": 21,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
-        "link": "https://s.shopee.com.br/5LE5Y9maHF",
-        "vendas": 3597,
-        "nota": 4.9,
-        "loja": "BESTBYBRASILGOLD"
-      },
-      {
         "id": "23598236187",
         "nome": "Air Fryer Oven Kitchen Art 16L 4 em 1 com Rotisserie KAF16A",
         "preco": 489.9,
@@ -72,6 +60,18 @@
         "vendas": 2781,
         "nota": 4.9,
         "loja": "Gaabor oficial"
+      },
+      {
+        "id": "58219288599",
+        "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
+        "preco": 536.72,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
+        "link": "https://s.shopee.com.br/2VtuAwxN22",
+        "vendas": 2281,
+        "nota": 5.0,
+        "loja": "Magalu"
       }
     ],
     "atualizado": "2026-12-08"
@@ -101,18 +101,6 @@
         "vendas": 2211,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
-      },
-      {
-        "id": "58269340387",
-        "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
-        "preco": 149.99,
-        "preco_original": 499.97,
-        "desconto": 70,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
-        "link": "https://s.shopee.com.br/50bF9Ilaqu",
-        "vendas": 2298,
-        "nota": 4.8,
-        "loja": "vipcasa"
       },
       {
         "id": "58219341014",
@@ -149,6 +137,18 @@
         "vendas": 1465,
         "nota": 4.9,
         "loja": "Britânia Oficial"
+      },
+      {
+        "id": "42800429750",
+        "nome": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
+        "preco": 50.99,
+        "preco_original": 118.58,
+        "desconto": 57,
+        "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfrq33pidnuycd",
+        "link": "https://s.shopee.com.br/4fyOkgmrWs",
+        "vendas": 1121,
+        "nota": 4.8,
+        "loja": "Seely Loja boutique"
       }
     ],
     "atualizado": "2026-12-08"
@@ -259,9 +259,9 @@
       {
         "id": "22598544943",
         "nome": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
-        "preco": 132.1,
-        "preco_original": 240.18,
-        "desconto": 45,
+        "preco": 149.0,
+        "preco_original": 240.32,
+        "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
         "link": "https://s.shopee.com.br/7VIZ7xVjcQ",
         "vendas": 361,
