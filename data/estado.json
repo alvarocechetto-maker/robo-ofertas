@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 23,
+  "proximo_codigo": 24,
   "ofertas": [
+    {
+      "id": "22092998564",
+      "nome": "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab",
+      "preco": 29.9,
+      "preco_original": 71.19,
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
+      "link": "https://s.shopee.com.br/40iil4N2ht",
+      "vendas": 12133,
+      "nota": 4.9,
+      "loja": "Dark Lab Oficial",
+      "tema": "creatina",
+      "codigo": 23,
+      "data": "2026-12-09T00:54:28"
+    },
     {
       "id": "23397600706",
       "nome": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa",
