@@ -92,7 +92,7 @@ def enviar_midia(url: str, nome: str) -> str:
 
 
 def _criar(texto: str, assets: list[dict], canal_id: str | None = None, meta: str = "") -> str:
-    quando = (datetime.now(timezone.utc) + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    # shareNow: publica na hora e não ocupa as 10 vagas de agendamento do plano grátis
     def lit_asset(a):
         if "image" in a:
             return "{ image: { id: %s } }" % json.dumps(a["image"]["id"])
@@ -104,15 +104,14 @@ def _criar(texto: str, assets: list[dict], canal_id: str | None = None, meta: st
         text: %s
         channelId: %s
         schedulingType: automatic%s
-        mode: customScheduled
-        dueAt: %s
+        mode: shareNow
         assets: [%s]
       }) {
         ... on PostActionSuccess { post { id } }
         ... on MutationError { message }
       }
     }""" % (json.dumps(texto[:2200], ensure_ascii=False), json.dumps(canal_id or canal_tiktok()),
-            ("\n        metadata: " + meta) if meta else "", json.dumps(quando),
+            ("\n        metadata: " + meta) if meta else "",
             ", ".join(lit_asset(a) for a in assets))
     ultimo = ""
     for tentativa in range(6):  # vídeo pode ainda estar processando no Buffer
