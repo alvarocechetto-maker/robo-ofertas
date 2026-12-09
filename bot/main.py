@@ -219,6 +219,13 @@ def escolher_ofertas(cfg, estado, buscar):
 
 def preparar(buscar, fotos=None):
     cfg, estado = carregar_cfg(), carregar_estado()
+    # Rodada agendada de reserva: se já saiu oferta há menos de 100 min, não posta de novo
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and estado["ofertas"]:
+        ultima = max(datetime.fromisoformat(o["data"]) for o in estado["ofertas"])
+        if datetime.now() - ultima < timedelta(minutes=100):
+            print(f"Já houve oferta às {ultima:%H:%M} (UTC); esta rodada de reserva não posta.")
+            salvar(PENDENTE, [])
+            return
     novas = escolher_ofertas(cfg, estado, buscar)
     pend = []
     for o in novas:
