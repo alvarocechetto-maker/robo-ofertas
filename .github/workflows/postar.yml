@@ -4,7 +4,8 @@ on:
   # Religado em 07/12/2026, com o link novo (ofertas.achadosdogarimpo.com.br)
   schedule:
     # 9h, 12h, 15h, 18h e 21h (horário de Brasília) = 5 posts por dia
-    - cron: "0 12,15,18,21,0 * * *"
+    # minuto 17: o GitHub atrasa ou pula agendamentos no minuto 0, quando a fila é maior
+    - cron: "17 12,15,18,21,0 * * *"
   workflow_dispatch:      # botão "Run workflow" para postar na hora
     inputs:
       reel:
