@@ -9,7 +9,7 @@
         "desconto": 34,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
         "link": "https://s.shopee.com.br/20xdRSpNs8",
-        "vendas": 13558,
+        "vendas": 13900,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
@@ -21,7 +21,7 @@
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
         "link": "https://s.shopee.com.br/6VQ2wIi8uQ",
-        "vendas": 12583,
+        "vendas": 13051,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -33,21 +33,21 @@
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtr5jr84tfk73b",
         "link": "https://s.shopee.com.br/1Lhwmo1oOr",
-        "vendas": 3338,
+        "vendas": 3599,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
       {
-        "id": "18199069887",
-        "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
-        "preco": 207.9,
-        "preco_original": 218.84,
-        "desconto": 5,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
-        "link": "https://s.shopee.com.br/5fqvwllJbL",
-        "vendas": 2782,
+        "id": "57205646686",
+        "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
+        "preco": 179.9,
+        "preco_original": 227.72,
+        "desconto": 21,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
+        "link": "https://s.shopee.com.br/5LE5Y9maHF",
+        "vendas": 3720,
         "nota": 4.9,
-        "loja": "Le biscuit®"
+        "loja": "BESTBYBRASILGOLD"
       },
       {
         "id": "23892742244",
@@ -57,24 +57,24 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
         "link": "https://s.shopee.com.br/7pvQOBgifY",
-        "vendas": 2781,
+        "vendas": 3093,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
       {
-        "id": "58219288599",
-        "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
-        "preco": 536.72,
-        "preco_original": null,
-        "desconto": 0,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
-        "link": "https://s.shopee.com.br/2VtuAwxN22",
-        "vendas": 2281,
-        "nota": 5.0,
-        "loja": "Magalu"
+        "id": "18199069887",
+        "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
+        "preco": 207.9,
+        "preco_original": 218.84,
+        "desconto": 5,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
+        "link": "https://s.shopee.com.br/5fqvwllJbL",
+        "vendas": 2793,
+        "nota": 4.9,
+        "loja": "Le biscuit®"
       }
     ],
-    "atualizado": "2026-12-08"
+    "atualizado": "2026-12-09"
   },
   "escova-secadora": {
     "produtos": [
@@ -86,7 +86,7 @@
         "desconto": 36,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mw7fwg6g4cgae1",
         "link": "https://s.shopee.com.br/7pvQWVao6D",
-        "vendas": 11050,
+        "vendas": 11295,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -98,9 +98,21 @@
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
         "link": "https://s.shopee.com.br/3VmRMXrItX",
-        "vendas": 2211,
+        "vendas": 2295,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
+      },
+      {
+        "id": "58269340387",
+        "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
+        "preco": 149.49,
+        "preco_original": 498.3,
+        "desconto": 70,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
+        "link": "https://s.shopee.com.br/50bF9Ilaqu",
+        "vendas": 2357,
+        "nota": 4.8,
+        "loja": "vipcasa"
       },
       {
         "id": "58219341014",
@@ -110,7 +122,7 @@
         "desconto": 11,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
         "link": "https://s.shopee.com.br/1156Nx0oyG",
-        "vendas": 1902,
+        "vendas": 2014,
         "nota": 4.9,
         "loja": "Magalu"
       },
@@ -122,7 +134,7 @@
         "desconto": 58,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
         "link": "https://s.shopee.com.br/3g5rYqqfYW",
-        "vendas": 1881,
+        "vendas": 1849,
         "nota": 4.7,
         "loja": "Vancron"
       },
@@ -134,24 +146,12 @@
         "desconto": 10,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
         "link": "https://s.shopee.com.br/40ihxSpOso",
-        "vendas": 1465,
+        "vendas": 1478,
         "nota": 4.9,
         "loja": "Britânia Oficial"
-      },
-      {
-        "id": "42800429750",
-        "nome": "Escova Secadora 110/220v Alisador Elétrica Escova de ar quente Modeladores de cabelo Com 3 Em1 Hair",
-        "preco": 50.99,
-        "preco_original": 118.58,
-        "desconto": 57,
-        "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mfrq33pidnuycd",
-        "link": "https://s.shopee.com.br/4fyOkgmrWs",
-        "vendas": 1121,
-        "nota": 4.8,
-        "loja": "Seely Loja boutique"
       }
     ],
-    "atualizado": "2026-12-08"
+    "atualizado": "2026-12-09"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -163,7 +163,7 @@
         "desconto": 32,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
         "link": "https://s.shopee.com.br/2BH3m8lt41",
-        "vendas": 10047,
+        "vendas": 10240,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
@@ -175,7 +175,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
         "link": "https://s.shopee.com.br/8Krh7TOPYI",
-        "vendas": 5816,
+        "vendas": 6213,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -187,7 +187,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
         "link": "https://s.shopee.com.br/8AYGvAP2tF",
-        "vendas": 3352,
+        "vendas": 3387,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
       },
@@ -199,19 +199,19 @@
         "desconto": 39,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
         "link": "https://s.shopee.com.br/8pnxiOMVXR",
-        "vendas": 2440,
+        "vendas": 2549,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
       {
         "id": "22491152565",
         "nome": "Jogo de Panelas Caçarolas Alumínio 3 Peças com Tampa 5L 6L 8L Feijoada Caldos",
-        "preco": 99.9,
-        "preco_original": 120.36,
+        "preco": 99.79,
+        "preco_original": 120.23,
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
         "link": "https://s.shopee.com.br/2VtuAkkcO7",
-        "vendas": 2938,
+        "vendas": 2918,
         "nota": 4.6,
         "loja": "Galacto Doces"
       },
@@ -223,12 +223,12 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
         "link": "https://s.shopee.com.br/9KkEJJKbWa",
-        "vendas": 1834,
+        "vendas": 1878,
         "nota": 4.9,
         "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
-    "atualizado": "2026-12-08"
+    "atualizado": "2026-12-09"
   },
   "perfume-arabe": {
     "produtos": [
@@ -240,7 +240,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
         "link": "https://s.shopee.com.br/3qPHlDWL80",
-        "vendas": 961,
+        "vendas": 958,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -252,7 +252,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
         "link": "https://s.shopee.com.br/80EqisGTgK",
-        "vendas": 517,
+        "vendas": 510,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       },
@@ -264,7 +264,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
         "link": "https://s.shopee.com.br/7VIZ7xVjcQ",
-        "vendas": 361,
+        "vendas": 342,
         "nota": 4.8,
         "loja": "A.star"
       },
@@ -288,7 +288,7 @@
         "desconto": 63,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-munamx7psfsya8",
         "link": "https://s.shopee.com.br/8AYGvBtquL",
-        "vendas": 237,
+        "vendas": 243,
         "nota": 4.8,
         "loja": "Moon Sillage"
       },
@@ -300,12 +300,12 @@
         "desconto": 45,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcjnnnj6goxe4f",
         "link": "https://s.shopee.com.br/4fyOklTFCl",
-        "vendas": 124,
+        "vendas": 125,
         "nota": 4.9,
         "loja": "Mulherecia"
       }
     ],
-    "atualizado": "2026-12-08"
+    "atualizado": "2026-12-09"
   },
   "potes-hermeticos": {
     "produtos": [
@@ -317,7 +317,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
         "link": "https://s.shopee.com.br/3B9ay1U9OH",
-        "vendas": 9737,
+        "vendas": 9861,
         "nota": 5.0,
         "loja": "Electrolux"
       },
@@ -329,7 +329,7 @@
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "link": "https://s.shopee.com.br/30qAliUmjE",
-        "vendas": 9165,
+        "vendas": 9341,
         "nota": 4.8,
         "loja": "Invention Hunters"
       },
@@ -341,7 +341,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
         "link": "https://s.shopee.com.br/2qWkZPVQ4F",
-        "vendas": 5942,
+        "vendas": 5962,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -353,7 +353,7 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
         "link": "https://s.shopee.com.br/2gDKN6W3PC",
-        "vendas": 8094,
+        "vendas": 8074,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
@@ -365,7 +365,7 @@
         "desconto": 19,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
         "link": "https://s.shopee.com.br/4LLYMAPi1c",
-        "vendas": 4851,
+        "vendas": 4849,
         "nota": 4.9,
         "loja": "SELLNEEDS"
       },
@@ -377,11 +377,11 @@
         "desconto": 31,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mtoomzh1ksu9b7",
         "link": "https://s.shopee.com.br/4qHox5No0h",
-        "vendas": 4169,
+        "vendas": 4084,
         "nota": 5.0,
         "loja": "Usual Mix"
       }
     ],
-    "atualizado": "2026-12-08"
+    "atualizado": "2026-12-09"
   }
 }
