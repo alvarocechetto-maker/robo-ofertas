@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 28,
+  "proximo_codigo": 29,
   "ofertas": [
+    {
+      "id": "45963749827",
+      "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
+      "preco": 34.98,
+      "preco_original": 69.96,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
+      "link": "https://s.shopee.com.br/907OOpkSjM",
+      "vendas": 7819,
+      "nota": 5.0,
+      "loja": "Romantic.Crown.07",
+      "tema": "garrafa térmica",
+      "codigo": 28,
+      "data": "2026-12-09T22:21:23"
+    },
     {
       "id": "22497773735",
       "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
