@@ -85,4 +85,5 @@ jobs:
         run: |
           git add -A
           git diff --cached --quiet || git commit -m "Publicado"
+          git pull --rebase -X theirs -q || true
           git push
