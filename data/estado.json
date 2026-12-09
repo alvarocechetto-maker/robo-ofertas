@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 27,
+  "proximo_codigo": 28,
   "ofertas": [
+    {
+      "id": "22497773735",
+      "nome": "ROMANTIC CROWN Mochila Viagem Feminina Masculina Multifuncional Reforçada Impermeável Expansível, Notebook Antifurto USB",
+      "preco": 109.98,
+      "preco_original": 297.24,
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mt38wyvxh81x6a",
+      "link": "https://s.shopee.com.br/5VXXlEKtZ4",
+      "vendas": 5723,
+      "nota": 5.0,
+      "loja": "Romantic Crown 02",
+      "tema": "bolsa feminina",
+      "codigo": 27,
+      "data": "2026-12-09T19:12:29"
+    },
     {
       "id": "58204705757",
       "nome": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
