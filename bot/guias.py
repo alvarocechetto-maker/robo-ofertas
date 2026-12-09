@@ -294,9 +294,9 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
 
   {relacionados}
 
-  <div class="cta">Quer receber ofertas assim todo dia?<br>
-    <a href="https://www.instagram.com/achadosdogarimpopromo/" rel="noopener">Siga o @achadosdogarimpopromo no Instagram</a>
-    ou veja as <a href="/">ofertas do dia</a>.</div>
+  <div class="cta">Receba achados assim no WhatsApp, todo dia.<br>
+    <a href="{WHATSAPP}" rel="noopener">Entrar no grupo de ofertas (grátis)</a><br>
+    <small>Só os administradores postam. Saia quando quiser.</small></div>
 </main>
 """ + RODAPE
 
