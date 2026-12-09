@@ -106,10 +106,14 @@ def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int) -> 
 
 def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image):
     destino.parent.mkdir(parents=True, exist_ok=True)
+    trilha = Path(__file__).resolve().parent.parent / "assets" / f"trilha{codigo % 3 + 1}.wav"
+    audio_in = ["-i", str(trilha)] if trilha.exists() else []
+    audio_out = (["-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "128k", "-shortest"]
+                 if audio_in else ["-an"])
     cmd = [
         "ffmpeg", "-y", "-loglevel", "error",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+        *audio_in, *audio_out, "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
         "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino),
     ]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)

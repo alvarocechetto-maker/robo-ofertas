@@ -35,7 +35,7 @@ def _assinatura(app_id: str, segredo: str, payload: str, ts: int) -> str:
     return hashlib.sha256(base.encode("utf-8")).hexdigest()
 
 
-def buscar(palavra: str, limite: int = 50) -> list[dict]:
+def _buscar_uma(palavra: str, limite: int = 50) -> list[dict]:
     app_id = os.environ["SHOPEE_APP_ID"].strip()
     segredo = os.environ["SHOPEE_SECRET"].strip()
     corpo = {
@@ -77,6 +77,20 @@ def consulta(query: str, variaveis: dict) -> dict:
     if dados.get("errors"):
         raise RuntimeError(f"Erro da Shopee: {dados['errors']}")
     return dados["data"]
+
+
+def buscar(palavra: str, limite: int = 50) -> list[dict]:
+    """A API às vezes responde 'System Error' (10000) por instantes: tenta de novo antes de desistir."""
+    erro = None
+    for tentativa in range(4):
+        try:
+            return _buscar_uma(palavra, limite)
+        except RuntimeError as e:
+            erro = e
+            if "10000" not in str(e) and "System Error" not in str(e):
+                raise
+            time.sleep(3 + tentativa * 4)
+    raise erro
 
 
 def normalizar(p: dict) -> dict:
