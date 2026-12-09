@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 25,
+  "proximo_codigo": 26,
   "ofertas": [
+    {
+      "id": "22892833180",
+      "nome": "40 Peças / 46 Peças Jogo De Chave Catraca Caixa De Ferramentas para Reparo de Carros / Conjuntos de Chaves",
+      "preco": 28.99,
+      "preco_original": 87.85,
+      "desconto": 67,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mqt86n8incape7",
+      "link": "https://s.shopee.com.br/7AflLgfLHr",
+      "vendas": 16958,
+      "nota": 4.8,
+      "loja": "RISESHOP_brasil",
+      "tema": "jogo de ferramentas",
+      "codigo": 25,
+      "data": "2026-12-09T13:14:10"
+    },
     {
       "id": "22597349492",
       "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler 110V",
