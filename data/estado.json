@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 32,
+  "proximo_codigo": 33,
   "ofertas": [
+    {
+      "id": "26980788215",
+      "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
+      "preco": 34.98,
+      "preco_original": 69.96,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
+      "link": "https://s.shopee.com.br/907RMXCL2X",
+      "vendas": 6927,
+      "nota": 5.0,
+      "loja": "Romantic.Crown.07",
+      "tema": "garrafa térmica",
+      "codigo": 32,
+      "data": "2026-12-10T16:46:35"
+    },
     {
       "id": "23592875532",
       "nome": "1/2/3 Formas de Silicone Quadrada 18x18cm Assadeira Air Fryer e Forno Forma para Fritadeira Elétrica com Alça",
