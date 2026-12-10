@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 31,
+  "proximo_codigo": 32,
   "ofertas": [
+    {
+      "id": "23592875532",
+      "nome": "1/2/3 Formas de Silicone Quadrada 18x18cm Assadeira Air Fryer e Forno Forma para Fritadeira Elétrica com Alça",
+      "preco": 10.0,
+      "preco_original": 20.0,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcc8-lsk6nq2atlh5cd",
+      "link": "https://s.shopee.com.br/8fUaNdP5HG",
+      "vendas": 8210,
+      "nota": 4.8,
+      "loja": "Zyoou Market",
+      "tema": "air fryer",
+      "codigo": 31,
+      "data": "2026-12-10T14:44:54"
+    },
     {
       "id": "58254975111",
       "nome": "Lápis De Sobrancelha Líquido À Prova D'água, De Longa Duração , Definição Natural , Maquiagem Acessível",
