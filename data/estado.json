@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 34,
+  "proximo_codigo": 35,
   "ofertas": [
+    {
+      "id": "18298157728",
+      "nome": "Comedouro Bebedouro Pet Elevado Para Gato e Cachorro Com TAMPAS",
+      "preco": 13.0,
+      "preco_original": 22.81,
+      "desconto": 43,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mvhexdhp63gg34",
+      "link": "https://s.shopee.com.br/3B9en3tHv7",
+      "vendas": 5701,
+      "nota": 4.9,
+      "loja": "Transflux",
+      "tema": "comedouro pet",
+      "codigo": 34,
+      "data": "2026-12-10T22:25:06"
+    },
     {
       "id": "20399323829",
       "nome": "Creatina Monohidratado Pura 600g Dark Lab - 100% Pura",
