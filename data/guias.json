@@ -8,8 +8,8 @@
         "preco_original": 478.64,
         "desconto": 34,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
-        "link": "https://s.shopee.com.br/20xdRSpNs8",
-        "vendas": 13900,
+        "link": "https://s.shopee.com.br/9V3hNALuaN",
+        "vendas": 14333,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
@@ -20,34 +20,10 @@
         "preco_original": 248.75,
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-        "link": "https://s.shopee.com.br/6VQ2wIi8uQ",
-        "vendas": 13051,
+        "link": "https://s.shopee.com.br/9AQqyYNBGL",
+        "vendas": 13545,
         "nota": 4.9,
         "loja": "Britânia Oficial"
-      },
-      {
-        "id": "23598236187",
-        "nome": "Air Fryer Oven Kitchen Art 16L 4 em 1 com Rotisserie KAF16A",
-        "preco": 489.9,
-        "preco_original": 653.2,
-        "desconto": 25,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtr5jr84tfk73b",
-        "link": "https://s.shopee.com.br/1Lhwmo1oOr",
-        "vendas": 3599,
-        "nota": 5.0,
-        "loja": "Philco Oficial"
-      },
-      {
-        "id": "57205646686",
-        "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
-        "preco": 179.9,
-        "preco_original": 227.72,
-        "desconto": 21,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
-        "link": "https://s.shopee.com.br/5LE5Y9maHF",
-        "vendas": 3720,
-        "nota": 4.9,
-        "loja": "BESTBYBRASILGOLD"
       },
       {
         "id": "23892742244",
@@ -56,25 +32,49 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
-        "link": "https://s.shopee.com.br/7pvQOBgifY",
-        "vendas": 3093,
+        "link": "https://s.shopee.com.br/2BH6dhIcwp",
+        "vendas": 3412,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
       {
         "id": "18199069887",
         "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
-        "preco": 207.9,
-        "preco_original": 218.84,
-        "desconto": 5,
+        "preco": 217.9,
+        "preco_original": 220.1,
+        "desconto": 1,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
-        "link": "https://s.shopee.com.br/5fqvwllJbL",
-        "vendas": 2793,
+        "link": "https://s.shopee.com.br/8VBABKPicH",
+        "vendas": 2797,
         "nota": 4.9,
         "loja": "Le biscuit®"
+      },
+      {
+        "id": "50569492707",
+        "nome": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros Preto",
+        "preco": 157.0,
+        "preco_original": 249.21,
+        "desconto": 37,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muhuerdbaneo71",
+        "link": "https://s.shopee.com.br/4LLbDffa4q",
+        "vendas": 2282,
+        "nota": 4.9,
+        "loja": "Shop.EV"
+      },
+      {
+        "id": "58255909354",
+        "nome": "Fritadeira Air Fryer 3.6L Mondial AF36BI Preta 127V",
+        "preco": 219.9,
+        "preco_original": 301.23,
+        "desconto": 27,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mv12qwr1zx8gc9",
+        "link": "https://s.shopee.com.br/4B2B1MgDPr",
+        "vendas": 1289,
+        "nota": 4.9,
+        "loja": "Casa & Vídeo"
       }
     ],
-    "atualizado": "2026-12-09"
+    "atualizado": "2026-12-10"
   },
   "escova-secadora": {
     "produtos": [
@@ -85,8 +85,8 @@
         "preco_original": 140.47,
         "desconto": 36,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aj-mw7fwg6g4cgae1",
-        "link": "https://s.shopee.com.br/7pvQWVao6D",
-        "vendas": 11295,
+        "link": "https://s.shopee.com.br/AUwEZ1QV4k",
+        "vendas": 11562,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -97,34 +97,22 @@
         "preco_original": 1010.87,
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
-        "link": "https://s.shopee.com.br/3VmRMXrItX",
-        "vendas": 2295,
+        "link": "https://s.shopee.com.br/907QmGWD7b",
+        "vendas": 2374,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
       },
       {
         "id": "58269340387",
         "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
-        "preco": 149.49,
-        "preco_original": 498.3,
+        "preco": 148.99,
+        "preco_original": 496.63,
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
-        "link": "https://s.shopee.com.br/50bF9Ilaqu",
-        "vendas": 2357,
+        "link": "https://s.shopee.com.br/7VIczVbvAO",
+        "vendas": 2429,
         "nota": 4.8,
         "loja": "vipcasa"
-      },
-      {
-        "id": "58219341014",
-        "nome": "Escova Secadora Mondial ES-02-BI 1200W",
-        "preco": 105.16,
-        "preco_original": 118.16,
-        "desconto": 11,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257s-mtqptq2pwirpa0",
-        "link": "https://s.shopee.com.br/1156Nx0oyG",
-        "vendas": 2014,
-        "nota": 4.9,
-        "loja": "Magalu"
       },
       {
         "id": "18397633096",
@@ -133,25 +121,37 @@
         "preco_original": 197.6,
         "desconto": 58,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
-        "link": "https://s.shopee.com.br/3g5rYqqfYW",
-        "vendas": 1849,
+        "link": "https://s.shopee.com.br/8fUaNeXTnV",
+        "vendas": 1840,
         "nota": 4.7,
         "loja": "Vancron"
       },
       {
         "id": "22191598761",
         "nome": "Escova Secadora Britânia Cerâmica 1300W Infrared BEC07R",
-        "preco": 116.27,
-        "preco_original": 129.19,
-        "desconto": 10,
+        "preco": 99.9,
+        "preco_original": 129.74,
+        "desconto": 23,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
-        "link": "https://s.shopee.com.br/40ihxSpOso",
-        "vendas": 1478,
+        "link": "https://s.shopee.com.br/7AfmatdBqQ",
+        "vendas": 1489,
         "nota": 4.9,
         "loja": "Britânia Oficial"
+      },
+      {
+        "id": "58272521882",
+        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1  110v e 220v",
+        "preco": 78.99,
+        "preco_original": 141.05,
+        "desconto": 44,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
+        "link": "https://s.shopee.com.br/50bI0v7Icp",
+        "vendas": 1220,
+        "nota": 4.7,
+        "loja": "LINZA Store"
       }
     ],
-    "atualizado": "2026-12-09"
+    "atualizado": "2026-12-10"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -162,8 +162,8 @@
         "preco_original": 308.68,
         "desconto": 32,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
-        "link": "https://s.shopee.com.br/2BH3m8lt41",
-        "vendas": 10240,
+        "link": "https://s.shopee.com.br/6AnFP4Xek4",
+        "vendas": 10442,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
@@ -174,8 +174,8 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
-        "link": "https://s.shopee.com.br/8Krh7TOPYI",
-        "vendas": 6213,
+        "link": "https://s.shopee.com.br/5LE8PXapQz",
+        "vendas": 6562,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -186,8 +186,8 @@
         "preco_original": 309.06,
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
-        "link": "https://s.shopee.com.br/8AYGvAP2tF",
-        "vendas": 3387,
+        "link": "https://s.shopee.com.br/5VXYbqaC60",
+        "vendas": 3428,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
       },
@@ -198,8 +198,8 @@
         "preco_original": 523.93,
         "desconto": 39,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
-        "link": "https://s.shopee.com.br/8pnxiOMVXR",
-        "vendas": 2549,
+        "link": "https://s.shopee.com.br/7VIczWSa2S",
+        "vendas": 2653,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
@@ -210,8 +210,8 @@
         "preco_original": 120.23,
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
-        "link": "https://s.shopee.com.br/2VtuAkkcO7",
-        "vendas": 2918,
+        "link": "https://s.shopee.com.br/6VQ5ngWO4A",
+        "vendas": 2881,
         "nota": 4.6,
         "loja": "Galacto Doces"
       },
@@ -222,13 +222,13 @@
         "preco_original": 653.52,
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
-        "link": "https://s.shopee.com.br/9KkEJJKbWa",
-        "vendas": 1878,
+        "link": "https://s.shopee.com.br/7fc3BpRwhX",
+        "vendas": 1925,
         "nota": 4.9,
         "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
-    "atualizado": "2026-12-09"
+    "atualizado": "2026-12-10"
   },
   "perfume-arabe": {
     "produtos": [
@@ -239,8 +239,8 @@
         "preco_original": 141.05,
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
-        "link": "https://s.shopee.com.br/3qPHlDWL80",
-        "vendas": 958,
+        "link": "https://s.shopee.com.br/7pvTO9IB1D",
+        "vendas": 985,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -251,8 +251,8 @@
         "preco_original": 599.97,
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
-        "link": "https://s.shopee.com.br/80EqisGTgK",
-        "vendas": 510,
+        "link": "https://s.shopee.com.br/2LaWq2d7Bf",
+        "vendas": 487,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       },
@@ -263,7 +263,7 @@
         "preco_original": 240.32,
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
-        "link": "https://s.shopee.com.br/7VIZ7xVjcQ",
+        "link": "https://s.shopee.com.br/8AYJmlGuL3",
         "vendas": 342,
         "nota": 4.8,
         "loja": "A.star"
@@ -275,8 +275,8 @@
         "preco_original": 198.67,
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpj2dr1bery8b8",
-        "link": "https://s.shopee.com.br/7AfjjLxewJ",
-        "vendas": 247,
+        "link": "https://s.shopee.com.br/AUwEZ43I2S",
+        "vendas": 252,
         "nota": 4.8,
         "loja": "SW02SHOP"
       },
@@ -287,8 +287,8 @@
         "preco_original": 351.08,
         "desconto": 63,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-munamx7psfsya8",
-        "link": "https://s.shopee.com.br/8AYGvBtquL",
-        "vendas": 243,
+        "link": "https://s.shopee.com.br/1W1PqWbYIY",
+        "vendas": 246,
         "nota": 4.8,
         "loja": "Moon Sillage"
       },
@@ -299,13 +299,13 @@
         "preco_original": 298.55,
         "desconto": 45,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcjnnnj6goxe4f",
-        "link": "https://s.shopee.com.br/4fyOklTFCl",
-        "vendas": 125,
+        "link": "https://s.shopee.com.br/5fqyoBm5ao",
+        "vendas": 126,
         "nota": 4.9,
         "loja": "Mulherecia"
       }
     ],
-    "atualizado": "2026-12-09"
+    "atualizado": "2026-12-10"
   },
   "potes-hermeticos": {
     "produtos": [
@@ -316,8 +316,8 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
-        "link": "https://s.shopee.com.br/3B9ay1U9OH",
-        "vendas": 9861,
+        "link": "https://s.shopee.com.br/BW2G5KE5J",
+        "vendas": 9980,
         "nota": 5.0,
         "loja": "Electrolux"
       },
@@ -328,10 +328,22 @@
         "preco_original": 98.91,
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
-        "link": "https://s.shopee.com.br/30qAliUmjE",
-        "vendas": 9341,
+        "link": "https://s.shopee.com.br/1Cc3mKrQG",
+        "vendas": 9499,
         "nota": 4.8,
         "loja": "Invention Hunters"
+      },
+      {
+        "id": "49108107903",
+        "nome": "Kit 10 Pote Hermético Empilháveis Porta Mantimento Cozinha Organizador Rebirth",
+        "preco": 79.9,
+        "preco_original": 159.8,
+        "desconto": 50,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
+        "link": "https://s.shopee.com.br/qlj3JHgjV",
+        "vendas": 6421,
+        "nota": 4.9,
+        "loja": "EM CASA ENCONTRA"
       },
       {
         "id": "58204057552",
@@ -340,8 +352,8 @@
         "preco_original": 79.32,
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
-        "link": "https://s.shopee.com.br/2qWkZPVQ4F",
-        "vendas": 5962,
+        "link": "https://s.shopee.com.br/W8sehIxPP",
+        "vendas": 5983,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -352,8 +364,8 @@
         "preco_original": 99.97,
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-        "link": "https://s.shopee.com.br/2gDKN6W3PC",
-        "vendas": 8074,
+        "link": "https://s.shopee.com.br/LpSSOJakM",
+        "vendas": 8171,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
@@ -364,24 +376,12 @@
         "preco_original": 51.84,
         "desconto": 19,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
-        "link": "https://s.shopee.com.br/4LLYMAPi1c",
-        "vendas": 4849,
+        "link": "https://s.shopee.com.br/1W1PqXF9Nh",
+        "vendas": 4879,
         "nota": 4.9,
         "loja": "SELLNEEDS"
-      },
-      {
-        "id": "41234837860",
-        "nome": "Kit 10 Pote Vidro Hermético Marmita 370ml Micro-ondas Freezer Forno Organização Geladeira",
-        "preco": 89.9,
-        "preco_original": 130.29,
-        "desconto": 31,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mtoomzh1ksu9b7",
-        "link": "https://s.shopee.com.br/4qHox5No0h",
-        "vendas": 4084,
-        "nota": 5.0,
-        "loja": "Usual Mix"
       }
     ],
-    "atualizado": "2026-12-09"
+    "atualizado": "2026-12-10"
   }
 }
