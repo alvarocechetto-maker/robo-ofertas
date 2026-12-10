@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 33,
+  "proximo_codigo": 34,
   "ofertas": [
+    {
+      "id": "20399323829",
+      "nome": "Creatina Monohidratado Pura 600g Dark Lab - 100% Pura",
+      "preco": 49.99,
+      "preco_original": 119.02,
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-ms0d4wq8sj5x7b",
+      "link": "https://s.shopee.com.br/7AfnMoVJkS",
+      "vendas": 5220,
+      "nota": 4.9,
+      "loja": "Dark Lab Oficial",
+      "tema": "creatina",
+      "codigo": 33,
+      "data": "2026-12-10T19:36:12"
+    },
     {
       "id": "26980788215",
       "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
