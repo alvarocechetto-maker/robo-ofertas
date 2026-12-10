@@ -182,7 +182,7 @@ def gerar_arte(destino: Path, foto, titulo, preco_loja, rotulo_loja, preco_sp, r
     _centro(d, rotulo_sp, f(26, "Bold"), by + 185, ESCURO, 782, 430)
     _pill(d, "ECONOMIA DE " + economia, f(52, "Black"), by + 315, 50, 22, BRANCO, (200, 40, 40))
     _centro(d, nota, f(28, "SemiBold"), by + 385, BRANCO, larg_max=1000)
-    _centro(d, "LINK NA BIO  •  COMENTE PROMO", f(44, "Black"), by + 440, AMARELO)
+    _centro(d, "LINK NA BIO  •  MANDE PROMO NO DIRECT", f(44, "Black"), by + 440, AMARELO)
     data = data or hoje().strftime("%d/%m/%Y")
     _centro(d, f"Preços consultados em {data} e sujeitos a mudança.", f(24, "Medium"), H - 45, CINZA)
     destino.parent.mkdir(parents=True, exist_ok=True)
@@ -198,7 +198,7 @@ def legenda(item, sp, lj, link, economia):
             f"Shopee: {reais(sp['preco'])}\n\n"
             f"Economia de {economia} no mesmo produto 💪\n\n"
             f"👉 Link da oferta: {link}\n"
-            f"💬 Comente PROMO que a gente te manda o link no direct.\n"
+            f"💬 Mande PROMO no direct e receba o link na hora.\n"
             f"Mais ofertas no link da bio.\n\n"
             f"Preços consultados em {hoje().strftime('%d/%m/%Y')} e sujeitos a mudança. "
             f"Link de afiliado: podemos receber comissão, sem custo extra pra você.\n\n"

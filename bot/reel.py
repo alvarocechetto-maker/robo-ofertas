@@ -97,8 +97,8 @@ def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int) -> 
         caixa_w, caixa_h = int(900 * pulso), int(200 * pulso)
         x0, y0 = (W - caixa_w) // 2, 1450
         d.rounded_rectangle((x0, y0, x0 + caixa_w, y0 + caixa_h), radius=60, fill=DOURADO)
-        d.text((W // 2, y0 + caixa_h // 2 - 22), "COMENTE  PROMO", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
-        d.text((W // 2, y0 + caixa_h // 2 + 55), "e receba o link no seu direct", font=_fonte(40, False), fill=FUNDO, anchor="mm")
+        d.text((W // 2, y0 + caixa_h // 2 - 22), "MANDE PROMO", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
+        d.text((W // 2, y0 + caixa_h // 2 + 55), "no direct e receba o link", font=_fonte(40, False), fill=FUNDO, anchor="mm")
         _texto_central(d, 1740, f"OFERTA #{codigo}", _fonte(54), BRANCO, a_cta)
         _texto_central(d, 1810, "Siga para ver novas ofertas todo dia", _fonte(36, False), CINZA, a_cta)
     return img

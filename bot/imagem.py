@@ -89,7 +89,7 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
 
     # Rodapé com código
     d.rounded_rectangle((140, 1210, 940, 1300), radius=45, fill=DOURADO)
-    d.text((L // 2, 1255), f"COMENTE PROMO  •  OFERTA #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
+    d.text((L // 2, 1255), f"MANDE PROMO NO DIRECT  •  #{codigo}", font=_fonte(40), fill=FUNDO, anchor="mm")
 
     destino.parent.mkdir(parents=True, exist_ok=True)
     img.save(destino, "JPEG", quality=90)
@@ -161,8 +161,8 @@ def gerar_fim_carrossel(n: int, destino: Path):
     d.rectangle((0, 0, L, 14), fill=DOURADO)
     d.text((L // 2, 230), "GOSTOU DE ALGUM?", font=_fonte(80), fill=BRANCO, anchor="mm")
     d.rounded_rectangle((90, 360, 990, 640), radius=60, fill=DOURADO)
-    d.text((L // 2, 450), "COMENTE PROMO", font=_fonte(78), fill=FUNDO, anchor="mm")
-    d.text((L // 2, 560), "e receba os links no direct", font=_fonte(46, False), fill=FUNDO, anchor="mm")
+    d.text((L // 2, 450), "MANDE PROMO", font=_fonte(78), fill=FUNDO, anchor="mm")
+    d.text((L // 2, 560), "no direct e receba os links", font=_fonte(46, False), fill=FUNDO, anchor="mm")
     itens = [
         ("SALVE", "para não perder as ofertas"),
         ("ENVIE", "para quem vai gostar"),
