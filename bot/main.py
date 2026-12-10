@@ -64,7 +64,8 @@ def deve_reel(cfg) -> bool:
     if os.environ.get("FORCAR_REEL", "").lower() in ("1", "true"):
         return True
     hora_brt = (datetime.utcnow() - timedelta(hours=3)).hour
-    return hora_brt in cfg.get("reel_horas", [])
+    # o GitHub costuma atrasar as rodadas em 1-2 h: vale a janela de 3 h depois do horário
+    return any(h <= hora_brt < h + 3 for h in cfg.get("reel_horas", []))
 
 
 def reais(v):
@@ -130,7 +131,8 @@ def deve_carrossel(cfg, estado) -> bool:
     if os.environ.get("FORCAR_CARROSSEL", "").lower() in ("1", "true"):
         return True
     hora_brt = (datetime.utcnow() - timedelta(hours=3)).hour
-    return hora_brt == cfg.get("carrossel_hora", -1) and estado.get("ultimo_carrossel") != hoje_brt()
+    # a rodada das 21h às vezes começa só perto das 23h: vale qualquer hora a partir do horário
+    return hora_brt >= cfg.get("carrossel_hora", 99) and estado.get("ultimo_carrossel") != hoje_brt()
 
 
 def preparar_carrossel(cfg, estado, fotos=None):
