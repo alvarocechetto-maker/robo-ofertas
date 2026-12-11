@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 36,
+  "proximo_codigo": 37,
   "ofertas": [
+    {
+      "id": "19697980846",
+      "nome": "Ventilador Luminária Led 6 ou 5 Pás Lâmpada Soquete Bocal E27 Teto 3 Cores Luz Branco Amarelo Bivolt",
+      "preco": 43.99,
+      "preco_original": 89.78,
+      "desconto": 51,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqkzkrt4w03ba",
+      "link": "https://s.shopee.com.br/8AYLli49OQ",
+      "vendas": 14139,
+      "nota": 4.8,
+      "loja": "SKY MALL",
+      "tema": "luminária led",
+      "codigo": 36,
+      "data": "2026-12-11T13:49:10"
+    },
     {
       "id": "50506030654",
       "nome": "Kit Jogo 50 Brocas Aço Rapido 1mm, 1,5mm, 2mm, 2,5mm E 3mm",
