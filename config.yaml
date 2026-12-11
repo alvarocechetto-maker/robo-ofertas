@@ -5,20 +5,33 @@
 
 # Palavras buscadas na Shopee (o robô sorteia entre elas a cada rodada)
 palavras_chave:
+  # 11/12/2026: temas tirados dos produtos MAIS VENDIDOS da Shopee (vendas do anúncio),
+  # para o perfil postar o que já é viral/comprado em massa
+  - jogo de lençol
+  - percarbonato tira manchas
+  - fita dupla face
+  - óleo capilar
+  - guarda chuva automático
+  - palmilha ortopédica
+  - ventilador
+  - pisca pisca natal
+  - cortina de luz led
+  - fone bluetooth
+  - umidificador
+  - travesseiro
+  - suporte banheiro
+  - papel de parede adesivo
+  - sanduicheira
+  - mini mop
+  - veda porta
   - air fryer
   - organizador cozinha
-  - fone bluetooth
-  - perfume
-  - kit maquiagem
-  - jogo de panelas
-  - garrafa térmica
-  - smartwatch
-  - luminária led
   - escova secadora
   - comedouro pet
-  - jogo de ferramentas
+  - garrafa térmica
+  - perfume
+  - kit maquiagem
   - creatina
-  - bolsa feminina
   - cerave
   - natura
   - principia
@@ -31,14 +44,17 @@ lojas_por_tema:
   principia: "Principia Skincare"
 
 # Filtros de qualidade
-desconto_minimo: 30        # % mínimo de desconto
+desconto_minimo: 20        # % mínimo de desconto (mais vendidos raramente passam de 30%)
 desconto_maximo: 70        # acima disso o "preço de" costuma ser inflado (perde credibilidade)
 nota_minima: 4.5           # avaliação mínima (0 a 5)
-vendas_minimas: 200        # produtos já vendidos
+vendas_minimas: 1000       # só produtos muito comprados (prova social / viral)
+# Em cada rodada compara os campeões de N temas e posta o que mais vendeu
+temas_por_rodada: 4
 preco_maximo: 500          # R$ (0 = sem limite)
 
 # Reels (vídeo): em quais horas de Brasília a rodada também publica um Reels
-reel_horas: [12, 18, 21]
+# 11/12/2026: vídeo em todas as rodadas (cada vídeo também vai para o TikTok)
+reel_horas: [9, 11, 13, 15, 17, 19, 21]
 
 # Quantos posts por rodada (o agendamento roda a cada 3 horas)
 posts_por_rodada: 1
@@ -84,6 +100,22 @@ hashtags_por_tema:
   cerave: ["#cerave", "#skincare", "#cuidadoscomapele"]
   natura: ["#natura", "#presentedenatal", "#perfumaria"]
   principia: ["#principia", "#skincare", "#protetorsolar"]
+  jogo de lençol: ["#cama", "#enxoval", "#casaedecoracao"]
+  percarbonato tira manchas: ["#limpeza", "#dicasdelimpeza", "#lavanderia"]
+  fita dupla face: ["#organizacao", "#utilidades", "#casa"]
+  óleo capilar: ["#cabelo", "#antifrizz", "#beleza"]
+  guarda chuva automático: ["#guardachuva", "#utilidades", "#chuva"]
+  palmilha ortopédica: ["#palmilha", "#conforto", "#saude"]
+  ventilador: ["#ventilador", "#verao", "#calor"]
+  pisca pisca natal: ["#natal", "#decoracaodenatal", "#piscapisca"]
+  cortina de luz led: ["#natal", "#decoracao", "#led"]
+  umidificador: ["#umidificador", "#aromaterapia", "#casa"]
+  travesseiro: ["#travesseiro", "#sono", "#cama"]
+  suporte banheiro: ["#banheiro", "#organizacao", "#casaorganizada"]
+  papel de parede adesivo: ["#papeldeparede", "#decoracao", "#reforma"]
+  sanduicheira: ["#sanduicheira", "#cozinha", "#lanche"]
+  mini mop: ["#limpeza", "#mop", "#casa"]
+  veda porta: ["#vedaporta", "#casa", "#utilidades"]
 
 # Carrossel diário "TOP 5 ACHADOS DO DIA" (hora de Brasília; precisa ser um dos horários do agendamento)
 carrossel_hora: 21

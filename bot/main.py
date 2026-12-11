@@ -109,6 +109,11 @@ def legenda(o, cfg):
     )
 
 
+def mil(n):
+    """12345 -> '12 mil+'; 850 -> '850+'."""
+    return f"{n // 1000} mil+" if n >= 1000 else f"{n}+"
+
+
 def legenda_tiktok(o, cfg):
     """TikTok não tem link clicável na legenda: a pessoa digita o endereço curto ou usa o link do perfil."""
     site = cfg["pagina_links"].rstrip("/").replace("https://", "")
@@ -117,6 +122,7 @@ def legenda_tiktok(o, cfg):
     return (
         f"{random.choice(GANCHOS)} {o['nome'][:80]}\n"
         f"💰 {de}{reais(o['preco'])}" + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
+        f"🔥 {mil(o['vendas'])} vendidos · ⭐ {o['nota']:.1f}\n"
         f"🛒 Oferta #{o['codigo']}: {site}/?o={o['codigo']}\n"
         f"👉 Endereço também no perfil\n"
         f"⚠️ Preço pode mudar. {tags}"
@@ -199,6 +205,10 @@ def escolher_ofertas(cfg, estado, buscar):
     palavras.sort(key=lambda p: p in usados_hoje)
     escolhidas = []
     erros = []
+    # 11/12/2026: em vez de postar o 1º tema que achar, compara os campeões de vendas de
+    # vários temas e posta o MAIS VENDIDO (o que já é viral/comprado em massa)
+    campeoes = []
+    n_temas = cfg.get("temas_por_rodada", 1) * cfg["posts_por_rodada"]
     for p in palavras:
         try:
             candidatos = [o for o in buscar(p) if passa_filtro(o, cfg) and o["id"] not in ja]
@@ -209,11 +219,17 @@ def escolher_ofertas(cfg, estado, buscar):
             print(f"Falha ao buscar '{p}': {e}")
             erros.append(str(e))
             continue
-        candidatos.sort(key=lambda o: o["vendas"] * o["nota"], reverse=True)  # mais confiáveis primeiro
+        candidatos.sort(key=lambda o: o["vendas"] * o["nota"], reverse=True)  # mais vendidos primeiro
         if candidatos:
             candidatos[0]["tema"] = p
-            escolhidas.append(candidatos[0])
-            ja.add(candidatos[0]["id"])
+            campeoes.append(candidatos[0])
+        if len(campeoes) >= n_temas:
+            break
+    campeoes.sort(key=lambda o: o["vendas"] * o["nota"], reverse=True)
+    for o in campeoes:
+        if o["id"] not in ja:
+            escolhidas.append(o)
+            ja.add(o["id"])
         if len(escolhidas) >= cfg["posts_por_rodada"]:
             break
     # se TODAS as buscas falharam, é problema de credencial/API: deixa a execução ficar vermelha
@@ -224,10 +240,10 @@ def escolher_ofertas(cfg, estado, buscar):
 
 def preparar(buscar, fotos=None):
     cfg, estado = carregar_cfg(), carregar_estado()
-    # Rodada agendada de reserva: se já saiu oferta há menos de 100 min, não posta de novo
+    # Rodada agendada de reserva: se já saiu oferta há menos de 80 min, não posta de novo
     if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and estado["ofertas"]:
         ultima = max(datetime.fromisoformat(o["data"]) for o in estado["ofertas"])
-        if datetime.now() - ultima < timedelta(minutes=100):
+        if datetime.now() - ultima < timedelta(minutes=80):
             print(f"Já houve oferta às {ultima:%H:%M} (UTC); esta rodada de reserva não posta.")
             salvar(PENDENTE, [])
             return
