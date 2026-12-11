@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 35,
+  "proximo_codigo": 36,
   "ofertas": [
+    {
+      "id": "50506030654",
+      "nome": "Kit Jogo 50 Brocas Aço Rapido 1mm, 1,5mm, 2mm, 2,5mm E 3mm",
+      "preco": 12.99,
+      "preco_original": 24.98,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82600-mkj1mrhw9lab7b",
+      "link": "https://s.shopee.com.br/115AR18plZ",
+      "vendas": 4145,
+      "nota": 4.6,
+      "loja": "MADO STORE",
+      "tema": "jogo de ferramentas",
+      "codigo": 35,
+      "data": "2026-12-11T01:48:03"
+    },
     {
       "id": "18298157728",
       "nome": "Comedouro Bebedouro Pet Elevado Para Gato e Cachorro Com TAMPAS",
