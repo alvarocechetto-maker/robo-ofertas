@@ -19,6 +19,7 @@ palavras_chave:
   - jogo de ferramentas
   - creatina
   - bolsa feminina
+  - cerave
 
 # Filtros de qualidade
 desconto_minimo: 30        # % mínimo de desconto
@@ -71,6 +72,7 @@ hashtags_por_tema:
   jogo de ferramentas: ["#ferramentas", "#facavocemesmo", "#casa"]
   creatina: ["#creatina", "#suplementos", "#academia"]
   bolsa feminina: ["#bolsa", "#moda", "#acessorios"]
+  cerave: ["#cerave", "#skincare", "#cuidadoscomapele"]
 
 # Carrossel diário "TOP 5 ACHADOS DO DIA" (hora de Brasília; precisa ser um dos horários do agendamento)
 carrossel_hora: 21
