@@ -1,13 +1,2 @@
-arte-fontes/seq/temperos.jpg https://cf.shopee.com.br/file/sg-11134201-8262t-mmc354ojsc8zb9
-arte-fontes/seq/dispenser.jpg https://cf.shopee.com.br/file/br-11134207-81z1k-mfmq5ymjnbbb46
-arte-fontes/seq/silicone12.jpg https://cf.shopee.com.br/file/sg-11134201-823pe-mou258bitdl8d9
-arte-fontes/seq/abridor.jpg https://cf.shopee.com.br/file/cn-11134207-7ras8-mde9uhg0frij9b
-arte-fontes/seq/airfryer.jpg https://cf.shopee.com.br/file/br-11134207-820m7-mum8bhifmt4w63
-arte-fontes/seq/kit19.jpg https://cf.shopee.com.br/file/br-11134207-7r98o-mdqj5km6klh579
-arte-fontes/seq/processador.jpg https://cf.shopee.com.br/file/sg-11134201-8257s-mwjnuda3lmh8b6
-arte-fontes/seq/portafrios.jpg https://cf.shopee.com.br/file/sg-11134201-824it-mptpksw3yxan5a
-arte-fontes/seq/copodigital.jpg https://cf.shopee.com.br/file/br-11134207-820m1-ms05jrj9xcsm4c
-arte-fontes/seq/lua.jpg https://cf.shopee.com.br/file/sg-11134201-825a6-mtem58hrisjpec
-arte-fontes/seq/fone.jpg https://cf.shopee.com.br/file/br-11134207-820m9-mwgiipgmups085
-arte-fontes/seq/karaoke.jpg https://cf.shopee.com.br/file/br-11134207-820lw-mlen7c2lnx1i21
-arte-fontes/seq/copo1200.jpg https://cf.shopee.com.br/file/br-11134207-820l4-mo0s3mm7pu68cf
+arte-fontes/seq/mixer.jpg https://cf.shopee.com.br/file/br-11134207-820lo-msamtk8z1wxx7f
+arte-fontes/seq/sanduicheira.jpg https://cf.shopee.com.br/file/sg-11134201-7qvfe-ljlqyl8jtod358
