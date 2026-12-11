@@ -20,7 +20,15 @@ palavras_chave:
   - creatina
   - bolsa feminina
   - cerave
-  - kit presente natura
+  - natura
+  - principia
+
+# Temas de marca (campanhas Shopee Afiliados): só aceita produto da loja oficial,
+# para nunca divulgar revenda duvidosa ou falsificação. Nome da loja como aparece na Shopee.
+lojas_por_tema:
+  cerave: "Cerave - Loja Oficial"
+  natura: "NATURA"
+  principia: "Principia Skincare"
 
 # Filtros de qualidade
 desconto_minimo: 30        # % mínimo de desconto
@@ -74,7 +82,8 @@ hashtags_por_tema:
   creatina: ["#creatina", "#suplementos", "#academia"]
   bolsa feminina: ["#bolsa", "#moda", "#acessorios"]
   cerave: ["#cerave", "#skincare", "#cuidadoscomapele"]
-  kit presente natura: ["#natura", "#presentedenatal", "#perfumaria"]
+  natura: ["#natura", "#presentedenatal", "#perfumaria"]
+  principia: ["#principia", "#skincare", "#protetorsolar"]
 
 # Carrossel diário "TOP 5 ACHADOS DO DIA" (hora de Brasília; precisa ser um dos horários do agendamento)
 carrossel_hora: 21

@@ -202,6 +202,9 @@ def escolher_ofertas(cfg, estado, buscar):
     for p in palavras:
         try:
             candidatos = [o for o in buscar(p) if passa_filtro(o, cfg) and o["id"] not in ja]
+            loja = (cfg.get("lojas_por_tema") or {}).get(p)
+            if loja:  # tema de marca: só a loja oficial
+                candidatos = [o for o in candidatos if o.get("loja", "").strip().lower() == loja.strip().lower()]
         except Exception as e:  # uma palavra com erro não derruba a rodada
             print(f"Falha ao buscar '{p}': {e}")
             erros.append(str(e))
