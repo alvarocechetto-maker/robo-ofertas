@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 40,
+  "proximo_codigo": 41,
   "ofertas": [
+    {
+      "id": "23392681148",
+      "nome": "Palmilha Ortopédica Em Gel PU Anatômica Promoção Envio Imediato",
+      "preco": 12.89,
+      "preco_original": 33.92,
+      "desconto": 62,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mp7a5ik69wqr3d",
+      "link": "https://s.shopee.com.br/3VmWkF2A0l",
+      "vendas": 42012,
+      "nota": 4.9,
+      "loja": "Luxo Real",
+      "tema": "palmilha ortopédica",
+      "codigo": 40,
+      "data": "2026-12-11T21:51:16"
+    },
     {
       "id": "58256439593",
       "nome": "Percarbonato Calisul Tira Manchas Roupas Brancas e Coloridas",
