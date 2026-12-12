@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 47,
+  "proximo_codigo": 48,
   "ofertas": [
+    {
+      "id": "23097665129",
+      "nome": "Cortina de Luz LED 3x3m Branco Quente 300 LEDs USB com Controle Remoto e 8 Modos",
+      "preco": 26.04,
+      "preco_original": 55.4,
+      "desconto": 53,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxa-ly58kn0dlmr881",
+      "link": "https://s.shopee.com.br/9AQtNuzz83",
+      "vendas": 32291,
+      "nota": 4.8,
+      "loja": "PICOMERCE",
+      "tema": "cortina de luz led",
+      "codigo": 47,
+      "data": "2026-12-12T21:32:18"
+    },
     {
       "id": "20999203046",
       "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
