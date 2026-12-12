@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 46,
+  "proximo_codigo": 47,
   "ofertas": [
+    {
+      "id": "20999203046",
+      "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
+      "preco": 128.99,
+      "preco_original": 201.55,
+      "desconto": 36,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
+      "link": "https://s.shopee.com.br/9pgbSPnNf8",
+      "vendas": 34175,
+      "nota": 4.9,
+      "loja": "LOI BRASIL",
+      "tema": "ventilador",
+      "codigo": 46,
+      "data": "2026-12-12T19:38:58"
+    },
     {
       "id": "22494391164",
       "nome": "Percarbonato de Sódio 100% Puro Limpeza Em Geral Tira Manchas Roupas Brancas 500g/1kg /2kg",
