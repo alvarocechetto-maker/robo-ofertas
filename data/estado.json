@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 44,
+  "proximo_codigo": 45,
   "ofertas": [
+    {
+      "id": "22893738408",
+      "nome": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "preco": 11.99,
+      "preco_original": 39.97,
+      "desconto": 70,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
+      "link": "https://s.shopee.com.br/6L6jHzMlwF",
+      "vendas": 75201,
+      "nota": 4.8,
+      "loja": "Nosso Lar Enxovais",
+      "tema": "jogo de lençol",
+      "codigo": 44,
+      "data": "2026-12-12T15:27:38"
+    },
     {
       "id": "40331456554",
       "nome": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
