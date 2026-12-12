@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 48,
+  "proximo_codigo": 49,
   "ofertas": [
+    {
+      "id": "58219972030",
+      "nome": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
+      "preco": 59.9,
+      "preco_original": 115.19,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
+      "link": "https://s.shopee.com.br/6L6joTR9ns",
+      "vendas": 45989,
+      "nota": 5.0,
+      "loja": "L'Oréal Paris - Loja Oficial",
+      "tema": "óleo capilar",
+      "codigo": 48,
+      "data": "2026-12-12T23:20:52"
+    },
     {
       "id": "23097665129",
       "nome": "Cortina de Luz LED 3x3m Branco Quente 300 LEDs USB com Controle Remoto e 8 Modos",
