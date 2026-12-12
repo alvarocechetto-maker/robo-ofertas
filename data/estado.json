@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 43,
+  "proximo_codigo": 44,
   "ofertas": [
+    {
+      "id": "40331456554",
+      "nome": "Senbenbao X55 Fones De Ouvido TWS Sono Sem Fio Bluetooth Display Led Alta Fidelidade Estéreo Cancelamento Ruído À Prova",
+      "preco": 20.37,
+      "preco_original": 30.4,
+      "desconto": 33,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-823ob-mp7wv1fcnx8rc4",
+      "link": "https://s.shopee.com.br/20xk11u7j7",
+      "vendas": 11854,
+      "nota": 4.8,
+      "loja": "Brand Choice",
+      "tema": "fone bluetooth",
+      "codigo": 43,
+      "data": "2026-12-12T13:46:37"
+    },
     {
       "id": "58268277624",
       "nome": "Suporte De Parede Para Banheiro Caixa Organizadora Papel Higiênico Sem Furar TRANSPARENTE",
