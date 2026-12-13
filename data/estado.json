@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 55,
+  "proximo_codigo": 56,
   "ofertas": [
+    {
+      "id": "20099498532",
+      "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v / 220v ANJIN",
+      "preco": 10.99,
+      "preco_original": 29.7,
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyh-m0yj94qxv1hjb2",
+      "link": "https://s.shopee.com.br/8po2zJ1Fnx",
+      "vendas": 34066,
+      "nota": 4.9,
+      "loja": "ANJIN IMPORTS",
+      "tema": "pisca pisca natal",
+      "codigo": 55,
+      "data": "2026-12-13T23:22:45"
+    },
     {
       "id": "58200253216",
       "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
