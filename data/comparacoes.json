@@ -10,12 +10,12 @@
       ],
       "nota": "Mesmo produto: Creatina Max Titanium pote 300g",
       "hashtags": "#creatina #maxtitanium #suplementos #academia #shopee #ofertas #achadosdogarimpo #promocao",
-      "post": "https://www.instagram.com/p/Dgs_11KOat9/",
+      "post": null,
       "foto": "docs/comparacoes/fotos/creatina-max-titanium-300g.png",
       "shopee": {
         "shop_id": 338537405,
         "item_id": 9511754133,
-        "link": "https://s.shopee.com.br/AUwCGq12w0"
+        "link": "https://s.shopee.com.br/8KrpnSVtHV"
       },
       "loja": {
         "nome": "Site oficial",
@@ -25,14 +25,13 @@
         "nome_produto": "Creatina 300 g"
       },
       "publicado": {
-        "data": "2026-12-08",
-        "shopee": 41.0,
-        "loja": 56.02,
-        "loja_cartao": 59.9
+        "data": "2026-12-13",
+        "shopee": 36.99,
+        "loja": 56.02
       },
       "referencia_api": {
-        "data": "2026-12-08",
-        "shopee": 41.0,
+        "data": "2026-12-13",
+        "shopee": 36.99,
         "loja": 56.02
       }
     },
@@ -45,12 +44,12 @@
       ],
       "nota": "Mesmo produto: 100% Whey Max Titanium pote 900g",
       "hashtags": "#whey #wheyprotein #maxtitanium #suplementos #academia #shopee #ofertas #achadosdogarimpo",
-      "post": "https://www.instagram.com/p/DgtAF30OFuc/",
+      "post": null,
       "foto": "docs/comparacoes/fotos/100-whey-max-titanium-900g.png",
       "shopee": {
         "shop_id": 338537405,
         "item_id": 47158771460,
-        "link": "https://s.shopee.com.br/AKcm4X1gGz"
+        "link": "https://s.shopee.com.br/7pvZCXgf9m"
       },
       "loja": {
         "nome": "Site oficial",
@@ -60,14 +59,13 @@
         "nome_produto": "100% Whey Pote 900G"
       },
       "publicado": {
-        "data": "2026-12-08",
-        "shopee": 169.09,
-        "loja": 204.08,
-        "loja_cartao": 210.39
+        "data": "2026-12-13",
+        "shopee": 169.99,
+        "loja": 204.08
       },
       "referencia_api": {
-        "data": "2026-12-08",
-        "shopee": 177.98,
+        "data": "2026-12-13",
+        "shopee": 169.99,
         "loja": 204.08
       }
     }
@@ -128,6 +126,14 @@
     {
       "data": "2026-12-08",
       "acao": "100-whey-max-titanium-900g: referência de preços registrada."
+    },
+    {
+      "data": "2026-12-13",
+      "acao": "creatina-max-titanium-300g: preços mudaram, arte nova publicada."
+    },
+    {
+      "data": "2026-12-13",
+      "acao": "100-whey-max-titanium-900g: preços mudaram, arte nova publicada."
     }
   ]
 }
