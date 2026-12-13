@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 53,
+  "proximo_codigo": 54,
   "ofertas": [
+    {
+      "id": "58212716558",
+      "nome": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
+      "preco": 36.9,
+      "preco_original": 60.49,
+      "desconto": 39,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mvnjz2y8ei9s55",
+      "link": "https://s.shopee.com.br/60TtPrSQTq",
+      "vendas": 31007,
+      "nota": 4.9,
+      "loja": "L'Oréal Paris - Loja Oficial",
+      "tema": "óleo capilar",
+      "codigo": 53,
+      "data": "2026-12-13T19:37:20"
+    },
     {
       "id": "16692338189",
       "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
