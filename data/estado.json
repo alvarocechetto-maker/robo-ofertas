@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 54,
+  "proximo_codigo": 55,
   "ofertas": [
+    {
+      "id": "58200253216",
+      "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
+      "preco": 30.9,
+      "preco_original": 90.88,
+      "desconto": 66,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
+      "link": "https://s.shopee.com.br/AUwKF0jmu1",
+      "vendas": 26634,
+      "nota": 4.6,
+      "loja": "Debela Home",
+      "tema": "travesseiro",
+      "codigo": 54,
+      "data": "2026-12-13T21:24:23"
+    },
     {
       "id": "58212716558",
       "nome": "Óleo Finalizador Óleo Extraordinário, Anti Frizz, Protetor Térmico, L'Oréal Paris Elseve 100ml",
