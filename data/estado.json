@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 50,
+  "proximo_codigo": 51,
   "ofertas": [
+    {
+      "id": "48668048663",
+      "nome": "Ventilador 100w 6 Hélices com Lâmpada de Teto E27 Silencioso Potente Bivolt 3 Cores de luz com temporizador Dimerizador",
+      "preco": 42.83,
+      "preco_original": 57.88,
+      "desconto": 26,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mt9v1eefpywz9a",
+      "link": "https://s.shopee.com.br/9fNBG6o107",
+      "vendas": 33769,
+      "nota": 4.7,
+      "loja": "APUS LED",
+      "tema": "ventilador",
+      "codigo": 50,
+      "data": "2026-12-13T13:51:16"
+    },
     {
       "id": "23025155762",
       "nome": "Grill e Sanduicheira Fama FGR01 Revestimento Cerâmico 750W",
