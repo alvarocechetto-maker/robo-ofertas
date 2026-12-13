@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 52,
+  "proximo_codigo": 53,
   "ofertas": [
+    {
+      "id": "16692338189",
+      "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "preco": 15.9,
+      "preco_original": 30.0,
+      "desconto": 47,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
+      "link": "https://s.shopee.com.br/6q2zsuKrvM",
+      "vendas": 57895,
+      "nota": 4.9,
+      "loja": "Casa_Completa_Enxovais",
+      "tema": "jogo de lençol",
+      "codigo": 52,
+      "data": "2026-12-13T17:29:12"
+    },
     {
       "id": "23798560672",
       "nome": "Kit 1 ou 2 Unidades de Veda Porta Ajustável Protetor Rolinho Impermeável 80cm 90cm 100cm",
