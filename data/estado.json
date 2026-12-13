@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 51,
+  "proximo_codigo": 52,
   "ofertas": [
+    {
+      "id": "23798560672",
+      "nome": "Kit 1 ou 2 Unidades de Veda Porta Ajustável Protetor Rolinho Impermeável 80cm 90cm 100cm",
+      "preco": 12.89,
+      "preco_original": 18.96,
+      "desconto": 32,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22",
+      "link": "https://s.shopee.com.br/4qHvmSjuGk",
+      "vendas": 22787,
+      "nota": 4.8,
+      "loja": "Atacado BP",
+      "tema": "veda porta",
+      "codigo": 51,
+      "data": "2026-12-13T15:32:22"
+    },
     {
       "id": "48668048663",
       "nome": "Ventilador 100w 6 Hélices com Lâmpada de Teto E27 Silencioso Potente Bivolt 3 Cores de luz com temporizador Dimerizador",
