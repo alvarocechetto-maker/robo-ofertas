@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 62,
+  "proximo_codigo": 63,
   "ofertas": [
+    {
+      "id": "58268174348",
+      "nome": "Cortina de Luz LED 300 LEDs 3x3m e 4x3m USB com Controle Remoto, Branco Frio Quente ou Colorido",
+      "preco": 25.19,
+      "preco_original": 31.49,
+      "desconto": 20,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mt5m8ywa8kjq4b",
+      "link": "https://s.shopee.com.br/20xnrhZj6p",
+      "vendas": 32347,
+      "nota": 4.8,
+      "loja": "EXCELAYES COMERCIO IMPORTACAO DE EL",
+      "tema": "cortina de luz led",
+      "codigo": 62,
+      "data": "2026-12-14T23:41:59"
+    },
     {
       "id": "23592590684",
       "nome": "Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório",
