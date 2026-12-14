@@ -2,15 +2,43 @@
  "titulo": "Por que a janela do avião é redonda? ✈️",
  "pergunta": "Por que a janela do avião é redonda?",
  "descricao": "As janelas de avião já foram quadradas. Em 1954, dois jatos de Havilland Comet se partiram no ar, e a investigação mostrou fadiga do metal começando nos cantos das aberturas. Desde então, janelas têm cantos arredondados para espalhar a tensão.\n\n#curiosidades #aviao #engenharia #porquê #shorts",
- "tags": ["por que", "janela do avião", "avião", "de Havilland Comet", "engenharia", "curiosidades"],
- "cenas": [
-  {"texto": "Por que toda janela de avião tem os cantos redondos?", "busca": "airplane window"},
-  {"texto": "Nem sempre foi assim. O primeiro jato de passageiros do mundo, o Comet, tinha janelas quase quadradas.", "busca": "de Havilland Comet"},
-  {"texto": "Em mil novecentos e cinquenta e quatro, dois desses aviões se partiram no ar, poucos meses um depois do outro.", "busca": "Comet 1 wreckage"},
-  {"texto": "A investigação descobriu o motivo: a cada voo, a cabine enche e esvazia de pressão, e o esforço se acumula nos cantos retos.", "busca": "Comet fuselage test tank"},
-  {"texto": "Com o tempo, o metal cansa, surgem rachaduras, e elas crescem até a fuselagem romper.", "busca": "metal fatigue crack"},
-  {"texto": "Num canto arredondado, a força se espalha pela curva e não fica presa num ponto só. Por isso toda janela de avião hoje é redonda.", "busca": "aircraft cabin windows row"},
-  {"texto": "Uma tragédia que mudou a aviação para sempre. Que outro detalhe você quer que a gente explique?", "busca": "airliner in flight"}
+ "tags": [
+  "por que",
+  "janela do avião",
+  "avião",
+  "de Havilland Comet",
+  "engenharia",
+  "curiosidades"
  ],
- "status": "novo"
+ "cenas": [
+  {
+   "texto": "Por que toda janela de avião tem os cantos redondos?",
+   "busca": "airplane window"
+  },
+  {
+   "texto": "Nem sempre foi assim. O primeiro jato de passageiros do mundo, o Comet, tinha janelas quase quadradas.",
+   "busca": "de Havilland Comet"
+  },
+  {
+   "texto": "Em mil novecentos e cinquenta e quatro, dois desses aviões se partiram no ar, poucos meses um depois do outro.",
+   "busca": "Comet 1 wreckage"
+  },
+  {
+   "texto": "A investigação descobriu o motivo: a cada voo, a cabine enche e esvazia de pressão, e o esforço se acumula nos cantos retos.",
+   "busca": "Comet fuselage test tank"
+  },
+  {
+   "texto": "Com o tempo, o metal cansa, surgem rachaduras, e elas crescem até a fuselagem romper.",
+   "busca": "metal fatigue crack"
+  },
+  {
+   "texto": "Num canto arredondado, a força se espalha pela curva e não fica presa num ponto só. Por isso toda janela de avião hoje é redonda.",
+   "busca": "aircraft cabin windows row"
+  },
+  {
+   "texto": "Uma tragédia que mudou a aviação para sempre. Que outro detalhe você quer que a gente explique?",
+   "busca": "airliner in flight"
+  }
+ ],
+ "status": "renderizado"
 }

@@ -2,14 +2,39 @@
  "titulo": "Por que a tampa da caneta tem um furinho? 🤔",
  "pergunta": "Por que a tampa da caneta tem um furo?",
  "descricao": "Esse furinho na ponta da tampa não é para a tinta secar mais devagar. Ele existe por causa de uma norma de segurança internacional (ISO 11540): se alguém engolir a tampa sem querer, o ar ainda passa.\n\n#curiosidades #porquê #engenharia #caneta #shorts",
- "tags": ["por que", "curiosidades", "tampa da caneta", "furo da tampa", "engenharia do dia a dia", "você sabia"],
- "cenas": [
-  {"texto": "Você já reparou que a tampa da caneta tem um furinho na ponta?", "busca": "ballpoint pen cap"},
-  {"texto": "Muita gente acha que é para a tinta não secar. Mas não é isso.", "busca": "ballpoint pen ink"},
-  {"texto": "Esse furo existe para salvar vidas. Crianças, e até adultos, às vezes colocam a tampa na boca e acabam engolindo sem querer.", "busca": "child chewing pen"},
-  {"texto": "Se a tampa entala na garganta, o furinho deixa o ar continuar passando até a pessoa receber ajuda.", "busca": "human trachea anatomy"},
-  {"texto": "Isso virou regra: uma norma internacional, a ISO onze mil quinhentos e quarenta, exige tampas com passagem de ar.", "busca": "Bic Cristal pen"},
-  {"texto": "Então da próxima vez que você ver esse furinho, já sabe: ele está ali por segurança. Qual objeto a gente explica no próximo vídeo?", "busca": "pen caps colorful"}
+ "tags": [
+  "por que",
+  "curiosidades",
+  "tampa da caneta",
+  "furo da tampa",
+  "engenharia do dia a dia",
+  "você sabia"
  ],
- "status": "novo"
+ "cenas": [
+  {
+   "texto": "Você já reparou que a tampa da caneta tem um furinho na ponta?",
+   "busca": "ballpoint pen cap"
+  },
+  {
+   "texto": "Muita gente acha que é para a tinta não secar. Mas não é isso.",
+   "busca": "ballpoint pen ink"
+  },
+  {
+   "texto": "Esse furo existe para salvar vidas. Crianças, e até adultos, às vezes colocam a tampa na boca e acabam engolindo sem querer.",
+   "busca": "child chewing pen"
+  },
+  {
+   "texto": "Se a tampa entala na garganta, o furinho deixa o ar continuar passando até a pessoa receber ajuda.",
+   "busca": "human trachea anatomy"
+  },
+  {
+   "texto": "Isso virou regra: uma norma internacional, a ISO onze mil quinhentos e quarenta, exige tampas com passagem de ar.",
+   "busca": "Bic Cristal pen"
+  },
+  {
+   "texto": "Então da próxima vez que você ver esse furinho, já sabe: ele está ali por segurança. Qual objeto a gente explica no próximo vídeo?",
+   "busca": "pen caps colorful"
+  }
+ ],
+ "status": "renderizado"
 }
