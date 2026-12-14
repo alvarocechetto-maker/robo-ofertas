@@ -186,10 +186,19 @@ def palavras_que_bombam(vids, outs):
 
 
 # ---------------------------------------------------------------- modos
-def buscar_nicho(palavra, cfg):
-    p = dict(part="snippet", q=palavra, type="video", order="viewCount", maxResults=50,
+CATEGORIAS = {"1": "Filmes e animação", "2": "Carros", "10": "Música", "15": "Animais", "17": "Esportes",
+              "19": "Viagens", "20": "Games", "22": "Pessoas e blogs", "23": "Comédia", "24": "Entretenimento",
+              "25": "Notícias", "26": "Dicas e estilo", "27": "Educação", "28": "Ciência e tecnologia"}
+
+
+def buscar_nicho(palavra, cfg, categoria=None, regiao=None, idioma=None):
+    p = dict(part="snippet", type="video", order="viewCount", maxResults=50,
              publishedAfter=(AGORA - timedelta(days=int(cfg["dias_busca"]))).strftime("%Y-%m-%dT%H:%M:%SZ"),
-             relevanceLanguage=cfg["idioma"], regionCode=cfg["regiao"])
+             relevanceLanguage=idioma or cfg["idioma"], regionCode=regiao or cfg["regiao"])
+    if palavra:
+        p["q"] = palavra
+    if categoria:
+        p["videoCategoryId"] = categoria
     if cfg["formato"] == "shorts":
         p["videoDuration"] = "short"
     elif cfg["formato"] == "longo":
@@ -206,6 +215,9 @@ def buscar_nicho(palavra, cfg):
         gatilho = max((v for v in bons if v["canal"] == c["id"]), key=lambda v: v["views"])
         a = analisar(c, ultimos_videos(c["uploads"], 20))
         a["gatilho"] = gatilho
+        a["views_dia"] = int(a["views"] / max(a["dias"], 1))
+        a["origem"] = palavra or CATEGORIAS.get(categoria, "")
+        a["regiao_busca"] = regiao or cfg["regiao"]
         a.pop("videos")
         res.append(a)
     return res
@@ -328,7 +340,20 @@ def bloco_concorrente(a):
 </section>"""
 
 
-def gerar_html(cfg, nichos, concs, vistos, aviso=""):
+def bloco_ranking(rank, vistos):
+    if not rank:
+        return ""
+    linhas = "".join(
+        f"<tr><td>{i}</td><td>{link_canal(c)}{' <span class=tag>novo</span>' if c['id'] not in vistos else ''}</td>"
+        f"<td>{esc(c['origem'])} · {esc(c['regiao_busca'])}</td><td>{n(c['views_dia'])}</td><td>{n(c['mediana'])}</td>"
+        f"<td>{idade(c['dias'])}</td><td>{c['por_semana']}</td><td>{c['pct_shorts']}%</td></tr>"
+        for i, c in enumerate(rank[:40], 1))
+    return f"""<section><h2>Ranking geral por métricas <small>todas as categorias · canais de até {''}3 meses</small></h2>
+<div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Canal</th><th>Achado em</th><th>Views por dia de vida</th>
+<th>Mediana</th><th>Idade</th><th>Vídeos/sem</th><th>Shorts</th></tr></thead><tbody>{linhas}</tbody></table></div></section>"""
+
+
+def gerar_html(cfg, nichos, concs, vistos, aviso="", rank=None):
     quando = (AGORA - timedelta(hours=3)).strftime("%d/%m/%Y %H:%M")
     secs = []
     for palavra, canais in nichos:
@@ -361,7 +386,7 @@ button{{font:inherit;padding:10px 16px;min-height:44px;border:0;background:var(-
 <p class="meta">Atualizado em {quando} · {filtros} · cota usada: {gasto['unidades']} de 10.000</p>
 {f'<p class="aviso">{esc(aviso)}</p>' if aviso else ''}
 <p class="meta">“novo” = canal que não apareceu na busca anterior. Mediana = views do vídeo típico do canal; outlier = vídeo com 3x ou mais a mediana.</p></header>
-<main>{''.join(bloco_concorrente(a) for a in concs)}{''.join(secs)}</main>
+<main>{bloco_ranking(rank or [], vistos)}{''.join(bloco_concorrente(a) for a in concs)}{''.join(secs)}</main>
 <script>{{for(const b of document.querySelectorAll('.copiar'))b.onclick=async()=>{{try{{await navigator.clipboard.writeText(document.getElementById(b.dataset.alvo).textContent);b.textContent='Copiado'}}catch(e){{b.textContent='Selecione e copie'}}}}}}</script>
 </body></html>"""
 
@@ -403,7 +428,7 @@ def main():
         SAIDA.write_text(gerar_html(cfg, nichos, concs, vistos, "Dados fictícios de teste."), encoding="utf-8")
         print("ok (teste)", SAIDA)
         return
-    nichos, concs, aviso = [], [], ""
+    nichos, concs, aviso, explorados = [], [], "", []
     try:
         for ref in cfg.get("concorrentes") or []:
             a = analisar_concorrente(ref, cfg)
@@ -417,16 +442,33 @@ def main():
             res = buscar_nicho(p, cfg)
             nichos.append((p, res))
             print(f"{p}: {len(res)} canais novos")
+        exp = cfg.get("explorar") or {}
+        if exp.get("ligado") and not os.environ.get("NICHO_CONCORRENTES"):
+            for reg in exp.get("regioes", []):
+                for cat in exp.get("categorias", list(CATEGORIAS)):
+                    res = buscar_nicho("", dict(cfg, max_canais=exp.get("max_canais", 8)), str(cat), reg["regiao"], reg["idioma"])
+                    explorados.extend(res)
+                    print(f"explorar {reg['regiao']} {CATEGORIAS.get(str(cat))}: {len(res)}")
     except CotaEsgotada:
         aviso = "A cota diária grátis do YouTube acabou no meio da busca; o resto entra amanhã."
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
-    SAIDA.write_text(gerar_html(cfg, nichos, concs, vistos, aviso), encoding="utf-8")
-    novos = {c["id"] for _, cs in nichos for c in cs}
+    unicos = {}
+    for c in explorados + [c for _, cs in nichos for c in cs]:
+        if c["id"] not in unicos or c["views_dia"] > unicos[c["id"]]["views_dia"]:
+            unicos[c["id"]] = c
+    rank = sorted(unicos.values(), key=lambda c: -c["views_dia"])
+    SAIDA.write_text(gerar_html(cfg, nichos, concs, vistos, aviso, rank), encoding="utf-8")
+    novos = set(unicos)
     HIST.parent.mkdir(parents=True, exist_ok=True)
     HIST.write_text(json.dumps({
         "atualizado": AGORA.isoformat(), "vistos": sorted(vistos | novos),
         "ultima": {p: [{"id": c["id"], "nome": c["nome"], "mediana": c["mediana"], "dias": c["dias"]} for c in cs]
                    for p, cs in nichos},
+        "ranking": [{k: c[k] for k in ("id", "nome", "handle", "origem", "regiao_busca", "views_dia", "mediana", "dias",
+                                       "inscritos", "n_videos", "por_semana", "pct_shorts", "dur_media_min", "palavras")}
+                    | {"outliers": [{"titulo": v["titulo"], "views": v["views"], "x": v["x"]} for v in c["outliers"][:3]],
+                       "gatilho": {"id": c["gatilho"]["id"], "titulo": c["gatilho"]["titulo"], "views": c["gatilho"]["views"]}}
+                    for c in rank[:60]],
         "concorrentes": [{"id": a["id"], "nome": a["nome"], "mediana": a["mediana"],
                           "outliers": [{"titulo": v["titulo"], "views": v["views"], "x": v["x"]} for v in a["outliers"]],
                           "palavras": a["palavras"]} for a in concs],

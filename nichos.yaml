@@ -22,3 +22,13 @@ max_canais: 25      # canais analisados por palavra
 
 # Concorrentes para analisar toda semana (URL, @handle ou ID do canal)
 concorrentes: []
+
+# Exploração por MÉTRICAS: varre todas as categorias do YouTube, sem palavra-chave,
+# e ranqueia os canais novos por views por dia de vida (independe do assunto)
+explorar:
+  ligado: true
+  max_canais: 8
+  regioes:
+    - {regiao: BR, idioma: pt}
+    - {regiao: US, idioma: en}
+  categorias: [1, 2, 10, 15, 17, 19, 20, 22, 23, 24, 25, 26, 27, 28]
