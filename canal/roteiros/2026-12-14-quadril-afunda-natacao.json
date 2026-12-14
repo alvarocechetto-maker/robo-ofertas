@@ -2,15 +2,44 @@
  "titulo": "Por que o quadril afunda quando você nada? 🏊",
  "pergunta": "Por que o quadril afunda quando nadamos?",
  "descricao": "Não é falta de força. O pulmão cheio de ar empurra o peito para cima (centro de flutuação), enquanto o peso do corpo se concentra perto do quadril (centro de gravidade). Essas duas forças em pontos diferentes giram o corpo e as pernas descem. Cabeça alinhada, braço à frente e expirar devagar ajudam a nivelar.\n\n#natação #curiosidades #física #porquê #shorts",
- "tags": ["por que", "natação", "quadril afunda", "pernas afundam nadando", "flutuação", "centro de gravidade", "curiosidades"],
- "cenas": [
-  {"texto": "Você começa a nadar e, de repente, o quadril e as pernas afundam. Não é falta de força.", "busca": "freestyle swimmer pool"},
-  {"texto": "O culpado é o seu pulmão. Cheio de ar, ele funciona como uma boia no seu peito e empurra a parte de cima do corpo para a superfície.", "busca": "human lungs illustration"},
-  {"texto": "Só que o peso do corpo fica concentrado mais para baixo, perto do quadril. Pernas têm músculo e osso, e afundam com facilidade.", "busca": "swimmer underwater legs"},
-  {"texto": "Com a boia num ponto e o peso em outro, o corpo gira na água, como uma gangorra. O peito sobe e as pernas descem.", "busca": "seesaw playground"},
-  {"texto": "E quando você levanta a cabeça para respirar, a gangorra pende ainda mais, e o quadril vai para o fundo.", "busca": "swimmer breathing head up"},
-  {"texto": "O truque dos nadadores: cabeça alinhada olhando para baixo, um braço sempre à frente e soltar o ar devagar. Assim o corpo fica reto.", "busca": "swimmer streamline position"},
-  {"texto": "Agora você sabe por que a natação é tão difícil no começo. O seu quadril também afunda? Conta aqui!", "busca": "swimming pool lanes"}
+ "tags": [
+  "por que",
+  "natação",
+  "quadril afunda",
+  "pernas afundam nadando",
+  "flutuação",
+  "centro de gravidade",
+  "curiosidades"
  ],
- "status": "novo"
+ "cenas": [
+  {
+   "texto": "Você começa a nadar e, de repente, o quadril e as pernas afundam. Não é falta de força.",
+   "busca": "freestyle swimmer pool"
+  },
+  {
+   "texto": "O culpado é o seu pulmão. Cheio de ar, ele funciona como uma boia no seu peito e empurra a parte de cima do corpo para a superfície.",
+   "busca": "human lungs illustration"
+  },
+  {
+   "texto": "Só que o peso do corpo fica concentrado mais para baixo, perto do quadril. Pernas têm músculo e osso, e afundam com facilidade.",
+   "busca": "swimmer underwater legs"
+  },
+  {
+   "texto": "Com a boia num ponto e o peso em outro, o corpo gira na água, como uma gangorra. O peito sobe e as pernas descem.",
+   "busca": "seesaw playground"
+  },
+  {
+   "texto": "E quando você levanta a cabeça para respirar, a gangorra pende ainda mais, e o quadril vai para o fundo.",
+   "busca": "swimmer breathing head up"
+  },
+  {
+   "texto": "O truque dos nadadores: cabeça alinhada olhando para baixo, um braço sempre à frente e soltar o ar devagar. Assim o corpo fica reto.",
+   "busca": "swimmer streamline position"
+  },
+  {
+   "texto": "Agora você sabe por que a natação é tão difícil no começo. O seu quadril também afunda? Conta aqui!",
+   "busca": "swimming pool lanes"
+  }
+ ],
+ "status": "renderizado"
 }
