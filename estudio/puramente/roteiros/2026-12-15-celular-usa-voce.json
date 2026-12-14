@@ -1,21 +1,75 @@
 {
  "titulo": "Você não usa o celular. Ele usa você #shorts #estoicismo",
  "descricao": "Você não usa o celular. Ele usa você.\n\n\"A vida não é curta; nós é que desperdiçamos boa parte dela.\" — Sêneca, Sobre a brevidade da vida (paráfrase)\n\n\"Todas as coisas me são lícitas, mas eu não me deixarei dominar por nenhuma.\" — 1 Coríntios 6:12 (ACF)\n\nPrática para hoje: deixe o celular longe na primeira hora do dia.\n\nManda pra alguém que vive preso na tela.\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
- "tags": ["estoicismo", "celular", "vício em celular", "Sêneca", "1 Coríntios 6:12", "fé", "mentalidade", "PuraMente"],
- "marca": "PURAMENTE",
- "gancho": ["VOCÊ NÃO", "USA O CELULAR.", "ELE USA VOCÊ"],
- "cores": {"vermelho": ["usa", "desperdiçamos", "dominar", "preso"], "dourado": ["você", "vida", "hoje", "longe", "tempo"]},
- "frases": [
-  {"fala": "Você não usa o celular. Ele usa você."},
-  {"fala": "Acorda e pega nele. Dorme com ele na mão. E ainda diz que não tem tempo."},
-  {"fala": "Sêneca escreveu: a vida não é curta; nós é que desperdiçamos boa parte dela.", "rotulo": "— SÊNECA"},
-  {"fala": "Primeira Coríntios, seis, doze:", "legenda": "1 CORÍNTIOS 6:12"},
-  {"fala": "Tudo me é permitido, mas eu não me deixarei dominar por nada."},
-  {"fala": "Hoje, deixe o celular longe na primeira hora do dia."},
-  {"fala": "Manda isso pra alguém que vive preso na tela.", "cta": true}
+ "tags": [
+  "estoicismo",
+  "celular",
+  "vício em celular",
+  "Sêneca",
+  "1 Coríntios 6:12",
+  "fé",
+  "mentalidade",
+  "PuraMente"
  ],
- "cta": {"youtube": "MANDA PRA ALGUÉM", "tiktok": "MANDA PRA ALGUÉM", "sub": "que vive preso na tela"},
- "clipes": ["busca:using phone night", "pexels:12391271", "busca:sunrise mountain", "pexels:20488159", "pexels:15787200"],
+ "marca": "PURAMENTE",
+ "gancho": [
+  "VOCÊ NÃO",
+  "USA O CELULAR.",
+  "ELE USA VOCÊ"
+ ],
+ "cores": {
+  "vermelho": [
+   "usa",
+   "desperdiçamos",
+   "dominar",
+   "preso"
+  ],
+  "dourado": [
+   "você",
+   "vida",
+   "hoje",
+   "longe",
+   "tempo"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "Você não usa o celular. Ele usa você."
+  },
+  {
+   "fala": "Acorda e pega nele. Dorme com ele na mão. E ainda diz que não tem tempo."
+  },
+  {
+   "fala": "Sêneca escreveu: a vida não é curta; nós é que desperdiçamos boa parte dela.",
+   "rotulo": "— SÊNECA"
+  },
+  {
+   "fala": "Primeira Coríntios, seis, doze:",
+   "legenda": "1 CORÍNTIOS 6:12"
+  },
+  {
+   "fala": "Tudo me é permitido, mas eu não me deixarei dominar por nada."
+  },
+  {
+   "fala": "Hoje, deixe o celular longe na primeira hora do dia."
+  },
+  {
+   "fala": "Manda isso pra alguém que vive preso na tela.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "MANDA PRA ALGUÉM",
+  "tiktok": "MANDA PRA ALGUÉM",
+  "sub": "que vive preso na tela"
+ },
+ "clipes": [
+  "busca:using phone night",
+  "pexels:12391271",
+  "busca:sunrise mountain",
+  "pexels:20488159",
+  "pexels:15787200"
+ ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
