@@ -113,7 +113,11 @@ def pegar_imagem(cena, usados):
         img = None
         for tentativa in range(3):
             try:
+                time.sleep(1.5)
                 r = requests.get(ii["thumburl"], headers=UA, timeout=60)
+                if r.status_code == 429:
+                    time.sleep(15 * (tentativa + 1))
+                    continue
                 img = Image.open(io.BytesIO(r.content)).convert("RGB")
                 break
             except Exception as e:
@@ -133,21 +137,12 @@ def pegar_imagem(cena, usados):
 
 
 def quadro(img, pergunta):
-    """Fundo desfocado + foto inteira no centro + pergunta fixa no topo."""
+    """Fundo desfocado + pergunta fixa no topo + foto inteira abaixo dela."""
     fundo = img.copy()
     esc = max(W / fundo.width, H / fundo.height)
     fundo = fundo.resize((int(fundo.width * esc) + 1, int(fundo.height * esc) + 1))
     fundo = fundo.crop(((fundo.width - W) // 2, (fundo.height - H) // 2, (fundo.width - W) // 2 + W, (fundo.height - H) // 2 + H))
     fundo = fundo.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.45))
-    larg = W - 60
-    alt = int(img.height * larg / img.width)
-    if alt > 1100:
-        alt = 1100
-        larg = int(img.width * alt / img.height)
-    frente = img.resize((larg, alt))
-    mask = Image.new("L", frente.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, larg, alt), 36, fill=255)
-    fundo.paste(frente, ((W - larg) // 2, 430 + (1100 - alt) // 2), mask)
     d = ImageDraw.Draw(fundo)
     f = ImageFont.truetype(FONTE, 66)
     f.set_variation_by_axes([900]) if hasattr(f, "set_variation_by_axes") else None
@@ -160,6 +155,17 @@ def quadro(img, pergunta):
         else:
             atual = t
     linhas = (linhas + [atual])[:3]
+    topo = 250 + 92 * len(linhas) + 40
+    caixa = 1440 - topo
+    larg = W - 60
+    alt = int(img.height * larg / img.width)
+    if alt > caixa:
+        alt = caixa
+        larg = int(img.width * alt / img.height)
+    frente = img.resize((larg, alt))
+    mask = Image.new("L", frente.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, larg, alt), 36, fill=255)
+    fundo.paste(frente, ((W - larg) // 2, topo + (caixa - alt) // 2), mask)
     y = 250
     for ln in linhas:
         bw = d.textlength(ln, font=f)
