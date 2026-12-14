@@ -78,3 +78,14 @@ na imagem ou no Instagram. Os erros mais comuns são token vencido e uma conta q
 
 ## Testar sem APIs
 `python bot/main.py teste` gera artes e página com produtos fictícios em `docs/`.
+
+---
+
+## Caçador de Nichos (YouTube)
+
+`bot/nichos.py` + `.github/workflows/nichos.yml` + `nichos.yaml`.
+Toda segunda acha canais NOVOS (até 3 meses) com vídeos bombando nas palavras do
+`nichos.yaml`, analisa concorrentes (outliers, palavras que bombam, canais parecidos)
+e publica em **ofertas.achadosdogarimpo.com.br/nichos/** (fora do Google).
+Para rodar na hora: *Actions → Caçador de Nichos → Run workflow* (dá para digitar
+palavras ou um concorrente). Precisa do segredo `YOUTUBE_API_KEY`.

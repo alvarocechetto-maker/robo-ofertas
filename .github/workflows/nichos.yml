@@ -1,0 +1,65 @@
+name: Caçador de Nichos (YouTube)
+
+on:
+  schedule:
+    # toda segunda às 7h20 (horário de Brasília) = 10h20 UTC
+    - cron: "20 10 * * 1"
+  workflow_dispatch:
+    inputs:
+      palavras:
+        description: "Palavras-chave separadas por vírgula (vazio = as do nichos.yaml)"
+        required: false
+      concorrentes:
+        description: "Canais para analisar: URL, @handle ou ID, separados por vírgula"
+        required: false
+      formato:
+        description: "longo, shorts ou todos"
+        required: false
+      idade_max_meses:
+        description: "Idade máxima do canal em meses (vazio = 3)"
+        required: false
+      idioma:
+        description: "Idioma (pt, en, es...)"
+        required: false
+      regiao:
+        description: "País (BR, US, PT...)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar
+  cancel-in-progress: false
+
+jobs:
+  nichos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Caçar nichos e analisar concorrentes
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          NICHO_PALAVRAS: ${{ inputs.palavras }}
+          NICHO_CONCORRENTES: ${{ inputs.concorrentes }}
+          NICHO_FORMATO: ${{ inputs.formato }}
+          NICHO_IDADE_MAX_MESES: ${{ inputs.idade_max_meses }}
+          NICHO_IDIOMA: ${{ inputs.idioma }}
+          NICHO_REGIAO: ${{ inputs.regiao }}
+        run: python bot/nichos.py
+
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add docs/nichos data/nichos.json
+          git diff --cached --quiet || git commit -m "Caçador de Nichos atualizado"
+          git pull --rebase
+          git push

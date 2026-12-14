@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /nichos/
 
 Sitemap: https://ofertas.achadosdogarimpo.com.br/sitemap.xml

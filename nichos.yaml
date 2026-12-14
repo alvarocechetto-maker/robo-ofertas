@@ -1,0 +1,24 @@
+# Caçador de Nichos — configuração da busca automática (toda segunda-feira)
+# Ao rodar pelo botão "Run workflow" no GitHub, os campos preenchidos lá substituem estes.
+
+# Palavras-chave de onde partir (uma busca por palavra; cada uma gasta ~150 da cota diária de 10.000)
+palavras:
+  - curiosidades
+  - e se
+  - fatos que ninguém conta
+  - dicas iphone
+  - truques do dia a dia
+  - reflexão estoica
+  - música para dormir
+  - louvor gospel
+
+idioma: pt          # idioma dos vídeos (pt, en, es...)
+regiao: BR          # país (BR, US, PT...)
+formato: todos      # longo | shorts | todos
+idade_max_meses: 3  # só canais criados há no máximo X meses
+views_min: 10000    # views mínimas do vídeo que fez o canal aparecer
+dias_busca: 30      # vídeos publicados nos últimos X dias
+max_canais: 25      # canais analisados por palavra
+
+# Concorrentes para analisar toda semana (URL, @handle ou ID do canal)
+concorrentes: []

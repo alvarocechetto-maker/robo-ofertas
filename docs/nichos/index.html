@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Caçador de Nichos</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef2f4);--mut:light-dark(#555,#a8b4ba);--pan:light-dark(#e3ecf0,#1b2a31);--red:#e3120b;--sl:light-dark(#2e6f8e,#7fb6d1)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:1240px;margin:auto;padding:16px}header{border-top:6px solid var(--red)}
+h1{font-size:36px;line-height:1.05;margin:8px 0}h2{font-size:24px;margin:32px 0 12px;border-bottom:1px solid var(--pan);padding-bottom:6px}
+h2 small,h3 small,.meta,.g,.vazio{color:var(--mut);font-size:14px;font-weight:400}a{color:var(--sl)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.card,.conc{background:var(--pan);padding:14px 16px;border-radius:6px}.card h3{margin:0 0 4px;font-size:18px}
+.nums{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}.nums b{display:block;font-size:22px}.nums span{font-size:13px;color:var(--mut)}
+.lbl{font-size:13px;font-weight:600;margin:10px 0 2px}ul{margin:4px 0;padding-left:18px}li{margin:3px 0;font-size:15px}
+.tag{background:var(--red);color:#fff;font-size:12px;padding:1px 7px;border-radius:9px;vertical-align:middle}
+code{background:var(--bg);padding:1px 6px;border-radius:4px;font-size:13px}pre{white-space:pre-wrap;background:var(--bg);padding:10px;font-size:14px;overflow-x:auto}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:6px;border-bottom:1px solid var(--bg);font-size:14px}
+button{font:inherit;padding:10px 16px;min-height:44px;border:0;background:var(--red);color:#fff;border-radius:6px;cursor:pointer}
+.aviso{background:#ffe600;color:#121212;padding:10px 14px;border-radius:6px}.scroll{overflow-x:auto}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding:8px 0}.stack td{border:0;padding:2px 0}}
+</style></head><body>
+<header><h1>Caçador de Nichos</h1>
+<p class="meta">Atualizado em 14/12/2026 14:16 · canais criados há até 3 meses · vídeo com 10,0 mil+ views nos últimos 30 dias · idioma pt · BR · formato todos · cota usada: 0 de 10.000</p>
+<p class="aviso">Dados fictícios de teste.</p>
+<p class="meta">“novo” = canal que não apareceu na busca anterior. Mediana = views do vídeo típico do canal; outlier = vídeo com 3x ou mais a mediana.</p></header>
+<main><section class="conc">
+<h2>Concorrente: <a href="https://www.youtube.com/@exemplo" target="_blank" rel="noopener">Canal Exemplo</a></h2>
+<p class="meta">4,2 mil inscritos · criado há 41 dias · mediana 3,1 mil views ·
+7.0 vídeos por semana · 0% Shorts · 9.5 min em média</p>
+<h3>Vídeos que fugiram da média (últimos 50)</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Título</th><th>Views</th><th>vs mediana</th><th>Formato</th><th>Data</th></tr></thead>
+<tbody><tr><td><a href="https://www.youtube.com/watch?v=x1" target="_blank" rel="noopener">O segredo que ninguém te contou</a></td><td>210,0 mil</td><td>67.7x</td><td>10 min</td><td>2026-12-14</td></tr></tbody></table></div>
+<h3>Palavras que aparecem nos outliers e não nos outros</h3><p><code>segredo</code> <code>proibido</code> <code>ninguém</code></p>
+<h3>Prompt pronto para o Claude (títulos no padrão)</h3>
+<pre id="p-UCteste">Estes são os vídeos que mais fugiram da média no canal Canal Exemplo (mediana de 3.100 views):
+- &quot;O segredo que ninguém te contou&quot; (210.000 views. 67.7x a mediana)
+
+1) Diga em 3 linhas o padrão em comum entre esses títulos (tema, palavra, emoção, promessa).
+2) Escreva 10 títulos novos, em português, que sigam esse padrão sem copiar nenhum.
+3) Marque os 3 melhores e diga por quê, comparando com os outliers acima.
+4) Para o melhor, descreva a capa (texto curto + imagem principal).</pre>
+<button class="copiar" data-alvo="p-UCteste">Copiar prompt</button>
+<h3>Canais parecidos <small>(busca: segredo proibido)</small></h3><ul><li><a href="https://www.youtube.com/@exemplo" target="_blank" rel="noopener">Outro Canal</a> · 4,2 mil inscritos · 900,0 mil views · criado há 2 meses</li></ul>
+</section><section><h2>“curiosidades (dados fictícios)” <small>1 canais novos</small></h2><div class="grid"><article class="card">
+<h3><a href="https://www.youtube.com/@exemplo" target="_blank" rel="noopener">Canal Exemplo</a> <span class="tag">novo</span></h3>
+<p class="meta">criado há 41 dias · 4,2 mil inscritos · 38 vídeos ·
+7.0 por semana · 0% Shorts · 9.5 min em média</p>
+<div class="nums"><div><b>3,1 mil</b><span>mediana de views</span></div>
+<div><b>210,0 mil</b><span>vídeo que achou o canal</span></div>
+<div><b>1</b><span>outliers (3x+)</span></div></div>
+<p class="g">Achado por: <a href="https://www.youtube.com/watch?v=x1" target="_blank" rel="noopener">O segredo que ninguém te contou</a></p>
+<p class="lbl">Vídeos que fugiram da média</p><ul><li><a href="https://www.youtube.com/watch?v=x1" target="_blank" rel="noopener">O segredo que ninguém te contou</a> <b>210,0 mil</b> · 67.7x</li></ul>
+<p class="lbl">Palavras que bombam</p><p><code>segredo</code> <code>proibido</code> <code>ninguém</code></p>
+</article></div></section></main>
+<script>{for(const b of document.querySelectorAll('.copiar'))b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.alvo).textContent);b.textContent='Copiado'}catch(e){b.textContent='Selecione e copie'}}}</script>
+</body></html>
