@@ -106,7 +106,8 @@ def limpo(html_txt):
 
 def pegar_imagem(cena, usados):
     cands = commons_info([cena["arquivo"]]) if cena.get("arquivo") else []
-    cands += commons_busca(cena.get("busca") or cena["texto"][:60])
+    if not cands or not (cands[0].get("imageinfo") and cands[0]["title"] not in usados):
+        cands += commons_busca(cena.get("busca") or cena["texto"][:60])
     for p in cands:
         ii = (p.get("imageinfo") or [{}])[0]
         if not ii.get("thumburl") or p["title"] in usados or "jpeg" not in ii.get("mime", "") and "png" not in ii.get("mime", ""):
@@ -133,6 +134,7 @@ def pegar_imagem(cena, usados):
         credito = f'{p["title"].replace("File:", "")} — {limpo(md.get("Artist", {}).get("value")) or "autor no Commons"}, ' \
                   f'{limpo(md.get("LicenseShortName", {}).get("value")) or "licença livre"} ' \
                   f'(commons.wikimedia.org/wiki/{p["title"].replace(" ", "_")})'
+        cena["arquivo"] = p["title"]  # grava a foto escolhida: re-render não precisa buscar de novo
         return img, credito
     return None, None
 
