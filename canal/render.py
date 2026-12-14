@@ -1,0 +1,254 @@
+"""
+Canal "Por Trás das Coisas" — fábrica de Shorts sem IA paga
+  python canal/render.py            -> renderiza todo roteiro com status "novo" em canal/roteiros/
+  python canal/render.py <arquivo>  -> renderiza só esse roteiro
+
+Roteiro (canal/roteiros/AAAA-MM-DD-slug.json):
+  {"titulo": "...", "pergunta": "POR QUE ...?", "descricao": "...", "tags": [...],
+   "cenas": [{"texto": "fala da cena", "busca": "termo em inglês p/ Wikimedia Commons",
+              "arquivo": "File:Nome exato.jpg (opcional)"}], "status": "novo"}
+
+Voz: edge-tts (grátis). Imagens: Wikimedia Commons (licenças livres, créditos na descrição).
+Saída: canal/saida/<slug>.mp4 + <slug>.json (título, descrição com créditos, tags)
+"""
+import asyncio
+import io
+import json
+import re
+import subprocess
+import sys
+import textwrap
+from pathlib import Path
+
+import requests
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent
+ROTEIROS = AQUI / "roteiros"
+SAIDA = AQUI / "saida"
+TMP = AQUI / "_tmp"
+FONTE = str(RAIZ / "fonts" / "Montserrat.ttf")
+TRILHA = RAIZ / "assets" / "trilha2.wav"
+VOZ = "pt-BR-AntonioNeural"
+W, H, FPS = 1080, 1920, 30
+UA = {"User-Agent": "PorTrasDasCoisas/1.0 (ofertas.achadosdogarimpo.com.br; canal educativo)"}
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+
+
+# ------------------------------------------------------------------ voz
+async def _falar(texto, mp3):
+    import edge_tts
+    com = edge_tts.Communicate(texto, VOZ, rate="+10%", boundary="WordBoundary")
+    palavras = []
+    with open(mp3, "wb") as f:
+        async for ch in com.stream():
+            if ch["type"] == "audio":
+                f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                palavras.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+    return palavras
+
+
+def falar(texto, mp3):
+    for tentativa in range(3):
+        try:
+            p = asyncio.run(_falar(texto, mp3))
+            if p:
+                return p
+        except Exception as e:  # noqa
+            print("tts falhou, tentando de novo:", e)
+    raise RuntimeError("edge-tts não respondeu")
+
+
+def duracao(arq):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out)
+
+
+# ------------------------------------------------------------------ imagens
+def commons_info(titulos):
+    r = requests.get(COMMONS, headers=UA, timeout=30, params={
+        "action": "query", "format": "json", "titles": "|".join(titulos), "prop": "imageinfo",
+        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1400}).json()
+    return list(r.get("query", {}).get("pages", {}).values())
+
+
+def commons_busca(termo, n=6):
+    r = requests.get(COMMONS, headers=UA, timeout=30, params={
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
+        "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime",
+        "iiurlwidth": 1400}).json()
+    pags = list(r.get("query", {}).get("pages", {}).values())
+    return sorted(pags, key=lambda p: p.get("index", 99))
+
+
+def limpo(html_txt):
+    return re.sub(r"<[^>]+>", "", html_txt or "").strip()
+
+
+def pegar_imagem(cena, usados):
+    cands = commons_info([cena["arquivo"]]) if cena.get("arquivo") else []
+    cands += commons_busca(cena.get("busca") or cena["texto"][:60])
+    for p in cands:
+        ii = (p.get("imageinfo") or [{}])[0]
+        if not ii.get("thumburl") or p["title"] in usados or "jpeg" not in ii.get("mime", "") and "png" not in ii.get("mime", ""):
+            continue
+        img = Image.open(io.BytesIO(requests.get(ii["thumburl"], headers=UA, timeout=60).content)).convert("RGB")
+        if min(img.size) < 400:
+            continue
+        md = ii.get("extmetadata", {})
+        usados.add(p["title"])
+        credito = f'{p["title"].replace("File:", "")} — {limpo(md.get("Artist", {}).get("value")) or "autor no Commons"}, ' \
+                  f'{limpo(md.get("LicenseShortName", {}).get("value")) or "licença livre"} ' \
+                  f'(commons.wikimedia.org/wiki/{p["title"].replace(" ", "_")})'
+        return img, credito
+    return None, None
+
+
+def quadro(img, pergunta):
+    """Fundo desfocado + foto inteira no centro + pergunta fixa no topo."""
+    fundo = img.copy()
+    esc = max(W / fundo.width, H / fundo.height)
+    fundo = fundo.resize((int(fundo.width * esc) + 1, int(fundo.height * esc) + 1))
+    fundo = fundo.crop(((fundo.width - W) // 2, (fundo.height - H) // 2, (fundo.width - W) // 2 + W, (fundo.height - H) // 2 + H))
+    fundo = fundo.filter(ImageFilter.GaussianBlur(40)).point(lambda v: int(v * 0.45))
+    larg = W - 60
+    alt = int(img.height * larg / img.width)
+    if alt > 1100:
+        alt = 1100
+        larg = int(img.width * alt / img.height)
+    frente = img.resize((larg, alt))
+    mask = Image.new("L", frente.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, larg, alt), 36, fill=255)
+    fundo.paste(frente, ((W - larg) // 2, 430 + (1100 - alt) // 2), mask)
+    d = ImageDraw.Draw(fundo)
+    f = ImageFont.truetype(FONTE, 66)
+    f.set_variation_by_axes([900]) if hasattr(f, "set_variation_by_axes") else None
+    linhas = textwrap.wrap(pergunta.upper(), 22)[:3]
+    y = 150
+    for ln in linhas:
+        bw = d.textlength(ln, font=f)
+        d.rounded_rectangle(((W - bw) / 2 - 22, y - 8, (W + bw) / 2 + 22, y + 80), 14, fill=(255, 214, 0))
+        d.text(((W - bw) / 2, y), ln, font=f, fill=(15, 15, 15))
+        y += 92
+    return fundo
+
+
+# ------------------------------------------------------------------ legendas
+def ass_tempo(t):
+    h, r = divmod(max(t, 0), 3600)
+    m, s = divmod(r, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def legendas(palavras, arq):
+    cab = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Montserrat,100,&H00FFFFFF,&H0000D6FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    linhas, grupo = [], []
+    for p in palavras:
+        grupo.append(p)
+        if len(grupo) == 3 or re.search(r"[.,!?;:]$", p[2]):
+            linhas.append(grupo)
+            grupo = []
+    if grupo:
+        linhas.append(grupo)
+    ev = []
+    for i, g in enumerate(linhas):
+        ini = g[0][0]
+        fim = linhas[i + 1][0][0] if i + 1 < len(linhas) else g[-1][1] + 0.4
+        for j, p in enumerate(g):
+            p_ini = p[0]
+            p_fim = g[j + 1][0] if j + 1 < len(g) else fim
+            txt = " ".join(("{\\c&H0000D6FF&}" + q[2].upper() + "{\\c&H00FFFFFF&}") if k == j else q[2].upper()
+                           for k, q in enumerate(g))
+            ev.append(f"Dialogue: 0,{ass_tempo(p_ini)},{ass_tempo(p_fim)},L,,0,0,0,,{{\\fad(0,0)}}{txt}")
+        if ini > fim:
+            continue
+    Path(arq).write_text(cab + "\n".join(ev) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ montagem
+def render(arq_roteiro):
+    rot = json.loads(Path(arq_roteiro).read_text(encoding="utf-8"))
+    slug = Path(arq_roteiro).stem
+    tmp = TMP / slug
+    tmp.mkdir(parents=True, exist_ok=True)
+    usados, creditos, partes, todas_palavras, t0 = set(), [], [], [], 0.0
+    ultimo_img = None
+    for i, cena in enumerate(rot["cenas"]):
+        mp3 = tmp / f"c{i}.mp3"
+        pal = falar(cena["texto"], mp3)
+        dur = duracao(mp3) + 0.15
+        img, cred = pegar_imagem(cena, usados)
+        if img is None:
+            img = ultimo_img or Image.new("RGB", (W, 1100), (30, 30, 30))
+        else:
+            creditos.append(cred)
+        ultimo_img = img
+        png = tmp / f"c{i}.png"
+        quadro(img, rot["pergunta"]).save(png)
+        clip = tmp / f"c{i}.mp4"
+        frames = int(dur * FPS) + 1
+        z = "1+0.10*on/%d" % frames if i % 2 == 0 else "1.10-0.10*on/%d" % frames
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(png), "-i", str(mp3),
+                        "-filter_complex",
+                        f"[0]scale={W*2}:{H*2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS}[v];"
+                        f"[1]apad=pad_dur=0.15[a]",
+                        "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", str(clip)], check=True)
+        partes.append(clip)
+        todas_palavras += [(a + t0, b + t0, w) for a, b, w in pal]
+        t0 += duracao(clip)
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{p.name}'\n" for p in partes))
+    junto = tmp / "junto.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+                    "-c", "copy", str(junto)], check=True)
+    ass = tmp / "leg.ass"
+    legendas(todas_palavras, ass)
+    total = duracao(junto)
+    SAIDA.mkdir(parents=True, exist_ok=True)
+    final = SAIDA / f"{slug}.mp4"
+    fontes = str(RAIZ / "fonts")
+    filtros = (f"[0:v]ass={ass}:fontsdir={fontes}[s];color=c=0xFFD600:s={W}x16:r={FPS}[b];"
+               f"[s][b]overlay=x='-w+w*t/{total:.3f}':y=H-16:shortest=1[v];"
+               f"[1:a]volume=0.10,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m];"
+               f"[0:a][m]amix=inputs=2:duration=first:normalize=0[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(junto), "-stream_loop", "-1", "-i", str(TRILHA),
+                    "-filter_complex", filtros, "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(final)], check=True)
+    desc = rot.get("descricao", "").strip()
+    desc += "\n\nImagens: Wikimedia Commons, licenças livres:\n" + "\n".join("• " + c for c in creditos)
+    desc += "\nVoz sintetizada. Trilha original do canal."
+    meta = {"titulo": rot["titulo"][:100], "descricao": desc[:4900], "tags": rot.get("tags", []),
+            "duracao": round(total, 1), "arquivo": f"canal/saida/{slug}.mp4"}
+    (SAIDA / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    rot["status"] = "renderizado"
+    Path(arq_roteiro).write_text(json.dumps(rot, ensure_ascii=False, indent=1), encoding="utf-8")
+    print("ok", final, f"{total:.1f}s", f"{final.stat().st_size / 1e6:.1f} MB")
+
+
+def main():
+    alvos = [Path(a) for a in sys.argv[1:]] or sorted(
+        p for p in ROTEIROS.glob("*.json") if json.loads(p.read_text(encoding="utf-8")).get("status") == "novo")
+    for a in alvos:
+        render(a)
+    if not alvos:
+        print("nenhum roteiro novo")
+
+
+if __name__ == "__main__":
+    main()
