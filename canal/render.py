@@ -86,7 +86,7 @@ def commons_busca(termo, n=6):
 
 
 def limpo(html_txt):
-    return re.sub(r"<[^>]+>", "", html_txt or "").strip()
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html_txt or "")).strip()
 
 
 def pegar_imagem(cena, usados):
