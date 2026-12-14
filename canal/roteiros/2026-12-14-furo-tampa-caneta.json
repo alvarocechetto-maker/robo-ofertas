@@ -13,28 +13,34 @@
  "cenas": [
   {
    "texto": "Você já reparou que a tampa da caneta tem um furinho na ponta?",
-   "busca": "ballpoint pen cap"
+   "busca": "ballpoint pen cap",
+   "arquivo": "File:Parker Jotter & Sheaffer Sentinel ballpoints.jpg"
   },
   {
    "texto": "Muita gente acha que é para a tinta não secar. Mas não é isso.",
-   "busca": "ballpoint pen ink"
+   "busca": "ballpoint pen ink",
+   "arquivo": "File:Jinhao 182 twist action ballpoint pen disassembled.jpg"
   },
   {
    "texto": "Esse furo existe para salvar vidas. Crianças, e até adultos, às vezes colocam a tampa na boca e acabam engolindo sem querer.",
-   "busca": "Heimlich maneuver"
+   "busca": "Heimlich maneuver",
+   "arquivo": "File:Angeline Sanchez, a newly joined Texas State Guardsman, practices the Heimlich Maneuver on a dummy.jpg"
   },
   {
    "texto": "Se a tampa entala na garganta, o furinho deixa o ar continuar passando até a pessoa receber ajuda.",
-   "busca": "human throat larynx anatomy"
+   "busca": "human throat larynx anatomy",
+   "arquivo": "File:Diseases of the nose and throat; a text-book for students and practitioners (1893) (14595547639).jpg"
   },
   {
    "texto": "Isso virou regra: uma norma internacional, a ISO onze mil quinhentos e quarenta, exige tampas com passagem de ar.",
-   "busca": "ballpoint pens"
+   "busca": "ballpoint pens",
+   "arquivo": "File:Macro Biro writing2.jpg"
   },
   {
    "texto": "Então esse furinho está ali por segurança. Você já sabia disso? Responde sim ou não!",
-   "busca": "Bic Cristal ballpoint"
+   "busca": "Bic Cristal ballpoint",
+   "arquivo": "File:4 Bic Cristal pens and caps.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }

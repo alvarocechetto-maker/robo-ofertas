@@ -14,32 +14,39 @@
  "cenas": [
   {
    "texto": "Olha a borda do para-brisa do seu carro: uma faixa preta cheia de pontinhos. Não é enfeite.",
-   "busca": "car windshield"
+   "busca": "car windshield",
+   "arquivo": "File:Car windshield wiper displayed.jpg"
   },
   {
    "texto": "É uma tinta cerâmica, impressa no vidro e queimada no forno. Vira parte do vidro.",
-   "busca": "screen printing"
+   "busca": "screen printing",
+   "arquivo": "File:OSCAL 2017 silkscreen printed materials 26.jpg"
   },
   {
    "texto": "O para-brisa é colado na carroceria com poliuretano. E o sol estraga essa cola com o tempo.",
-   "busca": "polyurethane sealant"
+   "busca": "polyurethane sealant",
+   "arquivo": "File:Cured polyurethane sealant.jpg"
   },
   {
    "texto": "A faixa preta é um protetor solar: bloqueia o ultravioleta e ainda esconde a cola.",
-   "busca": "car windshield sunlight"
+   "busca": "car windshield sunlight",
+   "arquivo": "File:Fiat (15102849054).jpg"
   },
   {
    "texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado, e a parte preta esquenta mais.",
-   "busca": "glass furnace"
+   "busca": "glass furnace",
+   "arquivo": "File:Glass Furnace- Murano (Murano – Glass Furnace) MET DP813641.jpg"
   },
   {
    "texto": "Os pontinhos diminuem aos poucos para o calor mudar devagar. Sem eles, a borda podia distorcer.",
-   "busca": "halftone dots"
+   "busca": "halftone dots",
+   "arquivo": "File:Psycho (1960) theatrical poster (halftone version).jpg"
   },
   {
    "texto": "Você já tinha reparado nisso? Responde sim ou não!",
-   "busca": "car dashboard windshield view"
+   "busca": "car dashboard windshield view",
+   "arquivo": "File:Road in Northern Germany during springtime - 20050501.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }
