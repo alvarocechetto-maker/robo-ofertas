@@ -2,15 +2,50 @@
  "titulo": "Por que o para-brisa tem pontinhos pretos na borda? 🚗",
  "pergunta": "Por que o para-brisa tem pontinhos pretos?",
  "descricao": "Aquela faixa preta com pontinhos na borda do vidro é uma tinta cerâmica (frit) aplicada e queimada no vidro. Ela protege do sol a cola de poliuretano que prende o para-brisa, esconde a cola e, com os pontinhos que vão diminuindo, espalha o calor quando o vidro é curvado na fábrica, evitando distorções.\n\n#carros #curiosidades #engenharia #porquê #shorts",
- "tags": ["por que", "para-brisa", "pontinhos pretos", "frit cerâmico", "carros", "curiosidades", "engenharia do dia a dia"],
- "cenas": [
-  {"texto": "Olha a borda do para-brisa do seu carro. Tem uma faixa preta cheia de pontinhos. Não é enfeite.", "busca": "car windshield frit dots"},
-  {"texto": "Essa faixa é uma tinta cerâmica, impressa no vidro e queimada no forno. Ela vira parte do vidro.", "busca": "windshield black ceramic band"},
-  {"texto": "O para-brisa é colado na carroceria com uma cola forte de poliuretano. E o sol estraga essa cola com o tempo.", "busca": "windshield installation adhesive"},
-  {"texto": "A faixa preta funciona como um protetor solar: bloqueia os raios ultravioleta e de quebra esconde a cola.", "busca": "car windshield sunlight"},
-  {"texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado. A parte preta esquenta mais que o vidro limpo.", "busca": "glass bending furnace"},
-  {"texto": "Os pontinhos vão diminuindo para o calor mudar aos poucos. Sem eles, o vidro podia ficar com distorção na borda.", "busca": "windshield frit dots close up"},
-  {"texto": "Agora você não vai mais olhar para o para-brisa do mesmo jeito. Você já tinha reparado nisso? Responde sim ou não!", "busca": "car dashboard windshield view"}
+ "tags": [
+  "por que",
+  "para-brisa",
+  "pontinhos pretos",
+  "frit cerâmico",
+  "carros",
+  "curiosidades",
+  "engenharia do dia a dia"
  ],
- "status": "novo"
+ "cenas": [
+  {
+   "texto": "Olha a borda do para-brisa do seu carro. Tem uma faixa preta cheia de pontinhos. Não é enfeite.",
+   "busca": "car windshield frit dots"
+  },
+  {
+   "texto": "Essa faixa é uma tinta cerâmica, impressa no vidro e queimada no forno. Ela vira parte do vidro.",
+   "busca": "windshield black ceramic band"
+  },
+  {
+   "texto": "O para-brisa é colado na carroceria com uma cola forte de poliuretano. E o sol estraga essa cola com o tempo.",
+   "busca": "windshield installation adhesive"
+  },
+  {
+   "texto": "A faixa preta funciona como um protetor solar: bloqueia os raios ultravioleta e de quebra esconde a cola.",
+   "busca": "car windshield sunlight"
+  },
+  {
+   "texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado. A parte preta esquenta mais que o vidro limpo.",
+   "busca": "glass bending furnace"
+  },
+  {
+   "texto": "Os pontinhos vão diminuindo para o calor mudar aos poucos. Sem eles, o vidro podia ficar com distorção na borda.",
+   "busca": "windshield frit dots close up"
+  },
+  {
+   "texto": "Agora você não vai mais olhar para o para-brisa do mesmo jeito. Você já tinha reparado nisso? Responde sim ou não!",
+   "busca": "car dashboard windshield view"
+  }
+ ],
+ "status": "novo",
+ "sem_foto": [
+  0,
+  1,
+  2,
+  5
+ ]
 }

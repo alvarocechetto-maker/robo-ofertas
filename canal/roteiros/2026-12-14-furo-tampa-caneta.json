@@ -36,5 +36,8 @@
    "busca": "pen cap"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  2
+ ]
 }

@@ -2,15 +2,44 @@
  "titulo": "Por que todo pneu é preto? 🛞",
  "pergunta": "Por que todo pneu é preto?",
  "descricao": "A borracha natural é clara, e os primeiros pneus também eram. A cor preta vem do negro de fumo (carbon black), um pó de carbono misturado à borracha que deixa o pneu mais resistente ao desgaste e bloqueia os raios ultravioleta que racham a borracha.\n\n#pneu #carros #curiosidades #porquê #shorts",
- "tags": ["por que", "pneu preto", "negro de fumo", "carbon black", "borracha", "carros", "curiosidades"],
- "cenas": [
-  {"texto": "Pneu de carro, de moto, de caminhão. Todo pneu é preto. Mas a borracha não nasce preta.", "busca": "car tires stack"},
-  {"texto": "A borracha natural vem do látex da seringueira, um líquido branco. Ela é clara.", "busca": "rubber tree latex tapping"},
-  {"texto": "E os primeiros pneus de carro eram claros também, quase brancos.", "busca": "antique car white tires"},
-  {"texto": "Aí os fabricantes começaram a misturar um pó preto de carbono, chamado negro de fumo. E tudo mudou.", "busca": "carbon black powder"},
-  {"texto": "Esse pó deixa a borracha muito mais resistente ao desgaste. O pneu passou a durar muito mais.", "busca": "tire tread close up"},
-  {"texto": "E tem mais: ele bloqueia os raios ultravioleta do sol, que ressecam e racham a borracha.", "busca": "cracked old tire"},
-  {"texto": "Então o preto não é estilo, é engenharia. Você teria coragem de andar com pneu branco? Comenta aí!", "busca": "car wheel tire"}
+ "tags": [
+  "por que",
+  "pneu preto",
+  "negro de fumo",
+  "carbon black",
+  "borracha",
+  "carros",
+  "curiosidades"
  ],
- "status": "novo"
+ "cenas": [
+  {
+   "texto": "Pneu de carro, de moto, de caminhão. Todo pneu é preto. Mas a borracha não nasce preta.",
+   "busca": "car tires stack"
+  },
+  {
+   "texto": "A borracha natural vem do látex da seringueira, um líquido branco. Ela é clara.",
+   "busca": "rubber tree latex tapping"
+  },
+  {
+   "texto": "E os primeiros pneus de carro eram claros também, quase brancos.",
+   "busca": "antique car white tires"
+  },
+  {
+   "texto": "Aí os fabricantes começaram a misturar um pó preto de carbono, chamado negro de fumo. E tudo mudou.",
+   "busca": "carbon black powder"
+  },
+  {
+   "texto": "Esse pó deixa a borracha muito mais resistente ao desgaste. O pneu passou a durar muito mais.",
+   "busca": "tire tread close up"
+  },
+  {
+   "texto": "E tem mais: ele bloqueia os raios ultravioleta do sol, que ressecam e racham a borracha.",
+   "busca": "cracked old tire"
+  },
+  {
+   "texto": "Então o preto não é estilo, é engenharia. Você teria coragem de andar com pneu branco? Comenta aí!",
+   "busca": "car wheel tire"
+  }
+ ],
+ "status": "renderizado"
 }
