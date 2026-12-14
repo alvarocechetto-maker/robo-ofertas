@@ -14,15 +14,15 @@
  "cenas": [
   {
    "texto": "Olha a borda do para-brisa do seu carro. Tem uma faixa preta cheia de pontinhos. Não é enfeite.",
-   "busca": "car windshield frit dots"
+   "busca": "windshield"
   },
   {
    "texto": "Essa faixa é uma tinta cerâmica, impressa no vidro e queimada no forno. Ela vira parte do vidro.",
-   "busca": "windshield black ceramic band"
+   "busca": "windscreen"
   },
   {
    "texto": "O para-brisa é colado na carroceria com uma cola forte de poliuretano. E o sol estraga essa cola com o tempo.",
-   "busca": "windshield installation adhesive"
+   "busca": "windscreen replacement"
   },
   {
    "texto": "A faixa preta funciona como um protetor solar: bloqueia os raios ultravioleta e de quebra esconde a cola.",
@@ -34,7 +34,7 @@
   },
   {
    "texto": "Os pontinhos vão diminuindo para o calor mudar aos poucos. Sem eles, o vidro podia ficar com distorção na borda.",
-   "busca": "windshield frit dots close up"
+   "busca": "car windscreen"
   },
   {
    "texto": "Agora você não vai mais olhar para o para-brisa do mesmo jeito. Você já tinha reparado nisso? Responde sim ou não!",
