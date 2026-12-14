@@ -1,0 +1,144 @@
+# PuraMente — Estado do pipeline diário de Shorts
+
+Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO vídeo cinematográfico vai para YouTube e TikTok (só a tela final muda quando há chamada de inscrição; preto e dourado aposentado no TikTok) — YouTube @puramentee + TikTok "Puramente estoico" (@puramenteee).
+
+> 13/12 (execução agendada 09:23 BRT): seguido o aviso — não foi criado outro Short; só o TikTok de "Raiva" foi agendado (versão cinematográfica). Domingo 13/12 está completo.
+
+## Temas já feitos (nunca repetir)
+| Data | Tema | Título | Citação estoica | Versículo | YouTube | TikTok |
+|---|---|---|---|---|---|---|
+| 2026-12-08 | Ansiedade | Sua ansiedade está mentindo para você #shorts #estoicismo | Sêneca — "Sofremos mais na imaginação do que na realidade" | Mateus 6:34 | https://youtube.com/shorts/TzqsLyyGZzQ (programado 19:00) | agendado 08/12 19:00 (GMT-3), verificações de direitos e conteúdo OK |
+| 2026-12-10 (06:00, pedido avulso do usuário) | Opinião dos outros / liberdade (mesmo sentido do "escravo") | Você vive preso e nem percebe #shorts #estoicismo | Marco Aurélio — ama-se mais, mas valoriza mais a opinião alheia (Meditações 12.4) | Gálatas 1:10 | https://youtube.com/shorts/CHHTZdzP5O0 (programado 10/12 06:00, capa = gancho) | agendado 10/12 06:00 (mesmo vídeo cinematográfico) |
+| 2026-12-10 (19:00, execução agendada de quinta) | Comparação (liberdade interior) | Você é escravo da comparação #shorts #estoicismo | Sêneca — "Nunca será feliz quem se tortura com a felicidade de outro" (Sobre a Ira III) | Gálatas 6:4 | https://youtube.com/shorts/TRqUI1euvU0 (programado 10/12 19:00 GMT-3, capa "VOCÊ É ESCRAVO DA COMPARAÇÃO") | agendado 10/12 19:00 (GMT-3), vídeo preto e dourado, capa = gancho, verificações de direitos e conteúdo OK |
+| 2026-12-13 (18:00, feito na conversa com o usuário) | Raiva / autocontrole (liberdade interior) | Quem te irrita, te controla #shorts #estoicismo | Epicteto — "Não são as coisas que perturbam os homens, mas os julgamentos sobre elas" (Manual 5) | Provérbios 16:32 | https://youtube.com/shorts/RMBotb4ldZc (programado 13/12 18:00 GMT-3, capa "QUEM TE IRRITA, TE CONTROLA", vídeo relacionado: Quem não domina a si mesmo vira escravo 6PHS3PR1334) | agendado 13/12 18:00 (GMT-3) pela execução agendada das 09:23, conta conferida = puramenteee; vídeo CINEMATOGRÁFICO (mesmo do YouTube, sem chamada de inscrição): 2026-12-13_raiva_cine_up_tiktok.mp4 (720x1280, 3,3 MB, 28,5 s); legenda com gancho + #estoicismo #motivacao #fe #disciplina #mentalidade; capa = 1º quadro com o gancho; verificações de direitos e conteúdo OK. A versão preto e dourado (2026-12-13_raiva_tiktok.mp4) NÃO foi usada. |
+| 2026-12-14 (19:00, conversa com o usuário após a execução agendada) | Gratidão / reclamação | Você reclama do que alguém pede em oração #shorts #estoicismo | Marco Aurélio — não pense tanto no que te falta, mas no que já tem, e no quanto desejaria isso se não tivesse (Meditações 7.27, paráfrase) | 1 Tessalonicenses 5:18 | https://youtube.com/shorts/SysmOfRr2VQ (programado 14/12 19:00, capa = gancho, vídeo relacionado: Você não precisa ter tudo KT52Gqx_Otk; descrição com 'Assista também' do mesmo; 29,5 s; COM chamada INSCREVA-SE) | agendado 14/12 19:00 (GMT-3) São Paulo, conta conferida = puramenteee, vídeo cinematográfico com 'SIGA O PERFIL' + 'e incentive mais conteúdo', verificações de direitos e conteúdo OK |
+
+Temas já presentes no canal antes deste pipeline (evitar repetir): procrastinação/adiar ("O preço de adiar sua vida"), dizer não/limites, cruz que ninguém vê (Lucas 9:23), Salmos 23:1, Provérbios 4:23, disciplina (pasta Etapa10), solidão ("A solidão nem sempre é castigo", TikTok 14/11), vida simples, guardar o coração (outro post agendado no TikTok p/ 08/12 19:00, fora deste pipeline).
+
+## Ideias para os próximos dias
+gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22-23), medo, raiva, solidão, comparação, foco.
+
+## Notas técnicas / o que funcionou
+- Canva generate-image: só 1 de 5 imagens gerou (as outras deram erro de schema = provável cooldown). Fallback usado: fundo preto com brilho dourado animado + partículas + tipografia animada (build_2026-12-08.py). A imagem do Canva vem só como miniatura; para uso em tela cheia é preciso baixar.
+- ElevenLabs: voz "Leonardo - Deep & Resonant" (4XmhZ74tBbUVCXIYNMMo), modelo eleven_multilingual_v2, ~30 s, 382 créditos. Retorna timestamps por palavra -> legendas sincronizadas.
+- Downloads de URLs externas não funcionam no workspace: baixar pelo navegador embutido (vai para ~/Downloads) e depois stage.
+- Navegador embutido NÃO consegue anexar arquivo em input de upload. Upload feito pelo Claude in Chrome (file_upload), que já está logado no PuraMente (YouTube, conta alvarocechetto) e no TikTok @puramenteee.
+- No navegador embutido o YouTube abre na conta ajcncontas (Iron & Whiskey); PuraMente fica em "Mudar de conta" > alvarocechetto@gmail.com.
+- Música: trilha instrumental sintetizada no próprio script (original, sem direitos de terceiros), volume 0.13 sob a voz, loudnorm -14 LUFS.
+- Capa TikTok: 1º quadro já mostra o gancho (não fica preta).
+
+- 10/12: capa do Short "Sua ansiedade está mentindo para você" (TzqsLyyGZzQ) trocada pelo quadro do gancho, a pedido do usuário. Short de 09/12 "Quem não domina a si mesmo vira escravo" foi o mais visto (1.679 views): manter temas de liberdade/escravidão interior.
+- Envio pelo Claude in Chrome aceita no máximo 3,8 MB por arquivo: exportar uma versão 720x1280 a ~660 kbps (2 passes) só para o upload.
+
+## Desempenho observado (Studio, 10/12 ~09:40 BRT)
+- 09/12 "Quem não domina a si mesmo vira escravo": 1.779 views (melhor). 23/11 Salmos 23:1: 1.435. 10/12 06:00 "Você vive preso e nem percebe": 416 em ~4 h. 08/12 19:00 "Sua ansiedade está mentindo": 195. 08/12 "Guarde o seu coração": 212.
+- TikTok (10/12): "Sua ansiedade está mentindo" 362 views; "Você vive preso" (06:00) 35 views em ~4 h.
+- Leitura: o tema (liberdade/escravidão interior) pesa mais que o horário; o post das 06:00 já passou o das 19:00 de 08/12. Vale o usuário observar mais alguns dias antes de mexer nos horários.
+
+## Notas técnicas 10/12 (execução 19:00)
+- Pexels: abrir a busca no navegador embutido (…/search/videos/<termo>/?orientation=portrait), pegar os IDs pelos links /video/…-ID/ e navegar para https://www.pexels.com/download/video/ID/ — a navegação "falha" mas o arquivo baixa em ~/Downloads. Usados: 12391271 (homem na floresta, de costas), 9911357 (homem olhando vale), 20488159 (homem na estrada ao pôr do sol), 15787200 (silhueta na montanha). Evitado 16905910 (tênis com logo de marca).
+- Script novo: caps_core.py (legendas pequenas compartilhadas: corpo 72 px, gancho 74, chamada 90, nomes 38; largura máx. medida 815 px) + caps_yt.py (overlay sobre bg.mp4) + build_tiktok.py (preto e dourado). bg_yt.sh monta as cenas (escurecidas/quentes, zoom suave, xfade 0,5 s). music.py gera a trilha original.
+- ElevenLabs: saldo baixo no plano grátis — após esta geração (385) restam ~660 caracteres; dá para só 1 narração (~385). Renova em ~08/01/2027. Avisar o usuário.
+- YouTube no Chrome abriu na conta ajcnteste (Paz Diária); troca por menu da conta > Mudar de conta > PuraMente (alvarocechetto).
+- TikTok: conta conferida via /passport/web/account/info/ = puramenteee.
+
+## Vídeo longo (pedido do usuário em 10/12)
+- Roteiro "Ouça mais, fale menos": criada versão "Roteiro - Ouca mais fale menos (com inscricao).txt" com o Bloco 8 (07:39) trocado por chamada de inscrição + sininho + like + comentário + compartilhar, e o fechamento usando "inscreva-se" no lugar de "siga a página". Nova arte "inscreva_curta_comente_compartilhe.png" (1920x1080 transparente, terço inferior). O mp4 do vídeo longo (SEM_NARRACAO) não está na pasta; a montagem final continua no CapCut.
+
+## Chamada de inscrição (a cada 3) — pedido do usuário em 10/12
+- Regra: em 1 de cada 3 execuções desta tarefa, os dois vídeos terminam pedindo inscrição (YouTube "INSCREVA-SE") / follow (TikTok "SIGA O PERFIL"); nas outras 2, só a chamada para comentar.
+- Contador: execução 1 = 10/12 19:00 (comparação), SEM chamada.
+- 12/12 não publicou (sem saldo). 2ª = dom 13/12 (Raiva, SEM chamada) — feita.
+- Próximas: 3ª = seg 14/12 (COM chamada) · depois recomeça (qui 17/12 sem, sáb 19/12 sem, dom 20/12 COM...).
+- (antigo) 2ª = sáb 12/12 (sem chamada) · 3ª = dom 13/12 (COM chamada) · depois recomeça (seg 14/12 sem, qui 17/12 sem, sáb 19/12 com...).
+- Motivo do pedido (usuário, 10/12): sempre dizer que a inscrição/o follow incentiva o canal a postar mais conteúdo (ex.: "inscreva-se e siga o PuraMente: isso incentiva o canal a trazer mais reflexões como esta"; tela: "INSCREVA-SE" / "SIGA O PERFIL" + linha pequena "e incentive mais conteúdo").
+
+## Chamada de inscrição — série prisões invisíveis (a cada 3)
+- Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
+- Contador: 1ª = 12/12 (sem chamada) · 2ª = 15/12 (sem) · 3ª = 18/12 (COM chamada) · depois recomeça.
+
+## Padrão do canal (análise de 11/12, aprovada pelo usuário: "faça o que for melhor")
+- Shorts do YouTube: SÓ cinematográfico (pessoa anônima de costas em cena real + gancho grande). Dados: cinematográficos 37–62% "continuaram assistindo" e +27 inscritos em 4 vídeos; páginas de texto 12–32% e +4 inscritos em 4 vídeos; preto e dourado no YouTube 15%. Preto e dourado fica só no TikTok.
+- Mensagens de uma página (versículo + frase) vão para a aba Posts do canal, como imagem 1080x1080 no mesmo visual (script posts/post_imagem.py).
+
+## Posts da aba Posts (tarefa ter e sex, publicação 12:00)
+| Data | Tema | Versículo | Imagem | Status |
+|---|---|---|---|---|
+| 2026-12-11 | Silêncio / parar | Salmos 46:10 (+ Sêneca, Carta 28: mudar a alma, não o céu) | posts/post_2026-12-11_salmo46.jpg (fundo: Pexels 15787200) | programado 11/12 12:00 |
+- Como postar: youtube.com/channel/UChvlTWPViq00c9KM21w0Y9w/posts > clicar na caixa de texto, digitar > file_upload no 1º input de arquivo do composer > clicar "Imagem" para a prévia aparecer > seta ao lado de "Postar" > "Programar post" > data e hora (lista em AM/PM; 12:00 PM) > Programar. Conferir na aba PROGRAMADO. NÃO clicar em "Ativar minha comunidade" (é configuração do canal).
+
+## Vídeos longos (~15 min, tarefa a cada 5 dias, aprovada em 10/12)
+| Data | Tema | Pasta | Títulos sugeridos | Status | Clipes Pexels |
+|---|---|---|---|---|---|
+| 2026-12-11 | Más companhias (Sêneca Carta 7, Epicteto Manual 33, Marco Aurélio 1/6.48/5.16; Pv 13:20, 1Co 15:33, Sl 1:1, Pv 27:17; Roboão 1Rs 12, Rute) | longos/2026-12-11_mas_companhias | "Quem anda com você está decidindo quem você vai ser" / "As pessoas ao seu redor estão te afundando (e você não vê)" / "Más companhias: o que os estoicos e a Bíblia ensinam" | SÓ ROTEIRO + publicação. Sem narração: ElevenLabs com 661 créditos (precisa ~11.500; renova 05/01/2027); créditos guardados para os Shorts. Sem clipes: a tarefa não tem acesso a ~/Downloads (só à puramente_pipeline). | nenhum |
+- Próximo tema prometido no fechamento do roteiro: INVEJA. Roteiro "Ouça mais, fale menos" (video_longo_15min) continua disponível para um longo futuro.
+- Para a próxima execução: se houver créditos, narrar parte1..parte6.txt desta pasta (não reescrever) e montar; precisa do acesso a Downloads para trazer os mp3/clipes.
+
+## Execução sáb 12/12 (09:23 BRT) — NÃO PUBLICADA
+- ElevenLabs sem saldo: 9.996 de 10.000 caracteres usados (restam 4; a narração precisa de ~385). Renova em 05/01/2027 (05:55 BRT). Pela regra da tarefa, parei sem gerar vídeos nem publicar; nenhum comentário fixado nesta execução.
+- Contador da chamada de inscrição NÃO avançou: a próxima execução que publicar conta como a 2ª (sem chamada); a seguinte será a 3ª (COM chamada).
+- Até haver créditos (ou outra fonte de narração aprovada pelo usuário), as próximas execuções vão parar no mesmo ponto.
+
+## Execução série prisões invisíveis — sáb 12/12 (09:40 BRT) — SHORT NÃO PUBLICADO
+- ElevenLabs conferido de novo: 9.996 de 10.000 caracteres usados (restam 4). Sem narração não montei nem agendei o Short. Contador desta série NÃO avançou: a próxima execução que publicar conta como a 1ª (sem chamada), depois 2ª (sem), 3ª (COM chamada).
+- Temas sugeridos para quando houver narração: celular, aprovação, prazer imediato, medo, passado, raiva, dívidas, pressa, culpa (comparação e opinião dos outros já foram feitos).
+- Acesso: nesta execução a pasta puramente_pipeline e ~/Downloads foram liberadas para a tarefa (o pedido ficou aberto até o usuário aprovar).
+- YouTube no Chrome abriu no canal Pipo (conta ajcncontas); troca: avatar > Mudar de conta > PuraMente (alvarocechetto@gmail.com). Nenhum vídeo longo público nos últimos 7 dias.
+- Comentário pelo Claude in Chrome: /shorts/ID > botão de comentários (lado direito do vídeo) > caixa "Adicione um comentário..." > Comentar > ⋮ > Fixar no topo > Fixar no topo.
+
+## Comentários fixados (compartilhado com a tarefa de Shorts seg/qui/sáb/dom)
+| Data | Vídeo comentado | Vídeo indicado | Autor conferido |
+|---|---|---|---|
+| 2026-12-12 | Você é escravo da comparação (TRqUI1euvU0) | Quem não domina a si mesmo vira escravo (6PHS3PR1334) | @puramentee, fixado |
+| 2026-12-12 | Você vive preso e nem percebe (CHHTZdzP5O0) | Você é escravo da comparação (TRqUI1euvU0) | @puramentee, fixado |
+| 2026-12-12 | Quem não domina a si mesmo vira escravo (6PHS3PR1334) | Você vive preso e nem percebe (CHHTZdzP5O0) | @puramentee, fixado |
+| 2026-12-13 | Sua ansiedade está mentindo para você (TzqsLyyGZzQ) | Perdendo a paz por causa do amanhã? (cGakoRQoP34) | @puramentee, fixado |
+| 2026-12-13 | Guarde o seu coração (TTbd1VgAwlk) | Cuidado com quem você anda (NpNOC6TWXVk) | @puramentee, fixado |
+| 2026-12-13 | Você não precisa ter tudo (KT52Gqx_Otk) | Viver simples (PdfcNAIIxhM) | @puramentee, fixado |
+- Todos os vídeos públicos dos últimos 7 dias já têm comentário fixado (13/12). Próximo a receber: Quem te irrita, te controla (RMBotb4ldZc), depois de público às 18:00 de 13/12.
+
+## NARRAÇÃO SEM ELEVENLABS (13/12, pedido do usuário: "encontre outra maneira")
+- ElevenLabs sem saldo até 05/01/2027; vidIQ também com 0 créditos (renova 17/12).
+- Alternativa gratuita que funcionou: Piper TTS offline no workspace, voz pt_BR "faber" (medium; dados CC0, modelo MIT).
+  - pip install --break-system-packages piper-tts
+  - Modelo: huggingface está bloqueado; baixar de https://raw.githubusercontent.com/TiagoCarvalho-true/mini-jarvis/main/pt_BR-faber-medium.onnx (+ .onnx.json). Conferir sha256 = 858555e3a064209c57088fe6bd70c4c3dc54d03eaa00c45d5ecaf43a33f95aa7 (hash oficial do LFS do piper-voices).
+  - Script tts.py (nesta pasta): uma frase por vez, length-scale 1.08, corta silêncio, tom 8% mais grave (asetrate 0.92 + atempo), pausas de 0,55 s, bass +3 dB e eco leve; gera voz.wav e words.json (tempos por palavra proporcionais às letras, dentro de cada frase).
+  - Edge TTS (speech.platform.bing.com) e huggingface estão bloqueados pela rede do workspace.
+- Pexels: navegar no navegador embutido para /download/video/ID/ baixa com outro número no nome do arquivo (ex.: 28557546 -> 15177797_1080_1920_25fps.mp4); listar ~/Downloads por data. Usados em 13/12: 18732253 (pessoa no banco, nuvens), 11565218 (nuvens de tempestade), 12419860 (homem na praia ao pôr do sol), 15177797 (homem caminhando no pôr do sol). Evitado 35057138 (homem de frente).
+- TikTok 13/12: Chrome estava em @paz_diaria01, sem opção de troca de conta na web; vídeo do TikTok não foi publicado.
+
+## Execução dom 13/12 (09:23 BRT) — agendada
+- Seguido o AVISO: nenhum Short novo (o de hoje, "Quem te irrita, te controla", já estava programado no YouTube para 18:00).
+- TikTok: Chrome desta vez estava em @puramenteee (conferido por /passport/web/account/info/). Agendado o vídeo cinematográfico de Raiva para 13/12 18:00 GMT-3. Desde 13/12 o TikTok usa o mesmo vídeo cinematográfico do YouTube.
+- Comentários fixados: nenhum novo (todos os públicos dos últimos 7 dias já fixados hoje cedo; RMBotb4ldZc só fica público às 18:00 — fixar na próxima execução).
+- Contador da chamada de inscrição: não muda (Raiva já contou como 2ª). Próxima = seg 14/12 COM chamada (YouTube "INSCREVA-SE" / TikTok "SIGA O PERFIL" + "e incentive mais conteúdo").
+- Acesso: a pasta Downloads não aparecia conectada no início; o pedido de acesso foi aprovado na hora.
+- ElevenLabs continua sem saldo até 05/01/2027: na segunda usar o Piper TTS (seção abaixo) se o usuário mantiver essa alternativa.
+- Atenção na seg 14/12: não repetir palavras de "raiva/irrita/controla" nem temas dos últimos 3 dias (comparação, opinião dos outros, raiva).
+
+## Alternativas de voz testadas (13/12, pedido do usuário) — escolha pendente
+- Saldos 13/12: ElevenLabs 4 caracteres (renova 05/01/2027), vidIQ 0 (renova 17/12), Shorty 0.
+- CapCut Online (capcut.com/magic-tools/text-to-speech, Chrome já logado, 1.745 créditos): ~5 créditos por narração de ~20 s; botão Baixar > "Apenas áudio" salva CapCut_TTS_<voz>_<data>.mp3 em ~/Downloads. Em 13/12 o filtro "Português" não mostrou nenhuma voz ("algumas vozes indisponíveis"); testada "Homem britânico forte" (categoria Narração) lendo português. Sem tempos por palavra (usar o rateio por letras do tts.py). Obs.: a voz "Homem britânico forte" ficou marcada como favorita por engano e o CapCut não deixou desmarcar.
+- Kokoro TTS (aberto, Apache 2.0) roda no workspace, grátis e sem limite: pip install --break-system-packages kokoro-onnx soundfile; modelo em https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx e voices-v1.0.bin; vozes pt-BR pm_alex, pm_santa (masculinas), pf_dora; lang="pt-br", speed 0.92, pausa de 0,45 s entre frases. Versão "grave": asetrate 0.93 + atempo 1.075, bass +3 dB, eco leve, loudnorm -14.
+- Amostras enviadas ao usuário: CapCut_Homem_britanico_forte, Kokoro_pm_alex/pm_santa (grave e natural).
+- 13/12: usuário achou "caminhe nele" estranho em TODAS as vozes. Causa no Kokoro: o fonetizador troca o "a" átono por [æ] (som de inglês) e o "e"/"o" final por "y"/"w" (kæmˈiɲy nˈely). Correção testada: gerar com is_phonemes=True depois de trocar æ→ɐ, y final→i, w final→u (kɐmˈiɲi nˈeli). Amostras "Trecho_*_original/corrigido" e "Kokoro_*_grave_corrigido" enviadas; resultado pendente da escuta do usuário.
+- Regra de roteiro (vale para qualquer voz): evitar sequências de sons parecidos como "caminhe nele"; preferir "siga por ele", "dê o primeiro passo".
+
+## Execução seg 14/12 (09:23 BRT) — parou na narração; depois PUBLICADO na conversa com o usuário (ver abaixo)
+- ElevenLabs conferido: 9.996 de 10.000 caracteres usados (restam 4; precisa de ~385). Renova em 05/01/2027. Pela regra da tarefa ("se não houver caracteres suficientes, avise e pare"), não gerei narração, vídeo nem agendamento no YouTube/TikTok.
+- A escolha da voz alternativa (Piper/Kokoro/CapCut) continua pendente do usuário; a tarefa só usa outra voz se o prompt for ajustado para isso.
+- Contador da chamada de inscrição NÃO avançou: a próxima execução que publicar será a 3ª (COM chamada: "INSCREVA-SE" / "SIGA O PERFIL" + "e incentive mais conteúdo").
+- Comentário fixado feito: Quem te irrita, te controla (RMBotb4ldZc) -> indicado Você vive preso e nem percebe (CHHTZdzP5O0); autor conferido @puramentee, fixado. Agora todos os Shorts públicos dos últimos 7 dias têm comentário fixado do canal.
+- Studio 14/12 ~09:30: Quem te irrita 1.429 views; Quem não domina 2.238; Você vive preso 1.434; comparação 325; ansiedade 205; Guarde o seu coração 227.
+- YouTube no Chrome abriu em Paz Diária (ajcnteste); troca: avatar > Mudar de conta > PuraMente (alvarocechetto@gmail.com).
+
+| 2026-12-14 | Quem te irrita, te controla (RMBotb4ldZc) | Você vive preso e nem percebe (CHHTZdzP5O0) | @puramentee, fixado |
+
+## Seg 14/12 (~09:45–10:15 BRT) — narração pelo CapCut (pedido do usuário: "faça no capcut")
+- Google AI Studio (Gemini TTS) exige aceitar termos + confirmação de 18 anos: o bloqueio de segurança não deixa o Claude marcar; só o usuário pode fazer.
+- CapCut: a ferramenta magic-tools/text-to-speech e o editor web NÃO têm vozes em Português (lista vazia). Funcionou: editor web (capcut.com/editor, projeto 9:16) > Texto > Adicionar corpo de texto > colar o roteiro > painel "Conversão de texto em fala" > categoria "Em alta" > voz "Adam" (multilíngue, lê português bem) > Entendi (5 créditos; saldo 2.305). Depois Exportar > Baixar > nome puramente_voz_AAAA-MM-DD > Exportar > Baixar (mp4 1080p com tela preta) e extrair o áudio com ffmpeg. Cuidado: clicar de novo na voz abre outro aviso de créditos — cancelar.
+- Sem tempos por palavra: usar silencedetect (noise=-38dB, d=0.15) para achar as frases e ratear por letras (scripts align.py/caps14.py nesta pasta). Narração de 28,0 s; vídeo 29,5 s.
+- Pexels usados 14/12: 18089046 (trilha ao sol), 15365458 (estrada de terra), 16600667 (floresta na neblina), 15308533 (lago ao amanhecer), 27223230 (baixou como 12098241_1080_1920_30fps.mp4, campo ao nascer do sol). Downloads do Pexels aparecem primeiro como "Não confirmado *.crdownload"; esperar ~30 s.
+- Contador da chamada de inscrição: 14/12 foi a 3ª (COM chamada). Recomeça: qui 17/12 = 1ª (sem), sáb 19/12 = 2ª (sem), dom 20/12 = 3ª (COM).
+- Obs.: a narração diz "Inscreva-se no PuraMente" também no TikTok (só a tela muda para SIGA O PERFIL).
+- Atenção qui 17/12: não repetir gratidão/reclamar/oração nem raiva (13/12).

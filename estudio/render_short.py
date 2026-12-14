@@ -1,0 +1,469 @@
+"""
+Estúdio na nuvem — Shorts verticais com clipes reais, narração e legendas (sem o computador do dono).
+
+  python estudio/render_short.py                 -> renderiza todo roteiro com status "novo" em estudio/*/roteiros/
+  python estudio/render_short.py <roteiro.json>  -> só esse
+
+Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
+{
+  "titulo": "Quem te irrita, te controla #shorts #estoicismo",
+  "descricao": "...", "tags": ["..."],
+  "marca": "PURAMENTE",
+  "gancho": ["QUEM TE", "IRRITA,", "TE CONTROLA"],          # aparece já no 1º quadro (capa)
+  "cores": {"vermelho": ["irrita"], "dourado": ["paz", "controla"]},
+  "frases": [                                                  # narração, na ordem
+     {"fala": "Quem te irrita, te controla."},
+     {"fala": "Epicteto ensinou: ...", "rotulo": "— EPICTETO"},
+     {"fala": "Provérbios dezesseis, trinta e dois:", "legenda": "PROVÉRBIOS 16:32"},
+     {"fala": "Inscreva-se ...", "cta": true}
+  ],
+  "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo"},
+  "clipes": ["pexels:18089046", "pexels:15365458", "mixkit:40657", "https://.../x.mp4"],
+  "voz": "edge:pt-BR-AntonioNeural"   ou   "https://... .mp3" (narração pronta; legendas por pausas),
+  "status": "novo"
+}
+Saída: estudio/<canal>/saida/<slug>.mp4 (YouTube), <slug>_tiktok.mp4, <slug>_capa.jpg, <slug>.json (metadados)
+"""
+import asyncio
+import json
+import math
+import re
+import subprocess
+import sys
+import wave
+from pathlib import Path
+
+import numpy as np
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
+AQUI = Path(__file__).resolve().parent
+RAIZ = AQUI.parent
+FONTE = str(RAIZ / "fonts" / "Montserrat.ttf")
+W, H, FPS = 1080, 1920, 30
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+WHITE, GOLD, RED = (255, 255, 255), (240, 190, 80), (235, 60, 55)
+MAXW = 880
+PAUSA = 0.42
+
+
+def sh(*a):
+    subprocess.run(a, check=True)
+
+
+def duracao(arq):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)],
+                                capture_output=True, text=True).stdout.strip())
+
+
+# ------------------------------------------------------------------ voz
+async def _edge(texto, mp3, voz):
+    import edge_tts
+    com = edge_tts.Communicate(texto, voz, rate="-4%", pitch="-6Hz", boundary="WordBoundary")
+    pal = []
+    with open(mp3, "wb") as f:
+        async for ch in com.stream():
+            if ch["type"] == "audio":
+                f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+    return pal
+
+
+def narrar(frases, tmp, voz):
+    """Gera a narração frase a frase. Devolve (wav, palavras[{text,start,end,frase}], limites[(ini,fim)])."""
+    palavras, limites, partes, t = [], [], [], 0.25
+    if voz.startswith("http"):
+        mp3 = tmp / "voz_in.mp3"
+        mp3.write_bytes(requests.get(voz, headers=UA, timeout=120).content)
+        sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(mp3), "-ar", "44100", "-ac", "1", str(tmp / "voz.wav"))
+        return tmp / "voz.wav", *alinhar(frases, tmp / "voz.wav", 0.0)
+    nome = voz.split(":", 1)[1] if ":" in voz else "pt-BR-AntonioNeural"
+    for i, fr in enumerate(frases):
+        mp3 = tmp / f"f{i}.mp3"
+        pal = []
+        for _ in range(4):
+            try:
+                pal = asyncio.run(_edge(fr["fala"], mp3, nome))
+                if pal:
+                    break
+            except Exception as e:  # noqa
+                print("tts falhou, de novo:", e)
+        if not pal:
+            raise RuntimeError("edge-tts não respondeu")
+        d = duracao(mp3)
+        for a, b, txt in pal:
+            palavras.append({"text": txt, "start": t + a, "end": t + b, "frase": i})
+        limites.append((t, t + d))
+        partes.append((mp3, t))
+        t += d + PAUSA
+    ins, flt = [], ""
+    for k, (mp3, st) in enumerate(partes):
+        ins += ["-i", str(mp3)]
+        flt += f"[{k}:a]adelay={int(st * 1000)}|{int(st * 1000)}[a{k}];"
+    flt += "".join(f"[a{k}]" for k in range(len(partes))) + f"amix=inputs={len(partes)}:normalize=0,bass=g=2:f=120[o]"
+    sh("ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", flt, "-map", "[o]", "-ar", "44100", "-ac", "1",
+       str(tmp / "voz.wav"))
+    return tmp / "voz.wav", palavras, limites
+
+
+def alinhar(frases, wav, off):
+    """Narração pronta (ex.: ElevenLabs): acha as pausas e reparte as palavras por letras dentro de cada frase."""
+    dur = duracao(wav)
+    err = subprocess.run(["ffmpeg", "-i", str(wav), "-af", "silencedetect=noise=-38dB:d=0.18", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    ss = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", err)]
+    se = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", err)]
+    fala, cur = [], 0.0
+    for a, b in zip(ss, se + [dur] * (len(ss) - len(se))):
+        if a - cur > 0.05:
+            fala.append([cur, a])
+        cur = b
+    if dur - cur > 0.1:
+        fala.append([cur, dur])
+    while len(fala) > len(frases):
+        gaps = [fala[i + 1][0] - fala[i][1] for i in range(len(fala) - 1)]
+        i = gaps.index(min(gaps))
+        fala[i][1] = fala[i + 1][1]
+        del fala[i + 1]
+    if len(fala) < len(frases):  # divide proporcionalmente ao tamanho das frases
+        L = [len(f["fala"]) for f in frases]
+        ini, fim = (fala[0][0], fala[-1][1]) if fala else (0, dur)
+        fala, c = [], ini
+        for n in L:
+            d = (fim - ini) * n / sum(L)
+            fala.append([c, c + d])
+            c += d
+    palavras, limites = [], []
+    for i, (fr, (a, b)) in enumerate(zip(frases, fala)):
+        toks = fr["fala"].split()
+        tot = sum(len(w) + 1 for w in toks)
+        c = a
+        for w in toks:
+            d = (b - a) * (len(w) + 1) / tot
+            palavras.append({"text": w, "start": c + off, "end": c + d + off, "frase": i})
+            c += d
+        limites.append((a + off, b + off))
+    return palavras, limites
+
+
+# ------------------------------------------------------------------ música original (sintetizada)
+def musica(wav, dur, semente):
+    rng = np.random.default_rng(semente)
+    sr = 44100
+    t = np.arange(int(sr * dur)) / sr
+    note = lambda m: 440 * 2 ** ((m - 69) / 12)  # noqa
+    progs = [[[57, 60, 64], [53, 57, 60], [48, 55, 60], [55, 59, 62]],
+             [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]],
+             [[52, 55, 59], [48, 52, 55], [43, 47, 50], [50, 54, 57]]]
+    ch = progs[semente % len(progs)]
+    out = np.zeros_like(t)
+    for k in range(int(dur / 4) + 1):
+        c = ch[k % 4]
+        s = k * 4.0
+        m = (t >= s) & (t < s + 5)
+        tt = t[m] - s
+        env = np.clip(tt / 1.2, 0, 1) * np.clip((5 - tt) / 1.5, 0, 1)
+        for n in c:
+            f = note(n)
+            out[m] += env * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * f * 2 * tt + 0.4)) / len(c)
+        for j in range(2):
+            st = s + 0.5 + j * 2 + rng.uniform(0, 0.3)
+            pm = (t >= st) & (t < st + 3)
+            pt = t[pm] - st
+            out[pm] += 0.3 * np.exp(-pt * 1.6) * np.sin(2 * np.pi * note(c[rng.integers(0, 3)] + 12) * pt)
+    out *= np.clip(t / 2, 0, 1) * np.clip((dur - t) / 2.5, 0, 1)
+    d = int(0.35 * sr)
+    e = out.copy()
+    e[d:] += 0.3 * out[:-d]
+    pcm = (e / (np.abs(e).max() + 1e-9) * 0.7 * 32767).astype(np.int16)
+    with wave.open(str(wav), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        w.writeframes(pcm.tobytes())
+
+
+# ------------------------------------------------------------------ clipes
+USADOS = set()
+
+
+def mixkit_busca(termo):
+    """Busca clipes grátis no Mixkit (licença livre p/ YouTube). Devolve IDs ainda não usados neste vídeo."""
+    slug = re.sub(r"[^a-z0-9]+", "-", termo.lower()).strip("-")
+    html = requests.get(f"https://mixkit.co/free-stock-video/{slug}/", headers=UA, timeout=60).text
+    ids = []
+    for n in re.findall(r"assets\.mixkit\.co/videos/(\d+)/", html):
+        if n not in ids and f"mixkit:{n}" not in USADOS:
+            ids.append(n)
+    return ids
+
+
+def baixar_clipe(fonte, destino):
+    if fonte.startswith("busca:"):
+        ids = mixkit_busca(fonte.split(":", 1)[1])
+        if not ids:
+            raise RuntimeError(f"nada no Mixkit para {fonte}")
+        fonte = f"mixkit:{ids[0]}"
+        print("  busca ->", fonte)
+    USADOS.add(fonte)
+    if fonte.startswith("pexels:"):
+        url = f"https://www.pexels.com/download/video/{fonte.split(':', 1)[1]}/"
+    elif fonte.startswith("mixkit:"):
+        n = fonte.split(":", 1)[1]
+        url = f"https://assets.mixkit.co/videos/{n}/{n}-1080.mp4"
+    else:
+        url = fonte
+    r = requests.get(url, headers=UA, timeout=300, allow_redirects=True)
+    r.raise_for_status()
+    if len(r.content) < 100_000:
+        raise RuntimeError(f"clipe vazio: {fonte}")
+    destino.write_bytes(r.content)
+    return fonte
+
+
+def fundo(clipes, dur, saida, tmp):
+    arqs, fontes = [], []
+    for i, c in enumerate(clipes):
+        p = tmp / f"c{i}.mp4"
+        try:
+            f = baixar_clipe(c, p)
+            if duracao(p) >= 3:
+                arqs.append(p)
+                fontes.append(f)
+        except Exception as e:  # noqa
+            print("clipe ignorado:", c, e)
+    if not arqs:
+        raise RuntimeError("nenhum clipe baixou")
+    n = len(arqs)
+    X = 0.5
+    seg = (dur + X * (n - 1)) / n
+    G = "eq=brightness=-0.07:contrast=1.05:saturation=0.85,colorbalance=rs=0.06:gs=0.01:bs=-0.07:rm=0.05:bm=-0.05,vignette=PI/4.5"
+    P = f"fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
+    ins, flt = [], ""
+    for i, a in enumerate(arqs):
+        d = duracao(a)
+        ss = max(0.0, min(1.5, d - seg - 0.1))
+        ins += ["-stream_loop", "-1" if d < seg + ss else "0", "-ss", f"{ss:.2f}", "-t", f"{seg:.2f}", "-i", str(a)]
+        z = f"scale=w='trunc(1080*(1+0.07*t/{seg:.2f})/2)*2':h=-2:eval=frame,crop=1080:1920"
+        flt += f"[{i}:v]{P},{z},{G},setsar=1,format=yuv420p[v{i}];"
+    ult = "v0"
+    for i in range(1, n):
+        off = i * (seg - X)
+        flt += f"[{ult}][v{i}]xfade=transition=fade:duration={X}:offset={off:.2f}[x{i}];"
+        ult = f"x{i}"
+    flt += f"[{ult}]trim=0:{dur:.2f},fade=t=out:st={dur - 0.7:.2f}:d=0.7[v]"
+    sh("ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", flt, "-map", "[v]", "-an",
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", str(FPS), str(saida))
+    return fontes
+
+
+# ------------------------------------------------------------------ texto
+_fc = {}
+
+
+def font(size, var=b"ExtraBold"):
+    k = (size, var)
+    if k not in _fc:
+        f = ImageFont.truetype(FONTE, size)
+        f.set_variation_by_name(var)
+        _fc[k] = f
+    return _fc[k]
+
+
+def norm(t):
+    return t.lower().strip(".,:;!?\"'“”…")
+
+
+def tw(d, s, f):
+    b = d.textbbox((0, 0), s, font=f)
+    return b[2] - b[0]
+
+
+def line_w(d, l, f):
+    return sum(tw(d, t + " ", f) for t in l) - tw(d, " ", f)
+
+
+def draw_lines(d, lines, y, f, cmap, spacing=20, var=b"ExtraBold"):
+    widest = max(line_w(d, l, f) for l in lines)
+    while widest > MAXW:
+        f = font(f.size - 2, var)
+        widest = max(line_w(d, l, f) for l in lines)
+    for line in lines:
+        x = (W - line_w(d, line, f)) / 2
+        for t in line:
+            d.text((x + 4, y + 5), t, font=f, fill=(0, 0, 0, 160))
+            d.text((x, y), t, font=f, fill=cmap(t), stroke_width=5, stroke_fill=(0, 0, 0))
+            x += tw(d, t + " ", f)
+        y += f.size + spacing
+    return y
+
+
+def small(d, s, y, col=GOLD, size=38):
+    f = font(size, b"Bold")
+    while tw(d, s, f) > MAXW:
+        f = font(f.size - 2, b"Bold")
+    d.text(((W - tw(d, s, f)) / 2, y), s, font=f, fill=col, stroke_width=4, stroke_fill=(0, 0, 0))
+
+
+def wrap(toks, f, d, maxw=820):
+    lines, cur = [], []
+    for t in toks:
+        if cur and tw(d, " ".join(cur + [t]), f) > maxw:
+            lines.append(cur)
+            cur = [t]
+        else:
+            cur.append(t)
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+class Legendas:
+    def __init__(self, r, palavras, limites, dur):
+        self.r = r
+        cores = r.get("cores", {})
+        self.red = {norm(x) for x in cores.get("vermelho", [])}
+        self.gold = {norm(x) for x in cores.get("dourado", [])}
+        self.marca = r.get("marca", "")
+        self.gancho = [l.split() for l in r["gancho"]]
+        self.dur = dur
+        frases = r["frases"]
+        self.hook_end = min(3.0, limites[0][1] + 0.2)
+        ic = [i for i, f in enumerate(frases) if f.get("cta")]
+        self.cta_start = limites[ic[0]][0] if ic else dur + 1
+        self.rotulos = [(limites[i][0], limites[i][1] + 0.3, f["rotulo"]) for i, f in enumerate(frases) if f.get("rotulo")]
+        chunks, cur = [], []
+        for i, fr in enumerate(frases):
+            ws = [w for w in palavras if w["frase"] == i]
+            if not ws or fr.get("cta"):
+                continue
+            if fr.get("legenda"):
+                if cur:
+                    chunks.append(cur)
+                    cur = []
+                chunks.append([{"text": fr["legenda"], "start": ws[0]["start"], "fixo": True}])
+                continue
+            for w in ws:
+                cur.append(w)
+                if len(cur) >= 3 or w["text"][-1] in ".,:;!?":
+                    chunks.append(cur)
+                    cur = []
+            if cur:
+                chunks.append(cur)
+                cur = []
+        chunks = [c for c in chunks if c[0]["start"] >= self.hook_end - 0.01] or chunks
+        for k, c in enumerate(chunks):
+            c[0]["cs"] = c[0]["start"]
+            c[0]["ce"] = chunks[k + 1][0]["start"] if k + 1 < len(chunks) else self.cta_start
+        self.chunks = chunks
+
+    def cor(self, palavra):
+        n = norm(palavra)
+        return RED if n in self.red else GOLD if n in self.gold else WHITE
+
+    def desenhar(self, img, t, cta):
+        d = ImageDraw.Draw(img, "RGBA")
+        if self.marca:
+            small(d, self.marca, 140)
+        if t < self.hook_end:
+            draw_lines(d, self.gancho, 760, font(78, b"Black"), self.cor, 20, b"Black")
+            return img
+        for a, b, txt in self.rotulos:
+            if a <= t < b:
+                small(d, txt, 960 + 270)
+        if t >= self.cta_start and cta:
+            p = 1 + 0.04 * math.sin((t - self.cta_start) * 5)
+            y = draw_lines(d, [cta["texto"].split()], 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
+            if cta.get("sub"):
+                small(d, cta["sub"], y + 20, WHITE)
+            return img
+        act = [c for c in self.chunks if c[0]["cs"] <= t < c[0]["ce"]]
+        if act:
+            c = act[0]
+            if c[0].get("fixo"):
+                toks = c[0]["text"].split()
+                cmap = lambda w: GOLD  # noqa
+            else:
+                toks = [w["text"].upper().strip(",;") for w in c]
+                cm = {w["text"].upper().strip(",;"): self.cor(w["text"]) for w in c}
+                cmap = lambda w: cm.get(w, WHITE)  # noqa
+            age = t - c[0]["cs"]
+            sz = int(72 * (0.88 + 0.12 * min(1, age / 0.12)))
+            f = font(sz)
+            lines = wrap(toks, f, d)
+            h = len(lines) * (sz + 16)
+            draw_lines(d, lines, 960 - h / 2, f, cmap)
+        return img
+
+
+def queimar(bg, saida, leg, dur, cta):
+    dec = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", str(bg), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                           stdout=subprocess.PIPE)
+    enc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                            "-pix_fmt", "yuv420p", str(saida)], stdin=subprocess.PIPE)
+    fs = W * H * 3
+    for k in range(int(dur * FPS)):
+        raw = dec.stdout.read(fs)
+        if len(raw) < fs:
+            break
+        enc.stdin.write(leg.desenhar(Image.frombytes("RGB", (W, H), raw), k / FPS, cta).tobytes())
+    enc.stdin.close()
+    enc.wait()
+    dec.kill()
+
+
+def renderizar(arq):
+    arq = Path(arq)
+    r = json.loads(arq.read_text(encoding="utf-8"))
+    canal = arq.parent.parent
+    slug = arq.stem
+    tmp = canal / "_tmp" / slug
+    tmp.mkdir(parents=True, exist_ok=True)
+    saida = canal / "saida"
+    saida.mkdir(exist_ok=True)
+
+    voz_wav, palavras, limites = narrar(r["frases"], tmp, r.get("voz", "edge:pt-BR-AntonioNeural"))
+    dur = round(limites[-1][1] + 1.6, 2)
+    print(slug, "duração", dur)
+    musica(tmp / "musica.wav", dur + 0.5, sum(map(ord, slug)))
+    usados_arq = canal / "clipes_usados.txt"
+    USADOS.clear()
+    USADOS.update(usados_arq.read_text().split() if usados_arq.exists() else [])
+    fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp)
+    with open(usados_arq, "a") as f:
+        f.write("\n".join(fontes) + "\n")
+    leg = Legendas(r, palavras, limites, dur)
+    cta = r.get("cta") or {}
+    versoes = {"": cta.get("youtube"), "_tiktok": cta.get("tiktok") or cta.get("youtube")}
+    for suf, txt in versoes.items():
+        cc = {"texto": txt, "sub": cta.get("sub")} if txt else None
+        mudo = tmp / f"v{suf}.mp4"
+        queimar(tmp / "bg.mp4", mudo, leg, dur, cc)
+        sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(mudo), "-i", str(voz_wav), "-i", str(tmp / "musica.wav"),
+           "-filter_complex", "[2:a]volume=0.13[m];[1:a]adelay=0|0[v];[v][m]amix=inputs=2:normalize=0:duration=first,"
+                              "apad,atrim=0:%.2f,loudnorm=I=-14:TP=-1.5:LRA=11[a]" % dur,
+           "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+           "-movflags", "+faststart", "-shortest", str(saida / f"{slug}{suf}.mp4"))
+    sh("ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", str(saida / f"{slug}.mp4"), "-frames:v", "1",
+       "-q:v", "3", str(saida / f"{slug}_capa.jpg"))
+    meta = {"titulo": r["titulo"], "descricao": r.get("descricao", ""), "tags": r.get("tags", []),
+            "duracao": dur, "clipes": fontes, "legenda_tiktok": r.get("legenda_tiktok", "")}
+    (saida / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    r["status"] = "renderizado"
+    arq.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run(["rm", "-rf", str(tmp)])
+
+
+if __name__ == "__main__":
+    alvos = sys.argv[1:] or [p for p in sorted(AQUI.glob("*/roteiros/*.json"))
+                             if json.loads(p.read_text(encoding="utf-8")).get("status") == "novo"]
+    falhas = 0
+    for a in alvos:
+        try:
+            renderizar(a)
+        except Exception as e:  # noqa
+            falhas += 1
+            print("FALHOU", a, e)
+    sys.exit(1 if falhas and falhas == len(alvos) else 0)
