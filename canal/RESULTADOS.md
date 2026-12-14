@@ -18,3 +18,12 @@ Inscritos do canal (14/12, 18h): 0
 - Ainda cedo para mudar a fórmula (1 vídeo). Mantendo 40–45 s, 6–7 cenas, gancho na 1ª frase.
 - Fila nova puxada para objetos que todo mundo vê todo dia (para-brisa, pneu) — temas de "olha aí do seu lado", que costumam gerar mais comentários.
 
+
+## Plano de métricas (definido 14/12, a pedido do dono)
+Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média assistida. Metas: média ≥ 90% assistida, curtidas/views ≥ 4%, comentários/views ≥ 0,5%.
+- Duração alvo de 35 a 45 s (acima de 50 s derruba a % assistida). Roteiro com 6 a 7 cenas e frases curtas.
+- 1ª frase = o objeto na tela e a quebra de expectativa ("não é enfeite", "não é falta de força").
+- Fim = pergunta de sim/não (barato de responder → mais comentários → mais distribuição).
+- Toda foto é conferida quadro a quadro antes de postar (já pegamos uma águia no vídeo da caneta).
+- Revisão a cada 5 vídeos: comparar tema × % assistida; dobrar o tema que mais segurar (carro, corpo, avião, casa).
+- Gargalo atual: 1 upload por dia (Windsor grátis).
