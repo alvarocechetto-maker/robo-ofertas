@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 57,
+  "proximo_codigo": 58,
   "ofertas": [
+    {
+      "id": "58256810554",
+      "nome": "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na Parede",
+      "preco": 11.49,
+      "preco_original": 31.92,
+      "desconto": 64,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mlqmel3hubrb47",
+      "link": "https://s.shopee.com.br/3VmX1XLxJo",
+      "vendas": 9198,
+      "nota": 4.7,
+      "loja": "bo.store",
+      "tema": "suporte banheiro",
+      "codigo": 57,
+      "data": "2026-12-14T14:19:21"
+    },
     {
       "id": "58209705072",
       "nome": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
