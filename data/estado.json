@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 60,
+  "proximo_codigo": 61,
   "ofertas": [
+    {
+      "id": "22492675357",
+      "nome": "Novo Guarda Chuva Automático Alta Resistência a Chuvas e Vento Forte Com Proteção UV",
+      "preco": 26.99,
+      "preco_original": 59.98,
+      "desconto": 55,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md27szddhb8ye6",
+      "link": "https://s.shopee.com.br/3VmXulu1uB",
+      "vendas": 35612,
+      "nota": 4.9,
+      "loja": "FELIZ SHOP",
+      "tema": "guarda chuva automático",
+      "codigo": 60,
+      "data": "2026-12-14T19:48:22"
+    },
     {
       "id": "27794250681",
       "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
