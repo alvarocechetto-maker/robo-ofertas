@@ -137,7 +137,7 @@ def quadro(img, pergunta):
     f = ImageFont.truetype(FONTE, 66)
     f.set_variation_by_axes([900]) if hasattr(f, "set_variation_by_axes") else None
     linhas = textwrap.wrap(pergunta.upper(), 22)[:3]
-    y = 150
+    y = 250
     for ln in linhas:
         bw = d.textlength(ln, font=f)
         d.rounded_rectangle(((W - bw) / 2 - 22, y - 8, (W + bw) / 2 + 22, y + 80), 14, fill=(255, 214, 0))
