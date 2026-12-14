@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 61,
+  "proximo_codigo": 62,
   "ofertas": [
+    {
+      "id": "23592590684",
+      "nome": "Mini Umidificador Difusor Aromatizador Egg Portátil Usb Led Aromatizador De Ambiente Purificador De Ar Casa Escritório",
+      "preco": 15.49,
+      "preco_original": 39.72,
+      "desconto": 61,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3arzpv27sx24",
+      "link": "https://s.shopee.com.br/9pgdKS2vtL",
+      "vendas": 25257,
+      "nota": 4.7,
+      "loja": "Kaym Black",
+      "tema": "umidificador",
+      "codigo": 61,
+      "data": "2026-12-14T21:28:24"
+    },
     {
       "id": "22492675357",
       "nome": "Novo Guarda Chuva Automático Alta Resistência a Chuvas e Vento Forte Com Proteção UV",
