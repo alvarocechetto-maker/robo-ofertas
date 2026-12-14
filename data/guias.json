@@ -9,7 +9,7 @@
         "desconto": 27,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
         "link": "https://s.shopee.com.br/2LabclGkV6",
-        "vendas": 15389,
+        "vendas": 15537,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
@@ -21,21 +21,9 @@
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
         "link": "https://s.shopee.com.br/20xlE9I1B4",
-        "vendas": 15184,
+        "vendas": 15599,
         "nota": 4.9,
         "loja": "Britânia Oficial"
-      },
-      {
-        "id": "23598236187",
-        "nome": "Air Fryer Oven Kitchen Art 16L 4 em 1 com Rotisserie KAF16A",
-        "preco": 489.9,
-        "preco_original": 653.2,
-        "desconto": 25,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mtr5jr84tfk73b",
-        "link": "https://s.shopee.com.br/8VBEy5tGzk",
-        "vendas": 4709,
-        "nota": 5.0,
-        "loja": "Philco Oficial"
       },
       {
         "id": "57205646686",
@@ -45,7 +33,7 @@
         "desconto": 21,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
         "link": "https://s.shopee.com.br/1qeL1qIeW5",
-        "vendas": 3962,
+        "vendas": 3912,
         "nota": 4.9,
         "loja": "BESTBYBRASILGOLD"
       },
@@ -57,7 +45,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
         "link": "https://s.shopee.com.br/7AfrNeTHhJ",
-        "vendas": 3716,
+        "vendas": 3717,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
@@ -69,12 +57,24 @@
         "desconto": 11,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
         "link": "https://s.shopee.com.br/1W1UdEJvC3",
-        "vendas": 2808,
+        "vendas": 2802,
         "nota": 4.9,
         "loja": "Le biscuit®"
+      },
+      {
+        "id": "50569492707",
+        "nome": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros Preto",
+        "preco": 179.99,
+        "preco_original": 249.99,
+        "desconto": 28,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muhuerdbaneo71",
+        "link": "https://s.shopee.com.br/7pvYArvoLg",
+        "vendas": 2345,
+        "nota": 4.9,
+        "loja": "Shop.EV"
       }
     ],
-    "atualizado": "2026-12-13"
+    "atualizado": "2026-12-14"
   },
   "escova-secadora": {
     "produtos": [
@@ -86,7 +86,7 @@
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
         "link": "https://s.shopee.com.br/8fUfAPsIrX",
-        "vendas": 2552,
+        "vendas": 2598,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
       },
@@ -98,19 +98,19 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
         "link": "https://s.shopee.com.br/2LabcmGPiP",
-        "vendas": 2441,
+        "vendas": 2425,
         "nota": 4.8,
         "loja": "vipcasa"
       },
       {
         "id": "18397633096",
         "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1 110v e 220v",
-        "preco": 82.99,
-        "preco_original": 197.6,
-        "desconto": 58,
+        "preco": 79.99,
+        "preco_original": 199.97,
+        "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
         "link": "https://s.shopee.com.br/907VZ1r2BZ",
-        "vendas": 1754,
+        "vendas": 1710,
         "nota": 4.7,
         "loja": "Vancron"
       },
@@ -122,7 +122,7 @@
         "desconto": 23,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
         "link": "https://s.shopee.com.br/1CgqUPIS3",
-        "vendas": 1446,
+        "vendas": 1413,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -134,7 +134,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
         "link": "https://s.shopee.com.br/4Vf6ClUAFJ",
-        "vendas": 1466,
+        "vendas": 1556,
         "nota": 4.7,
         "loja": "LINZA Store"
       },
@@ -146,12 +146,12 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
         "link": "https://s.shopee.com.br/W8xRPNOR6",
-        "vendas": 1096,
+        "vendas": 1132,
         "nota": 4.8,
         "loja": "Denyu.br"
       }
     ],
-    "atualizado": "2026-12-13"
+    "atualizado": "2026-12-14"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -163,7 +163,7 @@
         "desconto": 32,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
         "link": "https://s.shopee.com.br/3qPPPYAIiE",
-        "vendas": 10582,
+        "vendas": 10384,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
@@ -175,7 +175,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
         "link": "https://s.shopee.com.br/1gKupZIY6t",
-        "vendas": 7254,
+        "vendas": 7185,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -187,7 +187,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
         "link": "https://s.shopee.com.br/1qeL1sHulu",
-        "vendas": 3631,
+        "vendas": 3653,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
       },
@@ -199,7 +199,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
         "link": "https://s.shopee.com.br/2Vu1p6FNQ6",
-        "vendas": 2808,
+        "vendas": 2790,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
@@ -211,7 +211,7 @@
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
         "link": "https://s.shopee.com.br/1W1UdGJBRo",
-        "vendas": 2786,
+        "vendas": 2766,
         "nota": 4.6,
         "loja": "Galacto Doces"
       },
@@ -223,12 +223,12 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
         "link": "https://s.shopee.com.br/1CgqVOtUf",
-        "vendas": 1994,
+        "vendas": 1991,
         "nota": 4.9,
         "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
-    "atualizado": "2026-12-13"
+    "atualizado": "2026-12-14"
   },
   "perfume-arabe": {
     "produtos": [
@@ -240,7 +240,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
         "link": "https://s.shopee.com.br/2qWsDkvIPe",
-        "vendas": 1029,
+        "vendas": 1053,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -252,7 +252,7 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mwivc0pahvkg18",
         "link": "https://s.shopee.com.br/AUwJLsZglx",
-        "vendas": 477,
+        "vendas": 490,
         "nota": 4.8,
         "loja": "SLX 123"
       },
@@ -264,7 +264,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
         "link": "https://s.shopee.com.br/8VBEyAZivH",
-        "vendas": 434,
+        "vendas": 410,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       },
@@ -276,7 +276,7 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwivc49pr20y5c",
         "link": "https://s.shopee.com.br/7VIhmKdWwr",
-        "vendas": 370,
+        "vendas": 383,
         "nota": 4.7,
         "loja": "SLX loja"
       },
@@ -288,7 +288,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
         "link": "https://s.shopee.com.br/9AQtHdcfBT",
-        "vendas": 336,
+        "vendas": 330,
         "nota": 4.8,
         "loja": "A.star"
       },
@@ -300,12 +300,12 @@
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpj2dr1bery8b8",
         "link": "https://s.shopee.com.br/7KzHa3lkCc",
-        "vendas": 270,
+        "vendas": 278,
         "nota": 4.8,
         "loja": "SW02SHOP"
       }
     ],
-    "atualizado": "2026-12-13"
+    "atualizado": "2026-12-14"
   },
   "potes-hermeticos": {
     "produtos": [
@@ -317,7 +317,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
         "link": "https://s.shopee.com.br/6q30z9w2hc",
-        "vendas": 9978,
+        "vendas": 9800,
         "nota": 5.0,
         "loja": "Electrolux"
       },
@@ -329,7 +329,7 @@
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "link": "https://s.shopee.com.br/6L6kOExwiV",
-        "vendas": 9417,
+        "vendas": 9351,
         "nota": 4.8,
         "loja": "Invention Hunters"
       },
@@ -341,19 +341,19 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
         "link": "https://s.shopee.com.br/7VIhmNtVLo",
-        "vendas": 6415,
+        "vendas": 6338,
         "nota": 4.9,
         "loja": "EM CASA ENCONTRA"
       },
       {
         "id": "58204057552",
         "nome": "Kit 10 Marmitas com Travas 900ml BPAFREE Pote Plástico Freezer Microondas Fitness Refeição Alimento",
-        "preco": 60.99,
-        "preco_original": 80.25,
-        "desconto": 24,
+        "preco": 34.9,
+        "preco_original": 79.32,
+        "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
         "link": "https://s.shopee.com.br/7AfrNlum1i",
-        "vendas": 6101,
+        "vendas": 6046,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -365,7 +365,7 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
         "link": "https://s.shopee.com.br/6fjamqwg2b",
-        "vendas": 8119,
+        "vendas": 7901,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
@@ -377,11 +377,11 @@
         "desconto": 19,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
         "link": "https://s.shopee.com.br/2gDS1VBu9w",
-        "vendas": 4761,
+        "vendas": 4643,
         "nota": 4.9,
         "loja": "SELLNEEDS"
       }
     ],
-    "atualizado": "2026-12-13"
+    "atualizado": "2026-12-14"
   }
 }
