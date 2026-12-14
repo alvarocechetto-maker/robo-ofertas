@@ -6,8 +6,12 @@
 2. ANTI-REPETIÇÃO (o YouTube não monetiza conteúdo repetitivo produzido em massa): nunca reutilizar clipe já usado no canal — os IDs da era do computador foram acrescentados a clipes_usados.txt nesta data. Além disso, cada Short precisa diferir do anterior em: cena de abertura (tipo de paisagem diferente), filósofo citado (não repetir o mesmo autor em 2 Shorts seguidos) e estrutura da 1ª frase (alternar pergunta / afirmação / "Quem…"). Verificação: comparar com a última linha da tabela de temas antes de renderizar.
    Dado: o Short de 15/12 ("celular") reusou pexels 20488159, 9911357 e 15787200, os mesmos de 10/12 (comparação) e do post de 11/12; 3 dos 5 Shorts da semana usaram "escravo/preso" + homem de costas ao pôr do sol.
 
+3. RETENÇÃO: texto falado de 25–35 s e a "virada" + citação antes da metade do vídeo; cortar frases de transição. Meta: ≥ 75% assistida. Verificação: duração da narração ≤ 35 s e a citação começa antes de 50% do tempo.
+   Dado: todos os Shorts da semana com ≥ 75% assistida tiveram 5–11 compartilhamentos e +3 a +13 inscritos ("Quem não domina" 79%, "Você vive preso" 139%, "Você não precisa ter tudo" 131%); os dois com ~59% ("comparação", "Guarde o seu coração") tiveram 0 compartilhamentos e 0–1 inscrito.
+Obs. (não é regra; horários e frequência não são mudados por este relatório): nos dias com 2–3 Shorts (08/12 e 10/12) o 2º/3º vídeo do dia ficou em 204–325 views; nos dias com 1 só, 1.400–2.200.
+
 ## Histórico de ajustes
-- 14/12: (1) gancho de controle/domínio em 2ª pessoa; (2) anti-repetição de clipes, abertura, filósofo e estrutura. Avaliar em 21/12: views médias e compartilhamentos/1.000 dos Shorts de 17–20/12 vs. média ~1.700 / ~5 por mil dos vencedores.
+- 14/12: (1) gancho de controle/domínio em 2ª pessoa; (2) anti-repetição de clipes, abertura, filósofo e estrutura; (3) 25–35 s com meta ≥ 75% assistida. Avaliar em 21/12: views médias e compartilhamentos/1.000 dos Shorts de 17–20/12 vs. média ~1.700 / ~5 por mil dos vencedores.
 
 Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO vídeo cinematográfico vai para YouTube e TikTok (só a tela final muda quando há chamada de inscrição; preto e dourado aposentado no TikTok) — YouTube @puramentee + TikTok "Puramente estoico" (@puramenteee).
 
