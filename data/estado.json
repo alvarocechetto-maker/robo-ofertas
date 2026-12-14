@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 59,
+  "proximo_codigo": 60,
   "ofertas": [
+    {
+      "id": "27794250681",
+      "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "preco": 16.9,
+      "preco_original": 33.14,
+      "desconto": 49,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
+      "link": "https://s.shopee.com.br/AAJTqOl3Zz",
+      "vendas": 19129,
+      "nota": 4.8,
+      "loja": "Nosso Lar Enxovais",
+      "tema": "jogo de lençol",
+      "codigo": 59,
+      "data": "2026-12-14T17:55:00"
+    },
     {
       "id": "58219171745",
       "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v / 220v-Marca LL",
