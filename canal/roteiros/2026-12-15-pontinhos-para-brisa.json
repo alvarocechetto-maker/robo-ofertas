@@ -13,33 +13,33 @@
  ],
  "cenas": [
   {
-   "texto": "Olha a borda do para-brisa do seu carro. Tem uma faixa preta cheia de pontinhos. Não é enfeite.",
-   "busca": "windshield"
+   "texto": "Olha a borda do para-brisa do seu carro: uma faixa preta cheia de pontinhos. Não é enfeite.",
+   "busca": "car windshield"
   },
   {
-   "texto": "Essa faixa é uma tinta cerâmica, impressa no vidro e queimada no forno. Ela vira parte do vidro.",
-   "busca": "windscreen"
+   "texto": "É uma tinta cerâmica, impressa no vidro e queimada no forno. Vira parte do vidro.",
+   "busca": "screen printing"
   },
   {
-   "texto": "O para-brisa é colado na carroceria com uma cola forte de poliuretano. E o sol estraga essa cola com o tempo.",
-   "busca": "windscreen replacement"
+   "texto": "O para-brisa é colado na carroceria com poliuretano. E o sol estraga essa cola com o tempo.",
+   "busca": "polyurethane sealant"
   },
   {
-   "texto": "A faixa preta funciona como um protetor solar: bloqueia os raios ultravioleta e de quebra esconde a cola.",
+   "texto": "A faixa preta é um protetor solar: bloqueia o ultravioleta e ainda esconde a cola.",
    "busca": "car windshield sunlight"
   },
   {
-   "texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado. A parte preta esquenta mais que o vidro limpo.",
-   "busca": "glass bending furnace"
+   "texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado, e a parte preta esquenta mais.",
+   "busca": "glass furnace"
   },
   {
-   "texto": "Os pontinhos vão diminuindo para o calor mudar aos poucos. Sem eles, o vidro podia ficar com distorção na borda.",
-   "busca": "car windscreen"
+   "texto": "Os pontinhos diminuem aos poucos para o calor mudar devagar. Sem eles, a borda podia distorcer.",
+   "busca": "halftone dots"
   },
   {
-   "texto": "Agora você não vai mais olhar para o para-brisa do mesmo jeito. Você já tinha reparado nisso? Responde sim ou não!",
+   "texto": "Você já tinha reparado nisso? Responde sim ou não!",
    "busca": "car dashboard windshield view"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
