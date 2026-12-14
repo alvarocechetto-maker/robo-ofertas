@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import textwrap
+import time
 from pathlib import Path
 
 import requests
@@ -95,7 +96,16 @@ def pegar_imagem(cena, usados):
         ii = (p.get("imageinfo") or [{}])[0]
         if not ii.get("thumburl") or p["title"] in usados or "jpeg" not in ii.get("mime", "") and "png" not in ii.get("mime", ""):
             continue
-        img = Image.open(io.BytesIO(requests.get(ii["thumburl"], headers=UA, timeout=60).content)).convert("RGB")
+        img = None
+        for tentativa in range(3):
+            try:
+                r = requests.get(ii["thumburl"], headers=UA, timeout=60)
+                img = Image.open(io.BytesIO(r.content)).convert("RGB")
+                break
+            except Exception:
+                time.sleep(3 * (tentativa + 1))
+        if img is None:
+            continue
         if min(img.size) < 400:
             continue
         md = ii.get("extmetadata", {})
@@ -244,8 +254,15 @@ def render(arq_roteiro):
 def main():
     alvos = [Path(a) for a in sys.argv[1:]] or sorted(
         p for p in ROTEIROS.glob("*.json") if json.loads(p.read_text(encoding="utf-8")).get("status") == "novo")
+    falhas = 0
     for a in alvos:
-        render(a)
+        try:
+            render(a)
+        except Exception as e:
+            falhas += 1
+            print("FALHOU", a, e)
+    if falhas == len(alvos) and alvos:
+        sys.exit(1)
     if not alvos:
         print("nenhum roteiro novo")
 
