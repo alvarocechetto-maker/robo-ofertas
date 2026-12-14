@@ -1,5 +1,14 @@
 # PuraMente — Estado do pipeline diário de Shorts
 
+## AJUSTES DA SEMANA (relatório de 14/12) — as tarefas seguem esta seção ACIMA das outras instruções
+1. GANCHO = confronto curto sobre CONTROLE/DOMÍNIO, em 2ª pessoa, até 6 palavras, com verbo de domínio no próprio gancho (controla, domina, prende, manda em você, decide por você). Proibido gancho abstrato/emocional sem esse verbo (tipo "Sua ansiedade está mentindo", "Guarde o seu coração"). Verificação: o título tem "você/te" + verbo de domínio.
+   Dado: "Quem não domina a si mesmo vira escravo" 2.238 views, 11 compart., +13 inscritos; "Você vive preso e nem percebe" 1.434, 10 compart., +7; "Quem te irrita, te controla" 1.427 → média ~1.700. Contra: "Sua ansiedade está mentindo" 205, "Guarde o seu coração" 227, "Você é escravo da comparação" 325 → média ~250 e 0 compartilhamentos. (Obs.: comparação tinha a palavra "escravo" mas saiu no mesmo dia de outro Short; o padrão vencedor é o gancho de controle + dia sem outro Short.)
+2. ANTI-REPETIÇÃO (o YouTube não monetiza conteúdo repetitivo produzido em massa): nunca reutilizar clipe já usado no canal — os IDs da era do computador foram acrescentados a clipes_usados.txt nesta data. Além disso, cada Short precisa diferir do anterior em: cena de abertura (tipo de paisagem diferente), filósofo citado (não repetir o mesmo autor em 2 Shorts seguidos) e estrutura da 1ª frase (alternar pergunta / afirmação / "Quem…"). Verificação: comparar com a última linha da tabela de temas antes de renderizar.
+   Dado: o Short de 15/12 ("celular") reusou pexels 20488159, 9911357 e 15787200, os mesmos de 10/12 (comparação) e do post de 11/12; 3 dos 5 Shorts da semana usaram "escravo/preso" + homem de costas ao pôr do sol.
+
+## Histórico de ajustes
+- 14/12: (1) gancho de controle/domínio em 2ª pessoa; (2) anti-repetição de clipes, abertura, filósofo e estrutura. Avaliar em 21/12: views médias e compartilhamentos/1.000 dos Shorts de 17–20/12 vs. média ~1.700 / ~5 por mil dos vencedores.
+
 Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO vídeo cinematográfico vai para YouTube e TikTok (só a tela final muda quando há chamada de inscrição; preto e dourado aposentado no TikTok) — YouTube @puramentee + TikTok "Puramente estoico" (@puramenteee).
 
 > 13/12 (execução agendada 09:23 BRT): seguido o aviso — não foi criado outro Short; só o TikTok de "Raiva" foi agendado (versão cinematográfica). Domingo 13/12 está completo.
