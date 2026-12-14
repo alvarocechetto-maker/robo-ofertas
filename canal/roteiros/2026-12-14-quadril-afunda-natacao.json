@@ -13,31 +13,31 @@
  ],
  "cenas": [
   {
-   "texto": "Você começa a nadar e, de repente, o quadril e as pernas afundam. Não é falta de força.",
+   "texto": "Você começa a nadar e o quadril afunda. Não é falta de força.",
    "busca": "freestyle swimmer pool"
   },
   {
-   "texto": "O culpado é o seu pulmão. Cheio de ar, ele funciona como uma boia no seu peito e empurra a parte de cima do corpo para a superfície.",
+   "texto": "O culpado é o pulmão. Cheio de ar, ele vira uma boia no seu peito e empurra o tronco para cima.",
    "busca": "human lungs illustration"
   },
   {
-   "texto": "Só que o peso do corpo fica concentrado mais para baixo, perto do quadril. Pernas têm músculo e osso, e afundam com facilidade.",
+   "texto": "Só que o peso fica mais para baixo, perto do quadril. Pernas têm músculo e osso, e afundam fácil.",
    "busca": "swimmer underwater legs"
   },
   {
-   "texto": "Com a boia num ponto e o peso em outro, o corpo gira na água, como uma gangorra. O peito sobe e as pernas descem.",
+   "texto": "Boia num ponto, peso em outro: o corpo gira como uma gangorra. O peito sobe e as pernas descem.",
    "busca": "seesaw playground"
   },
   {
-   "texto": "E quando você levanta a cabeça para respirar, a gangorra pende ainda mais, e o quadril vai para o fundo.",
+   "texto": "E quando você levanta a cabeça para respirar, a gangorra pende ainda mais.",
    "busca": "freestyle swimming"
   },
   {
-   "texto": "O truque dos nadadores: cabeça alinhada olhando para baixo, um braço sempre à frente e soltar o ar devagar. Assim o corpo fica reto.",
+   "texto": "O truque: cabeça alinhada olhando para baixo, um braço sempre à frente e soltar o ar devagar.",
    "busca": "swimmer underwater"
   },
   {
-   "texto": "Agora você sabe por que a natação é tão difícil no começo. O seu quadril também afunda? Conta aqui!",
+   "texto": "O seu quadril também afunda quando você nada? Responde sim ou não!",
    "busca": "swimming pool lanes"
   }
  ],

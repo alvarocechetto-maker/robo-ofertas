@@ -25,16 +25,16 @@
   },
   {
    "texto": "Se a tampa entala na garganta, o furinho deixa o ar continuar passando até a pessoa receber ajuda.",
-   "busca": "human trachea anatomy"
+   "busca": "human throat larynx anatomy"
   },
   {
    "texto": "Isso virou regra: uma norma internacional, a ISO onze mil quinhentos e quarenta, exige tampas com passagem de ar.",
-   "busca": "Bic Cristal pen"
+   "busca": "ballpoint pens"
   },
   {
-   "texto": "Então da próxima vez que você ver esse furinho, já sabe: ele está ali por segurança. Qual objeto a gente explica no próximo vídeo?",
-   "busca": "pen caps colorful"
+   "texto": "Então esse furinho está ali por segurança. Você já sabia disso? Responde sim ou não!",
+   "busca": "pen cap"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

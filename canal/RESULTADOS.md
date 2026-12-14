@@ -9,4 +9,12 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Views | Curtidas | Inscritos ganhos | Observação |
 |---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | — | — | — | 1º vídeo |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 80 | 4 | 0 | 1º vídeo; 0 comentários; retenção ainda não liberada pelo YouTube (leva ~48 h) |
+
+Inscritos do canal (14/12, 18h): 0
+
+## Aprendizados (atualizado 14/12)
+- Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
+- Ainda cedo para mudar a fórmula (1 vídeo). Mantendo 40–45 s, 6–7 cenas, gancho na 1ª frase.
+- Fila nova puxada para objetos que todo mundo vê todo dia (para-brisa, pneu) — temas de "olha aí do seu lado", que costumam gerar mais comentários.
+

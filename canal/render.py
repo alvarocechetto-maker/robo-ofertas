@@ -70,16 +70,17 @@ def duracao(arq):
 
 # ------------------------------------------------------------------ imagens
 def _api(params):
-    for tentativa in range(4):
+    r = None
+    for tentativa in range(8):
         try:
             r = requests.get(COMMONS, headers=UA, timeout=30, params=params)
             j = r.json()
             if "error" not in j:
                 return j
-            print("commons erro:", j["error"])
+            print("commons erro:", j["error"].get("code"))
         except Exception as e:
             print("commons falhou:", getattr(r, "status_code", "?"), str(e)[:120])
-        time.sleep(5 * (tentativa + 1))
+        time.sleep(8 * (tentativa + 1))  # "cirrussearch-too-busy" passa com espera maior
     return {}
 
 
@@ -225,12 +226,19 @@ def render(arq_roteiro):
     tmp = TMP / slug
     tmp.mkdir(parents=True, exist_ok=True)
     usados, creditos, partes, todas_palavras, t0 = set(), [], [], [], 0.0
-    ultimo_img = None
+    ultimo_img, sem_foto = None, []
     for i, cena in enumerate(rot["cenas"]):
         mp3 = tmp / f"c{i}.mp3"
         pal = falar(cena["texto"], mp3)
         dur = duracao(mp3) + 0.15
         img, cred = pegar_imagem(cena, usados)
+        for extra in range(2):  # busca do Commons às vezes fica "too busy": espera e tenta de novo
+            if img is not None:
+                break
+            time.sleep(45)
+            img, cred = pegar_imagem(cena, usados)
+        if img is None:
+            sem_foto.append(i)
         print(f"cena {i}: {'foto ok' if img else 'SEM FOTO'} ({cena.get('busca')})")
         if img is None:
             img = ultimo_img or Image.new("RGB", (W, 1100), (30, 30, 30))
@@ -276,7 +284,13 @@ def render(arq_roteiro):
     meta = {"titulo": rot["titulo"][:100], "descricao": desc[:4900], "tags": rot.get("tags", []),
             "duracao": round(total, 1), "arquivo": f"canal/saida/{slug}.mp4"}
     (SAIDA / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
-    rot["status"] = "renderizado"
+    # cena sem foto repetiria a imagem anterior: fica "novo" para renderizar de novo no próximo push
+    rot["status"] = "renderizado" if not sem_foto else "novo"
+    if sem_foto:
+        rot["sem_foto"] = sem_foto
+        print("ATENÇÃO: cenas sem foto", sem_foto, "- roteiro continua 'novo'")
+    else:
+        rot.pop("sem_foto", None)
     Path(arq_roteiro).write_text(json.dumps(rot, ensure_ascii=False, indent=1), encoding="utf-8")
     print("ok", final, f"{total:.1f}s", f"{final.stat().st_size / 1e6:.1f} MB")
 
