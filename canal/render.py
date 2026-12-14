@@ -69,18 +69,32 @@ def duracao(arq):
 
 
 # ------------------------------------------------------------------ imagens
+def _api(params):
+    for tentativa in range(4):
+        try:
+            r = requests.get(COMMONS, headers=UA, timeout=30, params=params)
+            j = r.json()
+            if "error" not in j:
+                return j
+            print("commons erro:", j["error"])
+        except Exception as e:
+            print("commons falhou:", getattr(r, "status_code", "?"), str(e)[:120])
+        time.sleep(5 * (tentativa + 1))
+    return {}
+
+
 def commons_info(titulos):
-    r = requests.get(COMMONS, headers=UA, timeout=30, params={
+    r = _api({
         "action": "query", "format": "json", "titles": "|".join(titulos), "prop": "imageinfo",
-        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1400}).json()
+        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1400})
     return list(r.get("query", {}).get("pages", {}).values())
 
 
 def commons_busca(termo, n=6):
-    r = requests.get(COMMONS, headers=UA, timeout=30, params={
+    r = _api({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime",
-        "iiurlwidth": 1400}).json()
+        "iiurlwidth": 1400})
     pags = list(r.get("query", {}).get("pages", {}).values())
     return sorted(pags, key=lambda p: p.get("index", 99))
 
@@ -102,7 +116,8 @@ def pegar_imagem(cena, usados):
                 r = requests.get(ii["thumburl"], headers=UA, timeout=60)
                 img = Image.open(io.BytesIO(r.content)).convert("RGB")
                 break
-            except Exception:
+            except Exception as e:
+                print("imagem falhou:", p["title"], getattr(r, "status_code", "?"), str(e)[:80])
                 time.sleep(3 * (tentativa + 1))
         if img is None:
             continue
@@ -136,7 +151,15 @@ def quadro(img, pergunta):
     d = ImageDraw.Draw(fundo)
     f = ImageFont.truetype(FONTE, 66)
     f.set_variation_by_axes([900]) if hasattr(f, "set_variation_by_axes") else None
-    linhas = textwrap.wrap(pergunta.upper(), 22)[:3]
+    palavras, linhas, atual = pergunta.upper().split(), [], ""
+    for w in palavras:
+        t = (atual + " " + w).strip()
+        if d.textlength(t, font=f) > W - 140 and atual:
+            linhas.append(atual)
+            atual = w
+        else:
+            atual = t
+    linhas = (linhas + [atual])[:3]
     y = 250
     for ln in linhas:
         bw = d.textlength(ln, font=f)
@@ -202,6 +225,7 @@ def render(arq_roteiro):
         pal = falar(cena["texto"], mp3)
         dur = duracao(mp3) + 0.15
         img, cred = pegar_imagem(cena, usados)
+        print(f"cena {i}: {'foto ok' if img else 'SEM FOTO'} ({cena.get('busca')})")
         if img is None:
             img = ultimo_img or Image.new("RGB", (W, 1100), (30, 30, 30))
         else:
