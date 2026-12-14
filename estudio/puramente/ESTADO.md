@@ -142,3 +142,11 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Contador da chamada de inscrição: 14/12 foi a 3ª (COM chamada). Recomeça: qui 17/12 = 1ª (sem), sáb 19/12 = 2ª (sem), dom 20/12 = 3ª (COM).
 - Obs.: a narração diz "Inscreva-se no PuraMente" também no TikTok (só a tela muda para SIGA O PERFIL).
 - Atenção qui 17/12: não repetir gratidão/reclamar/oração nem raiva (13/12).
+
+## 14/12 (noite) — MUDANÇA PARA A NUVEM (pedido do usuário: poder desligar o computador)
+- A partir de agora tudo roda sem o PC: roteiro pela tarefa agendada, vídeo pelo GitHub Actions (estudio/render_short.py, workflow "Estudio"), postagem pelo vidIQ. Ver estudio/COMO_FUNCIONA.md.
+- Voz: edge-tts pt-BR-AntonioNeural (grátis, sem limite) substitui ElevenLabs/CapCut. Música: trilha original sintetizada no render.
+- Pasta antiga C:\Users\User\Downloads\puramente_pipeline fica só como arquivo; este ESTADO.md no repositório passa a ser o oficial.
+- Sem API para: comentário fixado, "Vídeo relacionado" e posts da aba Posts — essas partes saíram das tarefas.
+- 15/12 (série prisões invisíveis, 2ª, SEM chamada de inscrição): "Você não usa o celular. Ele usa você" — Sêneca (brevidade da vida) + 1 Coríntios 6:12; clipes mixkit:319, pexels:20488159, 9911357, 15787200; 36 s; vidIQ: rascunho 18f31d9d-b415-40f9-b026-0a176dd073e7 programado para 15/12 19:00 (aguardando verificação do YouTube no vidIQ pelo dono).
+- Contadores: série prisões invisíveis → 3ª = 18/12 (COM chamada). Shorts seg/qui/sáb/dom → qui 17/12 = 1ª (sem), sáb 19/12 = 2ª (sem), dom 20/12 = 3ª (COM).
