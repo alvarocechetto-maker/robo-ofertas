@@ -41,11 +41,5 @@
    "busca": "car dashboard windshield view"
   }
  ],
- "status": "novo",
- "sem_foto": [
-  0,
-  1,
-  2,
-  5
- ]
+ "status": "renderizado"
 }
