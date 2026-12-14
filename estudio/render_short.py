@@ -52,14 +52,21 @@ def sh(*a):
 
 
 def duracao(arq):
-    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(arq)],
-                                capture_output=True, text=True).stdout.strip())
+    for ent in ("format=duration", "stream=duration"):
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", ent, "-of", "csv=p=0", str(arq)],
+                             capture_output=True, text=True).stdout.split()
+        for v in out:
+            try:
+                return float(v.strip(","))
+            except ValueError:
+                pass
+    raise RuntimeError(f"sem duração: {arq}")
 
 
 # ------------------------------------------------------------------ voz
 async def _edge(texto, mp3, voz):
     import edge_tts
-    com = edge_tts.Communicate(texto, voz, rate="-4%", pitch="-6Hz", boundary="WordBoundary")
+    com = edge_tts.Communicate(texto, voz, rate="+3%", pitch="-6Hz", boundary="WordBoundary")
     pal = []
     with open(mp3, "wb") as f:
         async for ch in com.stream():
@@ -202,10 +209,14 @@ def mixkit_busca(termo):
 def baixar_clipe(fonte, destino):
     if fonte.startswith("busca:"):
         ids = mixkit_busca(fonte.split(":", 1)[1])
-        if not ids:
-            raise RuntimeError(f"nada no Mixkit para {fonte}")
-        fonte = f"mixkit:{ids[0]}"
-        print("  busca ->", fonte)
+        for n in ids[:8]:
+            try:
+                f = baixar_clipe(f"mixkit:{n}", destino)
+                print("  busca ->", f)
+                return f
+            except Exception as e:  # noqa
+                print("  mixkit falhou:", n, e)
+        raise RuntimeError(f"nada no Mixkit para {fonte}")
     USADOS.add(fonte)
     if fonte.startswith("pexels:"):
         url = f"https://www.pexels.com/download/video/{fonte.split(':', 1)[1]}/"
@@ -215,7 +226,11 @@ def baixar_clipe(fonte, destino):
     else:
         url = fonte
     r = requests.get(url, headers=UA, timeout=300, allow_redirects=True)
+    if r.status_code == 403 and "-1080.mp4" in url:
+        r = requests.get(url.replace("-1080.mp4", "-720.mp4"), headers=UA, timeout=300)
     r.raise_for_status()
+    if not r.headers.get("content-type", "video").startswith(("video", "application/octet")):
+        raise RuntimeError(f"não é vídeo: {fonte} {r.headers.get('content-type')}")
     if len(r.content) < 100_000:
         raise RuntimeError(f"clipe vazio: {fonte}")
     destino.write_bytes(r.content)

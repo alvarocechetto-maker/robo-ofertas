@@ -64,12 +64,12 @@
   "sub": "que vive preso na tela"
  },
  "clipes": [
-  "busca:using phone night",
+  "busca:phone screen dark",
   "pexels:12391271",
-  "busca:sunrise mountain",
   "pexels:20488159",
+  "pexels:9911357",
   "pexels:15787200"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
