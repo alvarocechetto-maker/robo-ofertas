@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 67,
+  "proximo_codigo": 68,
   "ofertas": [
+    {
+      "id": "23398127241",
+      "nome": "Papel de Parede Madeira 3D 5m x 45cm Autoadesivo Removível Fácil Aplicação Lavável Para Móveis Paredes Geladeira",
+      "preco": 17.99,
+      "preco_original": 51.4,
+      "desconto": 65,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mnno4m7wiayo70",
+      "link": "https://s.shopee.com.br/AUwLzKlMgS",
+      "vendas": 21679,
+      "nota": 4.9,
+      "loja": "LSCC-SHOP1",
+      "tema": "papel de parede adesivo",
+      "codigo": 67,
+      "data": "2026-12-15T19:51:46"
+    },
     {
       "id": "58209701577",
       "nome": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas Calisul",
