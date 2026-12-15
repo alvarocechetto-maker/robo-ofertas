@@ -9,9 +9,10 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Views | Curtidas | Inscritos ganhos | Observação |
 |---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 80 | 4 | 0 | 1º vídeo; 0 comentários; retenção ainda não liberada pelo YouTube (leva ~48 h) |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 622 | 13 | n/d | 0 comentários; leitura de 15/12, ~27 h no ar; retenção e inscritos por vídeo ainda não liberados |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | — | — | — | Publicado hoje; primeira leitura na próxima execução |
 
-Inscritos do canal (14/12, 18h): 0
+Inscritos do canal (15/12, 17h): 2
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -27,3 +28,11 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Toda foto é conferida quadro a quadro antes de postar (já pegamos uma águia no vídeo da caneta).
 - Revisão a cada 5 vídeos: comparar tema × % assistida; dobrar o tema que mais segurar (carro, corpo, avião, casa).
 - Gargalo atual: 1 upload por dia (Windsor grátis).
+
+## Aprendizados (atualizado 15/12)
+- Janela do avião: de 80 para 622 views em um dia. Curtidas/views caíram de 5% para 2,1% (meta: 4%) e segue sem comentários. Com um vídeo só, ainda não dá para concluir nada sobre a fórmula.
+- Retenção: o YouTube ainda não devolveu dados. É a métrica que decide o próximo ajuste.
+- Fotos: a primeira cena precisa mostrar o objeto da pergunta. A caneta abria com canetas sem tampa e o pneu com marcas no chão; corrigidos, junto com 2 cenas do para-brisa.
+- Texto da caneta corrigido: a ISO 11540 aceita tampa ventilada OU grande demais para entalar (antes dizia que exigia furo).
+- Toda pergunta final da fila agora é de sim/não ou de duas opções.
+- Novos na fila: bueiro redondo (objeto de rua) e avião branco (testa se o tema avião repete o resultado).
