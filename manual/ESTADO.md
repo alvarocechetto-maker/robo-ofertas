@@ -8,13 +8,15 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 |---|---|---|
 | 15/12 19:00 | Golpe "Oi mãe" | programado |
 | 16/12 12:00 | Air fryer | programado (adiantado do dia 19) |
-| 18/12 12:00 | Filtro do ar-condicionado (2026-12-18-ar-condicionado) | falta enviar |
-| 19/12 10:00 | Pia entupida (2026-12-16-pia-entupida) | falta enviar |
-| 20/12 18:00 | Vaso vazando | falta enviar |
-| 21/12 12:00 | Bucha e broca | falta enviar |
+| 18/12 12:00 | Filtro do ar-condicionado (2026-12-18-ar-condicionado) | programado (enviado 15/12) |
+| 19/12 10:00 | Pia entupida (2026-12-16-pia-entupida) | programado (enviado 15/12) |
+| 20/12 18:00 | Vaso vazando | programado (enviado 15/12) |
+| 21/12 12:00 | Bucha e broca | programado (enviado 15/12) |
 | 22/12 19:00 | Banco nunca liga | programado |
-| 23/12 12:00 | Geladeira, teste da folha | falta enviar |
-| 25/12 12:00 | Tapar furo na parede | falta enviar |
+| 23/12 12:00 | Geladeira, teste da folha | programado (enviado 15/12) |
+| 25/12 12:00 | Tapar furo na parede | programado (enviado 15/12) |
 | 26/12 10:00 | Registrato | tarefa própria envia |
 
-Envio pelo Studio travou em 15/12 12:27: "O limite diário de envios foi alcançado" (24 h).
+Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado às 15:48; os 6 entraram.
+
+IDs: ar qYrkj8RuKAA, pia vVGCNxH1eLU, vaso OGGoiV6YPyI, broca _qQWnLUtPkg, geladeira EJyLnRi4nmQ, furo XdztdWvDGxI.
