@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 66,
+  "proximo_codigo": 67,
   "ofertas": [
+    {
+      "id": "58209701577",
+      "nome": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas Calisul",
+      "preco": 16.49,
+      "preco_original": 31.71,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
+      "link": "https://s.shopee.com.br/5Auqq9O8uH",
+      "vendas": 15775,
+      "nota": 4.9,
+      "loja": "Marca Texto e Papel Fotográfico",
+      "tema": "percarbonato tira manchas",
+      "codigo": 66,
+      "data": "2026-12-15T17:48:14"
+    },
     {
       "id": "23794938691",
       "nome": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
