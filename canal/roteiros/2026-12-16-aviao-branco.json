@@ -15,12 +15,12 @@
   {
    "texto": "Quase todo avião de passageiro é branco. E não é para ficar bonito.",
    "busca": "white airliner",
-   "arquivo": "File:Boeing 747-400 Dreamliner livery.jpg"
+   "arquivo": "File:Boeing 777 above clouds, crop.jpg"
   },
   {
    "texto": "O primeiro motivo é o sol. O branco reflete a luz, e o avião esquenta menos parado no pátio e voando lá em cima.",
    "busca": "airliner above clouds",
-   "arquivo": "File:Boeing 777 above clouds, crop.jpg"
+   "arquivo": "File:Thai Airways aircraft new paint design.JPG"
   },
   {
    "texto": "O segundo é segurança. No fundo branco, vazamento de óleo, rachadura e amassado aparecem muito mais.",
@@ -30,7 +30,7 @@
   {
    "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião grande pode custar centenas de milhares de dólares.",
    "busca": "aircraft painting airliner paint",
-   "arquivo": "File:Thai Airways aircraft new paint design.JPG"
+   "arquivo": "File:Boeing 747-400 Dreamliner livery.jpg"
   },
   {
    "texto": "E tem mais: cerca de metade dos aviões comerciais é alugada. Com a base branca, é só trocar a marca da companhia.",
@@ -43,5 +43,5 @@
    "arquivo": "File:Air New Zealand, Boeing 787-9 ZK-NZE 'All Blacks' NRT (27091961041).jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
