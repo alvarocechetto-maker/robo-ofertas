@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 68,
+  "proximo_codigo": 69,
   "ofertas": [
+    {
+      "id": "23898692172",
+      "nome": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
+      "preco": 57.77,
+      "preco_original": 115.54,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwy-mbw84yf3pvcl00",
+      "link": "https://s.shopee.com.br/1qeP7TWcsw",
+      "vendas": 24842,
+      "nota": 4.8,
+      "loja": "LUZORA",
+      "tema": "ventilador",
+      "codigo": 68,
+      "data": "2026-12-15T21:32:57"
+    },
     {
       "id": "23398127241",
       "nome": "Papel de Parede Madeira 3D 5m x 45cm Autoadesivo Removível Fácil Aplicação Lavável Para Móveis Paredes Geladeira",
