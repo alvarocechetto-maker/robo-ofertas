@@ -29,16 +29,21 @@
   },
   {
    "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião grande pode custar centenas de milhares de dólares.",
-   "busca": "aircraft painting airliner paint"
+   "busca": "aircraft painting airliner paint",
+   "arquivo": "File:Boeing 747-346, Japan Airlines - JAL Reso`cha AN0309058.jpg"
   },
   {
    "texto": "E tem mais: cerca de metade dos aviões comerciais é alugada. Com a base branca, é só trocar a marca da companhia.",
-   "busca": "airliners parked airport"
+   "busca": "airliners parked airport",
+   "arquivo": "File:Scandinavian airliners Oslo Gardermoen 2024 (01).jpg"
   },
   {
    "texto": "Você entraria num avião todo preto? Responde sim ou não!",
    "busca": "black airplane Air New Zealand all blacks"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  5
+ ]
 }
