@@ -12,6 +12,7 @@ Voz: edge-tts (grátis). Imagens: Wikimedia Commons (licenças livres, créditos
 Saída: canal/saida/<slug>.mp4 + <slug>.json (título, descrição com créditos, tags)
 """
 import asyncio
+import hashlib
 import io
 import json
 import re
@@ -29,6 +30,7 @@ RAIZ = AQUI.parent
 ROTEIROS = AQUI / "roteiros"
 SAIDA = AQUI / "saida"
 TMP = AQUI / "_tmp"
+FOTOS = SAIDA / "fotos"  # cache: foto já baixada não é pedida de novo ao Commons
 FONTE = str(RAIZ / "fonts" / "Montserrat.ttf")
 TRILHA = RAIZ / "assets" / "trilha2.wav"
 VOZ = "pt-BR-AntonioNeural"
@@ -87,7 +89,7 @@ def _api(params):
 def commons_info(titulos):
     r = _api({
         "action": "query", "format": "json", "titles": "|".join(titulos), "prop": "imageinfo",
-        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1400})
+        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1280})
     return list(r.get("query", {}).get("pages", {}).values())
 
 
@@ -95,7 +97,7 @@ def commons_busca(termo, n=6):
     r = _api({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime",
-        "iiurlwidth": 1400})
+        "iiurlwidth": 1280})
     pags = list(r.get("query", {}).get("pages", {}).values())
     return sorted(pags, key=lambda p: p.get("index", 99))
 
@@ -104,7 +106,17 @@ def limpo(html_txt):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html_txt or "")).strip()
 
 
+def _cache(titulo):
+    return FOTOS / (hashlib.sha1(titulo.encode("utf-8")).hexdigest()[:16] + ".jpg")
+
+
 def pegar_imagem(cena, usados):
+    arq = cena.get("arquivo")
+    if arq and arq not in usados:
+        jpg = _cache(arq)
+        if jpg.exists() and jpg.with_suffix(".txt").exists():
+            usados.add(arq)
+            return Image.open(jpg).convert("RGB"), jpg.with_suffix(".txt").read_text(encoding="utf-8")
     cands = commons_info([cena["arquivo"]]) if cena.get("arquivo") else []
     if not cands or not (cands[0].get("imageinfo") and cands[0]["title"] not in usados):
         cands += commons_busca(cena.get("busca") or cena["texto"][:60])
@@ -118,7 +130,10 @@ def pegar_imagem(cena, usados):
                 time.sleep(1.5)
                 r = requests.get(ii["thumburl"], headers=UA, timeout=60)
                 if r.status_code == 429:
-                    time.sleep(15 * (tentativa + 1))
+                    espera = r.headers.get("Retry-After", "")
+                    espera = min(int(espera), 120) if espera.isdigit() else 15 * (tentativa + 1)
+                    print("commons 429:", p["title"], f"espera {espera}s", flush=True)
+                    time.sleep(espera)
                     continue
                 img = Image.open(io.BytesIO(r.content)).convert("RGB")
                 break
@@ -135,6 +150,9 @@ def pegar_imagem(cena, usados):
                   f'{limpo(md.get("LicenseShortName", {}).get("value")) or "licença livre"} ' \
                   f'(commons.wikimedia.org/wiki/{p["title"].replace(" ", "_")})'
         cena["arquivo"] = p["title"]  # grava a foto escolhida: re-render não precisa buscar de novo
+        FOTOS.mkdir(parents=True, exist_ok=True)
+        img.save(_cache(p["title"]), quality=90)
+        _cache(p["title"]).with_suffix(".txt").write_text(credito, encoding="utf-8")
         return img, credito
     return None, None
 
