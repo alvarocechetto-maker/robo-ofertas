@@ -9,7 +9,7 @@
         "desconto": 27,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
         "link": "https://s.shopee.com.br/2LabclGkV6",
-        "vendas": 15537,
+        "vendas": 15563,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
@@ -21,7 +21,7 @@
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
         "link": "https://s.shopee.com.br/20xlE9I1B4",
-        "vendas": 15599,
+        "vendas": 15862,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -33,7 +33,7 @@
         "desconto": 21,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
         "link": "https://s.shopee.com.br/1qeL1qIeW5",
-        "vendas": 3912,
+        "vendas": 3840,
         "nota": 4.9,
         "loja": "BESTBYBRASILGOLD"
       },
@@ -45,36 +45,36 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
         "link": "https://s.shopee.com.br/7AfrNeTHhJ",
-        "vendas": 3717,
+        "vendas": 3702,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
       {
-        "id": "18199069887",
-        "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
-        "preco": 196.11,
-        "preco_original": 220.35,
-        "desconto": 11,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
-        "link": "https://s.shopee.com.br/1W1UdEJvC3",
-        "vendas": 2802,
-        "nota": 4.9,
-        "loja": "Le biscuit®"
+        "id": "58219288599",
+        "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
+        "preco": 536.72,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
+        "link": "https://s.shopee.com.br/8po8YK5rHw",
+        "vendas": 2896,
+        "nota": 5.0,
+        "loja": "Magalu"
       },
       {
-        "id": "50569492707",
-        "nome": "Fritadeira Air Fryer Fmaxx Smart Fry 3,5 Litros Preto",
-        "preco": 179.99,
-        "preco_original": 249.99,
-        "desconto": 28,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muhuerdbaneo71",
-        "link": "https://s.shopee.com.br/7pvYArvoLg",
-        "vendas": 2345,
+        "id": "18199069887",
+        "nome": "Fritadeira Elétrica Air Fryer Mondial Family AF-30 3,5L Preta - 220V",
+        "preco": 217.9,
+        "preco_original": 220.1,
+        "desconto": 1,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
+        "link": "https://s.shopee.com.br/1W1UdEJvC3",
+        "vendas": 2737,
         "nota": 4.9,
-        "loja": "Shop.EV"
+        "loja": "Le biscuit®"
       }
     ],
-    "atualizado": "2026-12-14"
+    "atualizado": "2026-12-15"
   },
   "escova-secadora": {
     "produtos": [
@@ -86,7 +86,7 @@
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
         "link": "https://s.shopee.com.br/8fUfAPsIrX",
-        "vendas": 2598,
+        "vendas": 2570,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
       },
@@ -98,7 +98,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
         "link": "https://s.shopee.com.br/2LabcmGPiP",
-        "vendas": 2425,
+        "vendas": 2337,
         "nota": 4.8,
         "loja": "vipcasa"
       },
@@ -110,7 +110,7 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
         "link": "https://s.shopee.com.br/907VZ1r2BZ",
-        "vendas": 1710,
+        "vendas": 1650,
         "nota": 4.7,
         "loja": "Vancron"
       },
@@ -122,7 +122,7 @@
         "desconto": 23,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
         "link": "https://s.shopee.com.br/1CgqUPIS3",
-        "vendas": 1413,
+        "vendas": 1386,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -134,7 +134,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
         "link": "https://s.shopee.com.br/4Vf6ClUAFJ",
-        "vendas": 1556,
+        "vendas": 1612,
         "nota": 4.7,
         "loja": "LINZA Store"
       },
@@ -146,12 +146,12 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
         "link": "https://s.shopee.com.br/W8xRPNOR6",
-        "vendas": 1132,
+        "vendas": 1140,
         "nota": 4.8,
         "loja": "Denyu.br"
       }
     ],
-    "atualizado": "2026-12-14"
+    "atualizado": "2026-12-15"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -163,19 +163,19 @@
         "desconto": 32,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
         "link": "https://s.shopee.com.br/3qPPPYAIiE",
-        "vendas": 10384,
+        "vendas": 10010,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
       {
         "id": "22499789817",
         "nome": "Jogo de Panelas Brinox Revestimento Cerâmico Preto 5 Peças Carbon Ceramic Life",
-        "preco": 429.9,
+        "preco": 438.5,
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
         "link": "https://s.shopee.com.br/1gKupZIY6t",
-        "vendas": 7185,
+        "vendas": 7118,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -187,7 +187,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
         "link": "https://s.shopee.com.br/1qeL1sHulu",
-        "vendas": 3653,
+        "vendas": 3623,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
       },
@@ -199,7 +199,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
         "link": "https://s.shopee.com.br/2Vu1p6FNQ6",
-        "vendas": 2790,
+        "vendas": 2712,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
@@ -211,7 +211,7 @@
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
         "link": "https://s.shopee.com.br/1W1UdGJBRo",
-        "vendas": 2766,
+        "vendas": 2695,
         "nota": 4.6,
         "loja": "Galacto Doces"
       },
@@ -223,12 +223,12 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
         "link": "https://s.shopee.com.br/1CgqVOtUf",
-        "vendas": 1991,
+        "vendas": 2004,
         "nota": 4.9,
         "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
-    "atualizado": "2026-12-14"
+    "atualizado": "2026-12-15"
   },
   "perfume-arabe": {
     "produtos": [
@@ -240,7 +240,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
         "link": "https://s.shopee.com.br/2qWsDkvIPe",
-        "vendas": 1053,
+        "vendas": 1056,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -252,19 +252,19 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mwivc0pahvkg18",
         "link": "https://s.shopee.com.br/AUwJLsZglx",
-        "vendas": 490,
+        "vendas": 489,
         "nota": 4.8,
         "loja": "SLX 123"
       },
       {
         "id": "58217469243",
         "nome": "Perfume Árabe Atheeri 100ml Mel Floral Feminino Eau de Parfum",
-        "preco": 179.99,
-        "preco_original": 599.97,
+        "preco": 179.98,
+        "preco_original": 599.93,
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
         "link": "https://s.shopee.com.br/8VBEyAZivH",
-        "vendas": 410,
+        "vendas": 397,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       },
@@ -276,7 +276,7 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwivc49pr20y5c",
         "link": "https://s.shopee.com.br/7VIhmKdWwr",
-        "vendas": 383,
+        "vendas": 389,
         "nota": 4.7,
         "loja": "SLX loja"
       },
@@ -287,8 +287,8 @@
         "preco_original": 240.32,
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
-        "link": "https://s.shopee.com.br/9AQtHdcfBT",
-        "vendas": 330,
+        "link": "https://s.shopee.com.br/6AnMpPwJqw",
+        "vendas": 320,
         "nota": 4.8,
         "loja": "A.star"
       },
@@ -305,7 +305,7 @@
         "loja": "SW02SHOP"
       }
     ],
-    "atualizado": "2026-12-14"
+    "atualizado": "2026-12-15"
   },
   "potes-hermeticos": {
     "produtos": [
@@ -317,7 +317,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
         "link": "https://s.shopee.com.br/6q30z9w2hc",
-        "vendas": 9800,
+        "vendas": 9545,
         "nota": 5.0,
         "loja": "Electrolux"
       },
@@ -329,7 +329,7 @@
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "link": "https://s.shopee.com.br/6L6kOExwiV",
-        "vendas": 9351,
+        "vendas": 9200,
         "nota": 4.8,
         "loja": "Invention Hunters"
       },
@@ -340,8 +340,8 @@
         "preco_original": 159.8,
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
-        "link": "https://s.shopee.com.br/7VIhmNtVLo",
-        "vendas": 6338,
+        "link": "https://s.shopee.com.br/8fUhenJSZm",
+        "vendas": 6191,
         "nota": 4.9,
         "loja": "EM CASA ENCONTRA"
       },
@@ -353,7 +353,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
         "link": "https://s.shopee.com.br/7AfrNlum1i",
-        "vendas": 6046,
+        "vendas": 5903,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -364,24 +364,24 @@
         "preco_original": 99.97,
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-        "link": "https://s.shopee.com.br/6fjamqwg2b",
-        "vendas": 7901,
+        "link": "https://s.shopee.com.br/7pvafGMdGT",
+        "vendas": 7651,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
       {
-        "id": "41401579365",
-        "nome": "Kit 3 Potes De Vidro Hermético P, M e G Refratário",
-        "preco": 41.99,
-        "preco_original": 51.84,
-        "desconto": 19,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
-        "link": "https://s.shopee.com.br/2gDS1VBu9w",
-        "vendas": 4643,
-        "nota": 4.9,
-        "loja": "SELLNEEDS"
+        "id": "58211657106",
+        "nome": "POTE HERMÉTICO HAUSHOP KIT 12 POTES PARA ALIMENTOS SEGURO TRANSPARENTE",
+        "preco": 119.99,
+        "preco_original": 149.99,
+        "desconto": 20,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-muw3p3y9064j80",
+        "link": "https://s.shopee.com.br/qlnq8Issv",
+        "vendas": 4203,
+        "nota": 5.0,
+        "loja": "HAUSHOP"
       }
     ],
-    "atualizado": "2026-12-14"
+    "atualizado": "2026-12-15"
   }
 }
