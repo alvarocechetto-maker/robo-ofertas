@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 69,
+  "proximo_codigo": 70,
   "ofertas": [
+    {
+      "id": "22392662498",
+      "nome": "PALMILHA GEL P.U ORTOPÉDICA ANATOMICA PARA VARIAS HORAS DE TRABALHO ENVIO IMEDIATO",
+      "preco": 7.98,
+      "preco_original": 15.96,
+      "desconto": 50,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lok76jfw3nvtd2",
+      "link": "https://s.shopee.com.br/1Li81yUsNh",
+      "vendas": 11058,
+      "nota": 4.9,
+      "loja": "WHOO-HOO!! LOJA OFICIAL",
+      "tema": "palmilha ortopédica",
+      "codigo": 69,
+      "data": "2026-12-15T23:39:39"
+    },
     {
       "id": "23898692172",
       "nome": "Ventilador de Teto com Luz Silencioso Controle Remoto Economica Instalação Fácil LED Bivolt E27",
