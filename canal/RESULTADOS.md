@@ -9,7 +9,7 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Views | Curtidas | Inscritos ganhos | Observação |
 |---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 622 | 13 | n/d | 0 comentários; leitura de 15/12, ~27 h no ar; retenção e inscritos por vídeo ainda não liberados |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 660 | 14 | n/d | 0 comentários; leitura de 15/12, ~27 h no ar; retenção e inscritos por vídeo ainda não liberados |
 | 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | — | — | — | Publicado hoje; primeira leitura na próxima execução |
 
 Inscritos do canal (15/12, 17h): 2
@@ -30,9 +30,10 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Gargalo atual: 1 upload por dia (Windsor grátis).
 
 ## Aprendizados (atualizado 15/12)
-- Janela do avião: de 80 para 622 views em um dia. Curtidas/views caíram de 5% para 2,1% (meta: 4%) e segue sem comentários. Com um vídeo só, ainda não dá para concluir nada sobre a fórmula.
+- Janela do avião: de 80 para 660 views em um dia. Curtidas/views caíram de 5% para 2,1% (meta: 4%) e segue sem comentários. Com um vídeo só, ainda não dá para concluir nada sobre a fórmula.
 - Retenção: o YouTube ainda não devolveu dados. É a métrica que decide o próximo ajuste.
 - Fotos: a primeira cena precisa mostrar o objeto da pergunta. A caneta abria com canetas sem tampa e o pneu com marcas no chão; corrigidos, junto com 2 cenas do para-brisa.
 - Texto da caneta corrigido: a ISO 11540 aceita tampa ventilada OU grande demais para entalar (antes dizia que exigia furo).
 - Toda pergunta final da fila agora é de sim/não ou de duas opções.
 - Novos na fila: bueiro redondo (objeto de rua) e avião branco (testa se o tema avião repete o resultado).
+- Produção: o Commons limita downloads (erro 429). O render agora guarda as fotos baixadas em canal/saida/fotos e registra o bloqueio no log. Se uma foto insistir em falhar, trocar o "arquivo" da cena.
