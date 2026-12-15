@@ -1,0 +1,60 @@
+{
+ "quando": "2026-12-20T18:00",
+ "titulo": "Conta de água subiu? Faça este teste no vaso #shorts #economia",
+ "abre": [
+  "CONTA DE ÁGUA",
+  "SUBIU?",
+  "TESTE O VASO"
+ ],
+ "selo": "DESCUBRA EM CASA",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "A conta de água subiu do nada? Pode ser o vaso sanitário."
+  ],
+  [
+   "onde",
+   "O vazamento é silencioso",
+   "Ele pode vazar o dia inteiro, sem fazer barulho e sem molhar o chão."
+  ],
+  [
+   "1",
+   "Abra a tampa da caixa acoplada",
+   "Para testar, abra a tampa da caixa acoplada."
+  ],
+  [
+   "2",
+   "Pingue corante de comida na água",
+   "Pingue umas gotas de corante de comida na água da caixa."
+  ],
+  [
+   "3",
+   "Espere 20 minutos sem dar descarga",
+   "Espere vinte minutos, sem dar descarga."
+  ],
+  [
+   "4",
+   "A água do vaso ficou colorida? Vaza!",
+   "Agora olhe o vaso. Se a água ficou colorida, está vazando."
+  ],
+  [
+   "5",
+   "Troque a vedação no fundo da caixa",
+   "Na maioria das vezes, é só trocar a vedação do fundo da caixa."
+  ],
+  [
+   "fim",
+   "",
+   "Faz o teste hoje e me conta: o seu passou?"
+  ]
+ ],
+ "desc": "Vaso sanitário pode vazar o dia inteiro sem barulho e sem poça no chão. Este teste mostra em 20 minutos.\n\nPasso a passo (vaso com caixa acoplada):\n1. Abra a tampa da caixa\n2. Pingue algumas gotas de corante de comida na água da caixa\n3. Espere 20 minutos sem dar descarga\n4. Olhe o vaso: se a água ficou colorida, está vazando\n\nUma causa comum é a vedação do fundo da caixa gasta. Antes de trocar, feche o registro e leve a peça antiga à loja para comprar igual.\n\nSalva esse vídeo e siga o canal para mais dicas do dia a dia.\n\n#shorts #economia #contadeagua #dicasdecasa #facavocemesmo",
+ "voz": "pt-BR-AntonioNeural",
+ "categoria": "22",
+ "tags": [
+  "dicas de casa",
+  "faça você mesmo",
+  "manual do dia a dia"
+ ]
+}

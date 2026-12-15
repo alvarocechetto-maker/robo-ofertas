@@ -1,0 +1,60 @@
+{
+ "quando": "2026-12-16T12:00",
+ "titulo": "Pia entupida? Resolva sem encanador #shorts #dicasdecasa",
+ "abre": [
+  "PIA",
+  "ENTUPIDA?",
+  "RESOLVA VOCÊ MESMO"
+ ],
+ "selo": "SEM ENCANADOR",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Pia entupida? Calma, não chama o encanador ainda."
+  ],
+  [
+   "onde",
+   "A sujeira costuma parar no sifão",
+   "Muitas vezes a sujeira está aqui: no sifão, o cano curvo embaixo da pia."
+  ],
+  [
+   "1",
+   "Feche a torneira e ponha um balde",
+   "Primeiro: feche a torneira e coloque um balde embaixo."
+  ],
+  [
+   "2",
+   "Solte as roscas com a mão",
+   "Depois, solte as roscas com a mão, no sentido anti-horário, e tire a peça."
+  ],
+  [
+   "3",
+   "Lave a peça no tanque",
+   "Lave no tanque, com escova e detergente, até sair toda a gordura."
+  ],
+  [
+   "4",
+   "Encaixe, aperte e teste",
+   "Encaixe de volta, aperte com a mão e abra a água, para ver se não vaza."
+  ],
+  [
+   "!",
+   "Usou desentupidor químico? Não abra!",
+   "Atenção: se você já jogou desentupidor químico, não abra. Ele queima a pele."
+  ],
+  [
+   "fim",
+   "",
+   "Salva esse vídeo pra quando a pia entupir."
+  ]
+ ],
+ "desc": "Antes de chamar o encanador, limpe o sifão: é ali que a gordura e os restos de comida costumam parar.\n\nPasso a passo:\n1. Feche a torneira e coloque um balde embaixo do sifão\n2. Solte as roscas com a mão, no sentido anti-horário\n3. Lave a peça no tanque com escova e detergente\n4. Encaixe, aperte com a mão e abra a água para ver se não vaza\n\nAtenção: se você já usou desentupidor químico, não abra o sifão, porque o produto queima a pele. Se a água continuar parada depois da limpeza, o entupimento está mais à frente: aí sim chame um encanador.\n\nSalva esse vídeo e siga o canal para mais dicas do dia a dia.\n\n#shorts #dicasdecasa #facavocemesmo #piaentupida #manutencao",
+ "voz": "pt-BR-AntonioNeural",
+ "categoria": "22",
+ "tags": [
+  "dicas de casa",
+  "faça você mesmo",
+  "manual do dia a dia"
+ ]
+}

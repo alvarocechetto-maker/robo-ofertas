@@ -1,0 +1,60 @@
+{
+ "quando": "2026-12-23T12:00",
+ "titulo": "Geladeira gastando muito? Teste com uma folha #shorts #economia",
+ "abre": [
+  "GELADEIRA",
+  "GASTANDO MUITO?",
+  "TESTE DA FOLHA"
+ ],
+ "selo": "LEVA 10 SEGUNDOS",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Sua geladeira pode estar gastando energia à toa. Testa com uma folha de papel."
+  ],
+  [
+   "1",
+   "Prenda a folha na porta",
+   "Prenda a folha na porta, metade pra dentro e metade pra fora."
+  ],
+  [
+   "2",
+   "Puxe devagar",
+   "Agora puxe devagar."
+  ],
+  [
+   "ok",
+   "Ficou presa? Está vedando bem",
+   "Se a folha ficou presa, a borracha está boa."
+  ],
+  [
+   "!",
+   "Saiu fácil? O ar frio está escapando",
+   "Se saiu fácil, o ar frio está escapando, e o motor trabalha mais."
+  ],
+  [
+   "3",
+   "Limpe a borracha e as dobras",
+   "Limpe a borracha e as dobras com pano, água morna e detergente neutro. E seque bem."
+  ],
+  [
+   "4",
+   "Repita em toda a volta da porta",
+   "Repita o teste em toda a volta. Se continuar solta, é hora de trocar a borracha."
+  ],
+  [
+   "fim",
+   "",
+   "Faz o teste agora e me conta: a sua segurou a folha?"
+  ]
+ ],
+ "desc": "Um teste de 10 segundos mostra se a borracha da geladeira ainda veda bem.\n\nPasso a passo:\n1. Prenda uma folha de papel na porta, metade para dentro e metade para fora\n2. Puxe devagar\n3. Ficou presa: está vedando. Saiu fácil: o ar frio está escapando\n4. Limpe a borracha e as dobras com pano, água morna e detergente neutro, e seque\n5. Repita em toda a volta da porta\n\nSe continuar solta depois da limpeza, confira se a geladeira está nivelada e avalie trocar a borracha pela do seu modelo.\n\nSalva esse vídeo e siga o canal para mais dicas do dia a dia.\n\n#shorts #geladeira #economia #contadeluz #dicasdecasa",
+ "voz": "pt-BR-AntonioNeural",
+ "categoria": "22",
+ "tags": [
+  "dicas de casa",
+  "faça você mesmo",
+  "manual do dia a dia"
+ ]
+}
