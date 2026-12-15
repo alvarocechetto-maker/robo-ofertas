@@ -14,32 +14,39 @@
  "cenas": [
   {
    "texto": "Pneu de carro, de moto, de caminhão. Todo pneu é preto. Mas a borracha não nasce preta.",
-   "busca": "car tires stack"
+   "busca": "car tires stack",
+   "arquivo": "File:Assorted stacked automotive tires.jpg"
   },
   {
    "texto": "A borracha natural vem do látex da seringueira, um líquido branco. Ela é clara.",
-   "busca": "rubber tree latex tapping"
+   "busca": "rubber tree latex tapping",
+   "arquivo": "File:Rubber tree and latex cup.jpg"
   },
   {
    "texto": "E os primeiros pneus de carro eram claros também, quase brancos.",
-   "busca": "antique car white tires"
+   "busca": "antique car white tires",
+   "arquivo": "File:Antique car spare wheel (Unsplash).jpg"
   },
   {
    "texto": "Aí os fabricantes começaram a misturar um pó preto de carbono, chamado negro de fumo. E tudo mudou.",
-   "busca": "carbon black powder"
+   "busca": "carbon black pigment",
+   "arquivo": "File:Carbon black.jpg"
   },
   {
    "texto": "Esse pó deixa a borracha muito mais resistente ao desgaste. O pneu passou a durar muito mais.",
-   "busca": "tire tread close up"
+   "busca": "tire tread close up",
+   "arquivo": "File:Close view of worn tire showing tread patterns and dirt in a garage setting.jpg"
   },
   {
    "texto": "E tem mais: ele bloqueia os raios ultravioleta do sol, que ressecam e racham a borracha.",
-   "busca": "cracked old tire"
+   "busca": "cracked old tire",
+   "arquivo": "File:Oštećena autoguma.JPG"
   },
   {
-   "texto": "Então o preto não é estilo, é engenharia. Você teria coragem de andar com pneu branco? Comenta aí!",
-   "busca": "car wheel tire"
+   "texto": "Então o preto não é estilo, é engenharia. Você usaria pneu branco no seu carro? Responde sim ou não!",
+   "busca": "car wheel tire",
+   "arquivo": "File:Car tires.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

@@ -29,8 +29,8 @@
   },
   {
    "texto": "A faixa preta é um protetor solar: bloqueia o ultravioleta e ainda esconde a cola.",
-   "busca": "dashboard sunlight",
-   "arquivo": "File:Detailed view of a motorcycle dashboard and handlebar with a smartphone mount.jpg"
+   "busca": "car windshield wiper",
+   "arquivo": "File:Windshield Wiper.jpg"
   },
   {
    "texto": "E os pontinhos? Na fábrica, o vidro é aquecido para ser curvado, e a parte preta esquenta mais.",
@@ -39,8 +39,8 @@
   },
   {
    "texto": "Os pontinhos diminuem aos poucos para o calor mudar devagar. Sem eles, a borda podia distorcer.",
-   "busca": "windshield wiper",
-   "arquivo": "File:Münster, Stadthaus 3, Straßenbahn -- 2018 -- 0960-2.jpg"
+   "busca": "car windscreen",
+   "arquivo": "File:Windshield Wipers 1.jpg"
   },
   {
    "texto": "Você já tinha reparado nisso? Responde sim ou não!",
@@ -48,5 +48,5 @@
    "arquivo": "File:Road in Northern Germany during springtime - 20050501.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

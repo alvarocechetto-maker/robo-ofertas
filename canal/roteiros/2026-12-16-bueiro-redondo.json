@@ -1,0 +1,47 @@
+{
+ "titulo": "Por que a tampa do bueiro é redonda? 🕳️",
+ "pergunta": "Por que a tampa do bueiro é redonda?",
+ "descricao": "A tampa redonda não cai dentro do próprio buraco: o círculo tem a mesma largura em todas as direções. Já uma tampa quadrada pode passar pela diagonal. Além disso, a redonda rola, encaixa em qualquer posição e gasta menos metal que uma quadrada da mesma largura.\n\n#bueiro #engenharia #curiosidades #porquê #shorts",
+ "tags": [
+  "por que",
+  "bueiro",
+  "tampa de bueiro",
+  "engenharia",
+  "cidade",
+  "curiosidades",
+  "você sabia"
+ ],
+ "cenas": [
+  {
+   "texto": "A tampa do bueiro é redonda por um motivo: ela não pode cair no próprio buraco.",
+   "busca": "round manhole cover street",
+   "arquivo": "File:San Francisco - manhole cover.JPG"
+  },
+  {
+   "texto": "Pensa numa tampa quadrada. A diagonal é maior que o lado. É só virar em pé, na posição certa, e ela despenca lá dentro.",
+   "busca": "square manhole cover",
+   "arquivo": "File:Square Cast iron Manhole cover.jpg"
+  },
+  {
+   "texto": "O círculo não tem esse problema. Ele tem a mesma largura em qualquer direção, então sempre fica preso na borda.",
+   "busca": "open manhole",
+   "arquivo": "File:Open manhole.jpg"
+  },
+  {
+   "texto": "E isso importa, porque uma tampa de ferro costuma pesar de quarenta e cinco a cento e trinta e cinco quilos.",
+   "busca": "manhole worker",
+   "arquivo": "File:Uncovered manhole.jpg"
+  },
+  {
+   "texto": "Por ser redonda, dá para rolar em vez de carregar. E ela encaixa de qualquer jeito, sem precisar alinhar.",
+   "busca": "manhole cover",
+   "arquivo": "File:34 Inch Manhole Cover.jpg"
+  },
+  {
+   "texto": "Na sua rua, o bueiro é redondo ou quadrado? Comenta aí!",
+   "busca": "manhole cover paris",
+   "arquivo": "File:Manhole cover @ Paris (29916945695).jpg"
+  }
+ ],
+ "status": "novo"
+}

@@ -1,0 +1,44 @@
+{
+ "titulo": "Por que quase todo avião é branco? ✈️",
+ "pergunta": "Por que quase todo avião é branco?",
+ "descricao": "O branco reflete a luz do sol e mantém o avião mais fresco, desbota mais devagar e deixa vazamentos, rachaduras e amassados mais fáceis de ver. Como muitos aviões são alugados, a base branca também facilita trocar a marca da companhia.\n\nFontes: Flightradar24 e The Points Guy.\n\n#avião #aviação #curiosidades #porquê #shorts",
+ "tags": [
+  "por que",
+  "avião",
+  "avião branco",
+  "aviação",
+  "engenharia",
+  "curiosidades",
+  "você sabia"
+ ],
+ "cenas": [
+  {
+   "texto": "Quase todo avião de passageiro é branco. E não é para ficar bonito.",
+   "busca": "white airliner",
+   "arquivo": "File:Airbus A310-304, White Airways AN1716319.jpg"
+  },
+  {
+   "texto": "O primeiro motivo é o sol. O branco reflete a luz, e o avião esquenta menos parado no pátio e voando lá em cima.",
+   "busca": "airliner above clouds",
+   "arquivo": "File:Boeing 777 above clouds, crop.jpg"
+  },
+  {
+   "texto": "O segundo é segurança. No fundo branco, vazamento de óleo, rachadura e amassado aparecem muito mais.",
+   "busca": "aircraft maintenance hangar airliner",
+   "arquivo": "File:Austrian Airlines Boeing 777 OE-LPD in a hangar.jpg"
+  },
+  {
+   "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião grande pode custar centenas de milhares de dólares.",
+   "busca": "aircraft painting airliner paint"
+  },
+  {
+   "texto": "E tem mais: cerca de metade dos aviões comerciais é alugada. Com a base branca, é só trocar a marca da companhia.",
+   "busca": "airliners parked airport"
+  },
+  {
+   "texto": "Você entraria num avião todo preto? Responde sim ou não!",
+   "busca": "black airplane Air New Zealand all blacks"
+  }
+ ],
+ "status": "novo"
+}
