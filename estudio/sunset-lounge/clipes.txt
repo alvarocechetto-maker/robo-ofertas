@@ -1,4 +1,4 @@
-# IDs de vídeo do Pexels (licença livre). Um por linha. Ao mudar este arquivo, o GitHub baixa os clipes.
+# IDs de vídeo do Pexels (licença livre). Um por linha. Ao mudar este arquivo, o GitHub gera clipes_folha.jpg e clipes_info.txt para conferência.
 14936036
 8379233
 8379207

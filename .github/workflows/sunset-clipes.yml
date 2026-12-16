@@ -1,4 +1,4 @@
-name: Sunset Lounge (baixar clipes livres)
+name: Sunset Lounge (conferir clipes livres)
 
 on:
   push:
@@ -6,30 +6,37 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: sunset-clipes
+  cancel-in-progress: false
 
 jobs:
   clipes:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Baixar e padronizar (2560x1440, 30 fps, sem áudio)
+      - name: Folha de conferência (só miniaturas; o clipe não fica no repositório)
         run: |
-          mkdir -p bruto clipes
+          mkdir -p f bruto; out=estudio/sunset-lounge/clipes_info.txt; : > "$out"
           grep -oE '^[0-9]+' estudio/sunset-lounge/clipes.txt | while read -r id; do
-            curl -sSfL -m 300 -A "Mozilla/5.0" -o "bruto/$id.mp4" "https://www.pexels.com/download/video/$id/" || { echo "falhou $id"; continue; }
-            echo "$id $(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,avg_frame_rate:format=duration -of csv=p=0 "bruto/$id.mp4" | tr '\n' ' ')" | tee -a clipes/info.txt
-            ffmpeg -nostdin -v error -y -i "bruto/$id.mp4" -t 40 -an -vf "scale=2560:1440:force_original_aspect_ratio=increase:flags=lanczos,crop=2560:1440,fps=30,format=yuv420p" -c:v libx264 -preset fast -crf 17 "clipes/$id.mp4" || rm -f "clipes/$id.mp4"
-            rm -f "bruto/$id.mp4"
+            curl -sSfL -m 300 -A "Mozilla/5.0" -o bruto/v.mp4 "https://www.pexels.com/download/video/$id/" || { echo "$id falhou" >> "$out"; continue; }
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 bruto/v.mp4)
+            echo "$id $(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,avg_frame_rate -of csv=p=0 bruto/v.mp4) ${d}s" >> "$out"
+            for k in 1 2 3; do
+              ffmpeg -nostdin -v error -y -ss "$(python3 -c "print($d*[0.1,0.5,0.88][$k-1])")" -i bruto/v.mp4 -frames:v 1 -vf "scale=320:180:force_original_aspect_ratio=increase,crop=320:180,drawtext=text=$id:x=6:y=6:fontsize=20:fontcolor=white:box=1:boxcolor=black" "f/$id-$k.png"
+            done
           done
-          ls -la clipes
-      - uses: actions/upload-artifact@v4
-        with:
-          name: clipes
-          path: clipes
-          retention-days: 7
-          compression-level: 0
+          ffmpeg -v error -y -pattern_type glob -i 'f/*.png' -vf "tile=6x$(( ($(ls f/*.png | wc -l) + 5) / 6 ))" -frames:v 1 -update 1 -q:v 4 estudio/sunset-lounge/clipes_folha.jpg
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add estudio/sunset-lounge
+          git diff --cached --quiet || git commit -m "Sunset Lounge: folha de clipes"
+          git pull --rebase -q && git push
