@@ -24,7 +24,8 @@
   },
   {
    "texto": "Só que o peso do corpo se concentra mais embaixo, perto do quadril.",
-   "busca": "swimmer underwater side view pool"
+   "busca": "swimmer underwater side view pool",
+   "arquivo": "File:U.S. Marine Corps Lance Cpl. Daniel Esposito, Headquarters Battalion, Marine Forces Reserve, completes a 25-meter underwater swim during the combat water safety swimmers course held at the Tulane University pool 090824-M-OO271-051.jpg"
   },
   {
    "texto": "Boia num ponto, peso no outro: o corpo gira como uma gangorra. O peito sobe e as pernas descem.",
@@ -42,8 +43,5 @@
    "arquivo": "File:Swimming lane in a Swimming Pool in Melbourne VIC Australia.jpg"
   }
  ],
- "status": "novo",
- "sem_foto": [
-  2
- ]
+ "status": "novo"
 }

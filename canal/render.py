@@ -170,14 +170,16 @@ def pegar_imagem(cena, usados):
                     print("commons 429:", p["title"], f"espera {espera}s", flush=True)
                     time.sleep(espera)
                     continue
-                img = Image.open(io.BytesIO(r.content)).convert("RGB")
+                img = Image.open(io.BytesIO(r.content)).convert("RGBA")
+                branco = Image.new("RGBA", img.size, "white")  # PNG transparente ficava com fundo preto
+                img = Image.alpha_composite(branco, img).convert("RGB")
                 break
             except Exception as e:
                 print("imagem falhou:", p["title"], getattr(r, "status_code", "?"), str(e)[:80])
                 time.sleep(3 * (tentativa + 1))
         if img is None:
             continue
-        if min(img.size) < 400:
+        if min(img.size) < 300:
             continue
         md = ii.get("extmetadata", {})
         usados.add(p["title"])

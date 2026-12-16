@@ -15,7 +15,7 @@
   {
    "texto": "Essa setinha do lado da bomba, no painel do carro, não é enfeite.",
    "busca": "car fuel gauge arrow",
-   "arquivo": "File:Mazda 3 Fuel Gauge.jpg"
+   "arquivo": "File:Car Fuel Gauge - Full Gas Tank (52958977635).jpg"
   },
   {
    "texto": "Ela aponta o lado em que fica a tampa do tanque. Seta para a direita, tanque na direita.",
@@ -40,8 +40,8 @@
   {
    "texto": "Nem todo carro tem. O seu tem a setinha? Responde sim ou não!",
    "busca": "fuel gauge car dashboard",
-   "arquivo": "File:Car Fuel Gauge - Full Gas Tank (52958977635).jpg"
+   "arquivo": "File:Honda Pilot dashboard.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
