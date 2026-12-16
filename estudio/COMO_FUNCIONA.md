@@ -26,7 +26,31 @@ Tudo roda na nuvem: o roteiro é escrito pela tarefa agendada, o vídeo é gerad
   nada impróprio, pessoas anônimas). Se algo estiver errado, ajuste o roteiro, volte status para "novo" e push.
 - URL pública do arquivo: `https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/<canal>/saida/<arquivo>`
 
-## 3. Postar (vidIQ)
+## 3. Postar
+### 3A. Nosso app PRIMEIRO (pedido do dono em 16/12/2026), grátis
+Vale para os canais com `can_upload = true` em public.yt_channels (Supabase, project_id pprdajddyxsvywgfayjj). Só use 3B se o canal estiver com false ou se o envio terminar em "erro".
+1. Conferir: `select title, can_upload from yt_channels where channel_id = '<ID>'`.
+2. Enviar com execute_sql (é um select que chama a função yt-upload; nunca mostre a sync_key):
+```sql
+select net.http_post(
+  url := 'https://pprdajddyxsvywgfayjj.supabase.co/functions/v1/yt-upload',
+  headers := jsonb_build_object('Content-Type','application/json','x-sync-key',(select value from public.yt_config where key='sync_key')),
+  body := jsonb_build_object(
+    'slug','<canal>/AAAA-MM-DD-slug', 'channel_id','<ID>', 'title',$t$...$t$, 'description',$t$...$t$,
+    'tags',jsonb_build_array('...'), 'category_id','22', 'made_for_kids',false,
+    'publish_at','AAAA-MM-DDTHH:MM:00-03:00',
+    'video_url','https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/<canal>/saida/<slug>.mp4',
+    'thumbnail_url','https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/<canal>/saida/<slug>_capa.jpg'),
+  timeout_milliseconds := 30000);
+```
+   Sem < > no título e na descrição. O mp4 precisa já estar no main. `made_for_kids` é obrigatório (true nos canais infantis).
+3. Depois de ~1 min: `select status, video_id, error, publish_at from yt_uploads where slug = '...'`.
+   - enviado: pronto; link https://youtube.com/shorts/<video_id>. Se `error` falar só da capa, o vídeo está certo.
+   - enviando por mais de 5 min, ou incerto: o vídeo PODE ter subido. NÃO repita nem use o vidIQ; avise o dono.
+   - erro: não subiu. Corrija e repita com o mesmo slug, ou use 3B. Se nem criou linha, veja o motivo em net._http_response.
+4. Dar permissão a um canal (só o dono): https://pprdajddyxsvywgfayjj.supabase.co/functions/v1/yt-oauth?publicar=1
+
+### 3B. Reserva: vidIQ
 - `vidiq_social_account_list` → platformAccountId do canal (YouTube PuraMente = UChvlTWPViq00c9KM21w0Y9w).
 - `vidiq_video_upload` com url = URL pública do mp4 → uploadId. Capa: `vidiq_upload_image` com a URL do `_capa.jpg` (opcional).
 - `vidiq_social_post_draft_create`: YOUTUBE com title, text (descrição), tags, categoryId 22, privacyStatus "public",

@@ -40,3 +40,5 @@ Fontes: Supabase (dados até 13/12; totais públicos até 16/12 ~06:00) e Windso
 - Parou para ver ≥ 30%? Queda entre 4 e 7 s menor que ~20% nos vídeos com 8–9 clipes?
 - Compartilhamentos por 1.000 views (base: 4,1) e % por WhatsApp.
 - Velocidade dos concorrentes (já haverá 6 dias de dados) e CTR, se chegar.
+
+**16/12, pedido do dono: publicar pelo nosso app.** Criadas a função yt-upload e a tabela yt_uploads no Supabase; yt-oauth ganhou ?publicar=1. Testado: recusa sem chave e recusa canal sem permissão. Falta o dono autorizar o PuraMente; o primeiro envio real ainda não foi feito. Em 22/12, conferir yt_uploads.

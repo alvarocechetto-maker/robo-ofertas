@@ -13,6 +13,8 @@
 5. UM SHORT POR DIA: se a data já tem Short da outra tarefa, a série "prisões invisíveis" programa para o próximo dia sem Short, às 19:00 (21/12 → 22/12; 24/12 → 25/12; 27/12 → 29/12). A tarefa seg/qui/sáb/dom não muda.
    Dado: em 08/12 e 10/12 o 1º do dia fez 1.457 e 1.434; os seguintes, 235, 205 e 325 (os ganchos também eram mais fracos, então é indício, não prova).
 
+6. POSTAGEM: YouTube pelo NOSSO APP primeiro (estudio/COMO_FUNCIONA.md, seção 3A), mesmo que o prompt da tarefa diga vidIQ. O vidIQ é só reserva. Nunca enviar o mesmo vídeo pelos dois.
+
 PAUTAS (público: 62% tem de 35 a 64 anos, maioria homens; evitar gíria e tema adolescente). Ganchos sugeridos, conferir repetição antes:
 - "O passado ainda manda em você" · "Sua pressa decide por você" · "Quem não sabe parar, é levado" · "O que você não soltar vai mandar em 2027" (publicar entre 26 e 31/12) · "Quem insiste demais, se perde".
 - Concorrência: "quem te irrita te controla" virou vídeo de 1 h no Valor Estoico em 15/12; soltar pesos antes do fim do ano (27 mil views em 6 dias) e viver em paz sem depender dos outros (421 mil) estão crescendo. Usar a ideia, nunca copiar texto ou título.
