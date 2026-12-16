@@ -15,10 +15,15 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 ### Fila de temas
 | Tema | Situação | Fonte |
 |---|---|---|
-| Formigas que amputam a perna das amigas | vídeo de teste de 16/12; esperando aprovação do dono | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
+| Formigas que amputam a perna das amigas | PRONTO e aprovado pelo dono em 16/12; publicar em 30/12 às 18:00 (slug 2026-12-30-formiga-arranca-perna) | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
 | Orcas que explodem o peixe-lua | a fazer. ATENÇÃO: o peixe já estava morto antes do choque; não dizer que explode vivo | Front. Ethology 2026, https://www.frontiersin.org/journals/ethology/articles/10.3389/fetho.2026.1835536/full |
 | Cobra que foge rolando | a fazer. Descrita em 2023; usar a pesquisa nova citada pela Smithsonian | https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/ |
 | Peixe de 130 anos (blue sucker) | a fazer | https://www.eurekalert.org/news-releases/1152855 |
+
+### Shorts feitos na nuvem
+| Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
+|---|---|---|---|---|---|---|
+| 30/12 (a programar) | Formigas que amputam | Essa formiga arranca a perna da amiga | ver saida/*.json | doi 10.1098/rspb.2025.1688 | falta permissão do canal | não |
 
 ### Fatos já publicados ou já programados (nunca repetir)
 Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde.
