@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 75,
+  "proximo_codigo": 76,
   "ofertas": [
+    {
+      "id": "58264179277",
+      "nome": "Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio",
+      "preco": 25.9,
+      "preco_original": 35.0,
+      "desconto": 26,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtb3g1rx9p1cf5",
+      "link": "https://s.shopee.com.br/8fUkoZMNJ3",
+      "vendas": 10921,
+      "nota": 4.9,
+      "loja": "Woops Decor",
+      "tema": "jogo de lençol",
+      "codigo": 75,
+      "data": "2026-12-16T20:58:33"
+    },
     {
       "id": "23997182498",
       "nome": "Kit com 2 Pares de Palmilha Ortopédica em Gel Para Várias Horas de Trabalho Alivia Dores Confortável",
