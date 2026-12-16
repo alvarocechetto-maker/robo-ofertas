@@ -19,6 +19,21 @@ Base: só 2 vídeos no ar, sem retenção disponível. São hipóteses a testar,
 5. **Mistura de temas** para o placar valer: a cada 5 vídeos, 2 faça você mesmo, 1 golpe, 1 serviço pelo celular, 1 casa/dinheiro.
    iPhone segue pausado a pedido do dono (15/12).
 
+## ESTILO "CELULAR EM TELA CHEIA" (16/12, pedido do dono: analisar o que viraliza e mudar o estilo)
+Comparação com os Shorts mais vistos de "vírus no celular": 52PdA554MME (13 mi, 30 s) e 2Xtq-vNBPTM (8,5 mi, 33 s).
+O que eles têm: celular ocupando a tela, dedo tocando onde a fala manda, palavra-chave na tela e na 1ª fala, ~30 s.
+O que o nosso tinha: celular pequeno, sem dedo, cara de apresentação.
+Para temas de celular, usar `manual/celular/` (p.html = cenas; film.py = quadros e render; voz2.py = tempos; mix.py = som):
+1. Celular grande, com zoom no ponto do toque. Dedo ilustrado em cada ação.
+2. Faixa vermelha com o termo buscado no 1º quadro; depois legenda curta branca e amarela com contorno preto.
+3. 1ª fala começa pelo termo buscado. Final emenda no começo (loop) e pede para compartilhar.
+4. Continua ilustrado (decisão do dono em 13/12: nada de gravação de tela). Voz Antonio. 25 a 34 s.
+TESTE: 2026-12-17-virus-propaganda contra os do estilo antigo. Só vale concluir com 48 h no ar e % assistida.
+
+### Demanda no YouTube Brasil, 12 meses (Google Trends, índice relativo: conectar celular na TV = 100)
+fazer Pix 125 | conta gov 112 | celular na TV 100 | vírus celular 93 | desentupir vaso 82 | tirar mofo 79 | backup WhatsApp 64 | instalar chuveiro 60 | trocar pneu 57 | limpar ar-condicionado 51 | desentupir pia 36 | assinatura gov 29 | recuperar senha gmail 24 | máquina de lavar 23
+Mais abertas para canal novo: conta gov.br (topo tem 2 a 3 anos), backup do WhatsApp e mofo. Celular na TV: só por recorte (marca, sem Wi-Fi, "não aparece na TV").
+
 ### Pautas novas (nesta ordem; a fila acaba em 26/12)
 | Pauta | Tema | Por que agora |
 |---|---|---|
@@ -51,4 +66,5 @@ Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior
 Classificação dos programados: air fryer, vaso vazando e geladeira = 4; ar, pia, broca e furo = 5; banco nunca liga = 2; Registrato = 3.
 
 ## Histórico de ajustes
+- 16/12 (tarde): estilo "celular em tela cheia" criado para temas de celular. A medir.
 - 16/12: primeira semana. Visual variado, gancho até 3 s, 20 a 28 s, título com termo de busca, mistura de temas. Resultado: a medir.

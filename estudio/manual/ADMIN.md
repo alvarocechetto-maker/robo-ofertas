@@ -30,3 +30,8 @@
 - Com créditos do vidIQ renovados, medir: desentupir pia, ar-condicionado pingando, consultar IPVA, golpe dos Correios.
 
 Fontes das pautas: antihype.com.br (golpes de Natal 2026, citando Serasa e Banco Central), mixvale.com.br (IPVA 2027 RS), espacodopovo.com.br e simpleads.com.br (Buscas do Ano 2026).
+
+## 16/12/2026 (tarde) — conversa com o dono
+O dono pediu: fazer sempre o melhor para o canal, analisar com frequência (tema, concorrência e estilo) e alterar o que for preciso.
+Feito: estilo novo (ver ESTADO.md), Short "Vírus de propaganda" para 17/12 19:00, canal ligado ao nosso app (métricas + envio).
+Conferir: 19/12 em diante, % assistida e views do vírus contra os do estilo antigo.
