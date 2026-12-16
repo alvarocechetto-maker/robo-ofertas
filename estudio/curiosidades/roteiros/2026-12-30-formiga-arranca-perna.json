@@ -1,0 +1,22 @@
+{
+ "titulo": "Essa formiga arranca a perna da amiga 😳 #shorts #curiosidades",
+ "descricao": "Parece briga, mas é cirurgia. Formigas-carpinteiras amputam a perna ferida das companheiras, mesmo sem sinal de infecção, e isso mais que dobra a chance de a ferida sobreviver. 🐜\n\nFonte: estudo da Universidade de Würzburg, Proceedings of the Royal Society B, 2025. https://doi.org/10.1098/rspb.2025.1688\n\nManda pra amiga que faria isso por você!\n\nImagens ilustrativas.\n\n#shorts #curiosidades #formigas #animais #vocesabia",
+ "legenda_tiktok": "Essa formiga arranca a perna da amiga 😳 e é pra salvar a vida dela. Manda pra amiga que faria isso por você! #curiosidades #fatos #vocesabia #formigas #animais",
+ "tags": ["curiosidades", "formigas", "animais", "formiga carpinteira", "você sabia", "fatos curiosos", "natureza"],
+ "marca": "CURIOSIDADES CURIOSAS",
+ "gancho": ["ESSA FORMIGA", "ARRANCA A PERNA", "DA AMIGA"],
+ "cores": {"vermelho": ["arranca", "perna", "infecção", "cortar"], "dourado": ["amiga", "cirurgia", "dobra", "sobreviver"]},
+ "frases": [
+  {"fala": "Essa formiga arranca a perna da própria amiga."},
+  {"fala": "Mas não é briga. É cirurgia.", "legenda": "NÃO É BRIGA. É CIRURGIA!"},
+  {"fala": "A amiga chega ferida, e a outra morde na altura do ombro até a perna cair."},
+  {"fala": "O mais estranho: ela corta mesmo sem sinal de infecção."},
+  {"fala": "Porque, se a infecção se espalhar pelo corpo, já não adianta cortar."},
+  {"fala": "E funciona. Um estudo de dois mil e vinte e cinco mostrou que isso mais que dobra a chance de sobreviver."},
+  {"fala": "Manda pra amiga que faria isso por você.", "cta": true}
+ ],
+ "cta": {"youtube": "MANDA PRA AMIGA", "tiktok": "MANDA PRA AMIGA", "sub": "que faria isso por você"},
+ "clipes": ["mixkit:12467", "pexels:4108555", "mixkit:12466", "pexels:3617015", "pexels:9118974", "mixkit:7959"],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
