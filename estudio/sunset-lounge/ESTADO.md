@@ -28,7 +28,7 @@ Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar
 "Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. 2", ~90 min, continuação do vencedor.
 
 ## Produção automática (desde 16/12, pedido do dono: "faça tudo sozinho, sem perder qualidade")
-Tarefa "Sunset Lounge - mix longo semanal" (sexta de manhã; precisa do computador ligado só por causa do Suno).
+**A TAREFA SEMANAL AINDA NÃO EXISTE**: a criação foi bloqueada em 16/12 e espera a aprovação do dono. Proposta: sexta 10:18 de Brasília, com o computador ligado só por causa do Suno. Processo:
 1. **Músicas:** 15 a 16 faixas NOVAS no Suno Pro (nunca reusar as de outro mix). Baixar em WAV. Nunca comprar créditos.
 2. **Imagens:** `clipes.txt` = IDs do Pexels aprovados, do dourado ao crepúsculo. Trocar ou acrescentar pelo menos 5 por semana; o push gera `clipes_folha.jpg` e `clipes_info.txt` (só clipes com largura >= 2160, sem marca, sem rosto reconhecível). Pexels não é acessível pelo GitHub para trazer o clipe: baixar em https://www.pexels.com/download/video/ID/ .
 3. **Montagem:** `python3 mix_longo.py projeto.json` (formato no topo do script). Sai 2560x1440 a 24 fps, áudio AAC 320k codificado uma vez, só ganho linear, crossfade de 6 s, capítulos e capa. Testado em 16/12 com material sintético; ainda não com um mix real.
@@ -45,4 +45,4 @@ Tarefa "Sunset Lounge - mix longo semanal" (sexta de manhã; precisa do computad
 
 ## Histórico de ajustes
 - 16/12: primeira fórmula (mix de 80–100 min, abertura em 5 s, deep house + bossa, título em inglês, miniatura quente).
-- 16/12 (tarde): montagem na nuvem criada e testada; tarefa semanal de produção criada.
+- 16/12 (tarde): montagem na nuvem criada e testada; tarefa semanal proposta, aguardando aprovação do dono.

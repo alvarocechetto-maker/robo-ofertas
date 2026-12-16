@@ -30,7 +30,7 @@ Analytics de 09 a 13/12 (atraso de 2–3 dias). Não há semana anterior: esta �
 
 Não feito: tarefas de produção (não existem, nada a ajustar); pesquisa de palavras-chave/outliers no vidIQ (custa 5 créditos por chamada e o saldo é 0; renova 17/12, 150 créditos do plano, compartilhados com os outros canais).
 
-**Depois, a pedido do dono (16/12):** criados mix_longo.py, o workflow da folha de clipes e a tarefa semanal de produção. Faltam os acessos listados no ESTADO.md. Os 3 textos abaixo serão aplicados quando o canal estiver no vidIQ (vidiq_update_video, 5 créditos do plano cada).
+**Depois, a pedido do dono (16/12):** criados mix_longo.py e o workflow da folha de clipes. A tarefa semanal de produção NÃO foi criada (bloqueada, aguarda aprovação do dono). Faltam também os acessos listados no ESTADO.md. Os 3 textos abaixo serão aplicados quando o canal estiver no vidIQ (vidiq_update_video, 5 créditos do plano cada).
 
 ### Textos prontos (antes → depois)
 Motivo: os dois balearic têm títulos quase iguais e começam sem dizer o estilo; a bossa é o que a busca já traz. O Vol. 1 (vencedor) fica como está. Não há CTR, então é teste. Acrescentar a descrição no topo da atual, sem apagar o resto.
