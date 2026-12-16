@@ -1,0 +1,38 @@
+# Diário do administrador — Curiosidades Curiosas
+
+## 16/12/2026 (1ª análise; dados diários até 13/12, totais até 16/12 de manhã)
+| | 30/11–06/12 | 07–13/12 |
+|---|---|---|
+| Views | 733 | 7.243 |
+| Views engajadas | 173 (24%) | 3.449 (48%) |
+| Minutos | 58 | 1.329 |
+| Curtidas | 6 | 217 |
+| Compartilhamentos | 0 | 3 |
+| Inscritos (ganhos/perdidos) | +5 / 0 | +38 / −15 |
+
+- Cuidado: parte do salto vem de 3 vídeos publicados no mesmo dia (13/12), além da duração menor.
+- Origem (07–13): feed de Shorts 7.003 (97%), busca 165 (2%), página do canal 64. Termos de busca sem relação com o canal.
+- Público: Brasil 94%; 25–44 anos 49,5%, 13–17 anos 21%; celular 81% e TV 14% das views (23% dos minutos); não inscritos 99%.
+- Totais em 16/12: chove vidro 1.480; cocô em cubo 1.463; cavasse 1.139; Terra parasse 1.114; gata 970; raio 601; Amazônia 531; pedras 345; cocô 700 mil anos 319; guerra 271; água-viva 157 (12 h no ar).
+- Raio (158% assistida): inflado. No 1º dia foram 184 min em 393 views (233%); no 2º, 56%. Não usar como referência de retenção.
+- Pior com curva: polvo 3 corações (57 s, 73 views, desempenho relativo 0,09).
+- Retenção: queda forte entre 5 e 10 s em quase todos. Não deu para ver o que o roteiro faz nesse trecho (roteiros no computador; transcrição do vidIQ sem créditos).
+- Concorrentes: só há 1 dia de coleta (16/12), então o crescimento da semana não é mensurável. Os 3 parecem parados: último vídeo na base em 14/08/2026, 14/02/2026 e 18/11/2026. Vale trocar por canais ativos.
+
+### Decisões
+- ESTADO.md criado com 5 ajustes e 4 pautas.
+- Vídeos publicados: NENHUM alterado. Não há dado de CTR (yt_reach_daily vazio), nem termo de busca melhor; 97% das views vêm do feed, onde o título pesa pouco.
+- Tarefas de produção: tentativa de incluir a leitura do ESTADO.md em "Fatos Que Ninguém Te Contou - TikTok quarta e sábado" (trig_01XcAW7NDNBjZsVhqGvXcZaT) e "Comparar voz CapCut x voz antiga (E se)" (trig_01XyixJQFNV2uWnFuN8K8MqJ). As duas foram RECUSADAS: mudar tarefa exige aprovação do dono numa conversa. Nada mudou; enquanto isso nenhuma tarefa lê o ESTADO.md.
+- Trecho a incluir no prompt: "Antes de escolher o tema, leia estudio/curiosidades/ESTADO.md no repositório alvarocechetto-maker/robo-ofertas. A seção AJUSTES DA SEMANA vale acima destas instruções."
+
+### Riscos abertos
+- Não existe tarefa ativa produzindo Shorts para o YouTube deste canal. Há 8 a 10 vídeos privados inéditos (provável fila diária até ~23–25/12; datas não visíveis no painel). Depois disso o canal para.
+- Hoje (16/12) às 18:00 sai o E SE do buraco negro, no horário em que também costuma sair o Short normal. O teste de voz (CapCut x antiga) fica misturado com esse efeito e será lido com ~15 h de vida: não concluir em 17/12.
+- vidIQ com 0 créditos (renova 17/12) e só o PuraMente conectado; TikTok sem conexão no Windsor: sem métricas do TikTok.
+
+### Conferir em 22/12
+- % no segundo 10 (base ~56%; meta 65%) — só nos vídeos feitos com a regra nova.
+- Short sozinho no dia x dia com 2 (base 1.304 x 332 views de média, com idades diferentes).
+- Compartilhamentos por 1.000 views (base 0,4) e inscritos por 1.000 (6,2 fatos x 2,6 E SE).
+- Buraco negro com voz Adam x Amazônia, com a mesma idade.
+- Se a fila do YouTube acabou; se CTR começou a chegar.
