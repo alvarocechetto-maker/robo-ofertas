@@ -19,7 +19,8 @@
    "paz",
    "vence",
    "conselhos",
-   "clássicos"
+   "clássicos",
+   "bons"
   ]
  },
  "frases": [
@@ -27,21 +28,19 @@
    "fala": "Quem compra toda briga, perde a paz."
   },
   {
-   "fala": "No trânsito. No trabalho. Dentro de casa."
+   "fala": "No trânsito, no trabalho, em casa.",
+   "legenda": "NO TRÂNSITO, NO TRABALHO, EM CASA"
   },
   {
    "fala": "Sun Tzu ensinou: vence quem sabe quando lutar, e quando não lutar.",
    "rotulo": "— SUN TZU"
   },
   {
-   "fala": "Provérbios, vinte e quatro, seis:",
-   "legenda": "PROVÉRBIOS 24:6"
+   "fala": "E a Bíblia diz: a guerra se vence com bons conselhos.",
+   "rotulo": "— PROVÉRBIOS 24:6"
   },
   {
-   "fala": "Com conselhos prudentes, tu farás a guerra."
-  },
-  {
-   "fala": "A Arte da Guerra, O Príncipe e A Arte da Sabedoria. Três clássicos, em um só kit."
+   "fala": "Três clássicos de estratégia em um só kit."
   },
   {
    "fala": "Toque no carrinho, aqui embaixo.",
@@ -54,13 +53,13 @@
   "sub": "aqui embaixo"
  },
  "clipes": [
-  "busca:chess",
-  "busca:night traffic",
-  "busca:chess",
-  "busca:old book",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_a.mp4",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_b.mp4"
+  "mixkit:5339",
+  "mixkit:9404",
+  "mixkit:49723",
+  "mixkit:21593",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_c.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_d.mp4"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
