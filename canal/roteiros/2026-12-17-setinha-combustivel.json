@@ -24,11 +24,13 @@
   },
   {
    "texto": "E ela existe porque um homem tomou chuva. Em mil novecentos e oitenta e seis, Jim Moylan, da Ford, parou do lado errado da bomba.",
-   "busca": "gas station rain night"
+   "busca": "gas station rain night",
+   "arquivo": "File:Speedway station on a rainy night, NY 300 outside Newburgh.jpg"
   },
   {
    "texto": "Ele voltou molhado e escreveu um memorando pedindo a setinha em todos os carros da marca.",
-   "busca": "Ford headquarters Dearborn building"
+   "busca": "Ford headquarters Dearborn building",
+   "arquivo": "File:Ford World Headquarters from sidewalk, against sun.jpg"
   },
   {
    "texto": "Três anos depois, ela já estava no painel. Hoje aparece em carros de várias marcas.",
@@ -38,8 +40,8 @@
   {
    "texto": "Nem todo carro tem. O seu tem a setinha? Responde sim ou não!",
    "busca": "fuel gauge car dashboard",
-   "arquivo": "File:Fuel gauge.jpg"
+   "arquivo": "File:Car Fuel Gauge - Full Gas Tank (52958977635).jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }

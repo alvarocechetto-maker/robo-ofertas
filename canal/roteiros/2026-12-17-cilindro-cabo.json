@@ -24,7 +24,8 @@
   },
   {
    "texto": "Ele espalha o ruído elétrico do aparelho e ainda capta a interferência de quem está por perto.",
-   "busca": "old radio receiver"
+   "busca": "old radio receiver",
+   "arquivo": "File:Old Zenith Radio receiver 01.jpg"
   },
   {
    "texto": "Aí entra o caroço. Por dentro, ele é um anel de ferrite, um material magnético feito com óxido de ferro.",
@@ -42,5 +43,5 @@
    "arquivo": "File:Cable end.JPG"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }

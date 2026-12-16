@@ -25,7 +25,7 @@
   {
    "texto": "Aí os fabricantes misturaram um pó preto de carbono, o negro de fumo. E tudo mudou.",
    "busca": "carbon black pigment",
-   "arquivo": "File:Carbon black.jpg"
+   "arquivo": "File:Carbon rich planet povray 5 r 1.png"
   },
   {
    "texto": "Esse pó deixa a borracha muito mais resistente ao desgaste.",
@@ -43,5 +43,5 @@
    "arquivo": "File:Car tires.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }
