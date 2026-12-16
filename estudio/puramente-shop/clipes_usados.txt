@@ -4,3 +4,9 @@ mixkit:49723
 mixkit:21593
 https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_a.mp4
 https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_b.mp4
+mixkit:5339
+mixkit:9404
+mixkit:49723
+mixkit:21593
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_c.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente-shop/produto/kit_d.mp4
