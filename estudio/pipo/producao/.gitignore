@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.wav
+!src/*.wav
+*.tmp.mp4
+[a-z][0-9].mp4
+sh_*.jpg
+l.txt
+Pipo_capa*.jpg
