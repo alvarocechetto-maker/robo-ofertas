@@ -1,12 +1,12 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
-- Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube" (16/12 16:10). Nenhuma outra conversa deve enviá-los.
-- Trava contra envio em dobro: antes de cada episódio, conferir no Studio do Pipo (aba Vídeos, incluindo programados e privados) e em `yt_uploads` (Supabase) se ele já existe. Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
-- Caminho: NOSSO APP primeiro (COMO_FUNCIONA.md, 3A). O dono deu a permissão do Pipo em 16/12 09:27 (`can_upload` = true). Chrome só se terminar em "erro". Nunca os dois caminhos para o mesmo episódio.
+- Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube (nuvem)" (trig_0129uCsDGUFV2XZ6oZQHzm96, 16/12 16:10). Nenhuma outra conversa deve enviá-los. O ep. 5 é da tarefa "Pipo: criar o episódio 5 (nuvem)" (trig_01RvTTCNsu9g3JHGktjPqVU6, 21/12 13:20). As duas tarefas antigas, presas ao computador, foram substituídas em 16/12 a pedido do dono: não religar.
+- Trava contra envio em dobro: antes de cada episódio, conferir em `yt_uploads` e `yt_videos` (Supabase) e na página pública do canal se ele já existe (a nuvem não abre o Studio). Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
+- Caminho: NOSSO APP primeiro (COMO_FUNCIONA.md, 3A). O dono deu a permissão do Pipo em 16/12 09:27 (`can_upload` = true). Não usar Chrome nem o computador do dono. Se terminar em "erro", corrigir e repetir uma vez com o mesmo slug; se falhar de novo, avisar o dono.
   - Ep. 1 sai na hora: mandar `"privacy":"public"` SEM `publish_at` (sem isso o app deixa privado). Eps. 2 a 4: `publish_at` com a data do calendário. Sempre `made_for_kids` true.
   - Um por vez: só mandar o próximo depois de "enviado" (o app carrega o arquivo inteiro na memória; o ep. 4 tem 82 MB e ainda não há envio real testado).
-  - `error` só da capa: vídeo certo; capa personalizada pode depender da verificação por telefone. Playlist: o app não faz, usar o Studio.
+  - `error` só da capa: vídeo certo; capa personalizada pode depender da verificação por telefone. Playlist: o app não faz; fica como pendência para o dono.
   - Depois do ep. 1, abrir o link sem login e confirmar que está público ANTES de mandar os outros. A trava que deixava privados os envios de projetos não auditados acabou em 02/11/2026 (histórico da API do YouTube), mas conferir.
 - Arquivos: `estudio/pipo/episodios/` e `estudio/pipo/capas/`. Código e voz para o ep. 5: `estudio/pipo/producao/` (ver LEIA-ME.md).
 
