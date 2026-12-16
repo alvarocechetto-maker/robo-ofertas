@@ -1,5 +1,11 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
+## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
+- Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube" (16/12 16:10). Nenhuma outra conversa deve enviá-los.
+- Trava contra envio em dobro: antes de cada episódio, conferir no Studio do Pipo (aba Vídeos, incluindo programados e privados) e em `yt_uploads` (Supabase) se ele já existe. Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
+- Caminho: conferir `can_upload` do Pipo em `yt_channels`. Em 16/12 de manhã estava false, então vale o Chrome. Se estiver true, usar o nosso app (COMO_FUNCIONA.md, 3A) com `made_for_kids` true; Chrome só se terminar em "erro". Nunca os dois caminhos para o mesmo episódio.
+- Arquivos: `estudio/pipo/episodios/` e `estudio/pipo/capas/`. Código e voz para o ep. 5: `estudio/pipo/producao/` (ver LEIA-ME.md).
+
 ## AJUSTES DA SEMANA (16/12) — a produção segue esta seção ACIMA das outras instruções
 Base: o canal ainda não tem episódio longo com dados (43 views no total, todas de 4 Shorts de teste). As regras abaixo vêm de concorrentes e do YouTube; são hipóteses a confirmar com os eps. 1 a 4. Não regravar os eps. 1 a 4, já prontos.
 1. DURAÇÃO: 3:00 a 4:00. Só passar disso quando a retenção dos primeiros episódios justificar.
