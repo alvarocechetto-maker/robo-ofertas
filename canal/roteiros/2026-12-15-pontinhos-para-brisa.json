@@ -13,22 +13,22 @@
  ],
  "cenas": [
   {
-   "texto": "Olha a borda do para-brisa do seu carro: uma faixa preta cheia de pontinhos. Não é enfeite.",
+   "texto": "Esses pontinhos pretos na borda do para-brisa não são enfeite.",
    "busca": "car windshield",
    "arquivo": "File:Car windshield wiper displayed.jpg"
   },
   {
-   "texto": "É uma tinta cerâmica, impressa no vidro e queimada no forno. Vira parte do vidro.",
+   "texto": "É uma tinta cerâmica, queimada no forno até virar parte do vidro.",
    "busca": "screen printing",
    "arquivo": "File:OSCAL 2017 silkscreen printed materials 26.jpg"
   },
   {
-   "texto": "O para-brisa é colado na carroceria com poliuretano. E o sol estraga essa cola com o tempo.",
+   "texto": "O para-brisa é colado na carroceria. E o sol estraga essa cola com o tempo.",
    "busca": "polyurethane sealant",
    "arquivo": "File:Cured polyurethane sealant.jpg"
   },
   {
-   "texto": "A faixa preta é um protetor solar: bloqueia o ultravioleta e ainda esconde a cola.",
+   "texto": "A faixa preta é o protetor solar da cola: bloqueia o ultravioleta.",
    "busca": "car windshield wiper",
    "arquivo": "File:Windshield Wiper.jpg"
   },
@@ -48,5 +48,5 @@
    "arquivo": "File:Road in Northern Germany during springtime - 20050501.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

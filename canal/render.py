@@ -99,20 +99,34 @@ def _api(params):
     return {}
 
 
-def commons_info(titulos):
+def commons_info(titulos, larg=1280):
     r = _api({
         "action": "query", "format": "json", "titles": "|".join(titulos), "prop": "imageinfo",
-        "iiprop": "url|extmetadata|mime", "iiurlwidth": 1280})
+        "iiprop": "url|extmetadata|mime|size", "iiurlwidth": larg})
     return list(r.get("query", {}).get("pages", {}).values())
 
 
 def commons_busca(termo, n=6):
     r = _api({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
-        "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime",
+        "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
         "iiurlwidth": 1280})
     pags = list(r.get("query", {}).get("pages", {}).values())
     return sorted(pags, key=lambda p: p.get("index", 99))
+
+
+def url_miniatura(p, ii):
+    """Foto com menos de 1280 px: a API devolve o arquivo original, que o Commons recusa (429) para robôs.
+    Pede então a maior miniatura de tamanho padrão que cabe na foto."""
+    if "/thumb/" in ii["thumburl"]:
+        return ii["thumburl"]
+    for larg in (960, 500):
+        if ii.get("width", 0) > larg:
+            q = commons_info([p["title"]], larg)
+            u = ((q[0].get("imageinfo") or [{}])[0] if q else {}).get("thumburl", "")
+            if "/thumb/" in u:
+                return u
+    return ii["thumburl"]
 
 
 def limpo(html_txt):
@@ -133,18 +147,26 @@ def pegar_imagem(cena, usados):
     cands = commons_info([cena["arquivo"]]) if cena.get("arquivo") else []
     if not cands or not (cands[0].get("imageinfo") and cands[0]["title"] not in usados):
         cands += commons_busca(cena.get("busca") or cena["texto"][:60])
-    for p in cands:
+    vistos = {p["title"] for p in cands}
+    k = 0
+    while k < len(cands) or (cena.get("arquivo") and k == 1 and len(cands) == 1):
+        if k >= len(cands):  # a foto escolhida não baixou: procura outra
+            cands += [p for p in commons_busca(cena.get("busca") or cena["texto"][:60]) if p["title"] not in vistos]
+            if k >= len(cands):
+                break
+        p = cands[k]
+        k += 1
         ii = (p.get("imageinfo") or [{}])[0]
         if not ii.get("thumburl") or p["title"] in usados or "jpeg" not in ii.get("mime", "") and "png" not in ii.get("mime", ""):
             continue
-        img = None
+        img, r, url = None, None, url_miniatura(p, ii)
         for tentativa in range(3):
             try:
                 time.sleep(1.5)
-                r = requests.get(ii["thumburl"], headers=UA, timeout=60)
+                r = requests.get(url, headers=UA, timeout=60)
                 if r.status_code == 429:
                     espera = r.headers.get("Retry-After", "")
-                    espera = min(int(espera), 120) if espera.isdigit() else 15 * (tentativa + 1)
+                    espera = min(int(espera), 30) if espera.isdigit() else 15 * (tentativa + 1)
                     print("commons 429:", p["title"], f"espera {espera}s", flush=True)
                     time.sleep(espera)
                     continue
