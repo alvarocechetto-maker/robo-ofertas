@@ -4,24 +4,24 @@
       {
         "id": "58204705757",
         "nome": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
-        "preco": 349.9,
-        "preco_original": 479.32,
-        "desconto": 27,
+        "preco": 309.9,
+        "preco_original": 476.77,
+        "desconto": 35,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
         "link": "https://s.shopee.com.br/2LabclGkV6",
-        "vendas": 15563,
+        "vendas": 15656,
         "nota": 5.0,
         "loja": "Philco Oficial"
       },
       {
         "id": "20199206047",
         "nome": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-        "preco": 199.0,
-        "preco_original": 248.75,
-        "desconto": 20,
+        "preco": 209.9,
+        "preco_original": 249.88,
+        "desconto": 16,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
         "link": "https://s.shopee.com.br/20xlE9I1B4",
-        "vendas": 15862,
+        "vendas": 16131,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -33,7 +33,7 @@
         "desconto": 21,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
         "link": "https://s.shopee.com.br/1qeL1qIeW5",
-        "vendas": 3840,
+        "vendas": 3850,
         "nota": 4.9,
         "loja": "BESTBYBRASILGOLD"
       },
@@ -45,19 +45,19 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
         "link": "https://s.shopee.com.br/7AfrNeTHhJ",
-        "vendas": 3702,
+        "vendas": 3680,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
       {
         "id": "58219288599",
         "nome": "Air Fryer Mondial Forno Oven AFON-12L-BI Preto e Inox 12L",
-        "preco": 536.72,
+        "preco": 536.73,
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
         "link": "https://s.shopee.com.br/8po8YK5rHw",
-        "vendas": 2896,
+        "vendas": 3026,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -69,12 +69,12 @@
         "desconto": 1,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
         "link": "https://s.shopee.com.br/1W1UdEJvC3",
-        "vendas": 2737,
+        "vendas": 2712,
         "nota": 4.9,
         "loja": "Le biscuit®"
       }
     ],
-    "atualizado": "2026-12-15"
+    "atualizado": "2026-12-16"
   },
   "escova-secadora": {
     "produtos": [
@@ -85,8 +85,8 @@
         "preco_original": 1010.87,
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
-        "link": "https://s.shopee.com.br/8fUfAPsIrX",
-        "vendas": 2570,
+        "link": "https://s.shopee.com.br/20xpwWyRi6",
+        "vendas": 2591,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
       },
@@ -97,34 +97,22 @@
         "preco_original": 498.3,
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
-        "link": "https://s.shopee.com.br/2LabcmGPiP",
-        "vendas": 2337,
+        "link": "https://s.shopee.com.br/9AR0ThXAAa",
+        "vendas": 2279,
         "nota": 4.8,
         "loja": "vipcasa"
       },
       {
-        "id": "18397633096",
-        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1 110v e 220v",
-        "preco": 79.99,
-        "preco_original": 199.97,
-        "desconto": 60,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
-        "link": "https://s.shopee.com.br/907VZ1r2BZ",
-        "vendas": 1650,
-        "nota": 4.7,
-        "loja": "Vancron"
-      },
-      {
-        "id": "22191598761",
-        "nome": "Escova Secadora Britânia Cerâmica 1300W Infrared BEC07R",
-        "preco": 99.9,
-        "preco_original": 129.74,
-        "desconto": 23,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
-        "link": "https://s.shopee.com.br/1CgqUPIS3",
-        "vendas": 1386,
+        "id": "21798660987",
+        "nome": "Escova Secadora Philco Soft Advance 1300W Bivolt 4 em 1 PES14",
+        "preco": 189.9,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ap-mw7bnpgf01sbee",
+        "link": "https://s.shopee.com.br/BWBlA5QQh",
+        "vendas": 1698,
         "nota": 4.9,
-        "loja": "Britânia Oficial"
+        "loja": "Philco Oficial"
       },
       {
         "id": "58272521882",
@@ -134,24 +122,36 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
         "link": "https://s.shopee.com.br/4Vf6ClUAFJ",
-        "vendas": 1612,
+        "vendas": 1689,
         "nota": 4.7,
         "loja": "LINZA Store"
       },
       {
-        "id": "54052981427",
-        "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Hair 110V/220V+Volts Alisadora Profissional de Cabel",
-        "preco": 92.99,
-        "preco_original": 175.45,
-        "desconto": 47,
-        "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
-        "link": "https://s.shopee.com.br/W8xRPNOR6",
-        "vendas": 1140,
-        "nota": 4.8,
-        "loja": "Denyu.br"
+        "id": "18397633096",
+        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1 110v e 220v",
+        "preco": 79.99,
+        "preco_original": 199.97,
+        "desconto": 60,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ms1gwon5kk5h8d",
+        "link": "https://s.shopee.com.br/2LagL8xB28",
+        "vendas": 1593,
+        "nota": 4.7,
+        "loja": "Vancron"
+      },
+      {
+        "id": "22191598761",
+        "nome": "Escova Secadora Britânia Cerâmica 1300W Infrared BEC07R",
+        "preco": 129.9,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
+        "link": "https://s.shopee.com.br/80F35YbbXT",
+        "vendas": 1361,
+        "nota": 4.9,
+        "loja": "Britânia Oficial"
       }
     ],
-    "atualizado": "2026-12-15"
+    "atualizado": "2026-12-16"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -161,21 +161,21 @@
         "preco": 209.9,
         "preco_original": 308.68,
         "desconto": 32,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-ms42s3kelced28",
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
         "link": "https://s.shopee.com.br/3qPPPYAIiE",
-        "vendas": 10010,
+        "vendas": 9739,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
       {
         "id": "22499789817",
         "nome": "Jogo de Panelas Brinox Revestimento Cerâmico Preto 5 Peças Carbon Ceramic Life",
-        "preco": 438.5,
+        "preco": 472.4,
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
         "link": "https://s.shopee.com.br/1gKupZIY6t",
-        "vendas": 7118,
+        "vendas": 7389,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -187,7 +187,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
         "link": "https://s.shopee.com.br/1qeL1sHulu",
-        "vendas": 3623,
+        "vendas": 3600,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
       },
@@ -199,7 +199,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
         "link": "https://s.shopee.com.br/2Vu1p6FNQ6",
-        "vendas": 2712,
+        "vendas": 2672,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
@@ -211,7 +211,7 @@
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mtcupuumjev612",
         "link": "https://s.shopee.com.br/1W1UdGJBRo",
-        "vendas": 2695,
+        "vendas": 2647,
         "nota": 4.6,
         "loja": "Galacto Doces"
       },
@@ -223,12 +223,12 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
         "link": "https://s.shopee.com.br/1CgqVOtUf",
-        "vendas": 2004,
+        "vendas": 2038,
         "nota": 4.9,
         "loja": "ATOZ DISTRIBUIDORA"
       }
     ],
-    "atualizado": "2026-12-15"
+    "atualizado": "2026-12-16"
   },
   "perfume-arabe": {
     "produtos": [
@@ -240,7 +240,7 @@
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
         "link": "https://s.shopee.com.br/2qWsDkvIPe",
-        "vendas": 1056,
+        "vendas": 1063,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -250,9 +250,9 @@
         "preco": 99.99,
         "preco_original": 303.0,
         "desconto": 67,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825am-mwivc0pahvkg18",
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mwrjseeellvtab",
         "link": "https://s.shopee.com.br/AUwJLsZglx",
-        "vendas": 489,
+        "vendas": 503,
         "nota": 4.8,
         "loja": "SLX 123"
       },
@@ -264,7 +264,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
         "link": "https://s.shopee.com.br/8VBEyAZivH",
-        "vendas": 397,
+        "vendas": 384,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       },
@@ -274,7 +274,7 @@
         "preco": 99.8,
         "preco_original": 302.42,
         "desconto": 67,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ad-mwivc49pr20y5c",
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mwrjshjczf9h6c",
         "link": "https://s.shopee.com.br/7VIhmKdWwr",
         "vendas": 389,
         "nota": 4.7,
@@ -284,11 +284,11 @@
         "id": "22598544943",
         "nome": "Perfume Feminino ÁRABES Sabah 100ML Eau de Parfum Edp",
         "preco": 149.0,
-        "preco_original": 240.32,
-        "desconto": 38,
+        "preco_original": 244.26,
+        "desconto": 39,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
         "link": "https://s.shopee.com.br/6AnMpPwJqw",
-        "vendas": 320,
+        "vendas": 327,
         "nota": 4.8,
         "loja": "A.star"
       },
@@ -300,12 +300,12 @@
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpj2dr1bery8b8",
         "link": "https://s.shopee.com.br/7KzHa3lkCc",
-        "vendas": 278,
+        "vendas": 276,
         "nota": 4.8,
         "loja": "SW02SHOP"
       }
     ],
-    "atualizado": "2026-12-15"
+    "atualizado": "2026-12-16"
   },
   "potes-hermeticos": {
     "produtos": [
@@ -317,7 +317,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
         "link": "https://s.shopee.com.br/6q30z9w2hc",
-        "vendas": 9545,
+        "vendas": 9380,
         "nota": 5.0,
         "loja": "Electrolux"
       },
@@ -329,7 +329,7 @@
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "link": "https://s.shopee.com.br/6L6kOExwiV",
-        "vendas": 9200,
+        "vendas": 9090,
         "nota": 4.8,
         "loja": "Invention Hunters"
       },
@@ -341,7 +341,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
         "link": "https://s.shopee.com.br/8fUhenJSZm",
-        "vendas": 6191,
+        "vendas": 6054,
         "nota": 4.9,
         "loja": "EM CASA ENCONTRA"
       },
@@ -353,7 +353,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
         "link": "https://s.shopee.com.br/7AfrNlum1i",
-        "vendas": 5903,
+        "vendas": 5849,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -365,7 +365,7 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
         "link": "https://s.shopee.com.br/7pvafGMdGT",
-        "vendas": 7651,
+        "vendas": 7623,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
@@ -377,11 +377,11 @@
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-muw3p3y9064j80",
         "link": "https://s.shopee.com.br/qlnq8Issv",
-        "vendas": 4203,
+        "vendas": 4252,
         "nota": 5.0,
         "loja": "HAUSHOP"
       }
     ],
-    "atualizado": "2026-12-15"
+    "atualizado": "2026-12-16"
   }
 }
