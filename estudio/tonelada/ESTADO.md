@@ -33,7 +33,7 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil). Fonte em `jogo/`.
 | Ep | Data | Título | Link | Obstáculos | Carga |
 |---|---|---|---|---|---|
 | 1 | 16/12/2026 | Ele fez TUDO isso por um patinho?! 🦆 | https://youtube.com/shorts/i5USqK4qhzA | ponte, pedra, vulcão | 17 patinhos |
-| 2 | 19/12/2026 18:00 (programado) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/FnP_GwUriL4 | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
+| 2 | 19/12/2026 18:00 (programado) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
 
 ## FILA DE TEMAS
 3. Tornado que leva o caminhão (23/12)
