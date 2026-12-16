@@ -3,10 +3,32 @@
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.
 
+## REGRAS DO DONO (16/12) — valem acima de tudo neste arquivo
+1. Duração: 20 a 32 segundos (conferir com ffprobe; passou de 32, encurtar e renderizar de novo).
+2. Gancho absurdo e concreto no primeiro quadro.
+3. Nenhum nome, lugar ou data entre os segundos 3 e 10. Segundo gancho ESCRITO NA TELA nesse trecho (campo "legenda" na 2ª frase do roteiro).
+4. Priorizar animais fazendo algo absurdo, com estudo de 2025 ou 2026. Fonte na descrição (instituição, revista, ano e link do DOI).
+5. Terminar pedindo para compartilhar.
+6. Nunca repetir um fato já publicado (listas abaixo).
+7. Meta: 55% continuaram assistindo.
+
+### Fila de temas
+| Tema | Situação | Fonte |
+|---|---|---|
+| Formigas que amputam a perna das amigas | vídeo de teste de 16/12; esperando aprovação do dono | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
+| Orcas que explodem o peixe-lua | a fazer. ATENÇÃO: o peixe já estava morto antes do choque; não dizer que explode vivo | Front. Ethology 2026, https://www.frontiersin.org/journals/ethology/articles/10.3389/fetho.2026.1835536/full |
+| Cobra que foge rolando | a fazer. Descrita em 2023; usar a pesquisa nova citada pela Smithsonian | https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/ |
+| Peixe de 130 anos (blue sucker) | a fazer | https://www.eurekalert.org/news-releases/1152855 |
+
+### Fatos já publicados ou já programados (nunca repetir)
+Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde.
+E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro.
+TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.
+
 ## AJUSTES DA SEMANA (16/12) — as tarefas de produção seguem esta seção ACIMA das próprias instruções
 1. SEGUNDO GANCHO NO SEGUNDO 5. Até o segundo 5 já tem que aparecer a primeira prova ou imagem forte (não explicação, nome científico ou contexto), e entre 8 e 10 s um novo "mas" (fato maior que o primeiro). Verificação: ler o roteiro com cronômetro.
    Dado: nos 8 Shorts de 21–31 s com curva (fora o do raio), o público cai de ~84% no segundo 5 para ~56% no segundo 10. É a maior queda. Melhores no segundo 10: "cavasse até o outro lado" 64% e "chove vidro" 63%; piores: "Terra parasse de girar" 45% e "cara da gata" 50%.
-2. DURAÇÃO 25–30 s, nunca acima de 32 s (mantido de 13/12: funcionou).
+2. DURAÇÃO: seguir a regra do dono (20 a 32 s). Curto funciona.
    Dado: 6 Shorts de 56–57 s = média de ~126 views; 9 Shorts de 21–32 s (até 13/12) = ~838.
 3. UM SHORT POR DIA: episódio do E SE ocupa a vaga do dia, não soma com o Short normal. Vale para novos agendamentos; não mexer nos já programados.
    Dado: Short das 18h sozinho no dia (10, 11 e 12/12): 1.463, 1.480 e 970 views. Com E SE no mesmo dia (13 e 14/12): 319 e 345. Só 2 casos, o de 14/12 ainda novo: é hipótese em teste.

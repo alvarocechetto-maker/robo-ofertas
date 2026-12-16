@@ -46,10 +46,7 @@
    "fala": "O mais estranho: ela corta mesmo sem sinal de infecção."
   },
   {
-   "fala": "Porque, se a infecção se espalhar pelo corpo, já não adianta cortar."
-  },
-  {
-   "fala": "E funciona. Um estudo de dois mil e vinte e cinco mostrou que isso mais que dobra a chance de sobreviver."
+   "fala": "E funciona: num estudo de dois mil e vinte e cinco, isso mais que dobrou a chance de sobreviver."
   },
   {
    "fala": "Manda pra amiga que faria isso por você.",
@@ -62,13 +59,12 @@
   "sub": "que faria isso por você"
  },
  "clipes": [
-  "mixkit:12467",
   "pexels:4108555",
   "mixkit:12466",
   "pexels:3617015",
   "pexels:9118974",
-  "mixkit:7959"
+  "mixkit:12467"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
