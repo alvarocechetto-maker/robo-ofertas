@@ -1,4 +1,5 @@
 # Manual do Dia a Dia (YouTube UCsPHHlizVxRgLQ2_Ycv912w) — estado
+**Antes de produzir vídeo novo, leia `estudio/manual/ESTADO.md` e siga a seção AJUSTES DA SEMANA** (fórmula, pautas e placar por tema).
 Pedido do dono em 15/12/2026: trocar as próximas postagens de iPhone por situações de manual prático "faça você mesmo".
 Os 5 Shorts de iPhone programados (copiar texto, botão secreto, trena, tirar fundo, lupa) viraram PRIVADOS (não apagados); "Senha do Wi-Fi" cancelado.
 
