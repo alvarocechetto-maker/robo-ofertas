@@ -30,10 +30,10 @@ Fontes: Supabase (dados até 13/12; totais públicos até 16/12 ~06:00) e Windso
 **Ações**
 1. AJUSTES DA SEMANA reescritos (gancho mantido; 8–9 clipes; WhatsApp; 1 Short por dia; pautas).
 2. Short do celular: refazer em 18/12 com clipes novos; contador da série corrigido.
-3. Prompt da tarefa da série (trig_016ts7u9mTJ946EfHXxKL7Xr): NÃO alterado. O sistema exige aprovação do dono para mudar tarefas em execução automática. Mudança desejada: programar para o próximo dia sem Short quando houver choque e retirar o parágrafo do rascunho 18f31d9d. Até lá, valem os AJUSTES do ESTADO.md, que o prompt já manda seguir acima dele.
+3. Prompt da tarefa da série (trig_016ts7u9mTJ946EfHXxKL7Xr): alterado em 16/12 com aprovação do dono. Passa ao próximo dia sem Short quando houver choque e não publica o rascunho 18f31d9d.
 4. Títulos/descrições/tags: nenhum alterado. 95% vem do feed, a busca não traz termo aproveitável e não há CTR.
 
-**Pendências do dono:** verificação do YouTube no vidIQ; TikTok @puramenteee sem conexão na nuvem; vidIQ com 0 créditos até 17/12 12:20, por isso sem TikTok público, palavras-chave e outliers nesta semana. O relatório semanal antigo de segunda (ligado ao computador) também reescreve os AJUSTES deste canal.
+**Pendências do dono:** verificação do YouTube no vidIQ; TikTok @puramenteee sem conexão na nuvem; vidIQ com 0 créditos até 17/12 12:20, por isso sem TikTok público, palavras-chave e outliers nesta semana. O relatório semanal antigo de segunda (trig_01SDDzu8X8dvJcsHznJ1mZqr) continua ligado e também reescreve os AJUSTES deste canal; a tentativa de desligar foi bloqueada pelo sistema.
 
 **Conferir em 22/12**
 - Saíram os Shorts de 17, 18, 19, 20 e 21/12?
