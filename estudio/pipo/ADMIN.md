@@ -29,3 +29,5 @@
 - Se o dono aprovou a mudança das tarefas e se o ep. 5 saiu com tema de Natal.
 
 Fontes: [recursos em conteúdo para crianças](https://support.google.com/youtube/answer/9632097?hl=en-GB), [boas práticas infantis](https://support.google.com/youtube/answer/10774223?hl=en-GB), [Booba](https://en.wikipedia.org/wiki/Booba_(TV_series)).
+
+**Atualização de 16/12:** o dono aprovou a mudança das 2 tarefas na conversa e ela foi tentada de novo nas duas. Resultado: needs_device_approval. Elas são presas ao computador DESKTOP-QCO7EG6 e o texto só muda com aprovação em conversa ligada a ele, ou editando no app. Nada mudou; não insistir pela nuvem.
