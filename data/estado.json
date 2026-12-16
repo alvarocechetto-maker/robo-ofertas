@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 73,
+  "proximo_codigo": 74,
   "ofertas": [
+    {
+      "id": "22394412338",
+      "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
+      "preco": 10.0,
+      "preco_original": 25.0,
+      "desconto": 60,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j2-mej1dpheg6pubc",
+      "link": "https://s.shopee.com.br/4fya0Aplga",
+      "vendas": 21090,
+      "nota": 4.8,
+      "loja": "Good Vibes Moment Variedade Mochila",
+      "tema": "fita dupla face",
+      "codigo": 73,
+      "data": "2026-12-16T17:01:43"
+    },
     {
       "id": "58219153968",
       "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v/220V",
