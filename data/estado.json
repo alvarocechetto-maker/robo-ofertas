@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 74,
+  "proximo_codigo": 75,
   "ofertas": [
+    {
+      "id": "23997182498",
+      "nome": "Kit com 2 Pares de Palmilha Ortopédica em Gel Para Várias Horas de Trabalho Alivia Dores Confortável",
+      "preco": 19.8,
+      "preco_original": 44.0,
+      "desconto": 55,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1y8c6hel0b5b0",
+      "link": "https://s.shopee.com.br/1W1YEHUF2i",
+      "vendas": 9293,
+      "nota": 4.9,
+      "loja": "Luxo Real",
+      "tema": "palmilha ortopédica",
+      "codigo": 74,
+      "data": "2026-12-16T19:06:33"
+    },
     {
       "id": "22394412338",
       "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
