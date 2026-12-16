@@ -20,6 +20,9 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 | Cobra que foge rolando | a fazer. Descrita em 2023; usar a pesquisa nova citada pela Smithsonian | https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/ |
 | Peixe de 130 anos (blue sucker) | a fazer | https://www.eurekalert.org/news-releases/1152855 |
 
+### Se o vídeo não aparecer em saida/
+Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo segundo), rode de novo: `gh api -X POST repos/alvarocechetto-maker/robo-ofertas/actions/runs/<ID>/rerun-failed-jobs`. Confira sempre se o status do roteiro virou "renderizado" antes de publicar.
+
 ### Shorts feitos na nuvem
 | Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
 |---|---|---|---|---|---|---|
