@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 71,
+  "proximo_codigo": 72,
   "ofertas": [
+    {
+      "id": "58210338832",
+      "nome": "Papel De Parede Adesivo Ripado Com Faixa Para Meia Parede Quarto Infantil Decoração Espátula",
+      "preco": 11.9,
+      "preco_original": 17.0,
+      "desconto": 30,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mnzp0xhh0irk2d",
+      "link": "https://s.shopee.com.br/9V3onUpAiM",
+      "vendas": 8225,
+      "nota": 4.8,
+      "loja": "Seven-Decor",
+      "tema": "papel de parede adesivo",
+      "codigo": 71,
+      "data": "2026-12-16T13:22:28"
+    },
     {
       "id": "19472058506",
       "nome": "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com Ponto Palito",
