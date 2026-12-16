@@ -29,3 +29,5 @@
 - A tarefa foi religada e ajustada? O vídeo de cães e gatos saiu antes de 22/12?
 - Buscas e views do zen com o título novo (base: 17 views, 4 de busca, 1min42).
 - Retenção no minuto 1 e 4, CTR (se yt_reach_daily tiver dados) e crescimento real dos concorrentes.
+
+**Atualização 16/12 (dono aprovou na conversa):** tarefa de produção RELIGADA (próxima: sex 18/12 14:23). O texto dela NÃO mudou: exige aprovação numa conversa ligada ao computador DESKTOP-QCO7EG6 (needs_device_approval). Até lá ela segue a fórmula antiga (1 h, sem ler este repositório).
