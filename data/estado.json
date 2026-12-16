@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 72,
+  "proximo_codigo": 73,
   "ofertas": [
+    {
+      "id": "58219153968",
+      "nome": "Pisca Pisca Natal Cordão 100 Leds 10m 8 Funções Varias Cores 110v/220V",
+      "preco": 15.99,
+      "preco_original": 26.21,
+      "desconto": 39,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mtns8y7tfoqp93",
+      "link": "https://s.shopee.com.br/4B2L4CIF8C",
+      "vendas": 22479,
+      "nota": 4.9,
+      "loja": "Tudo Barato e Bom-_",
+      "tema": "pisca pisca natal",
+      "codigo": 72,
+      "data": "2026-12-16T15:07:54"
+    },
     {
       "id": "58210338832",
       "nome": "Papel De Parede Adesivo Ripado Com Faixa Para Meia Parede Quarto Infantil Decoração Espátula",
