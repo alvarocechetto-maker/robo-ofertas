@@ -1,0 +1,42 @@
+# PuraMente — Diário do administrador
+
+## 16/12/2026 (1ª semana)
+Fontes: Supabase (dados até 13/12; totais públicos até 16/12 ~06:00) e Windsor (conta 202840).
+
+**Semana 07–13/12 vs 30/11–06/12:** views 7.353 vs 44 · compartilhamentos 30 vs 1 · inscritos +37 vs 0. A semana anterior não teve vídeo novo, então a comparação mostra a volta das postagens, não o efeito dos ajustes. Total do canal: 66 inscritos.
+
+| Publicado | Vídeo | Views (total 16/12) | Parou para ver* | % assistida | Compart. | Inscritos |
+|---|---|---|---|---|---|---|
+| 08/12 12:49 | Você não precisa ter tudo (Sl 23) | 1.457 | 29% | 113% | 5 | 3 |
+| 08/12 16:25 | Guarde o seu coração | 235 | 15% | 97% | 0 | 0 |
+| 08/12 19:00 | Sua ansiedade está mentindo | 205 | 16% | 108% | 0 | 1 |
+| 09/12 12:00 | Quem não domina a si mesmo | 2.244 | 36% | 68% | 11 | 13 |
+| 10/12 06:00 | Você vive preso | 1.434 | 37% | 144% | 10 | 8 |
+| 10/12 19:00 | Escravo da comparação | 324 | 12% | 42% | 0 | 1 |
+| 13/12 18:00 | Quem te irrita, te controla | 1.583 | 37% | 70% | 4 | 11 |
+| 14/12 19:00 | Você reclama (gratidão) | 227 | sem dado | sem dado | — | — |
+*engaged_views ÷ views. Colunas depois de "views" vão só até 13/12.
+
+**Diagnóstico**
+- Views dependem de quem para no gancho, não da % assistida.
+- Maior queda entre 4,2 e 6,7 s em 9 de 10 vídeos. Quem passa disso fica até o fim (retenção relativa ~0,77 no final dos melhores). "Comparação" teve 2ª queda por volta de 20 s.
+- Origem (acumulado): feed de Shorts 7.732 de ~8.170 (95%), busca 227, WhatsApp 22. 8.428 views de não inscritos e 8 de inscritos.
+- Público: 62% de 35 a 64 anos, celular 89%, Brasil 92%. Compartilhamentos por WhatsApp: 33 de 40.
+- CTR: yt_reach_daily ainda vazio.
+- Concorrentes: só 1 dia de medição (16/12), sem velocidade semanal ainda. Valor Estoico (772 mil, espanhol, vídeos de ~1 h): "No necesitarás a nadie" 421 mil. Estoicismo Todo Dia (183 mil): melhor da quinzena 3.345 views, "Depois dos 50, pare de carregar estas 5 coisas". Pílula de Estoicismo, Estoicismo Diário, Bíblia e Versículos e INRI sem vídeo há 14 dias.
+
+**Ajustes de 14/12:** cedo para avaliar (o único vídeo depois deles foi roteirizado antes). Gratidão, sem verbo de domínio, fez 227, o que combina com a regra 1.
+
+**Ações**
+1. AJUSTES DA SEMANA reescritos (gancho mantido; 8–9 clipes; WhatsApp; 1 Short por dia; pautas).
+2. Short do celular: refazer em 18/12 com clipes novos; contador da série corrigido.
+3. Prompt da tarefa da série (trig_016ts7u9mTJ946EfHXxKL7Xr): NÃO alterado. O sistema exige aprovação do dono para mudar tarefas em execução automática. Mudança desejada: programar para o próximo dia sem Short quando houver choque e retirar o parágrafo do rascunho 18f31d9d. Até lá, valem os AJUSTES do ESTADO.md, que o prompt já manda seguir acima dele.
+4. Títulos/descrições/tags: nenhum alterado. 95% vem do feed, a busca não traz termo aproveitável e não há CTR.
+
+**Pendências do dono:** verificação do YouTube no vidIQ; TikTok @puramenteee sem conexão na nuvem; vidIQ com 0 créditos até 17/12 12:20, por isso sem TikTok público, palavras-chave e outliers nesta semana. O relatório semanal antigo de segunda (ligado ao computador) também reescreve os AJUSTES deste canal.
+
+**Conferir em 22/12**
+- Saíram os Shorts de 17, 18, 19, 20 e 21/12?
+- Parou para ver ≥ 30%? Queda entre 4 e 7 s menor que ~20% nos vídeos com 8–9 clipes?
+- Compartilhamentos por 1.000 views (base: 4,1) e % por WhatsApp.
+- Velocidade dos concorrentes (já haverá 6 dias de dados) e CTR, se chegar.

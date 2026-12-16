@@ -1,16 +1,28 @@
 # PuraMente — Estado do pipeline diário de Shorts
 
-## AJUSTES DA SEMANA (relatório de 14/12) — as tarefas seguem esta seção ACIMA das outras instruções
-1. GANCHO = confronto curto sobre CONTROLE/DOMÍNIO, em 2ª pessoa, até 6 palavras, com verbo de domínio no próprio gancho (controla, domina, prende, manda em você, decide por você). Proibido gancho abstrato/emocional sem esse verbo (tipo "Sua ansiedade está mentindo", "Guarde o seu coração"). Verificação: o título tem "você/te" + verbo de domínio.
-   Dado: "Quem não domina a si mesmo vira escravo" 2.238 views, 11 compart., +13 inscritos; "Você vive preso e nem percebe" 1.434, 10 compart., +7; "Quem te irrita, te controla" 1.427 → média ~1.700. Contra: "Sua ansiedade está mentindo" 205, "Guarde o seu coração" 227, "Você é escravo da comparação" 325 → média ~250 e 0 compartilhamentos. (Obs.: comparação tinha a palavra "escravo" mas saiu no mesmo dia de outro Short; o padrão vencedor é o gancho de controle + dia sem outro Short.)
-2. ANTI-REPETIÇÃO (o YouTube não monetiza conteúdo repetitivo produzido em massa): nunca reutilizar clipe já usado no canal — os IDs da era do computador foram acrescentados a clipes_usados.txt nesta data. Além disso, cada Short precisa diferir do anterior em: cena de abertura (tipo de paisagem diferente), filósofo citado (não repetir o mesmo autor em 2 Shorts seguidos) e estrutura da 1ª frase (alternar pergunta / afirmação / "Quem…"). Verificação: comparar com a última linha da tabela de temas antes de renderizar.
-   Dado: o Short de 15/12 ("celular") reusou pexels 20488159, 9911357 e 15787200, os mesmos de 10/12 (comparação) e do post de 11/12; 3 dos 5 Shorts da semana usaram "escravo/preso" + homem de costas ao pôr do sol.
+## AJUSTES DA SEMANA (16/12) — as tarefas seguem esta seção ACIMA das outras instruções
+(Quem escreve esta seção é só a tarefa "Admin sênior — PuraMente", às terças. Outros relatórios: não substituir; anotar sugestões em ADMIN.md.)
+1. GANCHO (mantido): confronto curto sobre CONTROLE/DOMÍNIO, até 6 a 8 palavras, formato "Quem X, Y" ou "Você…" + verbo de domínio (controla, domina, prende, manda em você, decide por você). Proibido gancho de sentimento ou reclamação sem esse verbo.
+   Dado: o que separa vídeo grande de pequeno é quem PARA para ver (engaged_views ÷ views). Com 29–37%: 2.244, 1.583, 1.457 e 1.434 views. Com 12–16%: 325, 235 e 205. Gratidão (14/12, gancho longo "Você reclama do que alguém pede em oração"): só 227. Meta: ≥ 30%.
+2. CENAS (novo): use 8 ou 9 itens em "clipes" (o render divide o tempo por igual: 4 clipes = cena de 9 s; 8 ou 9 = ~4 s), para a 2ª cena entrar antes de 4 s, bem diferente da 1ª (outro lugar e outra luz). A 2ª frase tem até 8 palavras e mostra uma cena concreta do dia a dia; o nome do filósofo só depois dela.
+   Verificação: no <slug>.json de saída, duracao ÷ nº de clipes ≤ 4,5 s.
+   Dado: em 9 dos 10 vídeos medidos a maior queda foi entre 4,2 e 6,7 s (12% a 31% do público), fosse o vídeo de 13 ou de 40 s. É um teste: conferir se a queda diminui.
+3. ANTI-REPETIÇÃO (mantido): nunca repetir clipe de clipes_usados.txt; variar a abertura (nem sempre homem de costas ao pôr do sol), o filósofo e a estrutura da 1ª frase em relação ao Short anterior. Texto de 25 a 35 s; citação começa antes da metade.
+4. CHAMADA (novo): quando for a vez de compartilhar, fale em WhatsApp: "Manda no WhatsApp pra quem precisa ouvir isso" (cta: "MANDA NO WHATSAPP"). Nas 2 de cada 3 vezes sem inscrição, prefira compartilhar a pedir comentário. A chamada de inscrição a cada 3 continua igual.
+   Dado: 33 dos 40 compartilhamentos foram por WhatsApp; os vídeos de 09 e 10/12 somaram 21 dos 30 compartilhamentos da semana.
+5. UM SHORT POR DIA: se a data já tem Short da outra tarefa, a série "prisões invisíveis" programa para o próximo dia sem Short, às 19:00 (21/12 → 22/12; 24/12 → 25/12; 27/12 → 29/12). A tarefa seg/qui/sáb/dom não muda.
+   Dado: em 08/12 e 10/12 o 1º do dia fez 1.457 e 1.434; os seguintes, 235, 205 e 325 (os ganchos também eram mais fracos, então é indício, não prova).
 
-3. RETENÇÃO: texto falado de 25–35 s e a "virada" + citação antes da metade do vídeo; cortar frases de transição. Meta: ≥ 75% assistida. Verificação: duração da narração ≤ 35 s e a citação começa antes de 50% do tempo.
-   Dado: todos os Shorts da semana com ≥ 75% assistida tiveram 5–11 compartilhamentos e +3 a +13 inscritos ("Quem não domina" 79%, "Você vive preso" 139%, "Você não precisa ter tudo" 131%); os dois com ~59% ("comparação", "Guarde o seu coração") tiveram 0 compartilhamentos e 0–1 inscrito.
-Obs. (não é regra; horários e frequência não são mudados por este relatório): nos dias com 2–3 Shorts (08/12 e 10/12) o 2º/3º vídeo do dia ficou em 204–325 views; nos dias com 1 só, 1.400–2.200.
+PAUTAS (público: 62% tem de 35 a 64 anos, maioria homens; evitar gíria e tema adolescente). Ganchos sugeridos, conferir repetição antes:
+- "O passado ainda manda em você" · "Sua pressa decide por você" · "Quem não sabe parar, é levado" · "O que você não soltar vai mandar em 2027" (publicar entre 26 e 31/12) · "Quem insiste demais, se perde".
+- Concorrência: "quem te irrita te controla" virou vídeo de 1 h no Valor Estoico em 15/12; soltar pesos antes do fim do ano (27 mil views em 6 dias) e viver em paz sem depender dos outros (421 mil) estão crescendo. Usar a ideia, nunca copiar texto ou título.
+- Busca não é prioridade: ~3% das views, quase tudo termo sem relação. Manter #estoicismo no título.
+
+SÉRIE 18/12 = CELULAR, refeito: o Short de 15/12 NÃO foi ao ar (ficou em rascunho no vidIQ). Confira antes em yt_videos/vidIQ; se continuar fora do ar, faça um novo roteiro do mesmo tema com 8 a 9 clipes novos, até 33 s e gancho com verbo de domínio (ex.: "Seu celular manda em você"). NÃO publique o rascunho antigo 18f31d9d: ele repete 3 clipes e a 1ª cena dura 9 s. Se o dono já o tiver publicado, escolha outro tema.
+Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição) · 22/12 = 3ª (COM inscrição) · depois recomeça.
 
 ## Histórico de ajustes
+- 16/12: mantidos gancho de domínio e anti-repetição; trocada a meta de % assistida (não prevê views: "ansiedade" teve 108% e só 205 views) por quem para para ver ≥ 30%; novos: 8–9 clipes, chamada por WhatsApp, 1 Short por dia. Avaliar em 22/12 (ver ADMIN.md).
 - 14/12: (1) gancho de controle/domínio em 2ª pessoa; (2) anti-repetição de clipes, abertura, filósofo e estrutura; (3) 25–35 s com meta ≥ 75% assistida. Avaliar em 21/12: views médias e compartilhamentos/1.000 dos Shorts de 17–20/12 vs. média ~1.700 / ~5 por mil dos vencedores.
 
 Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO vídeo cinematográfico vai para YouTube e TikTok (só a tela final muda quando há chamada de inscrição; preto e dourado aposentado no TikTok) — YouTube @puramentee + TikTok "Puramente estoico" (@puramenteee).
@@ -68,7 +80,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 
 ## Chamada de inscrição — série prisões invisíveis (a cada 3)
 - Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
-- Contador: 1ª = 12/12 (sem chamada) · 2ª = 15/12 (sem) · 3ª = 18/12 (COM chamada) · depois recomeça.
+- Contador (corrigido em 16/12, porque 15/12 não publicou): 2ª = 18/12 (sem) · 3ª = 22/12 (COM chamada) · depois recomeça.
 
 ## Padrão do canal (análise de 11/12, aprovada pelo usuário: "faça o que for melhor")
 - Shorts do YouTube: SÓ cinematográfico (pessoa anônima de costas em cena real + gancho grande). Dados: cinematográficos 37–62% "continuaram assistindo" e +27 inscritos em 4 vídeos; páginas de texto 12–32% e +4 inscritos em 4 vídeos; preto e dourado no YouTube 15%. Preto e dourado fica só no TikTok.
@@ -162,5 +174,5 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Pasta antiga C:\Users\User\Downloads\puramente_pipeline fica só como arquivo; este ESTADO.md no repositório passa a ser o oficial.
 - Sem API para: comentário fixado, "Vídeo relacionado" e posts da aba Posts — essas partes saíram das tarefas.
 - 15/12 (série prisões invisíveis, 2ª, SEM chamada de inscrição): "Você não usa o celular. Ele usa você" — Sêneca (brevidade da vida) + 1 Coríntios 6:12; clipes mixkit:319, pexels:20488159, 9911357, 15787200; 36 s; vidIQ: rascunho 18f31d9d-b415-40f9-b026-0a176dd073e7 programado para 15/12 19:00 (aguardando verificação do YouTube no vidIQ pelo dono).
-- Contadores: série prisões invisíveis → 3ª = 18/12 (COM chamada). Shorts seg/qui/sáb/dom → qui 17/12 = 1ª (sem), sáb 19/12 = 2ª (sem), dom 20/12 = 3ª (COM).
-- 15/12 (execução agendada 08:53 BRT): nenhum Short novo. O post 18f31d9d (celular) NÃO estava programado: era rascunho sem horário. Horário definido para 15/12 19:00 (-03:00) e publicação tentada, mas o YouTube pediu verificação no vidIQ; link enviado ao dono. PENDENTE: depois da verificação, conferir no draft_get se o horário é futuro (se vier vazio ou vencido, definir com draft_update antes, senão sai na hora) e chamar publish com a revision atual. Contador da série não muda (3ª = 18/12, COM chamada).
+- Contadores: série prisões invisíveis → ver AJUSTES DA SEMANA. Shorts seg/qui/sáb/dom → qui 17/12 = 1ª (sem), sáb 19/12 = 2ª (sem), dom 20/12 = 3ª (COM).
+- 15/12 (execução agendada 08:53 BRT): nenhum Short novo. O post 18f31d9d (celular) NÃO estava programado: era rascunho sem horário. Horário definido para 15/12 19:00 (-03:00) e publicação tentada, mas o YouTube pediu verificação no vidIQ; link enviado ao dono. PENDENTE: depois da verificação, conferir no draft_get se o horário é futuro (se vier vazio ou vencido, definir com draft_update antes, senão sai na hora) e chamar publish com a revision atual. [16/12: substituído — ver AJUSTES DA SEMANA: não publicar este rascunho; 18/12 = 2ª, sem chamada.]
