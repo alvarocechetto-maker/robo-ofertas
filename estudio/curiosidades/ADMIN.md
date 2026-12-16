@@ -36,3 +36,10 @@
 - Compartilhamentos por 1.000 views (base 0,4) e inscritos por 1.000 (6,2 fatos x 2,6 E SE).
 - Buraco negro com voz Adam x Amazônia, com a mesma idade.
 - Se a fila do YouTube acabou; se CTR começou a chegar.
+
+### 16/12 (tarde) — pedido do dono: produção na nuvem
+- Regras e fila de temas gravadas no topo do ESTADO.md.
+- Vídeo de teste "Essa formiga arranca a perna da amiga": 29,4 s, pronto em saida/2026-12-30-formiga-arranca-perna.mp4. NÃO publicado; aguarda aprovação do dono.
+- TikTok: tarefa nova na nuvem trig_014dK1euKR5D9Q1v44bGPNkm (Metricool, marca 8187135), no lugar de trig_01XcAW7NDNBjZsVhqGvXcZaT (computador), que foi desligada, não apagada.
+- YouTube (1 por dia às 18h a partir de 30/12): tarefa AINDA NÃO CRIADA. Só criar depois que o dono aprovar o teste.
+- Permissão para publicar no YouTube deste canal: falta (vidIQ só tem o PuraMente; can_upload = false no nosso app).
