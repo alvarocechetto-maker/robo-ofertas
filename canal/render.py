@@ -53,12 +53,25 @@ async def _falar(texto, mp3):
     return palavras
 
 
+def repontuar(texto, palavras):
+    """O edge-tts devolve as palavras sem pontuação: recoloca a do texto, para a legenda não juntar duas frases."""
+    norm = lambda t: re.sub(r"[^\w]", "", t).lower()
+    fichas, pos, saida = [t for t in texto.split() if norm(t)], 0, []
+    for a, b, w in palavras:
+        for k in range(pos, min(pos + 4, len(fichas))):
+            if norm(fichas[k]) == norm(w):
+                w, pos = fichas[k], k + 1
+                break
+        saida.append((a, b, w))
+    return saida
+
+
 def falar(texto, mp3):
     for tentativa in range(3):
         try:
             p = asyncio.run(_falar(texto, mp3))
             if p:
-                return p
+                return repontuar(texto, p)
         except Exception as e:  # noqa
             print("tts falhou, tentando de novo:", e)
     raise RuntimeError("edge-tts não respondeu")
@@ -211,7 +224,7 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: L,Montserrat,100,&H00FFFFFF,&H0000D6FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,300,1
+Style: L,MontserratLegenda,100,&H00FFFFFF,&H0000D6FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,7,3,2,60,60,300,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -267,13 +280,22 @@ def render(arq_roteiro):
         ultimo_img = img
         png = tmp / f"c{i}.png"
         quadro(img, rot["pergunta"]).save(png)
+        # meio da cena: corta para um close da mesma foto (troca visual a cada ~3 s segura a atenção)
+        png2 = tmp / f"c{i}b.png"
+        cw, ch = int(img.width * 0.7), int(img.height * 0.7)
+        cx, cy = (img.width - cw) // 2, (img.height - ch) // 2
+        quadro(img.crop((cx, cy, cx + cw, cy + ch)), rot["pergunta"]).save(png2)
         clip = tmp / f"c{i}.mp4"
         frames = int(dur * FPS) + 1
-        z = "1+0.10*on/%d" % frames if i % 2 == 0 else "1.10-0.10*on/%d" % frames
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(png), "-i", str(mp3),
+        f1 = frames // 2
+        f2 = frames - f1
+        zoom = lambda n, z: (f"[{n}]scale={W*2}:{H*2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                             f":d={f1 if n == 0 else f2}:s={W}x{H}:fps={FPS},setsar=1[v{n}];")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(png), "-i", str(png2), "-i", str(mp3),
                         "-filter_complex",
-                        f"[0]scale={W*2}:{H*2},zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={W}x{H}:fps={FPS}[v];"
-                        f"[1]apad=pad_dur=0.15[a]",
+                        zoom(0, f"1+0.05*on/{f1}") + zoom(1, f"1.05-0.05*on/{f2}") +
+                        f"[v0][v1]concat=n=2:v=1:a=0[v];"
+                        f"[2]apad=pad_dur=0.15[a]",
                         "-map", "[v]", "-map", "[a]", "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast",
                         "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-ar", "44100", str(clip)], check=True)
         partes.append(clip)
@@ -289,7 +311,7 @@ def render(arq_roteiro):
     total = duracao(junto)
     SAIDA.mkdir(parents=True, exist_ok=True)
     final = SAIDA / f"{slug}.mp4"
-    fontes = str(RAIZ / "fonts")
+    fontes = str(AQUI / "fontes")  # versão fixa: no GitHub a fonte variável caía para DejaVu
     filtros = (f"[0:v]ass={ass}:fontsdir={fontes}[s];color=c=0xFFD600:s={W}x16:r={FPS}[b];"
                f"[s][b]overlay=x='-w+w*t/{total:.3f}':y=H-16:shortest=1[v];"
                f"[1:a]volume=0.10,afade=t=out:st={max(total - 1.5, 0):.2f}:d=1.5[m];"

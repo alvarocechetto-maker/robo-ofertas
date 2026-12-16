@@ -1,0 +1,46 @@
+{
+ "titulo": "Esse caroço no cabo do carregador NÃO é enfeite 🔌",
+ "pergunta": "Para que serve o caroço no cabo?",
+ "descricao": "O cilindro em alguns cabos é um núcleo de ferrite. Um cabo pode funcionar como antena sem querer: espalha ruído elétrico do aparelho ou capta interferência de fora. A ferrite barra esse ruído de alta frequência e o transforma em um pouquinho de calor. Nem todo cabo precisa: às vezes o filtro já está dentro do aparelho.\n\n#tecnologia #curiosidades #eletrônica #porquê #shorts",
+ "tags": [
+  "ferrite",
+  "cabo com cilindro",
+  "carregador de notebook",
+  "interferência",
+  "eletrônica",
+  "por que",
+  "curiosidades"
+ ],
+ "cenas": [
+  {
+   "texto": "Esse caroço no cabo não é enfeite. E também não é bateria.",
+   "busca": "ferrite bead on cable",
+   "arquivo": "File:Ferrite bead.jpg"
+  },
+  {
+   "texto": "O problema é que todo cabo pode virar uma antena sem querer.",
+   "busca": "laptop power adapter cable",
+   "arquivo": "File:Notebook-Computer-AC-Adapter.jpg"
+  },
+  {
+   "texto": "Ele espalha o ruído elétrico do aparelho e ainda capta a interferência de quem está por perto.",
+   "busca": "old radio receiver"
+  },
+  {
+   "texto": "Aí entra o caroço. Por dentro, ele é um anel de ferrite, um material magnético feito com óxido de ferro.",
+   "busca": "ferrite core",
+   "arquivo": "File:Ferrite bead no shell.jpg"
+  },
+  {
+   "texto": "Ele barra o ruído de alta frequência e transforma essa energia em um pouquinho de calor.",
+   "busca": "clamp-on ferrite beads",
+   "arquivo": "File:A collection of Snap-On - Clamp-on ferrite beads.jpg"
+  },
+  {
+   "texto": "Olha o cabo do seu notebook agora. Tem o caroço? Responde sim ou não!",
+   "busca": "usb cable ferrite",
+   "arquivo": "File:Cable end.JPG"
+  }
+ ],
+ "status": "novo"
+}

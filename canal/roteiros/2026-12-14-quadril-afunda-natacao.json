@@ -1,7 +1,7 @@
 {
  "titulo": "Por que o quadril afunda quando você nada? 🏊",
  "pergunta": "Por que o quadril afunda quando nadamos?",
- "descricao": "Não é falta de força. O pulmão cheio de ar empurra o peito para cima (centro de flutuação), enquanto o peso do corpo se concentra perto do quadril (centro de gravidade). Essas duas forças em pontos diferentes giram o corpo e as pernas descem. Cabeça alinhada, braço à frente e expirar devagar ajudam a nivelar.\n\n#natação #curiosidades #física #porquê #shorts",
+ "descricao": "Não é falta de força. O pulmão cheio de ar empurra o peito para cima (centro de flutuação), enquanto o peso do corpo se concentra perto do quadril (centro de gravidade). Essas duas forças em pontos diferentes giram o corpo e as pernas descem. Cabeça alinhada e um braço sempre à frente ajudam a nivelar.\n\n#natação #curiosidades #física #porquê #shorts",
  "tags": [
   "por que",
   "natação",
@@ -13,33 +13,34 @@
  ],
  "cenas": [
   {
-   "texto": "Você começa a nadar e o quadril afunda. Não é falta de força.",
-   "busca": "freestyle swimmer pool"
+   "texto": "Seu quadril afunda quando você nada? Não é falta de força.",
+   "busca": "freestyle swimmer pool",
+   "arquivo": "File:U.S. Navy retired Parachute Rigger 3rd Class Michael Johnson works out with the freestyle stroke during Wounded Warriors swim practice at Scott Pool 121114-F-ZB240-0745.jpg"
   },
   {
-   "texto": "O culpado é o pulmão. Cheio de ar, ele vira uma boia no seu peito e empurra o tronco para cima.",
-   "busca": "human lungs illustration"
+   "texto": "O culpado é o seu pulmão. Cheio de ar, ele vira uma boia no peito e empurra o tronco para cima.",
+   "busca": "human lungs illustration",
+   "arquivo": "File:Human Lungs (NIH BioArt 231 - 630887).png"
   },
   {
-   "texto": "Só que o peso fica mais para baixo, perto do quadril. Pernas têm músculo e osso, e afundam fácil.",
-   "busca": "swimmer underwater legs"
+   "texto": "Só que o peso do corpo se concentra mais embaixo, perto do quadril.",
+   "busca": "swimmer underwater side view pool"
   },
   {
-   "texto": "Boia num ponto, peso em outro: o corpo gira como uma gangorra. O peito sobe e as pernas descem.",
-   "busca": "seesaw playground"
+   "texto": "Boia num ponto, peso no outro: o corpo gira como uma gangorra. O peito sobe e as pernas descem.",
+   "busca": "seesaw playground",
+   "arquivo": "File:Stand-up seesaw playground Achim.jpg"
   },
   {
-   "texto": "E quando você levanta a cabeça para respirar, a gangorra pende ainda mais.",
-   "busca": "freestyle swimming"
+   "texto": "O truque é nivelar: cabeça alinhada, olhando para o fundo, e um braço sempre à frente.",
+   "busca": "front crawl swimmer",
+   "arquivo": "File:FrontCrawlSwimming.JPG"
   },
   {
-   "texto": "O truque: cabeça alinhada olhando para baixo, um braço sempre à frente e soltar o ar devagar.",
-   "busca": "swimmer underwater"
-  },
-  {
-   "texto": "O seu quadril também afunda quando você nada? Responde sim ou não!",
-   "busca": "swimming pool lanes"
+   "texto": "E o seu quadril, afunda? Responde sim ou não!",
+   "busca": "swimming pool lanes",
+   "arquivo": "File:Swimming lane in a Swimming Pool in Melbourne VIC Australia.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
