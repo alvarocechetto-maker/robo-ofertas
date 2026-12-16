@@ -38,6 +38,7 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 ### Fatos já publicados ou já programados (nunca repetir)
 Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras.
 E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro.
+Só no TikTok: ilusão de ótica do gato (programada no Metricool para 16/12 19:00, a pedido do dono; arquivo saida/2026-12-16-ilusao-gato_tiktok.mp4). NÃO postar no YouTube Curiosidades Curiosas durante o teste.
 TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.
 
 ## AJUSTES DA SEMANA (16/12) — as tarefas de produção seguem esta seção ACIMA das próprias instruções
