@@ -1,0 +1,3 @@
+(async()=>{const a=process.argv;if(a[2]=='stills'){const ts=a[3].split(',').map(Number),w=270,h=480,n=Math.ceil(ts.length/2);const s=createCanvas(w*n,h*2),q=s.getContext('2d');ts.forEach((t,i)=>{frame(t);q.drawImage(cv,(i%n)*w,Math.floor(i/n)*h,w,h)});fs.writeFileSync(a[4],s.toBuffer('image/jpeg',88));return}
+ const f0=+a[2],f1=+a[3],ff=spawn('ffmpeg',['-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r',''+FPS,'-i','-','-c:v','libx264','-preset','veryfast','-crf','17','-pix_fmt','yuv420p',a[4]],{stdio:['pipe','inherit','inherit']});
+ for(let f=f0;f<f1;f++){frame(f/FPS);if(!ff.stdin.write(Buffer.from(cv.data())))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r))})();
