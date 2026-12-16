@@ -1,0 +1,35 @@
+# Sunset Lounge Music — Estado e fórmula de produção
+
+## AJUSTES DA SEMANA (16/12) — quem produzir (pessoa ou tarefa) segue isto ACIMA das outras instruções
+Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar, não certezas.
+
+1. **Duração: 80 a 100 min por mix; nunca abaixo de 60.**
+   Dado: Vol. 1 (88 min) deu 679 min em 60 views (11,3 min/view); Balearic Vol. 2 (54 min) deu 12 min em 13 views. No concorrente Sunset Lounge House, o mix mais visto (9.996 views) tem 92 min.
+2. **Abertura: a melhor faixa com voz começa em até 5 s**, imagem já no pôr do sol; sem vinheta, sem fade longo, sem tela de título.
+   Dado: no Vol. 1 só 42% seguem aos ~1:46; no Balearic Vol. 2, 30% aos ~1:05 e 10% aos ~1:37.
+3. **Estilo: vocal deep house é a linha principal; bossa nova lounge/house é a segunda linha, para busca.** Pausar o balearic até a abertura nova ser testada. Testar 1 mix com toque afro house.
+   Dado: deep house = 75% dos minutos por vídeo (679 de 900); 6 das 8 views com termo de busca identificado são de bossa nova; os mixes "Afro House" do concorrente Sunset Lounge (9.000 inscritos) têm de 769 a 4.145 views.
+4. **Título em inglês**, estilo + ano + momento primeiro, "Vol. N" no fim. Português no 2º parágrafo da descrição e nos Shorts de bossa.
+   Dado: o Brasil aparece com 77 de 224 views (34%) e 349 de 1.064 min (33%); o YouTube não revelou o país do resto.
+   - `Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. N`
+   - `Bossa Nova Lounge 2026 🌴 Relaxing Brazilian Sunset Music | Vol. N`
+5. **Miniatura: laranja/rosa quente, espaço de lounge à beira-mar, 2 a 4 palavras enormes + ano.** O estilo musical na palavra grande; nada cinza; legível na TV.
+   Dado: TV = 32 views (15%) mas 236 min (23%), 7,4 min/view contra 4,2 no celular. Sem CTR ainda: o estilo vem dos dois mixes longos mais vistos do Sunset Lounge House. Blue Hour saiu acinzentada e sem "hora azul".
+
+### Padrão fixo
+- Locais: 4K real de praia, pôr do sol filmado até o crepúsculo, 6 a 10 tomadas variadas por mix. Só citar praia/cidade se a imagem for mesmo de lá.
+- Descrição: 1ª linha com estilo + uso (beach house, dinner, friends, sunset); 2º parágrafo em português ("música para pôr do sol, casa de praia, jantar com amigos, salão de beleza"); **tracklist com minutagem real** começando em 00:00; link do próximo mix; 3 hashtags.
+- Termos reais de quem já chegou: bossa nova lounge, bossa nova house, bossa nova remix, musica bossa nova, musica por do sol, musicas para salão de beleza.
+- Playlists: "Vocal Deep House Sunset Mixes", "Bossa Nova Lounge", "Beach Chillout & Balearic". Tela final sempre para outro mix longo.
+- Shorts de bossa: continuar, com "Vídeo relacionado" = mix de bossa. O feed de Shorts não conta para as 4.000 h.
+- Músicas próprias (Suno Pro). Cada mix com faixas, imagens e ordem diferentes: conteúdo repetitivo em massa não monetiza.
+
+## Próximo vídeo sugerido
+"Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. 2", ~90 min, continuação do vencedor.
+
+## Produção e acessos (16/12)
+- Nenhuma tarefa agendada produz vídeos para este canal (só há o acompanhamento do álbum na RouteNote). O dono edita no CapCut e publica.
+- Edição de título/descrição pela nuvem indisponível: o canal não está no vidIQ (só PuraMente) nem no Windsor. Textos prontos no ADMIN.md.
+
+## Histórico de ajustes
+- 16/12: primeira fórmula (mix de 80–100 min, abertura em 5 s, deep house + bossa, título em inglês, miniatura quente).
