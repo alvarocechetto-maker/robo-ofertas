@@ -1,21 +1,13 @@
-# IDs de vídeo do Pexels (licença livre). Um por linha. Ao mudar este arquivo, o GitHub gera clipes_folha.jpg e clipes_info.txt para conferência.
-14936036
-8379233
-8379207
-37534879
-4611893
-11288889
-5967989
-3662936
-4816732
-10867353
-20253272
+# IDs de vídeo do Pexels (licença livre), um por linha, em ordem: dourado -> crepúsculo.
+# Ao mudar este arquivo, o GitHub gera clipes_folha.jpg e clipes_info.txt para conferência.
+# Só entram clipes com largura >= 2160, conferidos na folha. Aprovados em 16/12:
 2231485
-3562282
-28429575
-29071524
-5189814
 8918282
+14936036
+3562282
+8379207
+8379233
+4611893
+5189814
 15749384
-14622482
-5147455
+10867353

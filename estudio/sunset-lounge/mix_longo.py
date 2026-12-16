@@ -7,14 +7,16 @@ projeto.json: {
   "faixas": [{"arquivo": "a.wav", "nome": "Nome da Faixa"}, ...],   # na ordem; a 1a e a mais forte
   "clipes": ["1.mp4", ...],               # na ordem do por do sol: dourado -> crepusculo
   "capa": {"fundo": "foto.jpg", "linhas": ["DEEP HOUSE", "SUNSET MIX"], "destaque": "2026"},
-  "crossfade": 6, "crf": 20, "maxrate": "6M"
+  "crossfade": 6, "crf": 20, "maxrate": "5M"
 }
 O audio so recebe ganho linear (sem compressao) e e codificado uma unica vez em AAC 320k.
 """
 import json, math, random, re, subprocess, sys, tempfile
 from pathlib import Path
 
-FPS, TR = 30, 2.0   # quadros/s; segundos de transicao entre clipes
+FPS, TR = 24, 2.0   # quadros/s; segundos de transicao entre clipes
+# Cada quadro da origem vira um quadro a 24 fps: 24 fica igual, 25/30/60 viram camera lenta, sem quadro repetido.
+TELA = "scale=2560:1440:force_original_aspect_ratio=increase:flags=lanczos,crop=2560:1440,setsar=1,format=yuv420p"
 
 
 def run(*a):
@@ -24,8 +26,13 @@ def run(*a):
     return r
 
 
-def dur(f, fluxo="format"):
+def dur(f):
     return float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f).stdout)
+
+
+def quadros(f):
+    return int(run("ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries",
+                   "stream=nb_read_packets", "-of", "csv=p=0", f).stdout.strip().strip(","))
 
 
 def medir(f):
@@ -70,18 +77,18 @@ def audio(faixas, xf, tmp, alvo=-14.0):
 def video(clipes, total, p, tmp):
     """Corpos codificados uma vez e transicoes por par; a emenda e por copia (sem recodificar 90 min)."""
     x = ["-an", "-c:v", "libx264", "-preset", p.get("preset", "medium"), "-crf", str(p.get("crf", 20)),
-         "-maxrate", p.get("maxrate", "6M"), "-bufsize", "12M", "-g", "60", "-bf", "2", "-pix_fmt", "yuv420p",
-         "-profile:v", "high", "-video_track_timescale", "30000", "-color_primaries", "bt709", "-color_trc", "bt709",
+         "-maxrate", p.get("maxrate", "5M"), "-bufsize", "10M", "-g", "48", "-bf", "2", "-pix_fmt", "yuv420p",
+         "-profile:v", "high", "-video_track_timescale", "24000", "-color_primaries", "bt709", "-color_trc", "bt709",
          "-colorspace", "bt709"]
     corpo, n = {}, len(clipes)
     for i, c in enumerate(clipes):
-        q = int(dur(c) * FPS) - 2
+        q = quadros(c) - 2
         tr = int(TR * FPS)
         if q < 3 * tr:
             sys.exit(f"clipe curto demais: {c}")
         o = Path(tmp, f"c{i}.mp4")
         run("ffmpeg", "-nostdin", "-y", "-v", "error", "-i", c, "-vf",
-            f"fps={FPS},trim=start_frame={tr}:end_frame={q-tr},setpts=PTS-STARTPTS", *x, o)
+            f"trim=start_frame={tr}:end_frame={q-tr},setpts=N/{FPS}/TB,{TELA}", "-r", FPS, *x, o)
         corpo[i] = (o, (q - 2 * tr) / FPS, q)
     # ordem: avanca do dourado ao crepusculo; em cada fase so roda a janela de clipes daquela hora
     rnd, seq, t, ult = random.Random(p.get("semente", 7)), [], 0.0, []
@@ -99,9 +106,9 @@ def video(clipes, total, p, tmp):
         if (a, b) not in trans:
             o, q, tr = Path(tmp, f"t{a}_{b}.mp4"), corpo[a][2], int(TR * FPS)
             run("ffmpeg", "-nostdin", "-y", "-v", "error", "-i", clipes[a], "-i", clipes[b], "-filter_complex",
-                f"[0:v]fps={FPS},trim=start_frame={q-tr}:end_frame={q},setpts=PTS-STARTPTS,settb=1/{FPS}[a];"
-                f"[1:v]fps={FPS},trim=start_frame=0:end_frame={tr},setpts=PTS-STARTPTS,settb=1/{FPS}[b];"
-                f"[a][b]blend=all_expr='A*(1-N/{tr})+B*(N/{tr})',format=yuv420p[v]", "-map", "[v]", *x, o)
+                f"[0:v]trim=start_frame={q-tr}:end_frame={q},settb=1/{FPS},setpts=N,{TELA}[a];"
+                f"[1:v]trim=start_frame=0:end_frame={tr},settb=1/{FPS},setpts=N,{TELA}[b];"
+                f"[a][b]blend=all_expr='A*(1-N/{tr})+B*(N/{tr})',format=yuv420p[v]", "-map", "[v]", "-r", FPS, *x, o)
             trans[(a, b)] = o
         lista.append(trans[(a, b)])
     Path(tmp, "l.txt").write_text("".join(f"file '{f}'\n" for f in lista))

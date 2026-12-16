@@ -27,9 +27,22 @@ Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar
 ## Próximo vídeo sugerido
 "Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. 2", ~90 min, continuação do vencedor.
 
-## Produção e acessos (16/12)
-- Nenhuma tarefa agendada produz vídeos para este canal (só há o acompanhamento do álbum na RouteNote). O dono edita no CapCut e publica.
-- Edição de título/descrição pela nuvem indisponível: o canal não está no vidIQ (só PuraMente) nem no Windsor. Textos prontos no ADMIN.md.
+## Produção automática (desde 16/12, pedido do dono: "faça tudo sozinho, sem perder qualidade")
+Tarefa "Sunset Lounge - mix longo semanal" (sexta de manhã; precisa do computador ligado só por causa do Suno).
+1. **Músicas:** 15 a 16 faixas NOVAS no Suno Pro (nunca reusar as de outro mix). Baixar em WAV. Nunca comprar créditos.
+2. **Imagens:** `clipes.txt` = IDs do Pexels aprovados, do dourado ao crepúsculo. Trocar ou acrescentar pelo menos 5 por semana; o push gera `clipes_folha.jpg` e `clipes_info.txt` (só clipes com largura >= 2160, sem marca, sem rosto reconhecível). Pexels não é acessível pelo GitHub para trazer o clipe: baixar em https://www.pexels.com/download/video/ID/ .
+3. **Montagem:** `python3 mix_longo.py projeto.json` (formato no topo do script). Sai 2560x1440 a 24 fps, áudio AAC 320k codificado uma vez, só ganho linear, crossfade de 6 s, capítulos e capa. Testado em 16/12 com material sintético; ainda não com um mix real.
+4. **Envio:** vidIQ `vidiq_video_upload` com `localFile` (até 4.000 MB; precisa do domínio storage.googleapis.com liberado na rede do Claude). Grátis para YouTube.
+5. **Publicação:** sábado 16:00 de Brasília, programada, com aviso ao dono na véspera.
+
+### Acessos que só o dono pode liberar
+- [ ] Canal Sunset Lounge conectado ao vidIQ (conferir com `vidiq_social_account_list`: UCZUxgWGQeW_1sQoLHMdDyxw com canPublish).
+- [ ] Domínios liberados em Configurações > Recursos: storage.googleapis.com, www.pexels.com, videos.pexels.com.
+- O app do Painel (Supabase) só tem permissão de leitura: não serve para editar nem enviar.
+
+### Mixes publicados e faixas usadas
+(a tarefa acrescenta aqui: data, título, link, faixas, clipes)
 
 ## Histórico de ajustes
 - 16/12: primeira fórmula (mix de 80–100 min, abertura em 5 s, deep house + bossa, título em inglês, miniatura quente).
+- 16/12 (tarde): montagem na nuvem criada e testada; tarefa semanal de produção criada.
