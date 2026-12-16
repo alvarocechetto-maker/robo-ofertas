@@ -9,7 +9,7 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 |---|---|---|
 | 15/12 19:00 | Golpe "Oi mãe" | programado |
 | 16/12 12:00 | Air fryer | programado (adiantado do dia 19) |
-| 17/12 19:00 | Vírus de propaganda no celular (2026-12-17-virus-propaganda, estilo novo em manual/celular/) | enviado pelo nosso app em 16/12 |
+| 17/12 19:00 | Vírus de propaganda no celular (2026-12-17-virus-propaganda, estilo novo em manual/celular/) | programado, ID wgvTEXZZjUk (capa recusada: canal sem verificação por telefone) |
 | 18/12 12:00 | Filtro do ar-condicionado (2026-12-18-ar-condicionado) | programado (enviado 15/12) |
 | 19/12 10:00 | Pia entupida (2026-12-16-pia-entupida) | programado (enviado 15/12) |
 | 20/12 18:00 | Vaso vazando | programado (enviado 15/12) |
