@@ -221,4 +221,4 @@ const card=(word,xs,sub)=>({d:6,bg:c=>{c.fillStyle=rg(c,960,520,60,960,540,1150,
   pipo(c,{x,y:915+h.dy,gy:915,s:1,t,sy:1+h.sy,eye:t>1.5?'happy':'open',mouth:'laugh',aL:.9+.1*sin(t*8),aR:.9-.1*sin(t*8),lean:.05*sin(t*5)})}});
 S.s0=card('PIPO',[-335,-115,95,355],'e as Frutas Coloridas');S.i2=card('PIPO',[-335,-115,95,355],'e a Poça de Lama');S.fim=card('FIM',[-235,-20,235],null);
 S._={hops,pick,between,blur,block,garden,gfront,ball,butterfly,foam,card,arc};
-module.exports=S;require('./ep3');require('./ep4');
+module.exports=S;require('./ep3');require('./ep4');require('./ep5');
