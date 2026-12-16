@@ -59,7 +59,10 @@
 - Amostra aprovada pelo dono em 16/12 ("perfeito"): programar os 46 no TikTok e levar Natal, Ano Novo e contagem também para o YouTube (06:00, 1 por dia).
 - Ao programar o TikTok pelo vidIQ, pausar a tarefa antiga "Paz Diária - postar card diário no TikTok", para não duplicar.
 
-## YouTube (@Paz_Diaria, UCWShg8tgRye3MHrm43CZJkw)
-- Natal: N0Gx-6rRK3g enviado em 16/12, título e descrição ok, mas SEM data confirmada (o computador caiu no meio). Conferir no Studio; programar para 25/12 06:00 e só depois deixar o João 3:16 do mesmo dia privado (não apagar).
-- 01 a 31/01: falta enviar. Padrão do título: "Salmos 37:5 | Dia 02 de 365: gancho".
-- O canal ainda não está no nosso app (yt_channels).
+## YouTube (@Paz_Diaria, UCWShg8tgRye3MHrm43CZJkw), 06:00, 1 por dia
+- Programados e confirmados no Studio em 16/12: Natal 25/12 N0Gx-6rRK3g; 01/01 H6E_zN9x0Hs; 02/01 07G7d1r0w64; 03/01 5ZZla4dHD_k; 04/01 ujywh2p1afo; 05/01 hF2GkybM__4; 06/01 Xq3VFLe8FFM; 07/01 ACOaBNDIMjs.
+- 08 a 11/01: arquivos JÁ ENVIADOS (rascunhos ou programados). O computador caiu no meio do lote: conferir cada um na lista do Studio antes de mexer. NÃO reenviar.
+- 12 a 31/01: falta enviar.
+- João 3:16 de 25/12 (08AXEJktB4A): escolhido Privado e clicado em Salvar, mas conferir na lista se ficou mesmo (não apagar).
+- Título: "Salmos 37:5 | Dia 02 de 365: gancho". O canal ainda não está no nosso app (yt_channels).
+- Studio no navegador embutido (authuser=2): deixar a aba na frente (tabs_select), senão o envio trava; a data só aceita Enter real do teclado.
