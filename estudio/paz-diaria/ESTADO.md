@@ -14,45 +14,52 @@
 | 22/12/2026 12:00 | tiktok/2026-12-22.mp4 | Mateus 1:23 | Deus não observa de longe. Ele está com você. 🙏 Mateus 1:23 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 23/12/2026 12:00 | tiktok/2026-12-23.mp4 | João 1:14 | Deus não mandou só uma mensagem. Ele veio. 🙏 João 1:14 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 24/12/2026 12:00 | tiktok/2026-12-24.mp4 | Lucas 2:14 | Antes da ceia, separe um minuto para isto. 🙏 Lucas 2:14 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
-| 25/12/2026 12:00 | tiktok/2026-12-25.mp4 | Salmos 98:3 | Feliz Natal! O que o salmo cantava, Belém viu nascer. 🙏 Salmos 98:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
+| 25/12/2026 12:00 | tiktok/2026-12-25.mp4 | Salmos 98:3 | Feliz Natal! O que o salmo cantava, Belém viu nascer. 🙏 Salmos 98:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 26/12/2026 12:00 | tiktok/2026-12-26.mp4 | Salmos 46:1 | Se bateu saudade depois da festa, leia isso. 🙏 Salmos 46:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 27/12/2026 12:00 | tiktok/2026-12-27.mp4 | Isaías 43:18-19 | Solte o que ficou para trás. 🙏 Isaías 43:18-19 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 28/12/2026 12:00 | tiktok/2026-12-28.mp4 | Filipenses 3:13-14 | Que passo você quer dar no novo ano? 🙏 Filipenses 3:13-14 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 29/12/2026 12:00 | tiktok/2026-12-29.mp4 | 2 Coríntios 5:17 | Recomeçar não depende do calendário. 🙏 2 Coríntios 5:17 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 30/12/2026 12:00 | tiktok/2026-12-30.mp4 | Salmos 90:12 | Olhe para o ano que passa e agradeça. 🙏 Salmos 90:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 31/12/2026 12:00 | tiktok/2026-12-31.mp4 | Salmos 65:11 | Termine o ano agradecendo. 🙏 Salmos 65:11 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
-| 01/01/2027 12:00 | tiktok/2027-01-01.mp4 | Salmos 118:24 | Dia 01 de 365. Comece o ano por aqui. 🙏 Salmos 118:24 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 02/01/2027 12:00 | tiktok/2027-01-02.mp4 | Salmos 37:5 | Dia 02 de 365. Entregue o caminho antes de dar o passo. 🙏 Salmos 37:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 03/01/2027 12:00 | tiktok/2027-01-03.mp4 | Provérbios 16:3 | Dia 03 de 365. Antes de começar, entregue. 🙏 Provérbios 16:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 04/01/2027 12:00 | tiktok/2027-01-04.mp4 | Salmos 127:1 | Dia 04 de 365. Você está construindo sozinho? 🙏 Salmos 127:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 05/01/2027 12:00 | tiktok/2027-01-05.mp4 | Tiago 1:5 | Dia 05 de 365. Não sabe o que fazer? Peça. 🙏 Tiago 1:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 06/01/2027 12:00 | tiktok/2027-01-06.mp4 | Mateus 2:10 | Dia 06 de 365. Eles só tinham uma estrela, e foi o bastante. 🙏 Mateus 2:10 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 07/01/2027 12:00 | tiktok/2027-01-07.mp4 | Salmos 119:105 | Dia 07 de 365. Você só precisa ver o próximo passo. 🙏 Salmos 119:105 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 08/01/2027 12:00 | tiktok/2027-01-08.mp4 | Salmos 27:1 | Dia 08 de 365. De quem você tem medo? 🙏 Salmos 27:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 09/01/2027 12:00 | tiktok/2027-01-09.mp4 | Hebreus 11:1 | Dia 09 de 365. Fé é caminhar antes de ver. 🙏 Hebreus 11:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 10/01/2027 12:00 | tiktok/2027-01-10.mp4 | Salmos 34:18 | Dia 10 de 365. Deus está mais perto do que a dor diz. 🙏 Salmos 34:18 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 11/01/2027 12:00 | tiktok/2027-01-11.mp4 | Colossenses 3:23 | Dia 11 de 365. Ninguém viu? Deus viu. 🙏 Colossenses 3:23 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 12/01/2027 12:00 | tiktok/2027-01-12.mp4 | Salmos 55:22 | Dia 12 de 365. Esse peso não é só seu. 🙏 Salmos 55:22 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 13/01/2027 12:00 | tiktok/2027-01-13.mp4 | Gálatas 6:9 | Dia 13 de 365. Não pare agora. 🙏 Gálatas 6:9 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 14/01/2027 12:00 | tiktok/2027-01-14.mp4 | Salmos 30:5 | Dia 14 de 365. A noite não dura para sempre. 🙏 Salmos 30:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 15/01/2027 12:00 | tiktok/2027-01-15.mp4 | Isaías 26:3 | Dia 15 de 365. Onde está o seu pensamento agora? 🙏 Isaías 26:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 16/01/2027 12:00 | tiktok/2027-01-16.mp4 | 1 Coríntios 13:4 | Dia 16 de 365. O amor começa pela paciência. 🙏 1 Coríntios 13:4 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 17/01/2027 12:00 | tiktok/2027-01-17.mp4 | Salmos 62:1 | Dia 17 de 365. Há um silêncio que cura. 🙏 Salmos 62:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 18/01/2027 12:00 | tiktok/2027-01-18.mp4 | Deuteronômio 31:8 | Dia 18 de 365. Ele já está lá na frente. 🙏 Deuteronômio 31:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 19/01/2027 12:00 | tiktok/2027-01-19.mp4 | Salmos 51:10 | Dia 19 de 365. Dá para recomeçar por dentro. 🙏 Salmos 51:10 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 20/01/2027 12:00 | tiktok/2027-01-20.mp4 | Efésios 4:32 | Dia 20 de 365. Quem você ainda não perdoou? 🙏 Efésios 4:32 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 21/01/2027 12:00 | tiktok/2027-01-21.mp4 | Salmos 103:2 | Dia 21 de 365. Você já esqueceu o que Deus fez? 🙏 Salmos 103:2 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 22/01/2027 12:00 | tiktok/2027-01-22.mp4 | Mateus 7:7 | Dia 22 de 365. Continue batendo. 🙏 Mateus 7:7 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 23/01/2027 12:00 | tiktok/2027-01-23.mp4 | Salmos 16:8 | Dia 23 de 365. Quem está à sua direita? 🙏 Salmos 16:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 24/01/2027 12:00 | tiktok/2027-01-24.mp4 | Josué 24:15 | Dia 24 de 365. Sua casa precisa dessa decisão. 🙏 Josué 24:15 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 25/01/2027 12:00 | tiktok/2027-01-25.mp4 | Romanos 12:12 | Dia 25 de 365. Três palavras para dias difíceis. 🙏 Romanos 12:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 26/01/2027 12:00 | tiktok/2027-01-26.mp4 | Salmos 139:14 | Dia 26 de 365. Pare de se comparar. 🙏 Salmos 139:14 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 27/01/2027 12:00 | tiktok/2027-01-27.mp4 | João 15:5 | Dia 27 de 365. Cansou? Veja onde está ligado. 🙏 João 15:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 28/01/2027 12:00 | tiktok/2027-01-28.mp4 | Salmos 126:5 | Dia 28 de 365. Suas lágrimas não são em vão. 🙏 Salmos 126:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 29/01/2027 12:00 | tiktok/2027-01-29.mp4 | 2 Coríntios 12:9 | Dia 29 de 365. Sua fraqueza não afasta Deus. 🙏 2 Coríntios 12:9 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 30/01/2027 12:00 | tiktok/2027-01-30.mp4 | Salmos 143:8 | Dia 30 de 365. A primeira voz do seu dia. 🙏 Salmos 143:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
-| 31/01/2027 12:00 | tiktok/2027-01-31.mp4 | 1 Samuel 7:12 | Dia 31 de 365: até aqui, Deus ajudou. 🙏 1 Samuel 7:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto, aguarda o dono aprovar a amostra |
+| 01/01/2027 12:00 | tiktok/2027-01-01.mp4 | Salmos 118:24 | Dia 01 de 365. Comece o ano por aqui. 🙏 Salmos 118:24 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 02/01/2027 12:00 | tiktok/2027-01-02.mp4 | Salmos 37:5 | Dia 02 de 365. Entregue o caminho antes de dar o passo. 🙏 Salmos 37:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 03/01/2027 12:00 | tiktok/2027-01-03.mp4 | Provérbios 16:3 | Dia 03 de 365. Antes de começar, entregue. 🙏 Provérbios 16:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 04/01/2027 12:00 | tiktok/2027-01-04.mp4 | Salmos 127:1 | Dia 04 de 365. Você está construindo sozinho? 🙏 Salmos 127:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 05/01/2027 12:00 | tiktok/2027-01-05.mp4 | Tiago 1:5 | Dia 05 de 365. Não sabe o que fazer? Peça. 🙏 Tiago 1:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 06/01/2027 12:00 | tiktok/2027-01-06.mp4 | Mateus 2:10 | Dia 06 de 365. Eles só tinham uma estrela, e foi o bastante. 🙏 Mateus 2:10 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 07/01/2027 12:00 | tiktok/2027-01-07.mp4 | Salmos 119:105 | Dia 07 de 365. Você só precisa ver o próximo passo. 🙏 Salmos 119:105 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 08/01/2027 12:00 | tiktok/2027-01-08.mp4 | Salmos 27:1 | Dia 08 de 365. De quem você tem medo? 🙏 Salmos 27:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 09/01/2027 12:00 | tiktok/2027-01-09.mp4 | Hebreus 11:1 | Dia 09 de 365. Fé é caminhar antes de ver. 🙏 Hebreus 11:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 10/01/2027 12:00 | tiktok/2027-01-10.mp4 | Salmos 34:18 | Dia 10 de 365. Deus está mais perto do que a dor diz. 🙏 Salmos 34:18 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 11/01/2027 12:00 | tiktok/2027-01-11.mp4 | Colossenses 3:23 | Dia 11 de 365. Ninguém viu? Deus viu. 🙏 Colossenses 3:23 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 12/01/2027 12:00 | tiktok/2027-01-12.mp4 | Salmos 55:22 | Dia 12 de 365. Esse peso não é só seu. 🙏 Salmos 55:22 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 13/01/2027 12:00 | tiktok/2027-01-13.mp4 | Gálatas 6:9 | Dia 13 de 365. Não pare agora. 🙏 Gálatas 6:9 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 14/01/2027 12:00 | tiktok/2027-01-14.mp4 | Salmos 30:5 | Dia 14 de 365. A noite não dura para sempre. 🙏 Salmos 30:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 15/01/2027 12:00 | tiktok/2027-01-15.mp4 | Isaías 26:3 | Dia 15 de 365. Onde está o seu pensamento agora? 🙏 Isaías 26:3 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 16/01/2027 12:00 | tiktok/2027-01-16.mp4 | 1 Coríntios 13:4 | Dia 16 de 365. O amor começa pela paciência. 🙏 1 Coríntios 13:4 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 17/01/2027 12:00 | tiktok/2027-01-17.mp4 | Salmos 62:1 | Dia 17 de 365. Há um silêncio que cura. 🙏 Salmos 62:1 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 18/01/2027 12:00 | tiktok/2027-01-18.mp4 | Deuteronômio 31:8 | Dia 18 de 365. Ele já está lá na frente. 🙏 Deuteronômio 31:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 19/01/2027 12:00 | tiktok/2027-01-19.mp4 | Salmos 51:10 | Dia 19 de 365. Dá para recomeçar por dentro. 🙏 Salmos 51:10 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 20/01/2027 12:00 | tiktok/2027-01-20.mp4 | Efésios 4:32 | Dia 20 de 365. Quem você ainda não perdoou? 🙏 Efésios 4:32 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 21/01/2027 12:00 | tiktok/2027-01-21.mp4 | Salmos 103:2 | Dia 21 de 365. Você já esqueceu o que Deus fez? 🙏 Salmos 103:2 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 22/01/2027 12:00 | tiktok/2027-01-22.mp4 | Mateus 7:7 | Dia 22 de 365. Continue batendo. 🙏 Mateus 7:7 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 23/01/2027 12:00 | tiktok/2027-01-23.mp4 | Salmos 16:8 | Dia 23 de 365. Quem está à sua direita? 🙏 Salmos 16:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 24/01/2027 12:00 | tiktok/2027-01-24.mp4 | Josué 24:15 | Dia 24 de 365. Sua casa precisa dessa decisão. 🙏 Josué 24:15 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 25/01/2027 12:00 | tiktok/2027-01-25.mp4 | Romanos 12:12 | Dia 25 de 365. Três palavras para dias difíceis. 🙏 Romanos 12:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 26/01/2027 12:00 | tiktok/2027-01-26.mp4 | Salmos 139:14 | Dia 26 de 365. Pare de se comparar. 🙏 Salmos 139:14 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 27/01/2027 12:00 | tiktok/2027-01-27.mp4 | João 15:5 | Dia 27 de 365. Cansou? Veja onde está ligado. 🙏 João 15:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 28/01/2027 12:00 | tiktok/2027-01-28.mp4 | Salmos 126:5 | Dia 28 de 365. Suas lágrimas não são em vão. 🙏 Salmos 126:5 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 29/01/2027 12:00 | tiktok/2027-01-29.mp4 | 2 Coríntios 12:9 | Dia 29 de 365. Sua fraqueza não afasta Deus. 🙏 2 Coríntios 12:9 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 30/01/2027 12:00 | tiktok/2027-01-30.mp4 | Salmos 143:8 | Dia 30 de 365. A primeira voz do seu dia. 🙏 Salmos 143:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
+| 31/01/2027 12:00 | tiktok/2027-01-31.mp4 | 1 Samuel 7:12 | Dia 31 de 365: até aqui, Deus ajudou. 🙏 1 Samuel 7:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 
 ## Regras do dono (16/12/2026)
 - Autorizou programar no TikTok como público, com comentários ligados, e aceitou os termos de uso de música do TikTok.
 - Natal (25/12) e Ano Novo (01/01) com salmos próprios. A partir de 01/01/2027, cada card mostra "DIA 01 DE 365" (contagem crescente). Gerador: gerar_contagem.py.
+- Amostra aprovada pelo dono em 16/12 ("perfeito"): programar os 46 no TikTok e levar Natal, Ano Novo e contagem também para o YouTube (06:00, 1 por dia).
+- Ao programar o TikTok pelo vidIQ, pausar a tarefa antiga "Paz Diária - postar card diário no TikTok", para não duplicar.
+
+## YouTube (@Paz_Diaria, UCWShg8tgRye3MHrm43CZJkw)
+- Natal: N0Gx-6rRK3g enviado em 16/12, título e descrição ok, mas SEM data confirmada (o computador caiu no meio). Conferir no Studio; programar para 25/12 06:00 e só depois deixar o João 3:16 do mesmo dia privado (não apagar).
+- 01 a 31/01: falta enviar. Padrão do título: "Salmos 37:5 | Dia 02 de 365: gancho".
+- O canal ainda não está no nosso app (yt_channels).
