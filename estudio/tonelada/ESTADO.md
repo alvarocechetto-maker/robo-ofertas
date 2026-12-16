@@ -17,12 +17,13 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil). Fonte em `jogo/`.
 - Primeiro quadro já com o perigo na tela e a legenda inteira. Nada de abertura com logo.
 - 2 ou 3 obstáculos cada vez mais absurdos, resolvidos NO BRAÇO (bordão: "Só no braço!", com o peso em toneladas).
 - O caminhão leva uma carga FRÁGIL misteriosa. O final revela a carga, fofa e inesperada, e explica o perigo quando der (ep. 2: a tubarão gigante era a mãe do bebê).
+- O caminhão nunca pode estar numa situação que não faz sentido no cenário (o dono achou esquisito ele com as rodas dentro d'água em 16/12/2026). Se o lugar não é estrada, dê um jeito visível e engraçado: na água ele anda sobre `barco()` (boia gigante com motor).
 - 3 patinhos escondidos por episódio (exatamente 3, em cenas diferentes, visíveis) e a pergunta "Achou os 3 patinhos escondidos?".
 - Última legenda: "Jogue grátis!" / "Link no perfil". Só escreva "Fase nova no jogo" se a fase já estiver no ar.
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.
 
 ## COMO PRODUZIR
-- `base.js`: personagens e peças (sky, truck, hero, face, duck, shark, giant, sea, splash, boulder, lava, rain, cap, zoom, start, hearts). `cenas_ep2.js` é o modelo: uma função por cena, SC com os tempos e frame(t).
+- `base.js`: personagens e peças (sky, truck, hero, face, duck, shark, giant, sea, splash, boia, barco, boulder, lava, rain, cap, zoom, start, hearts). `cenas_ep2.js` é o modelo: uma função por cena, SC com os tempos e frame(t).
 - `somkit.py`: sons sintetizados; `som_ep2.py` é o modelo. Trilha sempre original.
 - Testar quadros: `bash fazer.sh ep3 31 0,1,2,3,5,7,9,12` → olhar `quadros_ep3.jpg`. Vídeo: `bash fazer.sh ep3 31` → `saida/ep3.mp4`.
 - Conferir SEMPRE, olhando quadros a cada ~1 s: herói nunca cortado nem atrás de objeto, rosto visível, legenda inteira e sem objeto por cima, mãos tocando o que ele segura, nada flutuando, 3 patinhos.

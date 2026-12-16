@@ -140,3 +140,7 @@ function hearts(X,Y,u,n=8,w=300){for(let i=0;i<n;i++){const q=(u*.5+i/n)%1;c.glo
 const start=()=>{c.setTransform(2,0,0,2,0,0);c.fillStyle=PAL[2];c.fillRect(0,0,W,H);c.save()},zoom=(z,x,y,dx=0,dy=0)=>{c.translate(x+dx,y+dy);c.scale(z,z);c.translate(-x,-y)};
 const leap=(q,x0,x1,y0,h)=>[lerp(x0,x1,q),y0-4*h*q*(1-q)];
 
+
+// boia gigante listrada: caminhao que precisa andar na agua. y = linha d'agua
+function boia(x0,x1,y,h=54){box(x0,y-h/2,x1-x0,h,h/2,'#ffd43b');c.save();c.beginPath();c.roundRect(x0+3,y-h/2+3,x1-x0-6,h-6,h/2);c.clip();for(let x=x0+34;x<x1-20;x+=84)poly([[x,y-h],[x+34,y-h],[x+24,y+h],[x-10,y+h]],'#ff7b1c',null);c.fillStyle='rgba(255,255,255,.45)';c.fillRect(x0,y-h/2+8,x1-x0,7);c.restore();box(x0,y-h/2,x1-x0,h,h/2,null)}
+function barco(x,y,r,t,mood,k,drv,motor=true){at(x,y,()=>{if(motor){box(-284,-72,40,50,9,'#e63946');box(-290,-80,52,14,6,'#3b3f58');box(-270,-24,14,60,4,'#9aa3b8',INK,4);line([[-246,-48],[-214,-40]],9)}boia(-246,246,-9,64);truck(0,-39,0,0,t,mood,1,0,drv)},k,r)}
