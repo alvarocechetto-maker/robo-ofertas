@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 76,
+  "proximo_codigo": 77,
   "ofertas": [
+    {
+      "id": "23299372913",
+      "nome": "Percarbonato de Sódio 100% Puro Tira Manchas Roupas Brancas e Coloridas Limpeza em Geral",
+      "preco": 16.49,
+      "preco_original": 31.71,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mqdb9to75udd59",
+      "link": "https://s.shopee.com.br/4fyaFEQ2vC",
+      "vendas": 15889,
+      "nota": 4.9,
+      "loja": "Marca Texto e Papel Fotográfico",
+      "tema": "percarbonato tira manchas",
+      "codigo": 76,
+      "data": "2026-12-16T22:53:59"
+    },
     {
       "id": "58264179277",
       "nome": "Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio",
