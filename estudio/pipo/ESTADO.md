@@ -3,7 +3,11 @@
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
 - Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube" (16/12 16:10). Nenhuma outra conversa deve enviá-los.
 - Trava contra envio em dobro: antes de cada episódio, conferir no Studio do Pipo (aba Vídeos, incluindo programados e privados) e em `yt_uploads` (Supabase) se ele já existe. Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
-- Caminho: conferir `can_upload` do Pipo em `yt_channels`. Em 16/12 de manhã estava false, então vale o Chrome. Se estiver true, usar o nosso app (COMO_FUNCIONA.md, 3A) com `made_for_kids` true; Chrome só se terminar em "erro". Nunca os dois caminhos para o mesmo episódio.
+- Caminho: NOSSO APP primeiro (COMO_FUNCIONA.md, 3A). O dono deu a permissão do Pipo em 16/12 09:27 (`can_upload` = true). Chrome só se terminar em "erro". Nunca os dois caminhos para o mesmo episódio.
+  - Ep. 1 sai na hora: mandar `"privacy":"public"` SEM `publish_at` (sem isso o app deixa privado). Eps. 2 a 4: `publish_at` com a data do calendário. Sempre `made_for_kids` true.
+  - Um por vez: só mandar o próximo depois de "enviado" (o app carrega o arquivo inteiro na memória; o ep. 4 tem 82 MB e ainda não há envio real testado).
+  - `error` só da capa: vídeo certo; capa personalizada pode depender da verificação por telefone. Playlist: o app não faz, usar o Studio.
+  - Depois do ep. 1, abrir o link sem login e confirmar que está público ANTES de mandar os outros. A trava que deixava privados os envios de projetos não auditados acabou em 02/11/2026 (histórico da API do YouTube), mas conferir.
 - Arquivos: `estudio/pipo/episodios/` e `estudio/pipo/capas/`. Código e voz para o ep. 5: `estudio/pipo/producao/` (ver LEIA-ME.md).
 
 ## AJUSTES DA SEMANA (16/12) — a produção segue esta seção ACIMA das outras instruções
