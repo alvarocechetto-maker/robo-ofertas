@@ -16,6 +16,7 @@
 
 **Não feito e por quê:**
 - Tarefa "Enviar Short do Registrato" (trig_017GUdXxzicEQBrSLi8FAwCi, 21/12): update_trigger recusado, pede aprovação do dono. Prompt continua como estava.
+  O dono aprovou na conversa em 16/12, mas o sistema respondeu needs_device_approval: só muda numa conversa ligada ao DESKTOP-QCO7EG6 ou pelo próprio dono no app. Não insistir.
 - Nenhum título alterado: os 2 vídeos públicos têm menos de 48 h.
 - vidIQ: saldo 0 de 150 créditos (renova 17/12 às 12:20). As ferramentas de palavra-chave custam 5 créditos cada. Nenhum volume de busca foi medido.
 - O canal não está conectado ao vidIQ (lá só aparece o PuraMente), então vidiq_update_video não serve para ele. O Windsor tem edição de título/descrição/tags.
