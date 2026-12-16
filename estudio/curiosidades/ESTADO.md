@@ -3,6 +3,13 @@
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.
 
+## TESTE EM ANDAMENTO: SÓ CURIOSIDADES (16/12 a 22/12) — decisão do dono em 16/12
+- Por 7 dias o canal publica só o Short de curiosidade das 18h, um por dia. Nenhum "E SE..." nem outro formato (ilusão de ótica, jogo) até o dono decidir.
+- Motivo: de 10 a 12/12 os Shorts fizeram 1.463, 1.480 e 970 views; de 13 a 15/12, com o E SE no ar, 319, 348 e 167 (o último com menos de 1 dia). É hipótese, não prova.
+- Troca feita no YouTube em 16/12 à tarde: "Saara verde" (QRIlDNcDpqM) passou de 29/12 para 16/12 18:00; "E se você caísse num buraco negro?" (q-f_24Z6JHw) passou de 16/12 para 29/12 18:00. O de 29/12 só fica se o dono quiser; rever em 23/12.
+- A comparação de voz CapCut x antiga não pode ser feita em 17/12: o buraco negro ainda não foi publicado.
+- Avaliar em 23/12: média de views dos Shorts de 16 a 22/12 na mesma idade x 10 a 12/12 e x 13 a 15/12.
+
 ## REGRAS DO DONO (16/12) — valem acima de tudo neste arquivo
 1. Duração: 20 a 32 segundos (conferir com ffprobe; passou de 32, encurtar e renderizar de novo).
 2. Gancho absurdo e concreto no primeiro quadro.

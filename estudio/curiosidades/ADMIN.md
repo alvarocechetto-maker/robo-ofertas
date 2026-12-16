@@ -43,3 +43,6 @@
 - TikTok: tarefa nova na nuvem trig_014dK1euKR5D9Q1v44bGPNkm (Metricool, marca 8187135), no lugar de trig_01XcAW7NDNBjZsVhqGvXcZaT (computador), que foi desligada, não apagada.
 - YouTube (1 por dia às 18h a partir de 30/12): criada após aprovação do dono: trig_01ALh6zYzaytXCPGgJCirEBE (08:13; não faz nada antes de 30/12).
 - Permissão para publicar no YouTube: dada pelo dono em 16/12 no nosso app (can_upload = true). Não usar vidIQ neste canal.
+
+### 16/12 (tarde) — teste de 7 dias só com curiosidades
+- Pedido do dono, preocupado com a mistura de assuntos e a queda de audiência. Buraco negro adiado de 16/12 para 29/12; Saara verde antecipado para 16/12 18:00. Nada apagado. Detalhes no topo do ESTADO.md.
