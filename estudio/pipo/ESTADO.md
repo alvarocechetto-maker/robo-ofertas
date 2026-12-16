@@ -1,6 +1,11 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
+- **FEITO em 16/12 (16:15–16:18): eps. 1 a 4 enviados pelo nosso app, todos "enviado". NÃO reenviar.** Ep. 1 responde sem login (oEmbed); eps. 2 a 4 programados. Categoria 1 (Filme e animação), para crianças. O app aguentou o arquivo de 82 MB.
+- PENDÊNCIAS DO DONO:
+  1. CAPAS: o YouTube recusou as 4 (403, conta sem permissão de capa personalizada). Provável solução: verificar o telefone do canal Pipo em https://www.youtube.com/verify. Depois, pôr as capas de `estudio/pipo/capas/` nos 4 vídeos (o app só põe capa junto com o envio; não reenviar o vídeo por causa dela).
+  2. PLAYLIST "Pipo | Episódios completos": nenhuma encontrada e o app não cria. Criar no Studio com os eps. em ordem e depois pôr o link nas descrições (saíram sem ele).
+- A página pública do canal não lista vídeos para o leitor da nuvem (nem o RSS); a conferência contra envio em dobro vale por `yt_uploads` e `yt_videos`.
 - Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube (nuvem)" (trig_0129uCsDGUFV2XZ6oZQHzm96, 16/12 16:10). Nenhuma outra conversa deve enviá-los. O ep. 5 é da tarefa "Pipo: criar o episódio 5 (nuvem)" (trig_01RvTTCNsu9g3JHGktjPqVU6, 21/12 13:20). As duas tarefas antigas, presas ao computador, foram substituídas em 16/12 a pedido do dono: não religar.
 - Trava contra envio em dobro: antes de cada episódio, conferir em `yt_uploads` e `yt_videos` (Supabase) e na página pública do canal se ele já existe (a nuvem não abre o Studio). Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
 - Caminho: NOSSO APP primeiro (COMO_FUNCIONA.md, 3A). O dono deu a permissão do Pipo em 16/12 09:27 (`can_upload` = true). Não usar Chrome nem o computador do dono. Se terminar em "erro", corrigir e repetir uma vez com o mesmo slug; se falhar de novo, avisar o dono.
@@ -30,17 +35,23 @@ Base: o canal ainda não tem episódio longo com dados (43 views no total, todas
    - Shorts: não repetir o mesmo corte. Os 4 de teste são variações da mesma cena e somam 43 views.
 
 ## Calendário conhecido (conferido nas tarefas em 16/12)
-| Ep. | Título | Data | Situação em 16/12 de manhã |
+| Ep. | Título | Data | Situação em 16/12 às 16:20 |
 |---|---|---|---|
-| 1 | Pipo e as Frutas Coloridas | 16/12 (envio às 16:10) | ainda não publicado |
-| 2 | Pipo e a Poça de Lama | 18/12 10:00 | a programar em 16/12 |
-| 3 | Pipo e o Arco-Íris | 20/12 10:00 | a programar em 16/12 |
-| 4 | Pipo no Supermercado | 22/12 10:00 | a programar em 16/12 |
+| 1 | Pipo e as Frutas Coloridas | 16/12 16:15 | NO AR, sem capa: https://youtu.be/L1djLtWdqTA |
+| 2 | Pipo e a Poça de Lama | 18/12 10:00 | programado, sem capa: https://youtu.be/pvLP2hF52zk |
+| 3 | Pipo e o Arco-Íris | 20/12 10:00 | programado, sem capa: https://youtu.be/nBD5lUByLHg |
+| 4 | Pipo no Supermercado | 22/12 10:00 | programado, sem capa: https://youtu.be/MOs001rALx0 |
 | 5 | Natal (ver ajuste 2) | 24/12 10:00 | produção em 21/12 |
 
 ## Roteiro por segundo (a produção preenche; sem isto não dá para ligar abandono à cena)
+Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem com vinheta de ~6 s (logo + nome), ao contrário do ajuste 3: serve de comparação com o ep. 5.
+
 | Ep. | Duração | 0–15 s | Cenas (mm:ss — o que acontece) | Link |
 |---|---|---|---|---|
+| 1 | 2:05 | 0:00 vinheta; 0:06 quarto escuro, Pipo dorme; 0:10 bolha no nariz cresce; 0:15 estoura e ele acorda | 0:18 acorda e boceja; 0:27 pensa no morango; 0:30 sai do quarto; 0:33 cozinha; 0:36 morango; 0:42 fica vermelho; 0:51 banana cai na cabeça; 0:57 fica amarelo; 1:06 mirtilos; 1:12 fica azul; 1:21 laranja rola; 1:30 engole a laranja; 1:33 fica laranja; 1:39 tigela de frutas; 1:42 come todas; 1:45 vira arco-íris; 1:51 solta bolhas; 1:54 volta ao verde; 2:00 fim | https://youtu.be/L1djLtWdqTA |
+| 2 | 1:55 | 0:00 vinheta; 0:06 entra no jardim; 0:09 bola chega e ele cabeceia até 0:15 | 0:18 espera a bola; 0:21 bola entra na barriga; 0:24 solta a bola; 0:30 borboleta na antena; 0:36 pula atrás dela; 0:39 cai na lama; 0:45 ri sujo; 0:48 transição; 0:51 banheira e patinho; 0:54 espuma; 1:00 espuma na cabeça; 1:06 espirra; 1:09 chuveiro; 1:15 limpo; 1:24 quarto à noite com ursinho; 1:27 boceja; 1:39 dorme; 1:48 "Fim" | https://youtu.be/pvLP2hF52zk |
+| 3 | 3:58 | 0:00 vinheta; 0:06 jardim com sol; 0:09 nuvens chegam; 0:13 escurece; 0:15 chuva, Pipo abre a boca | 0:18 bebe chuva e incha; 0:33 espirra a água; 0:42 guarda-chuva de folha; 0:45 chega o caracol; 0:48 divide a folha; 0:57 sol; 1:00 arco-íris; 1:12 tentativa 1, pula; 1:24 triste; 1:27 tentativa 2, blocos; 1:42 blocos caem; 1:48 tentativa 3, bola; 1:57 volta com nuvem na cabeça; 2:03 triste; 2:06 caracol volta; 2:12 bolha; 2:18 sobe; 2:24 céu; 2:30 passarinho; 2:36 pousa no arco-íris; 2:42 fica colorido; 2:51 escorrega; 3:15 salta; 3:21 jardim florido; 3:33 casco do caracol colorido; 3:42 novo arco-íris; 3:45 volta ao verde; 3:54 fim | https://youtu.be/nBD5lUByLHg |
+| 4 | 4:28 | 0:00 vinheta; 0:06 chega ao supermercado; 0:09 porta automática abre e fecha, ele brinca até 0:15 | 0:18 pula na porta; 0:21 fica espremido; 0:27 entra; 0:30 lista (leite, ovo, morango); 0:39 carrinho; 0:51 passeio; 0:57 pega o leite; 1:06 corre; 1:24 papel higiênico cai em cima; 1:27 enrolado em papel; 1:36 frutas e balança; 1:39 pesa o morango; 1:45 sobe na balança; 2:00 é lançado para cima; 2:06 coroa de abacaxi; 2:12 morango na lista; 2:21 ovos; 2:30 ovo na cabeça; 2:39 ovo na boca; 2:45 ovo racha; 2:48 nasce o pintinho; 2:57 lista completa; 3:06 caixa; 3:15 Pipo na esteira; 3:30 muda de cor no leitor; 3:45 na sacola com o pintinho; 3:51 cozinha; 3:57 bolo; 4:03 come; 4:09 vira bolo; 4:18 volta ao verde; 4:24 fim | https://youtu.be/MOs001rALx0 |
 
 ## Histórico de ajustes
 - 16/12: primeira fórmula (duração 3–4 min, Natal/férias, abertura em 15 s, história em 3 tentativas, embalagem/playlist). Avaliar em 22/12.
