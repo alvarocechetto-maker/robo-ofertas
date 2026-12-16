@@ -2,11 +2,11 @@
 YouTube @refugiodelouvormusic · ID UCN-AJM1BwbSZKjK5TpFeW4A · Windsor (connector youtube) conta 202829.
 
 ## AJUSTES DA SEMANA (16/12)
-Quem produzir para este canal segue esta seção acima das próprias instruções. Poucos dados próprios (9 views gospel): as regras vêm dos 4 concorrentes do painel (98 vídeos) e devem ser reavaliadas toda semana.
+Quem produzir para este canal segue esta seção acima das próprias instruções. Poucos dados próprios (9 views gospel): as regras vêm dos 4 concorrentes do painel (100 vídeos) e devem ser reavaliadas toda semana.
 
 1. **Formato principal: coletânea/oração longa, não avulsa solta.** No concorrente O Rei, vídeos de menos de 10 min têm mediana de 242 views; no Gospel Bênção Divina, coletâneas de 50–150 min têm mediana de 29.788 (e as 2 de mais de 3 h, média de 150 mil).
    - Já dá para fazer: "momento de oração" de ~15 min com as 5 músicas prontas (185+194+195+156+199 s = 15min29s), com capítulos.
-   - Meta seguinte: 50–90 min (~16 a 28 músicas próprias diferentes). Não encher com a mesma faixa repetida (risco de "conteúdo repetitivo" na monetização).
+   - Meta seguinte: 50–90 min (~16 a 29 músicas próprias diferentes). Não encher com a mesma faixa repetida (risco de "conteúdo repetitivo" na monetização).
 2. **1 a 2 Shorts de refrão por música lançada** (30–60 s, vertical, letra grande, refrão no 1º segundo, "Vídeo relacionado" = música completa). Os Shorts do O Rei têm mediana de 30.611 views; no Gospel Mais Tocadas, só 59: é teste, não garantia.
 3. **Título:** frase do refrão + 🙏 + "Louvor para <necessidade da pessoa>" + "| Gospel 2026". Até 100 caracteres, sem repetir o nome do canal. Modelo: "Entra na Minha Casa, Jesus 🙏 | Louvor Para Clamar a Presença de Deus no Lar" (73.016 views, 21 min).
    - Coletânea: "Louvores de Adoração 2026 | <nº real> Louvores para Orar e Encher a Casa da Presença de Deus".
