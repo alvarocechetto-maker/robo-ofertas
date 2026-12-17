@@ -45,7 +45,7 @@
    "fala": "No Ártico, o sol some por semanas. E o espelho azul ajuda a rena a enxergar quase no escuro."
   },
   {
-   "fala": "Segundo os cientistas, não se conhece outro mamífero que faça isso."
+   "fala": "Foi a primeira vez que a ciência viu isso num mamífero."
   },
   {
    "fala": "Manda pra quem ama o Natal.",
@@ -58,14 +58,14 @@
   "sub": "que ama o Natal"
  },
  "clipes": [
-  "pexels:32218716",
-  "pexels:31545412",
-  "pexels:29171291",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/rena-olho.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/rena-espelho.mp4",
+  "pexels:37038558",
+  "pexels:35059523",
   "pexels:31373268",
-  "pexels:36837872",
-  "pexels:37038558"
+  "pexels:36837872"
  ],
  "marca": "CURIOSIDADES CURIOSAS",
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }

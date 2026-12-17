@@ -43,7 +43,7 @@
    "fala": "Os fogos começam, e bandos inteiros levantam voo no escuro, todos de uma vez."
   },
   {
-   "fala": "Na Holanda, radares de chuva viram tudo: perto dos fogos, mil vezes mais aves no ar do que numa noite normal."
+   "fala": "Na Holanda, radares viram tudo: perto dos fogos, mil vezes mais aves no ar que numa noite normal."
   },
   {
    "fala": "E a dez quilômetros dali, ainda eram dez vezes mais."
@@ -59,14 +59,14 @@
   "sub": "que vai soltar fogos na virada"
  },
  "clipes": [
-  "mixkit:51490",
-  "mixkit:48289",
-  "mixkit:34007",
   "mixkit:9782",
   "mixkit:28375",
+  "mixkit:34007",
+  "mixkit:51490",
+  "mixkit:4157",
   "mixkit:45582"
  ],
  "marca": "CURIOSIDADES CURIOSAS",
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
