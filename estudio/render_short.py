@@ -65,9 +65,9 @@ def duracao(arq):
 
 
 # ------------------------------------------------------------------ voz
-async def _edge(texto, mp3, voz):
+async def _edge(texto, mp3, voz, ritmo="+3%"):
     import edge_tts
-    com = edge_tts.Communicate(texto, voz, rate="+3%", pitch="-6Hz", boundary="WordBoundary")
+    com = edge_tts.Communicate(texto, voz, rate=ritmo, pitch="-6Hz", boundary="WordBoundary")
     pal = []
     with open(mp3, "wb") as f:
         async for ch in com.stream():
@@ -78,7 +78,7 @@ async def _edge(texto, mp3, voz):
     return pal
 
 
-def narrar(frases, tmp, voz):
+def narrar(frases, tmp, voz, ritmo="+3%", pausa=PAUSA):
     """Gera a narração frase a frase. Devolve (wav, palavras[{text,start,end,frase}], limites[(ini,fim)])."""
     palavras, limites, partes, t = [], [], [], 0.25
     if voz.startswith("http"):
@@ -92,7 +92,7 @@ def narrar(frases, tmp, voz):
         pal = []
         for _ in range(4):
             try:
-                pal = asyncio.run(_edge(fr["fala"], mp3, nome))
+                pal = asyncio.run(_edge(fr["fala"], mp3, nome, ritmo))
                 if pal:
                     break
             except Exception as e:  # noqa
@@ -104,7 +104,7 @@ def narrar(frases, tmp, voz):
             palavras.append({"text": txt, "start": t + a, "end": t + b, "frase": i})
         limites.append((t, t + d))
         partes.append((mp3, t))
-        t += d + PAUSA
+        t += d + pausa
     ins, flt = [], ""
     for k, (mp3, st) in enumerate(partes):
         ins += ["-i", str(mp3)]
@@ -216,12 +216,12 @@ def clipe_foto(url, destino):
     foto = ImageOps.exif_transpose(Image.open(BytesIO(q.content))).convert("RGB")
     fundo_img = ImageOps.fit(foto, (W, H)).filter(ImageFilter.GaussianBlur(60))
     fundo_img = Image.blend(fundo_img, Image.new("RGB", (W, H), (255, 255, 255)), 0.55)
-    foto = ImageOps.contain(foto, (640, 640))
-    cartao = Image.new("RGB", (680, 680), (255, 255, 255))
-    cartao.paste(foto, ((680 - foto.width) // 2, (680 - foto.height) // 2))
-    masc = Image.new("L", (680, 680), 0)
-    ImageDraw.Draw(masc).rounded_rectangle((0, 0, 679, 679), 48, fill=255)
-    fundo_img.paste(cartao, (200, 225), masc)
+    foto = ImageOps.contain(foto, (580, 580))
+    cartao = Image.new("RGB", (620, 620), (255, 255, 255))
+    cartao.paste(foto, ((620 - foto.width) // 2, (620 - foto.height) // 2))
+    masc = Image.new("L", (620, 620), 0)
+    ImageDraw.Draw(masc).rounded_rectangle((0, 0, 619, 619), 48, fill=255)
+    fundo_img.paste(cartao, (230, 240), masc)
     png = destino.with_suffix(".png")
     fundo_img.save(png)
     sh("ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(png), "-t", "10", "-r", str(FPS),
@@ -297,6 +297,36 @@ def fundo(clipes, dur, saida, tmp, tons=""):
     flt += f"[{ult}]trim=0:{dur:.2f},fade=t=out:st={dur - 0.7:.2f}:d=0.7[v]"
     sh("ffmpeg", "-loglevel", "error", "-y", *ins, "-filter_complex", flt, "-map", "[v]", "-an",
        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-r", str(FPS), str(saida))
+    return fontes
+
+
+def fundo_sincronizado(clipes, limites, dur, saida, tmp):
+    """Uma cena por frase ("sincronizar": true). Clipe = texto ou {"fonte", "ini", "fim"} (trecho, em segundos).
+    Trecho mais curto que a frase fica em câmera lenta; mais longo é cortado."""
+    baixados, partes, fontes = {}, [], []
+    for i, c in enumerate(clipes):
+        c = c if isinstance(c, dict) else {"fonte": c}
+        f = c["fonte"]
+        if f not in baixados:
+            baixados[f] = tmp / f"s{i}.mp4"
+            fontes.append(baixar_clipe(f, baixados[f]).split("?")[0])
+        arq = baixados[f]
+        a = 0.0 if i == 0 else limites[i][0] - 0.08
+        b = dur if i == len(clipes) - 1 else limites[i + 1][0] - 0.08
+        seg, ini = b - a, c.get("ini", 0.0)
+        trecho = c.get("fim", duracao(arq)) - ini
+        k = max(1.0, (seg + 0.1) / trecho)
+        out = tmp / f"p{i}.mp4"
+        sh("ffmpeg", "-loglevel", "error", "-y", "-ss", f"{ini:.2f}", "-t", f"{trecho:.2f}", "-i", str(arq), "-vf",
+           f"setpts={k:.4f}*(PTS-STARTPTS),fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
+           f"crop=1080:1920,scale=w='trunc(1080*(1+0.05*t/{seg:.2f})/2)*2':h=-2:eval=frame,crop=1080:1920,"
+           f"tpad=stop_mode=clone:stop_duration=1,setsar=1,format=yuv420p",
+           "-frames:v", str(round(b * FPS) - round(a * FPS)), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
+           "-r", str(FPS), str(out))
+        partes.append(out)
+    lista = tmp / "lista.txt"
+    lista.write_text("".join(f"file '{q.resolve()}'\n" for q in partes))
+    sh("ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(saida))
     return fontes
 
 
@@ -408,6 +438,8 @@ class Legendas:
         d = ImageDraw.Draw(img, "RGBA")
         if self.marca:
             small(d, self.marca, 140)
+        if self.r.get("aviso"):
+            small(d, self.r["aviso"], 192, WHITE, 26)
         if t < self.hook_end:
             draw_lines(d, self.gancho, 760, font(78, b"Black"), self.cor, 20, b"Black")
             return img
@@ -466,14 +498,18 @@ def renderizar(arq):
     saida = canal / "saida"
     saida.mkdir(exist_ok=True)
 
-    voz_wav, palavras, limites = narrar(r["frases"], tmp, r.get("voz", "edge:pt-BR-AntonioNeural"))
+    voz_wav, palavras, limites = narrar(r["frases"], tmp, r.get("voz", "edge:pt-BR-AntonioNeural"),
+                                     r.get("ritmo", "+3%"), r.get("pausa", PAUSA))
     dur = round(limites[-1][1] + 1.6, 2)
     print(slug, "duração", dur)
     musica(tmp / "musica.wav", dur + 0.5, sum(map(ord, slug)))
     usados_arq = canal / "clipes_usados.txt"
     USADOS.clear()
     USADOS.update(usados_arq.read_text().split() if usados_arq.exists() else [])
-    fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp, r.get("tons", ""))
+    if r.get("sincronizar"):
+        fontes = fundo_sincronizado(r["clipes"], limites, dur, tmp / "bg.mp4", tmp)
+    else:
+        fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp, r.get("tons", ""))
     with open(usados_arq, "a") as f:
         f.write("\n".join(fontes) + "\n")
     leg = Legendas(r, palavras, limites, dur)
