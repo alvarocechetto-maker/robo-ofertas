@@ -1,0 +1,52 @@
+{
+ "titulo": "Por que a porta do micro-ondas tem furinhos? 🍿",
+ "pergunta": "Por que a porta tem furinhos?",
+ "descricao": "A tela da porta do micro-ondas é de metal e reflete as micro-ondas de volta para dentro. A onda tem cerca de 12 cm e os furos têm cerca de 1 mm, então ela não passa. A luz visível é muito menor que o furo e passa: por isso dá para ver a comida. Se a porta estiver torta, danificada ou não fechar direito, não use o aparelho.\n\nFontes: HyperPhysics (Georgia State University) e FDA.\n\n#microondas #cozinha #curiosidades #porquê #shorts",
+ "tags": [
+  "por que",
+  "micro-ondas",
+  "porta do micro-ondas",
+  "cozinha",
+  "física",
+  "curiosidades",
+  "você sabia"
+ ],
+ "cenas": [
+  {
+   "texto": "Esses furinhos na porta do micro-ondas seguram a onda lá dentro.",
+   "busca": "microwave oven door",
+   "arquivo": "File:Microwave oven2.jpg"
+  },
+  {
+   "texto": "Atrás do vidro tem uma tela de metal. E metal reflete micro-ondas.",
+   "busca": "microwave oven window",
+   "arquivo": "File:Microwave oven 1 2018-07-11.jpg"
+  },
+  {
+   "texto": "Mas se tem furo, por que a onda não escapa? Porque ela é grande demais.",
+   "busca": "microwave oven",
+   "arquivo": "File:Microwave oven flashon.jpg"
+  },
+  {
+   "texto": "A onda tem uns doze centímetros. O furinho tem cerca de um milímetro.",
+   "busca": "microwave oven interior",
+   "arquivo": "File:Microwave oven (interior).jpg"
+  },
+  {
+   "texto": "Já a luz é muito menor que o furo. Ela passa, e você vê a comida girando.",
+   "busca": "open microwave oven food",
+   "arquivo": "File:Open microwave oven.jpg"
+  },
+  {
+   "texto": "Por isso, porta torta ou que não fecha direito é sinal de parar de usar.",
+   "busca": "microwave oven open door",
+   "arquivo": "File:Microwave oven open lateral.jpg"
+  },
+  {
+   "texto": "Você fica olhando a comida girar? Responde sim ou não!",
+   "busca": "microwave oven kitchen",
+   "arquivo": "File:GE Turntable Microwave Oven.jpg"
+  }
+ ],
+ "status": "novo"
+}

@@ -18,22 +18,22 @@
    "arquivo": "File:Boeing 777 above clouds, crop.jpg"
   },
   {
-   "texto": "O primeiro motivo é o sol. O branco reflete a luz, e o avião esquenta menos parado no pátio e voando lá em cima.",
+   "texto": "O primeiro motivo é o sol. O branco reflete a luz, e o avião esquenta menos.",
    "busca": "airliner above clouds",
    "arquivo": "File:Thai Airways aircraft new paint design.JPG"
   },
   {
-   "texto": "O segundo é segurança. No fundo branco, vazamento de óleo, rachadura e amassado aparecem muito mais.",
+   "texto": "O segundo é segurança. No branco, vazamento, rachadura e amassado aparecem muito mais.",
    "busca": "aircraft maintenance hangar airliner",
    "arquivo": "File:Austrian Airlines Boeing 777 OE-LPD in a hangar.jpg"
   },
   {
-   "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião grande pode custar centenas de milhares de dólares.",
+   "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião custa caro.",
    "busca": "aircraft painting airliner paint",
    "arquivo": "File:Boeing 747-400 Dreamliner livery.jpg"
   },
   {
-   "texto": "E tem mais: cerca de metade dos aviões comerciais é alugada. Com a base branca, é só trocar a marca da companhia.",
+   "texto": "E cerca de metade dos aviões comerciais é alugada. Com a base branca, é só trocar a marca.",
    "busca": "airliners parked airport",
    "arquivo": "File:Scandinavian airliners Oslo Gardermoen 2024 (01).jpg"
   },
@@ -43,5 +43,5 @@
    "arquivo": "File:Air New Zealand, Boeing 787-9 ZK-NZE 'All Blacks' NRT (27091961041).jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
