@@ -6,9 +6,9 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 ## TESTE EM ANDAMENTO: SÓ CURIOSIDADES (16/12 a 22/12) — decisão do dono em 16/12
 - Por 7 dias o canal publica só o Short de curiosidade das 18h, um por dia. Nenhum "E SE..." nem outro formato (ilusão de ótica, jogo) até o dono decidir.
 - Motivo: de 10 a 12/12 os Shorts fizeram 1.463, 1.480 e 970 views; de 13 a 15/12, com o E SE no ar, 319, 348 e 167 (o último com menos de 1 dia). É hipótese, não prova.
-- Troca feita no YouTube em 16/12 à tarde: "Saara verde" (QRIlDNcDpqM) passou de 29/12 para 16/12 18:00; "E se você caísse num buraco negro?" (q-f_24Z6JHw) passou de 16/12 para 29/12 18:00. ATUALIZAÇÃO 16/12 à noite, aprovada pelo dono: 29/12 18:00 passou a ser "E se você ficasse preso no elevador?" (g02edaNVcD8); o buraco negro foi para 05/01 18:00.
+- Troca feita no YouTube em 16/12 à tarde: "Saara verde" (QRIlDNcDpqM) passou de 29/12 para 16/12 18:00; "E se você caísse num buraco negro?" (q-f_24Z6JHw) passou de 16/12 para 29/12 18:00. ATUALIZAÇÃO 16/12 à noite, aprovada pelo dono: "E se você ficasse preso no elevador?" (g02edaNVcD8) sai em 23/12 18:00, primeiro dia depois do teste; "Esse buraco está pegando fogo desde 1971" (ueznlCSDaPE) passou de 23/12 para 29/12 18:00; o buraco negro foi para 05/01 18:00.
 - A tarefa "Comparar voz CapCut x voz antiga" continua marcada para 19/12, mas o buraco negro só sai em 05/01/2027: sem esse vídeo no ar, não há o que comparar. Não concluir nada em 19/12. Adiar para depois de 05/01 depende da aprovação do dono.
-- Avaliar em 23/12: média de views dos Shorts de 16 a 22/12 na mesma idade x 10 a 12/12 e x 13 a 15/12.
+- Avaliar em 23/12 ANTES das 18:00 (nesse horário entra o E SE do elevador): média de views dos Shorts de 16 a 22/12 na mesma idade x 10 a 12/12 e x 13 a 15/12.
 
 ## REGRAS DO DONO (16/12) — valem acima de tudo neste arquivo
 1. Duração: 20 a 32 segundos (conferir com ffprobe; passou de 32, encurtar e renderizar de novo).
@@ -38,7 +38,7 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 ### E SE já programados (ocupam a vaga do dia no YouTube; NÃO usar na tarefa do TikTok)
 | Data | Tema | Link |
 |---|---|---|
-| 29/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
+| 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
 | **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
 
 Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
