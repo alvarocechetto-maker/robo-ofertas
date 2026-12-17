@@ -15,7 +15,7 @@
       "shopee": {
         "shop_id": 338537405,
         "item_id": 9511754133,
-        "link": "https://s.shopee.com.br/8KrpnSVtHV"
+        "link": "https://s.shopee.com.br/2qWzalX6x2"
       },
       "loja": {
         "nome": "Site oficial",
@@ -25,13 +25,13 @@
         "nome_produto": "Creatina 300 g"
       },
       "publicado": {
-        "data": "2026-12-13",
-        "shopee": 36.99,
+        "data": "2026-12-17",
+        "shopee": 41.0,
         "loja": 56.02
       },
       "referencia_api": {
-        "data": "2026-12-13",
-        "shopee": 36.99,
+        "data": "2026-12-17",
+        "shopee": 41.0,
         "loja": 56.02
       }
     },
@@ -49,7 +49,7 @@
       "shopee": {
         "shop_id": 338537405,
         "item_id": 47158771460,
-        "link": "https://s.shopee.com.br/7pvZCXgf9m"
+        "link": "https://s.shopee.com.br/60U1MaXqLM"
       },
       "loja": {
         "nome": "Site oficial",
@@ -59,13 +59,13 @@
         "nome_produto": "100% Whey Pote 900G"
       },
       "publicado": {
-        "data": "2026-12-13",
-        "shopee": 169.99,
+        "data": "2026-12-17",
+        "shopee": 190.0,
         "loja": 204.08
       },
       "referencia_api": {
-        "data": "2026-12-13",
-        "shopee": 169.99,
+        "data": "2026-12-17",
+        "shopee": 190.0,
         "loja": 204.08
       }
     }
@@ -133,6 +133,14 @@
     },
     {
       "data": "2026-12-13",
+      "acao": "100-whey-max-titanium-900g: preços mudaram, arte nova publicada."
+    },
+    {
+      "data": "2026-12-17",
+      "acao": "creatina-max-titanium-300g: preços mudaram, arte nova publicada."
+    },
+    {
+      "data": "2026-12-17",
       "acao": "100-whey-max-titanium-900g: preços mudaram, arte nova publicada."
     }
   ]
