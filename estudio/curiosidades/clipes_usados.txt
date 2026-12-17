@@ -45,3 +45,9 @@ mixkit:34007
 mixkit:51490
 mixkit:4157
 mixkit:45582
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ-mascara.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ-ferment.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ-pressao.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ-degola.mp4
+mixkit:51549
+mixkit:51531
