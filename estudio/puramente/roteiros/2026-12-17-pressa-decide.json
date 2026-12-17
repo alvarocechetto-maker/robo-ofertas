@@ -1,0 +1,25 @@
+{
+ "titulo": "Sua pressa decide por você #shorts #estoicismo",
+ "descricao": "Sua pressa decide por você.\n\n\"Cada um apressa a própria vida, sofre pelo futuro e se cansa do presente.\" — Sêneca, Sobre a brevidade da vida, 7 (paráfrase)\n\n\"Aquele que crer não se apresse.\" — Isaías 28:16 (Almeida Revista e Corrigida)\n\nPrática para hoje: antes de uma decisão, pare e respire por um minuto.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "tags": ["estoicismo", "pressa", "Sêneca", "Isaías 28:16", "calma", "fé", "mentalidade", "PuraMente"],
+ "marca": "PURAMENTE",
+ "gancho": ["SUA PRESSA", "DECIDE", "POR VOCÊ"],
+ "cores": {
+  "vermelho": ["pressa", "sofre", "cansa"],
+  "dourado": ["você", "vida", "crer", "respire", "pare", "apresse"]
+ },
+ "frases": [
+  {"fala": "Sua pressa decide por você."},
+  {"fala": "Você come em pé. Responde sem ouvir."},
+  {"fala": "E no fim do dia, nem lembra o que viveu."},
+  {"fala": "Sêneca escreveu: cada um apressa a própria vida, sofre pelo futuro e se cansa do presente.", "rotulo": "— SÊNECA"},
+  {"fala": "Isaías, vinte e oito, dezesseis:", "legenda": "ISAÍAS 28:16"},
+  {"fala": "Aquele que crer não se apresse."},
+  {"fala": "Hoje, antes de uma decisão, pare e respire por um minuto."},
+  {"fala": "Manda no WhatsApp pra quem precisa ouvir isso.", "cta": true}
+ ],
+ "cta": {"youtube": "MANDA NO WHATSAPP", "tiktok": "MANDA PRA ALGUÉM", "sub": "pra quem precisa ouvir isso"},
+ "clipes": ["pexels:15270404", "pexels:27571018", "pexels:7033607", "pexels:36257234", "pexels:4957755", "pexels:31942118", "pexels:10782072", "pexels:11480378"],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
