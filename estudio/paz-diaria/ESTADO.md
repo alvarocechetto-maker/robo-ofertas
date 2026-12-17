@@ -1,7 +1,7 @@
 # Paz Diária — estado (TikTok @paz_diaria01)
 
 - YouTube: programado até 31/01/2027, 06:00 (conferido no Studio em 16/12).
-- TikTok: último post 16/12 (Isaías 40:31). Os 15 abaixo estão prontos, NÃO programados: falta conectar @paz_diaria01 ao vidIQ. Horário: 12:00 (-03:00), 1 por dia.
+- TikTok (17/12): conta paz_diaria01 CONECTADA ao vidIQ. 17/12 (Salmos 23:4) já tinha saído às 06:00 por outra fila: não postar de novo. 18/12 a 31/01: 45 RASCUNHOS prontos no vidIQ (ids em tiktok-rascunhos-vidiq.txt), esperando o "sim" final do dono para programar. Tarefa antiga trig_014nh1hE7JJ1eXZ97gFgXaf9 pausada.
 - Antes de programar: conferir que a conta conectada é paz_diaria01 (e não puramenteee) e que não há post igual no perfil.
 
 | Data | Arquivo | Passagem | Legenda | Status |
