@@ -63,3 +63,9 @@ https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio
 https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-pressao.mp4
 https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-degola.mp4
 mixkit:51549
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-mascara.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-cadeia.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-ferment.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-pressao.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-degola.mp4
+mixkit:51549
