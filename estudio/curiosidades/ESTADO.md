@@ -22,7 +22,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 ### Fila de temas
 | Tema | Situação | Fonte |
 |---|---|---|
-| Formigas que amputam a perna das amigas | FEITO: programado para 30/12 às 18:00 (qpKBRZye-gg) | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
+| Formigas que amputam a perna das amigas | FEITO: programado para 02/01/2027 às 18:00 (qpKBRZye-gg) | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
 | Orcas que explodem o peixe-lua | a fazer. ATENÇÃO: o peixe já estava morto antes do choque; não dizer que explode vivo | Front. Ethology 2026, https://www.frontiersin.org/journals/ethology/articles/10.3389/fetho.2026.1835536/full |
 | Cobra que foge rolando | a fazer. Descrita em 2023; usar a pesquisa nova citada pela Smithsonian | https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/ |
 | Peixe de 130 anos (blue sucker) | a fazer | https://www.eurekalert.org/news-releases/1152855 |
@@ -34,9 +34,10 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 | Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
 |---|---|---|---|---|---|---|
 | 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | não. Usar em sáb 26/12 |
-| 30/12 18:00 (programado) | Formigas que amputam | Essa formiga arranca a perna da amiga | 29 s | doi 10.1098/rspb.2025.1688 | https://youtube.com/shorts/qpKBRZye-gg (nosso app) | não |
-| 31/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
+| 30/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
+| 31/12 18:00 (programado) | Champanhe: máscara de ferro (como é feito) | Pra fazer champanhe, usavam máscara de ferro | 30 s | https://daily.jstor.org/terroir-terror-the-1911-champagne-riots | https://youtube.com/shorts/WLoSW3PFrOA (nosso app) | NÃO USAR (bebida alcoólica) |
 | 01/01/2027 18:00 (programado) | Onda de melaço (era 24/12; NESSE DIA NÃO PRODUZIR OUTRO SHORT) | Uma onda gigante de melaço destruiu parte de uma cidade | - | - | https://youtube.com/shorts/vnFqwlTTGaE | NÃO USAR (sem arquivo na nuvem) |
+| 02/01/2027 18:00 (programado; NESSE DIA NÃO PRODUZIR OUTRO SHORT) | Formigas que amputam | Essa formiga arranca a perna da amiga | 29 s | doi 10.1098/rspb.2025.1688 | https://youtube.com/shorts/qpKBRZye-gg (nosso app) | não |
 
 Ordem no TikTok (vale acima de "o mais recente"): sáb 26/12 = olho da rena (Natal); qua 30/12 = pássaros na virada (Ano-Novo); depois, formigas.
 
@@ -49,7 +50,7 @@ Ordem no TikTok (vale acima de "o mais recente"): sáb 26/12 = olho da rena (Nat
 Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
 
 ### Fatos já publicados ou já programados (nunca repetir)
-Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo.
+Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo; champanhe e a máscara de ferro.
 E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro; preso no elevador.
 Só no TikTok: ilusão de ótica do gato (programada no Metricool para 16/12 19:00, a pedido do dono; arquivo saida/2026-12-16-ilusao-gato_tiktok.mp4). NÃO postar no YouTube Curiosidades Curiosas durante o teste.
 TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.
