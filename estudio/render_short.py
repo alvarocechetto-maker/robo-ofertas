@@ -464,7 +464,9 @@ def renderizar(arq):
     sh("ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", str(saida / f"{slug}.mp4"), "-frames:v", "1",
        "-q:v", "3", str(saida / f"{slug}_capa.jpg"))
     meta = {"titulo": r["titulo"], "descricao": r.get("descricao", ""), "tags": r.get("tags", []),
-            "duracao": dur, "clipes": fontes, "legenda_tiktok": r.get("legenda_tiktok", "")}
+            "duracao": dur, "clipes": fontes, "legenda_tiktok": r.get("legenda_tiktok", ""),
+            "tempos": [[round(a, 2), round(b, 2)] for a, b in limites],
+            "palavras": [[w["text"], round(w["start"], 2)] for w in palavras]}
     (saida / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     r["status"] = "renderizado"
     arq.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
