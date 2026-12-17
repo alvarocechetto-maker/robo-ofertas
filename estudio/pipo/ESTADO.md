@@ -43,6 +43,7 @@ Base: o canal ainda não tem episódio longo com dados (43 views no total, todas
 | 3 | Pipo e o Arco-Íris | 18/12 10:00 | programado, quadro do arco-íris: https://youtu.be/nBD5lUByLHg |
 | 4 | Pipo no Supermercado | 19/12 10:00 | programado, quadro com o pintinho: https://youtu.be/MOs001rALx0 |
 | 5 | Pipo e a Estrela de Natal | 24/12 10:00 | programado, quadro com a tampa do presente (capa própria: capas/Pipo_capa_Natal.jpg): https://youtu.be/vdjXhEw2MPk |
+| 6 | Praia (férias) | 26/12 10:00 (previsto) | a produzir em 23/12 13:20 pela tarefa "Pipo: criar o episódio 6, praia (nuvem)" |
 
 ## Roteiro por segundo (a produção preenche; sem isto não dá para ligar abandono à cena)
 Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem com vinheta de ~6 s (logo + nome), ao contrário do ajuste 3: serve de comparação com o ep. 5.
@@ -58,3 +59,5 @@ Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem c
 ## Histórico de ajustes
 - 16/12: primeira fórmula (duração 3–4 min, Natal/férias, abertura em 15 s, história em 3 tentativas, embalagem/playlist). Avaliar em 22/12.
 - 16/12 (noite): ep. 5 feito antes da data. Testa a abertura sem vinheta (ajuste 3); comparar os primeiros 15 s com os eps. 1 a 4. Código em producao/ep5.js, audio5.py e thumb5.js.
+- 16/12: o dono aprovou não fazer episódio para o intervalo de 20 a 23/12; o ep. 6 espera os números dos eps. 1 a 4 (análise de 22/12).
+- Link da playlist para as descrições: https://www.youtube.com/playlist?list=PLCY-Dk8qnE44
