@@ -1,0 +1,36 @@
+# Achados do Garimpo — vídeos com o produto em uso
+
+## REGRAS DO DONO
+- Ele não participa: escolher produto, gerar link, produzir, postar e medir, tudo na nuvem (17/12/2026).
+- O vídeo mostra o PRODUTO SENDO USADO (não só a foto parada). Produto com o link de afiliado dele.
+- O foco principal é encher o grupo de WhatsApp (https://afiliou.pro/g/achadosdogarimpo, página /entrar na bio).
+- Nada de comparar lojas de afiliado entre si. Não usar a frase "você paga o mesmo preço da loja". O nome pessoal dele nunca aparece.
+- Sem anúncio pago e sem disparo em massa para quem não autorizou.
+
+## HONESTIDADE (sempre)
+- Cenas de IA levam na tela "cenas ilustrativas feitas com IA" e a marcação de IA no post; legenda com #publi e "link de afiliado".
+- Nunca mostrar resultado inventado (mancha sumindo, antes e depois), depoimento falso ou função que o anúncio não traz.
+- Preço conferido no dia, com "a partir de" e a data. Cuidados de uso e segurança conferidos em fonte confiável.
+
+## FÓRMULA (v1)
+- 20 a 26 s; gancho com o problema no 1º quadro; produto em uso até o segundo 4; preço perto do fim; 1 chamada só.
+- Nicho do teste de 14 dias (17 a 31/12): casa, cozinha e lavanderia. Produto com 1.000+ vendas, nota 4,7+, até R$ 100, fácil de mostrar em uso.
+- Produto precisa estar em data/estado.json (tem número de oferta e link na página). Conferir no docs/index.html antes de postar.
+
+## PRODUÇÃO
+1. Foto do anúncio -> Canva upload-asset-from-url -> create-video (guia "generic", motor h3max, 9:16, 15 s, 4 cenas de uso, só mãos, sem fala, sem texto, um único produto).
+2. Roteiro em estudio/achados/roteiros/, modelo 2026-12-17-percarbonato-uso.json ("sincronizar": true, 1 cena por frase, "aviso" de IA, voz Francisca, ritmo +10%). O link do Canva vence em cerca de 1 h: renderizar logo.
+3. Push -> workflow Estudio -> conferir quadros -> Buffer.
+
+## VÍDEOS
+| Data | Produto | Oferta | Duração | Posts (Buffer) | Views 48 h TikTok / IG | Cliques |
+|---|---|---|---|---|---|---|
+| 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | | |
+
+## BASE DE COMPARAÇÃO (08 a 15/12, 100 posts automáticos lidos no Buffer)
+- Vídeos antigos (foto parada): mediana 0 e máximo 2 views, no TikTok (24) e no Instagram (23). Melhor post: carrossel, 11 views.
+- Grupo Ofertas Gerais: 3 membros, 921 envios no total. Links do Afiliou: 12 cliques em 30 dias.
+- Contas pequenas e números que podem chegar com atraso: só concluir com 5 vídeos ou mais.
+
+## AJUSTES
+- 17/12: robô automático reduzido de 7 para 3 rodadas por dia e 1 vídeo por dia. Para voltar: cron em .github/workflows/postar.yml e reel_horas em config.yaml.

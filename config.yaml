@@ -54,7 +54,8 @@ preco_maximo: 500          # R$ (0 = sem limite)
 
 # Reels (vídeo): em quais horas de Brasília a rodada também publica um Reels
 # 11/12/2026: vídeo em todas as rodadas (cada vídeo também vai para o TikTok)
-reel_horas: [9, 11, 13, 15, 17, 19, 21]
+# 17/12/2026: só 1 vídeo automático por dia (9h); os vídeos principais vêm de estudio/achados
+reel_horas: [9]
 
 # Quantos posts por rodada (o agendamento roda a cada 3 horas)
 posts_por_rodada: 1
