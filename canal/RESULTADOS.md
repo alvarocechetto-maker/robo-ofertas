@@ -9,11 +9,12 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Views | Curtidas | Inscritos ganhos | Observação |
 |---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 930 | 18 | 1 | 0 comentários; leitura de 16/12, ~51 h no ar. Retenção (só do dia 14, 576 views): 55,7% assistido, 30 s de 48 s; 218 views engajadas (38%) |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 1.105 | 11 | n/d | 0 comentários; leitura de 16/12, ~23 h no ar; retenção ainda não liberada |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | — | — | — | Publicado hoje; 34 s, primeiro no formato novo (corte no meio da cena) |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 932 | 18 | 2 | 0 comentários; leitura de 17/12, ~3 dias no ar. Retenção (14 e 15/12, 846 views): 52,5% assistido, ~28 s de 48 s; 340 views engajadas (40%). Parou de crescer (+2 views em um dia) |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 1.234 | 15 | 0 | 0 comentários; leitura de 17/12, ~47 h no ar. Retenção (só 15/12, 1.108 views): 52,3% assistido, 24 s de 40 s; 458 views engajadas (41%) |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 1.065 | 11 | n/d | 0 comentários; leitura de 17/12, ~23 h no ar; 35 s, primeiro no formato novo (corte no meio da cena); retenção ainda não liberada |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | — | — | — | Publicado hoje; 32 s, formato novo |
 
-Inscritos do canal (16/12, 17h): 2
+Inscritos do canal (17/12, 17h): 2 · views totais: 3.235
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -49,3 +50,13 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Teste de título: "Essa setinha... NÃO é enfeite" e "Esse caroço... NÃO é enfeite", formato dos campeões do Desarmado. Comparar com os títulos "Por que...?".
 - Fotos: o erro 429 vinha de fotos pequenas, em que o robô pedia o arquivo original. Agora pede miniatura de tamanho padrão.
 - nichos.json é de 14/12; nada novo a copiar até a próxima segunda.
+
+## Aprendizados (atualizado 17/12)
+- Todos os vídeos param perto de mil views: avião 932, caneta 1.234, quadril 1.065. Parece ser o lote de teste do feed; para passar disso, a retenção precisa subir.
+- Retenção da caneta: 52,3% de 40 s. Avião: 52,5% de 48 s. Encurtar de 48 para 40 s, sozinho, não mudou a porcentagem. Os dois são do formato antigo.
+- O teste que decide é o quadril (35 s, corte no meio da cena). Com ~23 h fez 1.065 views, igual à caneta na mesma idade (1.105). A retenção dele deve sair na próxima leitura.
+- Curtidas/views: avião 1,9%, caneta 1,2%, quadril 1,0% (meta: 4%). Zero comentários, mesmo com a pergunta de sim ou não no quadril.
+- Fila dentro do alvo de 32 a 38 s: avião branco caiu de 42,6 para 36,7 s e bueiro de 40,8 para 34,1 s.
+- Novos na fila: porta do micro-ondas e risquinho no F e no J. O teclado repete o teste de título "NÃO é enfeite" e pede um gesto logo na 1ª frase ("passa o dedo no F e no J").
+- Fotos: a primeira cena precisa ser clara e mostrar o detalhe de que a fala trata. Trocadas as aberturas do micro-ondas e do teclado.
+- nichos.json segue o de 14/12; nada novo a copiar até segunda.
