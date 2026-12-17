@@ -13,22 +13,22 @@
  ],
  "cenas": [
   {
-   "texto": "Quase todo avião de passageiro é branco. E não é para ficar bonito.",
+   "texto": "Avião escuro esquenta mais e desbota mais rápido. Por isso quase todos são brancos.",
    "busca": "white airliner",
    "arquivo": "File:Boeing 777 above clouds, crop.jpg"
   },
   {
-   "texto": "O primeiro motivo é o sol. O branco reflete a luz, e o avião esquenta menos.",
+   "texto": "O branco reflete a luz do sol, e o avião esquenta menos.",
    "busca": "airliner above clouds",
    "arquivo": "File:Thai Airways aircraft new paint design.JPG"
   },
   {
-   "texto": "O segundo é segurança. No branco, vazamento, rachadura e amassado aparecem muito mais.",
+   "texto": "No branco, vazamento, rachadura e amassado também aparecem muito mais.",
    "busca": "aircraft maintenance hangar airliner",
    "arquivo": "File:Austrian Airlines Boeing 777 OE-LPD in a hangar.jpg"
   },
   {
-   "texto": "O terceiro é dinheiro. Cor escura desbota mais rápido, e pintar um avião custa caro.",
+   "texto": "Cor escura desbota mais rápido, e pintar um avião custa caro.",
    "busca": "aircraft painting airliner paint",
    "arquivo": "File:Boeing 747-400 Dreamliner livery.jpg"
   },
@@ -38,10 +38,10 @@
    "arquivo": "File:Scandinavian airliners Oslo Gardermoen 2024 (01).jpg"
   },
   {
-   "texto": "Você entraria num avião todo preto? Responde sim ou não!",
+   "texto": "Você entraria num avião todo preto? Amanhã: por que o bueiro é redondo. Se inscreve!",
    "busca": "Air New Zealand Boeing 777 ZK-OKQ",
    "arquivo": "File:Air New Zealand, Boeing 787-9 ZK-NZE 'All Blacks' NRT (27091961041).jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

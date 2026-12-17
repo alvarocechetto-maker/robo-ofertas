@@ -13,35 +13,30 @@
  ],
  "cenas": [
   {
-   "texto": "A tampa do bueiro é redonda por um motivo: ela não pode cair no próprio buraco.",
-   "busca": "round manhole cover street",
-   "arquivo": "File:San Francisco - manhole cover.JPG"
-  },
-  {
-   "texto": "Na tampa quadrada, a diagonal é maior que o lado. Virada em pé, ela pode despencar lá dentro.",
-   "busca": "square manhole cover street",
-   "arquivo": "File:Square manhole cover Reykjavik Iceland 2026-02-07 20-24-19.jpg"
-  },
-  {
-   "texto": "O círculo tem a mesma largura em qualquer direção, então sempre fica preso na borda.",
+   "texto": "Se a tampa do bueiro fosse quadrada, ela podia cair lá dentro.",
    "busca": "open manhole",
    "arquivo": "File:Open manhole.jpg"
   },
   {
-   "texto": "E isso importa, porque uma tampa de ferro pode passar de cem quilos.",
-   "busca": "manhole worker",
-   "arquivo": "File:Uncovered manhole.jpg"
+   "texto": "A diagonal do quadrado é maior que o lado. Virada em pé, a tampa passa.",
+   "busca": "square manhole cover street",
+   "arquivo": "File:Square manhole cover Reykjavik Iceland 2026-02-07 20-24-19.jpg"
   },
   {
-   "texto": "Por ser redonda, dá para rolar em vez de carregar. E ela encaixa de qualquer jeito.",
+   "texto": "O círculo tem a mesma largura em toda direção. Ele sempre fica preso na borda.",
+   "busca": "round manhole cover street",
+   "arquivo": "File:San Francisco - manhole cover.JPG"
+  },
+  {
+   "texto": "E dá para rolar em vez de carregar. Tem tampa com mais de cem quilos.",
    "busca": "manhole cover",
    "arquivo": "File:34 Inch Manhole Cover.jpg"
   },
   {
-   "texto": "Na sua rua, o bueiro é redondo ou quadrado? Comenta aí!",
+   "texto": "Na sua rua é redondo ou quadrado? Amanhã: o caroço no cabo do carregador. Se inscreve!",
    "busca": "manhole cover paris",
    "arquivo": "File:Manhole cover @ Paris (29916945695).jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

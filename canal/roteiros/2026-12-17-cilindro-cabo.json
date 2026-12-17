@@ -1,5 +1,5 @@
 {
- "titulo": "Esse caroço no cabo do carregador NÃO é enfeite 🔌",
+ "titulo": "Esse caroço no cabo do carregador NÃO é enfeite 🔌 | Ep. 2",
  "pergunta": "Para que serve o caroço no cabo?",
  "descricao": "O cilindro em alguns cabos é um núcleo de ferrite. Um cabo pode funcionar como antena sem querer: espalha ruído elétrico do aparelho ou capta interferência de fora. A ferrite barra esse ruído de alta frequência e o transforma em um pouquinho de calor. Nem todo cabo precisa: às vezes o filtro já está dentro do aparelho.\n\n#tecnologia #curiosidades #eletrônica #porquê #shorts",
  "tags": [
@@ -13,35 +13,35 @@
  ],
  "cenas": [
   {
-   "texto": "Esse caroço no cabo não é enfeite. E também não é bateria.",
+   "texto": "Esse caroço no cabo não é enfeite, nem bateria. É um filtro.",
    "busca": "ferrite bead on cable",
    "arquivo": "File:Ferrite bead.jpg"
   },
   {
-   "texto": "O problema é que todo cabo pode virar uma antena sem querer.",
+   "texto": "Todo cabo pode virar uma antena sem querer.",
    "busca": "laptop power adapter cable",
    "arquivo": "File:Notebook-Computer-AC-Adapter.jpg"
   },
   {
-   "texto": "Ele espalha o ruído elétrico do aparelho e ainda capta a interferência de quem está por perto.",
+   "texto": "Ele espalha o ruído elétrico do aparelho e ainda capta interferência de fora.",
    "busca": "old radio receiver",
    "arquivo": "File:Old Zenith Radio receiver 01.jpg"
   },
   {
-   "texto": "Aí entra o caroço. Por dentro, ele é um anel de ferrite, um material magnético feito com óxido de ferro.",
+   "texto": "Dentro do caroço tem um anel de ferrite, um material magnético.",
    "busca": "ferrite core",
    "arquivo": "File:Ferrite bead no shell.jpg"
   },
   {
-   "texto": "Ele barra o ruído de alta frequência e transforma essa energia em um pouquinho de calor.",
+   "texto": "Ele barra esse ruído e transforma a energia em um pouquinho de calor.",
    "busca": "clamp-on ferrite beads",
    "arquivo": "File:A collection of Snap-On - Clamp-on ferrite beads.jpg"
   },
   {
-   "texto": "Olha o cabo do seu notebook agora. Tem o caroço? Responde sim ou não!",
+   "texto": "O seu cabo tem? Sim ou não? Amanhã: a setinha no painel do carro. Se inscreve!",
    "busca": "usb cable ferrite",
    "arquivo": "File:Cable end.JPG"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

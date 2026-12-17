@@ -60,3 +60,11 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Novos na fila: porta do micro-ondas e risquinho no F e no J. O teclado repete o teste de título "NÃO é enfeite" e pede um gesto logo na 1ª frase ("passa o dedo no F e no J").
 - Fotos: a primeira cena precisa ser clara e mostrar o detalhe de que a fala trata. Trocadas as aberturas do micro-ondas e do teclado.
 - nichos.json segue o de 14/12; nada novo a copiar até segunda.
+
+## Decisão de 17/12 (aprovada pelo dono): retenção primeiro, inscritos depois
+- Fases (metas internas): 1) retenção acima de 70%; 2) vídeos passando de 10 mil views; 3) inscritos por mil views de 0,6 para 2 ou mais.
+- Gancho: a 1ª frase já entrega o fato mais surpreendente.
+- Série "NÃO é enfeite | Ep. N": para-brisa (1), cabo (2), setinha (3), teclado (4).
+- Fim: pergunta fácil + chamada do vídeo de amanhã + "Se inscreve!", em no máximo 5 s. O tema anunciado tem de ser mesmo o próximo da fila.
+- Teste de duração, alternando na ordem de publicação: 5 cenas (para-brisa, bueiro, setinha, teclado) contra 6 cenas (avião, cabo, micro-ondas).
+- Anotar em cada linha da tabela: duração, % assistida e inscritos por mil views.

@@ -1,5 +1,5 @@
 {
- "titulo": "Essa setinha no painel do carro NÃO é enfeite ⛽",
+ "titulo": "Essa setinha no painel do carro NÃO é enfeite ⛽ | Ep. 3",
  "pergunta": "Para que serve a setinha da bomba?",
  "descricao": "A setinha ao lado do desenho da bomba, no painel, aponta o lado do carro em que fica o bocal do tanque. A ideia é creditada a Jim Moylan, designer da Ford, que em abril de 1986 escreveu um memorando depois de parar do lado errado da bomba num dia de chuva. Nem todo carro tem a setinha.\n\n#carro #curiosidades #gasolina #porquê #shorts",
  "tags": [
@@ -13,35 +13,30 @@
  ],
  "cenas": [
   {
-   "texto": "Essa setinha do lado da bomba, no painel do carro, não é enfeite.",
+   "texto": "Essa setinha no painel mostra de que lado fica o tanque do carro.",
    "busca": "car fuel gauge arrow",
    "arquivo": "File:Car Fuel Gauge - Full Gas Tank (52958977635).jpg"
   },
   {
-   "texto": "Ela aponta o lado em que fica a tampa do tanque. Seta para a direita, tanque na direita.",
+   "texto": "Seta para a direita, tanque na direita.",
    "busca": "car fuel filler door",
    "arquivo": "File:Filling station refueling a car.jpg"
   },
   {
-   "texto": "E ela existe porque um homem tomou chuva. Em mil novecentos e oitenta e seis, Jim Moylan, da Ford, parou do lado errado da bomba.",
+   "texto": "Ela nasceu na chuva. Em mil novecentos e oitenta e seis, Jim Moylan, da Ford, parou do lado errado da bomba.",
    "busca": "gas station rain night",
    "arquivo": "File:Speedway station on a rainy night, NY 300 outside Newburgh.jpg"
   },
   {
-   "texto": "Ele voltou molhado e escreveu um memorando pedindo a setinha em todos os carros da marca.",
+   "texto": "Voltou molhado e escreveu um memorando pedindo a setinha.",
    "busca": "Ford headquarters Dearborn building",
    "arquivo": "File:Ford World Headquarters from sidewalk, against sun.jpg"
   },
   {
-   "texto": "Três anos depois, ela já estava no painel. Hoje aparece em carros de várias marcas.",
-   "busca": "car dashboard instrument cluster",
-   "arquivo": "File:Fuel gauge (Toyota Corolla).jpg"
-  },
-  {
-   "texto": "Nem todo carro tem. O seu tem a setinha? Responde sim ou não!",
+   "texto": "O seu carro tem? Sim ou não? Amanhã: os furinhos do micro-ondas. Se inscreve!",
    "busca": "fuel gauge car dashboard",
    "arquivo": "File:Honda Pilot dashboard.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

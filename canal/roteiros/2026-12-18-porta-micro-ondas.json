@@ -13,7 +13,7 @@
  ],
  "cenas": [
   {
-   "texto": "Esses furinhos na porta do micro-ondas seguram a onda lá dentro.",
+   "texto": "Esses furinhos impedem a onda do micro-ondas de sair.",
    "busca": "microwave oven door",
    "arquivo": "File:GE Turntable Microwave Oven.jpg"
   },
@@ -23,30 +23,25 @@
    "arquivo": "File:Microwave oven Zanussi ZM019M.jpg"
   },
   {
-   "texto": "Mas se tem furo, por que a onda não escapa? Porque ela é grande demais.",
-   "busca": "microwave oven",
-   "arquivo": "File:Microwave Oven.jpg"
-  },
-  {
-   "texto": "A onda tem uns doze centímetros. O furinho tem cerca de um milímetro.",
+   "texto": "A onda tem uns doze centímetros. O furo, cerca de um milímetro. Ela não passa.",
    "busca": "microwave oven interior",
    "arquivo": "File:Microwave oven (interior).jpg"
   },
   {
-   "texto": "Já a luz é muito menor que o furo. Ela passa, e você vê a comida girando.",
+   "texto": "Já a luz é muito menor que o furo. Por isso você vê a comida girando.",
    "busca": "open microwave oven food",
    "arquivo": "File:Open microwave oven.jpg"
   },
   {
-   "texto": "Por isso, porta torta ou que não fecha direito é sinal de parar de usar.",
+   "texto": "Porta torta ou que não fecha direito? Pare de usar.",
    "busca": "microwave oven open door",
    "arquivo": "File:Microwave oven2.jpg"
   },
   {
-   "texto": "Você fica olhando a comida girar? Responde sim ou não!",
+   "texto": "Você fica olhando a comida girar? Amanhã: o risquinho no teclado. Se inscreve!",
    "busca": "microwave oven kitchen",
    "arquivo": "File:Kitchen island embedded microwave.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
