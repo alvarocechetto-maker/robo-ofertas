@@ -44,17 +44,17 @@
    "fala": "Pra fazer champanhe, usavam máscara de ferro."
   },
   {
-   "fala": "As garrafas explodiam! E a culpa é das bolhas.",
+   "fala": "As garrafas explodiam, por culpa das bolhas!",
    "legenda": "A CULPA É DAS BOLHAS!"
   },
   {
    "fala": "O vinho é fechado com açúcar e fermento, que come o açúcar e solta gás."
   },
   {
-   "fala": "O gás fica preso, com quase três vezes a pressão de um pneu. O vidro antigo não aguentava."
+   "fala": "O gás fica preso, com quase três vezes a pressão de um pneu, e o vidro antigo não aguentava."
   },
   {
-   "fala": "No fim, o fermento morto desce pro gargalo, é congelado, e o gás cospe tudo pra fora."
+   "fala": "No fim, o fermento morto desce pro gargalo, é congelado, e o gás cospe pra fora."
   },
   {
    "fala": "Manda pra quem vai estourar uma na virada.",
@@ -75,5 +75,5 @@
   "mixkit:51549"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
