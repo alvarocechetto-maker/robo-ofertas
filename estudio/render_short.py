@@ -448,7 +448,7 @@ class Legendas:
                 small(d, txt, 960 + 270)
         if t >= self.cta_start and cta:
             p = 1 + 0.04 * math.sin((t - self.cta_start) * 5)
-            y = draw_lines(d, [cta["texto"].split()], 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
+            y = draw_lines(d, [cta["texto"].split()], 905 if self.r.get("sincronizar") else 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
             if cta.get("sub"):
                 small(d, cta["sub"], y + 20, WHITE)
             return img
