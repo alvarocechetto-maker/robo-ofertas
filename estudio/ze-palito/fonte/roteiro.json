@@ -1,0 +1,203 @@
+{
+ "1": {
+  "titulo": "O mapa do Vovô",
+  "cenas": [
+   [
+    "intro",
+    "Aventuras do Zé Palito! Episódio um: o mapa do vovô."
+   ],
+   [
+    "city",
+    "Esse é o Zé Palito. Ele mora lá no alto de um prédio bem grandão."
+   ],
+   [
+    "grandpa",
+    "Um dia, o vovô deu pra ele um chapéu... e um mapa cheio de tesouros!"
+   ],
+   [
+    "edge",
+    "O Zé foi até a beira da selva, e ouviu: tum, tum, tum! Opa! Um tronco vem rolando!"
+   ],
+   [
+    "plea",
+    "O Zé precisa de você! Vamos juntos? Agora é com você!"
+   ],
+   [
+    "game",
+    "No jogo, só você pode ajudar o Zé a pular o tronco!"
+   ],
+   [
+    "win",
+    "Tum! O Zé esperou o tronco chegar bem pertinho e pulou! Ele conseguiu!"
+   ],
+   [
+    "end",
+    "Quer continuar a aventura? Agora é a sua vez, no jogo do Zé! Peça para um adulto abrir com você."
+   ]
+  ]
+ },
+ "2": {
+  "titulo": "Os jacarés dorminhocos",
+  "cenas": [
+   [
+    "intro",
+    "Aventuras do Zé Palito! Episódio dois: os jacarés dorminhocos."
+   ],
+   [
+    "recap",
+    "Lembra? O Zé pulou o tronco e achou três baús!"
+   ],
+   [
+    "walk",
+    "Ele seguiu o mapa, e chegou numa lagoa azulzinha."
+   ],
+   [
+    "crocs",
+    "Dentro da lagoa tinha jacarés... dormindo! Zzz... zzz..."
+   ],
+   [
+    "problem",
+    "Como o Zé vai passar sem acordar ninguém?"
+   ],
+   [
+    "plea",
+    "O Zé precisa de você! Vamos juntos? Agora é com você!"
+   ],
+   [
+    "game",
+    "No jogo, você ajuda o Zé a pular de jacaré em jacaré!"
+   ],
+   [
+    "win",
+    "O Zé pulou de jacaré em jacaré, bem de levinho. Ninguém acordou!"
+   ],
+   [
+    "end",
+    "Quer continuar a aventura? Agora é a sua vez, no jogo do Zé! Peça para um adulto abrir com você."
+   ]
+  ]
+ },
+ "3": {
+  "titulo": "O cipó do Coquinho",
+  "cenas": [
+   [
+    "intro",
+    "Aventuras do Zé Palito! Episódio três: o cipó do Coquinho."
+   ],
+   [
+    "recap",
+    "Lembra? O Zé atravessou a lagoa pulando nos jacarés!"
+   ],
+   [
+    "hole",
+    "Mas aí, um buraco enorme apareceu no caminho!"
+   ],
+   [
+    "monkey",
+    "Lá de cima, um macaquinho gritou: Eu sou o Coquinho! Segura no cipó!"
+   ],
+   [
+    "problem",
+    "Será que o Zé tem coragem de se balançar?"
+   ],
+   [
+    "plea",
+    "O Zé precisa de você! Vamos juntos? Agora é com você!"
+   ],
+   [
+    "game",
+    "No jogo, você ajuda o Zé a pegar o cipó!"
+   ],
+   [
+    "win",
+    "O Zé contou até três e se agarrou no cipó. Uuuuh! Ele voou!"
+   ],
+   [
+    "end",
+    "Quer continuar a aventura? Agora é a sua vez, no jogo do Zé! Peça para um adulto abrir com você."
+   ]
+  ]
+ },
+ "4": {
+  "titulo": "A corrida do pôr do sol",
+  "cenas": [
+   [
+    "intro",
+    "Aventuras do Zé Palito! Episódio quatro: a corrida do pôr do sol."
+   ],
+   [
+    "recap",
+    "Lembra? O Zé voou no cipó e ficou amigo do Coquinho!"
+   ],
+   [
+    "sunset",
+    "Mas o sol começou a baixar. O Zé precisa correr!"
+   ],
+   [
+    "snake",
+    "No meio da trilha... ssss! Uma cobra enrolada!"
+   ],
+   [
+    "problem",
+    "E agora? Como o Zé passa pela cobra?"
+   ],
+   [
+    "plea",
+    "O Zé precisa de você! Vamos juntos? Agora é com você!"
+   ],
+   [
+    "game",
+    "No jogo, você ajuda o Zé a pular a cobra!"
+   ],
+   [
+    "win",
+    "O Zé pulou a cobra e correu bem rápido. Chegou antes do sol sumir!"
+   ],
+   [
+    "end",
+    "Quer continuar a aventura? Agora é a sua vez, no jogo do Zé! Peça para um adulto abrir com você."
+   ]
+  ]
+ },
+ "5": {
+  "titulo": "O tesouro do Vovô",
+  "cenas": [
+   [
+    "intro",
+    "Aventuras do Zé Palito! Episódio cinco: o tesouro do vovô."
+   ],
+   [
+    "recap",
+    "Lembra? O Zé correu pela trilha e chegou antes do sol sumir!"
+   ],
+   [
+    "xmark",
+    "No mapa, faltava só um X. O último tesouro!"
+   ],
+   [
+    "path",
+    "Mas o caminho tem de tudo: tronco, jacaré, cipó e cobra!"
+   ],
+   [
+    "problem",
+    "Você ajuda o Zé uma última vez?"
+   ],
+   [
+    "plea",
+    "O Zé precisa de você! Vamos juntos? Agora é com você!"
+   ],
+   [
+    "game",
+    "No jogo, você ajuda o Zé a chegar no grande tesouro!"
+   ],
+   [
+    "win",
+    "O Zé abriu o baú! O maior tesouro de todos é a curiosidade!"
+   ],
+   [
+    "end",
+    "Quer viver essa aventura também? Agora é a sua vez, no jogo do Zé! E uma nova aventura vem aí!"
+   ]
+  ]
+ }
+}

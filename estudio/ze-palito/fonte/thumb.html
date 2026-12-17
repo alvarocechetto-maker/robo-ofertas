@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><body style="margin:0"><canvas id="c"></canvas><script>
+const W=640,H=360,GY=262;let T=0,ph=0;const cv=document.getElementById('c');const P=new URLSearchParams(location.search);const VW=+P.get('w'),VH=+P.get('h');cv.width=VW;cv.height=VH;const ctx=cv.getContext('2d');
+const line=(a,b,c,d)=>{ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke()};const ell=(x,y,rx,ry,c)=>{ctx.fillStyle=c;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,7);ctx.fill()};
+</script><script src="art.js"></script><script>
+const bgc=P.get('bg')||'#ffcf3a',obj=P.get('obj')||'chest';ctx.fillStyle=bgc;ctx.fillRect(0,0,VW,VH);
+const g=ctx.createRadialGradient(VW*.4,VH*.5,50,VW*.4,VH*.5,VW*.7);g.addColorStop(0,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(0,0,0,.12)');ctx.fillStyle=g;ctx.fillRect(0,0,VW,VH);
+const s=VH/95;ctx.save();ctx.translate(VW*.36,VH*1.02);ctx.scale(s,s);ze(0,0,'yay','smile');ctx.restore();
+ctx.save();const k=VH/(obj==='monkey'?120:(obj==='chest'&&VH>VW?230:130));ctx.translate(VW*.74,VH*.93);ctx.scale(k,k);ctx.translate(0,-GY);
+if(obj==='chest'){chestD(0,1,true)}else if(obj==='croc'){crocD(-20)}else if(obj==='snake'){snakeD(0)}else if(obj==='monkey'){ctx.translate(-385,GY-60);monkeyD(385)}else{logD(0,.3)}
+ctx.restore();
+</script></body></html>
