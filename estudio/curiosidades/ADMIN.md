@@ -46,3 +46,7 @@
 
 ### 16/12 (tarde) — teste de 7 dias só com curiosidades
 - Pedido do dono, preocupado com a mistura de assuntos e a queda de audiência. Buraco negro adiado de 16/12 para 29/12; Saara verde antecipado para 16/12 18:00. Nada apagado. Detalhes no topo do ESTADO.md.
+
+### 17/12 — capa do golfinho (Jf__A4hRahw), a pedido do dono
+- O dono achou o gancho da capa fraco. Capa nova: "ELE COME VÔMITO", com o peixe vomitando em primeiro plano. Design no Canva: DAHd-XeAs-c. Título e vídeo não mudaram.
+- Modelo para as próximas capas: 3 a 4 palavras enormes em faixa preta e amarela, com a cena mais absurda atrás.
