@@ -1,6 +1,6 @@
 # Paz Diária — estado (TikTok @paz_diaria01)
 
-- YouTube: programado até 31/12/2026, 06:00 (conferido no Studio em 16/12).
+- YouTube: programado até 31/01/2027, 06:00 (conferido no Studio em 16/12).
 - TikTok: último post 16/12 (Isaías 40:31). Os 15 abaixo estão prontos, NÃO programados: falta conectar @paz_diaria01 ao vidIQ. Horário: 12:00 (-03:00), 1 por dia.
 - Antes de programar: conferir que a conta conectada é paz_diaria01 (e não puramenteee) e que não há post igual no perfil.
 
@@ -61,8 +61,7 @@
 
 ## YouTube (@Paz_Diaria, UCWShg8tgRye3MHrm43CZJkw), 06:00, 1 por dia
 - Programados e confirmados no Studio em 16/12: Natal 25/12 N0Gx-6rRK3g; 01/01 H6E_zN9x0Hs; 02/01 07G7d1r0w64; 03/01 5ZZla4dHD_k; 04/01 ujywh2p1afo; 05/01 hF2GkybM__4; 06/01 Xq3VFLe8FFM; 07/01 ACOaBNDIMjs.
-- 08 a 11/01: arquivos JÁ ENVIADOS (rascunhos ou programados). O computador caiu no meio do lote: conferir cada um na lista do Studio antes de mexer. NÃO reenviar.
-- 12 a 31/01: falta enviar.
-- João 3:16 de 25/12 (08AXEJktB4A): escolhido Privado e clicado em Salvar, mas conferir na lista se ficou mesmo (não apagar).
+- 08 a 31/01: TODOS programados e conferidos no Studio em 16/12 às 22h: 08 fs18eCUU1LY; 09 tWSFgdrF4Co; 10 KwA1OCzfYfU; 11 mc5ObCw4F-Q; 12 pPL1n37y5Sw; 13 FYbUI1yN91k; 14 HKCXsGlG0qM; 15 5RTSxTRTNgc; 16 TAzASiRZ5sY; 17 LweTfDZROrU; 18 C6bNcf2IfEg; 19 dLFWBL6Wlw8; 20 x_EMDN4gUpk; 21 -s2SRosHThE; 22 ouoBgwmuPQA; 23 3PBIh1uoSW8; 24 0-546tumn1s; 25 FKF6nwEozLU; 26 n8lDSJkkDfI; 27 jZzHq82sb18; 28 Rcsg9rqOdho; 29 2zRLmtxLJeM; 30 MeNJ3ODGww8; 31 Ecjj-Hmz2nM. NÃO reenviar. Próximo a produzir: 01/02 (Dia 32).
+- João 3:16 de 25/12 (08AXEJktB4A): Privado, salvo e conferido na lista.
 - Título: "Salmos 37:5 | Dia 02 de 365: gancho". O canal ainda não está no nosso app (yt_channels).
 - Studio no navegador embutido (authuser=2): deixar a aba na frente (tabs_select), senão o envio trava; a data só aceita Enter real do teclado.
