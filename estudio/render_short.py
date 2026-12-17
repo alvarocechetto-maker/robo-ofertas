@@ -19,6 +19,7 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
   ],
   "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo"},
   "clipes": ["pexels:18089046", "pexels:15365458", "mixkit:40657", "https://.../x.mp4"],
+  (clipes aceita também "foto:<url>" = foto de produto; "tons": "claro" = cores naturais, para vídeos de produto)
   "voz": "edge:pt-BR-AntonioNeural"   ou   "https://... .mp3" (narração pronta; legendas por pausas),
   "status": "novo"
 }
@@ -206,7 +207,31 @@ def mixkit_busca(termo):
     return ids
 
 
+def clipe_foto(url, destino):
+    """"foto:<url da imagem>": vira um clipe com a foto do produto sobre fundo claro (a legenda fica logo abaixo)."""
+    from io import BytesIO
+    from PIL import ImageFilter, ImageOps
+    q = requests.get(url, headers=UA, timeout=60)
+    q.raise_for_status()
+    foto = ImageOps.exif_transpose(Image.open(BytesIO(q.content))).convert("RGB")
+    fundo_img = ImageOps.fit(foto, (W, H)).filter(ImageFilter.GaussianBlur(60))
+    fundo_img = Image.blend(fundo_img, Image.new("RGB", (W, H), (255, 255, 255)), 0.55)
+    foto = ImageOps.contain(foto, (640, 640))
+    cartao = Image.new("RGB", (680, 680), (255, 255, 255))
+    cartao.paste(foto, ((680 - foto.width) // 2, (680 - foto.height) // 2))
+    masc = Image.new("L", (680, 680), 0)
+    ImageDraw.Draw(masc).rounded_rectangle((0, 0, 679, 679), 48, fill=255)
+    fundo_img.paste(cartao, (200, 225), masc)
+    png = destino.with_suffix(".png")
+    fundo_img.save(png)
+    sh("ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(png), "-t", "10", "-r", str(FPS),
+       "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", str(destino))
+
+
 def baixar_clipe(fonte, destino):
+    if fonte.startswith("foto:"):
+        clipe_foto(fonte.split(":", 1)[1], destino)
+        return fonte
     if fonte.startswith("busca:"):
         ids = mixkit_busca(fonte.split(":", 1)[1])
         for n in ids[:8]:
@@ -237,7 +262,7 @@ def baixar_clipe(fonte, destino):
     return fonte
 
 
-def fundo(clipes, dur, saida, tmp):
+def fundo(clipes, dur, saida, tmp, tons=""):
     arqs, fontes = [], []
     for i, c in enumerate(clipes):
         p = tmp / f"c{i}.mp4"
@@ -254,6 +279,8 @@ def fundo(clipes, dur, saida, tmp):
     X = 0.5
     seg = (dur + X * (n - 1)) / n
     G = "eq=brightness=-0.07:contrast=1.05:saturation=0.85,colorbalance=rs=0.06:gs=0.01:bs=-0.07:rm=0.05:bm=-0.05,vignette=PI/4.5"
+    if tons == "claro":  # vídeos de produto: cores naturais
+        G = "eq=brightness=-0.02:contrast=1.04:saturation=1.05"
     P = f"fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
     ins, flt = [], ""
     for i, a in enumerate(arqs):
@@ -446,7 +473,7 @@ def renderizar(arq):
     usados_arq = canal / "clipes_usados.txt"
     USADOS.clear()
     USADOS.update(usados_arq.read_text().split() if usados_arq.exists() else [])
-    fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp)
+    fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp, r.get("tons", ""))
     with open(usados_arq, "a") as f:
         f.write("\n".join(fontes) + "\n")
     leg = Legendas(r, palavras, limites, dur)
