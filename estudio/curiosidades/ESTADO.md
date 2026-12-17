@@ -18,6 +18,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 5. Terminar pedindo para compartilhar.
 6. Nunca repetir um fato já publicado (listas abaixo).
 7. Meta: 55% continuaram assistindo.
+8. Tema "como é feito" ou "por que acontece": explicar em causa e efeito, uma ideia por frase, sem pular o porquê. Escrever as etapas numeradas na tela (1, 2, 3) e nomear o que aparece com setas. O dono reprovou a 1ª versão do champanhe por não explicar (16/12). Modelo a seguir: 2026-12-31-champanhe-explicado.json; animação em extras/champ3.cjs, sincronizada pelos campos "tempos" e "palavras" do JSON em saida/.
 
 ### Fila de temas
 | Tema | Situação | Fonte |
@@ -35,11 +36,12 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 |---|---|---|---|---|---|---|
 | 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | não. Usar em sáb 26/12 |
 | 30/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
-| 31/12 18:00 (programado) | Champanhe: máscara de ferro (como é feito) | Pra fazer champanhe, usavam máscara de ferro | 30 s | https://daily.jstor.org/terroir-terror-the-1911-champagne-riots | https://youtube.com/shorts/WLoSW3PFrOA (nosso app) | NÃO USAR (bebida alcoólica) |
+| 31/12 18:00 (programado) | Champanhe: máscara de ferro (como é feito) | Pra fazer champanhe, usavam máscara de ferro | 32 s | https://daily.jstor.org/terroir-terror-the-1911-champagne-riots | https://youtube.com/shorts/pxJV1tTdtiw (nosso app) | NÃO USAR (bebida alcoólica) |
 | 01/01/2027 18:00 (programado) | Onda de melaço (era 24/12; NESSE DIA NÃO PRODUZIR OUTRO SHORT) | Uma onda gigante de melaço destruiu parte de uma cidade | - | - | https://youtube.com/shorts/vnFqwlTTGaE | NÃO USAR (sem arquivo na nuvem) |
 | 02/01/2027 18:00 (programado; NESSE DIA NÃO PRODUZIR OUTRO SHORT) | Formigas que amputam | Essa formiga arranca a perna da amiga | 29 s | doi 10.1098/rspb.2025.1688 | https://youtube.com/shorts/qpKBRZye-gg (nosso app) | não |
 
 Ordem no TikTok (vale acima de "o mais recente"): sáb 26/12 = olho da rena (Natal); qua 30/12 = pássaros na virada (Ano-Novo); depois, formigas.
+Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não publicar nem reprogramar. Para tirar um vídeo da agenda, o Windsor não basta (mantém a data): mudar para Privado no YouTube Studio e conferir.
 
 ### E SE já programados (ocupam a vaga do dia no YouTube; NÃO usar na tarefa do TikTok)
 | Data | Tema | Link |
