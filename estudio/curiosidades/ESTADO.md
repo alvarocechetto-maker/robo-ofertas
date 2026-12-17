@@ -20,6 +20,14 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 7. Meta: 55% continuaram assistindo.
 8. Tema "como é feito" ou "por que acontece": explicar em causa e efeito, uma ideia por frase, sem pular o porquê. Escrever as etapas numeradas na tela (1, 2, 3) e nomear o que aparece com setas. O dono reprovou a 1ª versão do champanhe por não explicar (16/12). Modelo a seguir: 2026-12-31-champanhe-explicado.json; animação em extras/champ3.cjs, sincronizada pelos campos "tempos" e "palavras" do JSON em saida/.
 
+9. GANCHO FORTE, sempre (pedido do dono em 17/12). Vale para o 1º quadro do vídeo, a capa e a 1ª frase falada, que devem dizer a MESMA coisa. Antes de programar, conferir:
+   a) 3 a 5 palavras, enormes, legíveis no celular. Modelo: "ELE COME VÔMITO".
+   b) A parte mais absurda vem PRIMEIRO. Proibido abrir com data, lugar, contexto ou "Você sabia".
+   c) Verbo forte e concreto (come, arranca, explode, persegue). Evitar "pode ser", "muda", "enche", "já foi".
+   d) A imagem do 1º quadro mostra o absurdo acontecendo, não só o animal parado.
+   e) Verdadeiro: o gancho não promete mais do que a fonte diz.
+   Se falhar em um item, refazer antes de programar.
+
 ### Fila de temas
 | Tema | Situação | Fonte |
 |---|---|---|

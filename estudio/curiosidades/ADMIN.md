@@ -50,3 +50,10 @@
 ### 17/12 — capa do golfinho (Jf__A4hRahw), a pedido do dono
 - O dono achou o gancho da capa fraco. Capa nova: "ELE COME VÔMITO", com o peixe vomitando em primeiro plano. Design no Canva: DAHd-XeAs-c. Título e vídeo não mudaram.
 - Modelo para as próximas capas: 3 a 4 palavras enormes em faixa preta e amarela, com a cena mais absurda atrás.
+
+### 17/12 — revisão dos ganchos (pedido do dono)
+- Regra 9 (gancho forte) gravada no ESTADO.md; as tarefas do YouTube e do TikTok leem antes de produzir.
+- Vistos (1º quadro conferido): formiga e elevador fortes; champanhe e rena razoáveis; pássaros na virada fraco (abre com contexto).
+- Só pelo título (arquivos no computador do dono): fracos = mamutes, Torre Eiffel, dança de 1518, tubarão, gelo de 1 kg, raios. Alterar depende da aprovação do dono.
+- Golfinho: refazer a abertura com "ELE COME VÔMITO". Pendente: falta o arquivo original. Não gravar links assinados do Canva neste repositório (público).
+- Saara verde: 1.125 views em ~12 h (16/12), melhor início desde 13/12. Um caso só.
