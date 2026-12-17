@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 78,
+  "proximo_codigo": 79,
   "ofertas": [
+    {
+      "id": "17240531291",
+      "nome": "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal",
+      "preco": 12.79,
+      "preco_original": 27.8,
+      "desconto": 54,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mor2n6gfsdtv86",
+      "link": "https://s.shopee.com.br/3qPW7gOeaz",
+      "vendas": 9821,
+      "nota": 4.9,
+      "loja": "Casa_Completa_Enxovais",
+      "tema": "jogo de lençol",
+      "codigo": 78,
+      "data": "2026-12-17T12:59:43"
+    },
     {
       "id": "20699758504",
       "nome": "Guarda Chuva Automático Abre e Fecha Grande Reforçado Contra Vento Com Proteção Solar Blackout Haste Dupla Cabe na Bolsa",
