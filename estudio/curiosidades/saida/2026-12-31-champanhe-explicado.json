@@ -10,14 +10,9 @@
   "você sabia",
   "fatos curiosos"
  ],
- "duracao": 32.05,
+ "duracao": 31.98,
  "clipes": [
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-mascara.mp4",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-cadeia.mp4",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-ferment.mp4",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-pressao.mp4",
-  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ2-degola.mp4",
-  "mixkit:51549"
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ3-filme.mp4"
  ],
  "legenda_tiktok": "Pra fazer champanhe, usavam máscara de ferro 🍾💥 Manda pra quem vai estourar uma na virada! #curiosidades #fatos #vocesabia #anonovo",
  "tempos": [
@@ -39,11 +34,11 @@
   ],
   [
    21.06,
-   27.03
+   26.96
   ],
   [
-   27.45,
-   30.45
+   27.38,
+   30.38
   ]
  ],
  "palavras": [
@@ -249,91 +244,87 @@
   ],
   [
    "o",
-   21.88
+   21.9
   ],
   [
    "fermento",
-   21.93
+   21.96
   ],
   [
    "morto",
-   22.43
+   22.48
   ],
   [
    "desce",
-   22.77
+   22.83
   ],
   [
    "pro",
-   22.99
+   23.05
   ],
   [
    "gargalo",
-   23.12
+   23.17
   ],
   [
    "é",
-   23.86
+   23.94
   ],
   [
    "congelado",
-   23.96
+   24.03
   ],
   [
    "e",
-   24.82
+   24.88
   ],
   [
    "o",
-   24.93
+   25.0
   ],
   [
    "gás",
-   24.98
+   25.06
   ],
   [
    "cospe",
-   25.26
+   25.36
   ],
   [
-   "pra",
-   25.65
-  ],
-  [
-   "fora",
-   25.82
+   "tudo",
+   25.78
   ],
   [
    "Manda",
-   27.55
+   27.48
   ],
   [
    "pra",
-   27.92
+   27.84
   ],
   [
    "quem",
-   28.07
+   28.0
   ],
   [
    "vai",
-   28.26
+   28.18
   ],
   [
    "estourar",
-   28.4
+   28.33
   ],
   [
    "uma",
-   28.86
+   28.79
   ],
   [
    "na",
-   29.06
+   28.99
   ],
   [
    "virada",
-   29.18
+   29.11
   ]
  ]
 }
