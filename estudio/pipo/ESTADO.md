@@ -1,10 +1,11 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
+- **16/12 21:50, a pedido do dono: um episódio por dia. Datas trocadas no Studio: ep. 2 = 17/12, ep. 3 = 18/12, ep. 4 = 19/12 (10:00); Natal segue 24/12. O `publish_at` e os slugs em `yt_uploads` ficaram com as datas antigas: vale o calendário abaixo.**
 - **FEITO em 16/12 (16:15–16:18): eps. 1 a 4 enviados pelo nosso app, todos "enviado". NÃO reenviar.** Ep. 1 responde sem login (oEmbed); eps. 2 a 4 programados. Categoria 1 (Filme e animação), para crianças. O app aguentou o arquivo de 82 MB.
 - PENDÊNCIAS DO DONO:
-  1. CAPAS: o YouTube recusou as 4 (403, conta sem permissão de capa personalizada). Provável solução: verificar o telefone do canal Pipo em https://www.youtube.com/verify. Depois, pôr as capas de `estudio/pipo/capas/` nos 4 vídeos (o app só põe capa junto com o envio; não reenviar o vídeo por causa dela).
-  2. PLAYLIST "Pipo | Episódios completos": nenhuma encontrada e o app não cria. Criar no Studio com os eps. em ordem e depois pôr o link nas descrições (saíram sem ele).
+  1. CAPAS PRÓPRIAS: dependem de verificar o telefone do canal (https://www.youtube.com/verify); o dono está sem número disponível (limite de 2 canais por número por ano). Enquanto isso, os 5 episódios usam um quadro do vídeo, escolhido no Studio.
+  2. PLAYLIST "Pipo | Episódios completos": CRIADA em 16/12 (pública), com os 5 episódios. Falta o link nas descrições. Todo episódio novo entra nela.
 - A página pública do canal não lista vídeos para o leitor da nuvem (nem o RSS); a conferência contra envio em dobro vale por `yt_uploads` e `yt_videos`.
 - Quem publica os eps. 1 a 4: SÓ a tarefa "Publicar episódios do Pipo no YouTube (nuvem)" (trig_0129uCsDGUFV2XZ6oZQHzm96, 16/12 16:10). Nenhuma outra conversa deve enviá-los. O ep. 5 JÁ FOI produzido e programado em 16/12 (18:16) a pedido do dono; a tarefa "Pipo: criar o episódio 5 (nuvem)" foi desativada: NÃO religar nem reenviar. As duas tarefas antigas, presas ao computador, foram substituídas em 16/12 a pedido do dono: não religar.
 - Trava contra envio em dobro: antes de cada episódio, conferir em `yt_uploads` e `yt_videos` (Supabase) e na página pública do canal se ele já existe (a nuvem não abre o Studio). Se existir, ou se o status for "enviando" ou incerto, não reenviar: avisar o dono.
@@ -35,13 +36,13 @@ Base: o canal ainda não tem episódio longo com dados (43 views no total, todas
    - Shorts: não repetir o mesmo corte. Os 4 de teste são variações da mesma cena e somam 43 views.
 
 ## Calendário conhecido (conferido nas tarefas em 16/12)
-| Ep. | Título | Data | Situação em 16/12 às 16:20 |
+| Ep. | Título | Data | Situação em 16/12 às 21:50 (conferida no Studio) |
 |---|---|---|---|
 | 1 | Pipo e as Frutas Coloridas | 16/12 16:15 | NO AR, sem capa: https://youtu.be/L1djLtWdqTA |
-| 2 | Pipo e a Poça de Lama | 18/12 10:00 | programado, sem capa: https://youtu.be/pvLP2hF52zk |
-| 3 | Pipo e o Arco-Íris | 20/12 10:00 | programado, sem capa: https://youtu.be/nBD5lUByLHg |
-| 4 | Pipo no Supermercado | 22/12 10:00 | programado, sem capa: https://youtu.be/MOs001rALx0 |
-| 5 | Pipo e a Estrela de Natal | 24/12 10:00 | programado, sem capa (403; arquivo capas/Pipo_capa_Natal.jpg): https://youtu.be/vdjXhEw2MPk |
+| 2 | Pipo e a Poça de Lama | 17/12 10:00 | programado, quadro do banho de espuma: https://youtu.be/pvLP2hF52zk |
+| 3 | Pipo e o Arco-Íris | 18/12 10:00 | programado, quadro do arco-íris: https://youtu.be/nBD5lUByLHg |
+| 4 | Pipo no Supermercado | 19/12 10:00 | programado, quadro com o pintinho: https://youtu.be/MOs001rALx0 |
+| 5 | Pipo e a Estrela de Natal | 24/12 10:00 | programado, quadro com a tampa do presente (capa própria: capas/Pipo_capa_Natal.jpg): https://youtu.be/vdjXhEw2MPk |
 
 ## Roteiro por segundo (a produção preenche; sem isto não dá para ligar abandono à cena)
 Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem com vinheta de ~6 s (logo + nome), ao contrário do ajuste 3: serve de comparação com o ep. 5.
