@@ -8,7 +8,7 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil).
 - Desde 17/12/2026 tem FINAL: 4 fases de 150 m (Tubarões, Ponte, Pedreira, Vulcão) e chegada no lago aos 600 m (~75 s). Cada fase nova devolve 1 coração; quem perde continua do começo da fase. Botão "Ver os episódios" leva ao canal.
 - Queixa do dono em 17/12: "sai do ar num momento e não chega ao final". Antes não existia final. Defeito achado: com o áudio interrompido no celular, os sons se acumulavam sem parar (757 em 1 min). Corrigido; o laço também não morre mais com um erro.
 - Editar SÓ `jogo/game.html`. `python3 jogo/montar.py` gera `jogo/index.html`. Teste obrigatório antes de publicar: ver o topo de `jogo/testar.cjs` (todas as partidas com CHEGOU e lista de erros vazia) e olhar as fotos.
-- Publicar (Vercel, projeto tonelada-jogo, prj_sMOGdmzXhkiBgUpqoLZeShDlYBuj, time team_PdcjI3vGuv9ElnqMo5KI2uOK): commit e push, depois create_deployment target production com um único arquivo vercel.json, cujo buildCommand baixa o index.html do GitHub no commit exato e confere o sha256 (modelo em `jogo/vercel.modelo.json`). Depois conferir se o site mudou.
+- Publicar (Vercel, projeto tonelada-jogo, prj_sMOGdmzXhkiBgUpqoLZeShDlYBuj, time team_PdcjI3vGuv9ElnqMo5KI2uOK): commit e push, depois create_deployment target production com os 2 arquivos de `jogo/publicar/` (vercel.json e build.sh), trocando COMMIT pelo hash completo do commit e SHA256 pelo sha256sum do index.html. Depois conferir se o site mudou.
 - Fase nova = cenário do episódio novo: só anunciar no vídeo quando já estiver no ar.
 
 ## REGRAS DO DONO (valem acima de tudo)
