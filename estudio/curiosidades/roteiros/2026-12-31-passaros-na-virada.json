@@ -40,13 +40,13 @@
    "legenda": "NÃO É FESTA. É FUGA!"
   },
   {
-   "fala": "Os fogos começam, e bandos inteiros levantam voo no escuro, todos de uma vez."
+   "fala": "Os fogos começam, e bandos inteiros levantam voo no escuro, de uma vez."
   },
   {
    "fala": "Na Holanda, radares viram tudo: perto dos fogos, mil vezes mais aves no ar que numa noite normal."
   },
   {
-   "fala": "E a dez quilômetros dali, ainda eram dez vezes mais."
+   "fala": "A dez quilômetros dali, ainda eram dez vezes mais."
   },
   {
    "fala": "Manda pra quem vai soltar fogos na virada.",
@@ -68,5 +68,5 @@
  ],
  "marca": "CURIOSIDADES CURIOSAS",
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
