@@ -1,7 +1,15 @@
 # Tonelada — estado do canal
 
 Canal YouTube: Tonelada (@otoneladaoficial, ID UC76acTQm8KRsL-spcVwTLnw). Era o Capy Tico até 16/12/2026. Os 2 vídeos antigos estão privados: não mexer.
-Jogo: https://tonelada-jogo.vercel.app (link no perfil). Fonte em `jogo/`.
+Conversa principal do canal (a partir de 17/12/2026, a pedido do dono): "Tonelada: administrador sênior do canal".
+Jogo: https://tonelada-jogo.vercel.app (link no perfil).
+
+## JOGO
+- Desde 17/12/2026 tem FINAL: 4 fases de 150 m (Tubarões, Ponte, Pedreira, Vulcão) e chegada no lago aos 600 m (~75 s). Cada fase nova devolve 1 coração; quem perde continua do começo da fase. Botão "Ver os episódios" leva ao canal.
+- Queixa do dono em 17/12: "sai do ar num momento e não chega ao final". Antes não existia final. Defeito achado: com o áudio interrompido no celular, os sons se acumulavam sem parar (757 em 1 min). Corrigido; o laço também não morre mais com um erro.
+- Editar SÓ `jogo/game.html`. `python3 jogo/montar.py` gera `jogo/index.html`. Teste obrigatório antes de publicar: ver o topo de `jogo/testar.cjs` (todas as partidas com CHEGOU e lista de erros vazia) e olhar as fotos.
+- Publicar (Vercel, projeto tonelada-jogo, prj_sMOGdmzXhkiBgUpqoLZeShDlYBuj, time team_PdcjI3vGuv9ElnqMo5KI2uOK): commit e push, depois create_deployment target production com um único arquivo vercel.json, cujo buildCommand baixa o index.html do GitHub no commit exato e confere o sha256 (modelo em `jogo/vercel.modelo.json`). Depois conferir se o site mudou.
+- Fase nova = cenário do episódio novo: só anunciar no vídeo quando já estiver no ar.
 
 ## REGRAS DO DONO (valem acima de tudo)
 - Alvaro autorizou em 16/12/2026 que o Claude administre o canal e decida o que for melhor, sem perguntar. Avisar depois, em poucas palavras.
