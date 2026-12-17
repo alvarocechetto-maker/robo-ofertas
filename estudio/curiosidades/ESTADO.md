@@ -6,8 +6,8 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 ## TESTE EM ANDAMENTO: SÓ CURIOSIDADES (16/12 a 22/12) — decisão do dono em 16/12
 - Por 7 dias o canal publica só o Short de curiosidade das 18h, um por dia. Nenhum "E SE..." nem outro formato (ilusão de ótica, jogo) até o dono decidir.
 - Motivo: de 10 a 12/12 os Shorts fizeram 1.463, 1.480 e 970 views; de 13 a 15/12, com o E SE no ar, 319, 348 e 167 (o último com menos de 1 dia). É hipótese, não prova.
-- Troca feita no YouTube em 16/12 à tarde: "Saara verde" (QRIlDNcDpqM) passou de 29/12 para 16/12 18:00; "E se você caísse num buraco negro?" (q-f_24Z6JHw) passou de 16/12 para 29/12 18:00. O de 29/12 só fica se o dono quiser; rever em 23/12.
-- A tarefa "Comparar voz CapCut x voz antiga" continua marcada para 19/12, mas o buraco negro só sai em 29/12: sem esse vídeo no ar, não há o que comparar. Não concluir nada em 19/12. Adiar para 02/01 depende da aprovação do dono.
+- Troca feita no YouTube em 16/12 à tarde: "Saara verde" (QRIlDNcDpqM) passou de 29/12 para 16/12 18:00; "E se você caísse num buraco negro?" (q-f_24Z6JHw) passou de 16/12 para 29/12 18:00. ATUALIZAÇÃO 16/12 à noite, aprovada pelo dono: 29/12 18:00 passou a ser "E se você ficasse preso no elevador?" (g02edaNVcD8); o buraco negro foi para 05/01 18:00.
+- A tarefa "Comparar voz CapCut x voz antiga" continua marcada para 19/12, mas o buraco negro só sai em 05/01/2027: sem esse vídeo no ar, não há o que comparar. Não concluir nada em 19/12. Adiar para depois de 05/01 depende da aprovação do dono.
 - Avaliar em 23/12: média de views dos Shorts de 16 a 22/12 na mesma idade x 10 a 12/12 e x 13 a 15/12.
 
 ## REGRAS DO DONO (16/12) — valem acima de tudo neste arquivo
@@ -35,9 +35,17 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 |---|---|---|---|---|---|---|
 | 30/12 18:00 (programado) | Formigas que amputam | Essa formiga arranca a perna da amiga | 29 s | doi 10.1098/rspb.2025.1688 | https://youtube.com/shorts/qpKBRZye-gg (nosso app) | não |
 
+### E SE já programados (ocupam a vaga do dia no YouTube; NÃO usar na tarefa do TikTok)
+| Data | Tema | Link |
+|---|---|---|
+| 29/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
+| **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
+
+Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
+
 ### Fatos já publicados ou já programados (nunca repetir)
 Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras.
-E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro.
+E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro; preso no elevador.
 Só no TikTok: ilusão de ótica do gato (programada no Metricool para 16/12 19:00, a pedido do dono; arquivo saida/2026-12-16-ilusao-gato_tiktok.mp4). NÃO postar no YouTube Curiosidades Curiosas durante o teste.
 TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.
 
