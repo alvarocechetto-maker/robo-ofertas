@@ -36,5 +36,9 @@
    "arquivo": "File:Road in Northern Germany during springtime - 20050501.jpg"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  0,
+  3
+ ]
 }
