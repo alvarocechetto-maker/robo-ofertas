@@ -1,4 +1,7 @@
 # Manual do Dia a Dia — fórmula e ajustes
+
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fazer e por quê).
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.
 Diário do administrador: `estudio/manual/ADMIN.md`.

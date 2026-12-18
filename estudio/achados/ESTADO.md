@@ -1,5 +1,7 @@
 # Achados do Garimpo — vídeos com o produto em uso
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 ## REGRAS DO DONO
 - Ele não participa: escolher produto, gerar link, produzir, postar e medir, tudo na nuvem (17/12/2026).
 - O vídeo mostra o PRODUTO SENDO USADO (não só a foto parada). Produto com o link de afiliado dele.

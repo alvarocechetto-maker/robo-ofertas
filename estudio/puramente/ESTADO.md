@@ -1,5 +1,13 @@
 # PuraMente — Estado do pipeline diário de Shorts
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
+## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
+1. MANTER o gancho de controle/domínio: os 3 Shorts com esse gancho ("Quem te irrita, te controla", "Quem não domina a si mesmo vira escravo", "Você vive preso e nem percebe") trouxeram 33 dos 46 inscritos dos últimos 28 dias (15 a 20 por 1.000 views engajadas; média do canal 16,4).
+2. SÉRIE "PRISÕES INVISÍVEIS" COM CONTINUAÇÃO: em todo Short da série, a última frase anuncia a próxima prisão ("Amanhã: a prisão do <tema>. Se inscreve pra não perder."), conferindo que o tema anunciado é mesmo o próximo da fila; título com "Prisões invisíveis #N" depois do gancho, antes das hashtags. Na vez do pedido de compartilhamento pelo WhatsApp, o anúncio do próximo vem antes, em uma frase curta.
+   Motivo: quem quer a continuação se inscreve; a série já é o formato que mais converte.
+3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
+
 ## AJUSTES DA SEMANA (16/12) — as tarefas seguem esta seção ACIMA das outras instruções
 (Quem escreve esta seção é só a tarefa "Admin sênior — PuraMente", às terças. Outros relatórios: não substituir; anotar sugestões em ADMIN.md.)
 1. GANCHO (mantido): confronto curto sobre CONTROLE/DOMÍNIO, até 6 a 8 palavras, formato "Quem X, Y" ou "Você…" + verbo de domínio (controla, domina, prende, manda em você, decide por você). Proibido gancho de sentimento ou reclamação sem esse verbo.

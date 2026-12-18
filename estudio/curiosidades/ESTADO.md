@@ -1,5 +1,13 @@
 # Curiosidades Curiosas — Estado do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
+## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
+1. MANTER fato visual e absurdo de animal ou natureza com título "Esse..." / "Um...": os 4 que mais converteram nos últimos 28 dias foram "cocô de 700 mil anos" (21,7 inscritos por 1.000 views engajadas), "raio 5x mais quente que o Sol" (19,8), "homem vê a cara da gata" (13,9) e "cocô em formato de cubo" (13,0). Média do canal: 9,2. E SE ficou entre 3,6 e 5,5; "guerra mais curta" 0.
+2. CHAMADA FINAL ALTERNADA: nos dias pares, terminar com a escolha de dois lados + envio (item 5 dos AJUSTES); nos dias ímpares, pedir a inscrição com o motivo: "Todo dia às 18h tem um fato desses. Se inscreve." (cta "SE INSCREVE").
+   Motivo: compartilhamentos estão perto de zero (0 em 6 dos 8 melhores Shorts), enquanto inscritos já vêm a 9,2 por 1.000 views; o pedido direto com motivo deve converter mais.
+3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição x com chamada de escolha.
+
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.
 

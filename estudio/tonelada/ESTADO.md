@@ -1,5 +1,7 @@
 # Tonelada — estado do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 Canal YouTube: Tonelada (@otoneladaoficial, ID UC76acTQm8KRsL-spcVwTLnw). Era o Capy Tico até 16/12/2026. Os 2 vídeos antigos estão privados: não mexer.
 Conversa principal do canal (a partir de 17/12/2026, a pedido do dono): "Tonelada: administrador sênior do canal".
 Jogo: https://tonelada-jogo.vercel.app (link no perfil).

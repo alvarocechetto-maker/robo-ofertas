@@ -1,4 +1,7 @@
 # Refúgio de Louvor — ESTADO
+
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 YouTube @refugiodelouvormusic · ID UCN-AJM1BwbSZKjK5TpFeW4A · Windsor (connector youtube) conta 202829.
 
 ## AJUSTES DA SEMANA (16/12)

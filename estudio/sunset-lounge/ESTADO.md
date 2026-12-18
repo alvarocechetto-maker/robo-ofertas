@@ -1,5 +1,7 @@
 # Sunset Lounge Music — Estado e fórmula de produção
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 ## AJUSTES DA SEMANA (16/12) — quem produzir (pessoa ou tarefa) segue isto ACIMA das outras instruções
 Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar, não certezas.
 

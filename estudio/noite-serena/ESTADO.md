@@ -1,5 +1,7 @@
 # Noite Serena Música — Estado do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 ## AJUSTES DA SEMANA (16/12) — as tarefas de produção seguem esta seção ACIMA das outras instruções
 1. URGENTE, DATA CERTA — próximo vídeo longo = "Música para Acalmar Cães e Gatos com Medo de Fogos 🐶🐱 | Réveillon | 3 Horas". Publicar até 22/12 (Natal e Réveillon). Música calma original (piano e flauta), sem chuva, sem sons agudos nem estalos. Não prometer efeito veterinário.
    Dado: vídeo desse tema fez 345.452 views num canal de só 2.350 inscritos (concorrente "Músicas para dormir e relaxar!", 31/12/2020); outro do mesmo tema, 27.543.

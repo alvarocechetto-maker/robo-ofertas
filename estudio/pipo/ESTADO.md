@@ -1,5 +1,7 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
 - **17/12 (22h): eps. 3, 4 e 5 REENVIADOS com som novo (sem "ai"), arquivos em `episodios/v2/`: ep3 cLxyL7hl3Wk (18/12 10:00), ep4 GZpSHHWYyzo (19/12 10:00), ep5 JIS2zGuGaSc (24/12 10:00), já com descrição + link da playlist. As versões antigas (nBD5lUByLHg, MOs001rALx0, vdjXhEw2MPk) devem ficar PRIVADAS e sair da playlist; as novas entram nela. Eps. 1 e 2 já estavam no ar e ficaram com o som antigo. NÃO reenviar nada disso. Enviar SEMPRE um por vez: 3 juntos estouram a memória do app.**
 - **16/12 21:50, a pedido do dono: um episódio por dia. Datas trocadas no Studio: ep. 2 = 17/12, ep. 3 = 18/12, ep. 4 = 19/12 (10:00); Natal segue 24/12. O `publish_at` e os slugs em `yt_uploads` ficaram com as datas antigas: vale o calendário abaixo.**

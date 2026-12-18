@@ -1,5 +1,7 @@
 # Aventuras do Zé Palito — estado do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 Canal: Aventuras do Zé Palito (@aventurasdozepalito, ID UCrVRo75NT-i0ph47gI4R2CQ), conta ajcncontas. Conteúdo PARA CRIANÇAS (made_for_kids true): sem comentários, cards, telas finais nem "vídeo relacionado".
 Jogo: https://ze-palito-na-selva.vercel.app (link clicável no perfil do canal, posto em 15/12).
 

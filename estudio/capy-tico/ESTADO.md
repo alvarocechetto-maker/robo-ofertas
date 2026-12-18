@@ -1,5 +1,7 @@
 # Capy Tico — Estado e fórmula do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
 SITUAÇÃO: PAUSADO (decisão do dono em 15/12/2026; foco no Pipo). Enquanto esta linha disser PAUSADO, nenhuma tarefa produz nem publica. Só o dono muda esta linha.
 
 ## AJUSTES DA SEMANA (16/12) — vale ACIMA das outras instruções quando o canal voltar
