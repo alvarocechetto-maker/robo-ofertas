@@ -19,6 +19,7 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 | 24/12 19:00 | Backup do WhatsApp (2026-12-24-backup-whatsapp, estilo celular, fundo verde) | programado em 18/12 pelo app, ID eM19VpiZkyA (capa recusada: canal sem verificação por telefone) |
 | 25/12 12:00 | Tapar furo na parede | programado (enviado 15/12) |
 | 26/12 10:00 | Registrato | tarefa própria envia |
+| 27/12 19:00 | Circule para Pesquisar (2026-12-27-circule-pesquisar), série Android sem mistério nº 3, TESTE do pedido de inscrição | programado em 18/12, ID qribSmnQTag (capa recusada) |
 
 Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado às 15:48; os 6 entraram.
 

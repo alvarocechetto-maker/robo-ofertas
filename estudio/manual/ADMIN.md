@@ -62,3 +62,14 @@ Conferir: 19/12 em diante, % assistida e views do vírus contra os do estilo ant
 
 **Não feito e por quê:** só 1 Short novo (a fila já tem 19 a 26/12 com 24/12 agora preenchido; o de 27/12 fica para terça). Pauta "celular perdido" pede conferir os nomes dos botões do Localizador do Google, que mudaram.
 **Conferir em 22/12:** % assistida e compartilhamentos do vírus; ar-condicionado (18/12) e pia (19/12) contra o vírus; busca no golpe com título novo; produzir 27/12 e 28/12 no estilo celular.
+
+## 18/12/2026 (noite) — conversa com o dono: "o canal está ruim assim... como melhorar, utilizando os prompts mestres"
+Leitura honesta: com 5 dias de vida, 634 views em 11 h num Short não é ruim. O que está ruim é o que o prompt master põe em 1º lugar: **0 inscritos** e 0 compartilhamentos.
+Nenhum vídeo pedia inscrição com motivo, não havia série nem promessa fixa, e não havia comentário fixado.
+Feito:
+1. Seção "PADRÃO DO PROMPT MASTER" no ESTADO.md: série numerada "Android sem mistério", promessa "todo dia um truque do celular", pedido de inscrição com motivo depois da entrega, um único pedido no final, título de curiosidade + busca, teste 80/20.
+2. Backup do WhatsApp (eM19VpiZkyA, ainda não publicado): descrição ganhou "Série Android sem mistério, nº 2. Todo dia um truque do celular: siga o canal." (Windsor).
+3. Short nº 3 "Seu Android tem uma busca escondida (Circule para Pesquisar)", 27 s, com a cena de inscrição: programado para 27/12 19:00, ID qribSmnQTag. Fatos: support.google.com/websearch/answer/14508957.
+Para o dono colar (o administrador não comenta):
+- Comentário fixado no vírus e nos próximos: "Qual truque do celular você quer no próximo vídeo? Responde aqui 👇"
+- Descrição do canal: "Todo dia um truque do celular, um golpe para não cair e um conserto que você mesmo faz. Sem enrolação, em menos de 40 segundos."

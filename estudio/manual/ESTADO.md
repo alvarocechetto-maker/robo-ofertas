@@ -6,6 +6,18 @@ Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fa
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.
 Diário do administrador: `estudio/manual/ADMIN.md`.
 
+## PADRÃO DO PROMPT MASTER APLICADO AO CANAL (18/12, pedido do dono: "como melhorar, utilizando os prompts mestres")
+Fonte: estudio/REGRAS_GERAIS.md v3 (prioridade nº 1: inscritos). Vale para todo Short novo, acima dos ajustes anteriores.
+1. **Série numerada "Android sem mistério"**: vírus = nº 1, backup do WhatsApp = nº 2, Circule para Pesquisar = nº 3. Próximos: nº 4, 5...
+   Número no fim da descrição ("Série Android sem mistério, nº X"). Quem quer a continuação se inscreve; Short solto, não.
+2. **Promessa fixa do canal:** "todo dia um truque do celular". Usar igual na fala, na descrição e na página do canal.
+3. **Pedido de inscrição COM MOTIVO logo depois da entrega principal** (não só no fim): "Siga o canal: todo dia um truque do celular." Cena curta com botão Inscrever-se ilustrado.
+4. **Um único pedido no final:** compartilhar ("manda pra quem..."), emendando no começo (loop).
+5. **Título:** curiosidade + termo de busca ("Seu Android tem uma busca escondida (Circule para Pesquisar)"). Os Shorts de celular que mais crescem usam "escondido / você não sabia / por isso".
+6. **Comentário fixado com pergunta fácil**: o administrador não posta comentários; o texto vai pronto para o dono colar (ver ADMIN.md).
+7. **80/20:** 8 em 10 repetem este padrão; 2 em 10 testam UMA coisa.
+TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra sem pedido (nº 1 e nº 2). Métrica: inscritos por 1.000 views engajadas, na mesma idade (48 h e 7 dias). Vencendo, vira padrão; perdendo, sai.
+
 ## AJUSTES DA SEMANA (18/12)
 Valem acima das instruções gerais e dos ajustes de 16/12, para vídeos NOVOS.
 Base: 4 vídeos públicos com número (dados do app até 18/12 06:17). Ainda poucos dados, mas um sinal forte.
