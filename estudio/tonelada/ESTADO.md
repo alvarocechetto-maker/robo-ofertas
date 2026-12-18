@@ -21,6 +21,10 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil).
 
 ## AJUSTES DA SEMANA
 (a tarefa "Admin sênior — Tonelada" escreve aqui; vale acima da fórmula)
+- 18/12/2026, pedido do dono: episódio especial "MUNDO GIGANTE" de vez em quando (1 a cada 4 episódios). Mesmo Tonelada, mesmo caminhão, mesmo traço 2D, mesma fórmula e bordão, mas visto como miniatura num lugar comum que vira gigante (quintal, cozinha, banheira, mesa de lanche): câmera baixa, no chão, objetos do dia a dia enormes ao fundo (formigas viram feras, uma gota d'água vira tsunami, um cachorro vira monstro). Obstáculos resolvidos no braço com o peso em toneladas (ex.: "Uma ervilha de 3 t! Só no braço!"). Inspiração: perfil Tiny Ride (carrinho minúsculo em cenários enormes), sem copiar e sem nada realista. Nada pago.
+- Primeiro "Mundo Gigante" = ep. 5 (30/12): "O quintal gigante" (formiga gigante, mangueira-cachoeira, regador-tempestade; carga: uma joaninha bebê). Deserto passa para o ep. 7.
+- Depois de publicado, comparar com a média dos episódios normais (% que continuou assistindo e inscritos por 1.000 views). Se for igual ou melhor, manter 1 a cada 4; se for pior, voltar ao formato normal.
+- JOGO: depois que o ep. 5 sair, criar a fase "Quintal Gigante" (mesmas regras de "Fase nova = cenário do episódio novo"); só anunciar quando estiver no ar.
 
 ## FÓRMULA
 - Quarta e sábado, 18:00 (Brasília). 28 a 40 s, 1080x1920, sem falas, legendas curtas no topo (máx. 2 linhas de ~20 letras).
@@ -48,5 +52,6 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil).
 ## FILA DE TEMAS
 3. Tornado que leva o caminhão (23/12)
 4. Nevasca e avalanche (26/12)
-5. Deserto com areia movediça (30/12)
+5. MUNDO GIGANTE: o quintal gigante (30/12)
 6. Cidade com um robô gigante (02/01)
+7. Deserto com areia movediça
