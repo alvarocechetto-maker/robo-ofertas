@@ -7,14 +7,15 @@ Desarmado (44 dias, 248 mil).
 Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do Wikimedia Commons → ffmpeg no GitHub Actions
 → upload pelo Windsor.ai (plano grátis: 1 vídeo por dia).
 
-| Data | Vídeo | Views | Curtidas | Inscritos ganhos | Observação |
-|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 932 | 18 | 2 | 0 comentários; leitura de 17/12, ~3 dias no ar. Retenção (14 e 15/12, 846 views): 52,5% assistido, ~28 s de 48 s; 340 views engajadas (40%). Parou de crescer (+2 views em um dia) |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 1.234 | 15 | 0 | 0 comentários; leitura de 17/12, ~47 h no ar. Retenção (só 15/12, 1.108 views): 52,3% assistido, 24 s de 40 s; 458 views engajadas (41%) |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 1.065 | 11 | n/d | 0 comentários; leitura de 17/12, ~23 h no ar; 35 s, primeiro no formato novo (corte no meio da cena); retenção ainda não liberada |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | — | — | — | Publicado hoje; 32 s, formato novo |
+| Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
+|---|---|---|---|---|---|---|---|---|---|
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 934 | 18 | 0 | 52,5% (14–16/12) | 2 | 2,1 | Formato antigo, 7 cenas; parou de crescer |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.236 | 15 | 0 | 52,3% | 0 | 0 | Formato antigo, 6 cenas; parou de crescer |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **71,7%** | 1 | 0,8 | 1º no formato novo (corte no meio da cena), 6 cenas: passou da meta de 70% |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 969 | 12 | 1 | n/d | n/d | — | ~1 dia no ar; 1º comentário do canal ("Não", respondido) |
+| 18/12 | Por que quase todo avião é branco? ✈️ | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º com "Amanhã:" no fim |
 
-Inscritos do canal (17/12, 17h): 2 · views totais: 3.235
+Inscritos do canal (18/12, leitura em cache do Windsor): 3 · views totais: 4.193 · 4 vídeos
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -68,3 +69,11 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Fim: pergunta fácil + chamada do vídeo de amanhã + "Se inscreve!", em no máximo 5 s. O tema anunciado tem de ser mesmo o próximo da fila.
 - Teste de duração, alternando na ordem de publicação: 5 cenas (para-brisa, bueiro, setinha, teclado) contra 6 cenas (avião, cabo, micro-ondas).
 - Anotar em cada linha da tabela: duração, % assistida e inscritos por mil views.
+
+## Aprendizados (atualizado 18/12)
+- Primeira vitória de retenção: o quadril (35 s, corte no meio da cena) ficou em 71,7% assistido, contra 52% dos dois do formato antigo. Mesmo assim parou perto de 1,2 mil views; a retenção ainda não basta para sair do lote de teste.
+- Primeiro comentário (pneu: "Não", respondendo à pergunta de sim ou não). A pergunta fácil começou a funcionar; mantida.
+- Inscritos por mil views: média de 0,7 (3 em 4,2 mil). O convite "Amanhã: ... Se inscreve!" estreia hoje no avião branco.
+- Foto do gancho: o para-brisa abria com um limpador, sem os pontinhos à vista. Troquei as cenas 1 e 4 por busca de fotos da faixa pontilhada e o render agora registra no log os candidatos de cada busca, porque a sessão do robô não acessa o Commons direto.
+- Para-brisa (Ep. 1) ficou com status "pausado": as buscas "windshield frit" e "windscreen black dots" não acharam nenhuma foto no Commons. Só volta com uma foto em que os pontinhos aparecem; a série "NÃO é enfeite" foi renumerada na ordem de publicação: cabo Ep. 1, setinha Ep. 2, teclado Ep. 3, para-brisa Ep. 4 (se voltar). Hoje saiu o avião branco no lugar.
+- Fila: 5 vídeos prontos depois de hoje (bueiro, cabo, setinha, micro-ondas, teclado). Não escrevi roteiros novos hoje: a meta é ter 2 prontos, e a fila já cobre quase uma semana. Os próximos roteiros vão sair depois da retenção do pneu e do para-brisa, para usar o formato que vencer o teste de 5 x 6 cenas.
