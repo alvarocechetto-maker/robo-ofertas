@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 82,
+  "proximo_codigo": 83,
   "ofertas": [
+    {
+      "id": "19499664683",
+      "nome": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml",
+      "preco": 29.98,
+      "preco_original": 41.64,
+      "desconto": 28,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvhtvo39eaypf8",
+      "link": "https://s.shopee.com.br/8AYXH4wTsU",
+      "vendas": 11878,
+      "nota": 4.9,
+      "loja": "MUNDO DA LELE",
+      "tema": "óleo capilar",
+      "codigo": 82,
+      "data": "2026-12-18T18:56:55"
+    },
     {
       "id": "58220901761",
       "nome": "Pisca Pisca Natal 10m 100 LEDs 8 Funções 110V/220V Colorido ou Amarelo Decoração",
