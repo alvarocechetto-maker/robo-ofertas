@@ -1,6 +1,7 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
+- **17/12 (22h): eps. 3, 4 e 5 REENVIADOS com som novo (sem "ai"), arquivos em `episodios/v2/`: ep3 cLxyL7hl3Wk (18/12 10:00), ep4 GZpSHHWYyzo (19/12 10:00), ep5 JIS2zGuGaSc (24/12 10:00), já com descrição + link da playlist. As versões antigas (nBD5lUByLHg, MOs001rALx0, vdjXhEw2MPk) devem ficar PRIVADAS e sair da playlist; as novas entram nela. Eps. 1 e 2 já estavam no ar e ficaram com o som antigo. NÃO reenviar nada disso. Enviar SEMPRE um por vez: 3 juntos estouram a memória do app.**
 - **16/12 21:50, a pedido do dono: um episódio por dia. Datas trocadas no Studio: ep. 2 = 17/12, ep. 3 = 18/12, ep. 4 = 19/12 (10:00); Natal segue 24/12. O `publish_at` e os slugs em `yt_uploads` ficaram com as datas antigas: vale o calendário abaixo.**
 - **FEITO em 16/12 (16:15–16:18): eps. 1 a 4 enviados pelo nosso app, todos "enviado". NÃO reenviar.** Ep. 1 responde sem login (oEmbed); eps. 2 a 4 programados. Categoria 1 (Filme e animação), para crianças. O app aguentou o arquivo de 82 MB.
 - PENDÊNCIAS DO DONO:
@@ -17,6 +18,7 @@
 - Arquivos: `estudio/pipo/episodios/` e `estudio/pipo/capas/`. Código e voz para o ep. 5: `estudio/pipo/producao/` (ver LEIA-ME.md).
 
 ## AJUSTES DA SEMANA (16/12) — a produção segue esta seção ACIMA das outras instruções
+0. (17/12) LER E SEGUIR `estudio/pipo/PROMPT_MASTER.md`. Regra nova de som: o Pipo não diz "ai"; exclamação só com o clip `_AW` (vogal "a"), no máximo uma a cada 8 s. Os scripts audio3/4/5.py já fazem isso: copiar deles.
 Base: o canal ainda não tem episódio longo com dados (43 views no total, todas de 4 Shorts de teste). As regras abaixo vêm de concorrentes e do YouTube; são hipóteses a confirmar com os eps. 1 a 4. Não regravar os eps. 1 a 4, já prontos.
 1. DURAÇÃO: 3:00 a 4:00. Só passar disso quando a retenção dos primeiros episódios justificar.
    Dado: no Bento e Totó, os 5 vídeos de 3–4 min têm mediana de 318 mil views/dia de vida, contra 31 mil nos 3 de 6–11 min. O Booba começou com 3–4 min e só depois passou a 4–5 e 7 min. (Ressalva: Bento é musical e antigo; amostra pequena.)
@@ -40,9 +42,9 @@ Base: o canal ainda não tem episódio longo com dados (43 views no total, todas
 |---|---|---|---|
 | 1 | Pipo e as Frutas Coloridas | 16/12 16:15 | NO AR, sem capa: https://youtu.be/L1djLtWdqTA |
 | 2 | Pipo e a Poça de Lama | 17/12 10:00 | programado, quadro do banho de espuma: https://youtu.be/pvLP2hF52zk |
-| 3 | Pipo e o Arco-Íris | 18/12 10:00 | programado, quadro do arco-íris: https://youtu.be/nBD5lUByLHg |
-| 4 | Pipo no Supermercado | 19/12 10:00 | programado, quadro com o pintinho: https://youtu.be/MOs001rALx0 |
-| 5 | Pipo e a Estrela de Natal | 24/12 10:00 | programado, quadro com a tampa do presente (capa própria: capas/Pipo_capa_Natal.jpg): https://youtu.be/vdjXhEw2MPk |
+| 3 | Pipo e o Arco-Íris | 18/12 10:00 | v2 (som novo): https://youtu.be/cLxyL7hl3Wk — antigo nBD5lUByLHg a tornar privado |
+| 4 | Pipo no Supermercado | 19/12 10:00 | v2 (som novo): https://youtu.be/GZpSHHWYyzo — antigo MOs001rALx0 a tornar privado |
+| 5 | Pipo e a Estrela de Natal | 24/12 10:00 | v2 (som novo): https://youtu.be/JIS2zGuGaSc — antigo vdjXhEw2MPk a tornar privado |
 | 6 | Praia (férias) | 26/12 10:00 (previsto) | a produzir em 23/12 13:20 pela tarefa "Pipo: criar o episódio 6, praia (nuvem)" |
 
 ## Roteiro por segundo (a produção preenche; sem isto não dá para ligar abandono à cena)
@@ -61,3 +63,4 @@ Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem c
 - 16/12 (noite): ep. 5 feito antes da data. Testa a abertura sem vinheta (ajuste 3); comparar os primeiros 15 s com os eps. 1 a 4. Código em producao/ep5.js, audio5.py e thumb5.js.
 - 16/12: o dono aprovou não fazer episódio para o intervalo de 20 a 23/12; o ep. 6 espera os números dos eps. 1 a 4 (análise de 22/12).
 - Link da playlist para as descrições: https://www.youtube.com/playlist?list=PLCY-Dk8qnE44
+- 17/12: o dono notou o Pipo dizendo "ai" demais. Causa: o som de espanto (Q.AA) ia de "a" para "i" e tocava ~20 vezes por episódio. Trocado por "a" puro (_AW), com limite de 1 a cada 8 s (ficaram 13, 15 e 11 nos eps. 3, 4 e 5). Criado PROMPT_MASTER.md com a fórmula completa de produção voltada a métricas. Comparar a retenção dos eps. 3–5 (som novo) com 1–2.
