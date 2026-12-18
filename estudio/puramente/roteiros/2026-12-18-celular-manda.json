@@ -40,10 +40,10 @@
    "fala": "Você acorda e já pega a tela."
   },
   {
-   "fala": "Na mesa, no trânsito, antes de dormir."
+   "fala": "Na mesa. Antes de dormir."
   },
   {
-   "fala": "Epicteto escreveu: você não entregaria seu corpo a qualquer um. Por que entrega sua mente?",
+   "fala": "Epicteto: você não entregaria seu corpo a qualquer um. Por que entrega sua mente?",
    "rotulo": "— EPICTETO"
   },
   {
@@ -68,15 +68,15 @@
  },
  "clipes": [
   "mixkit:14669",
-  "mixkit:4915",
-  "mixkit:32454",
-  "mixkit:4808",
-  "mixkit:100950",
-  "mixkit:32622",
+  "mixkit:4801",
+  "mixkit:4891",
   "mixkit:2385",
+  "mixkit:32622",
+  "mixkit:86",
+  "mixkit:23818",
   "mixkit:40656",
   "mixkit:4629"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
