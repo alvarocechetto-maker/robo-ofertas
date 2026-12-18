@@ -1,25 +1,82 @@
 {
  "titulo": "Seu celular manda em você #shorts #estoicismo",
  "descricao": "Seu celular manda em você.\n\n\"Se alguém entregasse o seu corpo a qualquer um que passasse, você ficaria indignado. E você entrega a sua mente a quem aparecer?\" — Epicteto, Manual (Encheirídion), 28 (paráfrase)\n\n\"Todas as coisas me são lícitas, mas eu não me deixarei dominar por nenhuma.\" — 1 Coríntios 6:12 (Almeida Corrigida Fiel)\n\nPrática para hoje: jante sem o celular na mesa.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
- "tags": ["estoicismo", "celular", "Epicteto", "1 Coríntios 6:12", "domínio próprio", "fé", "mentalidade", "PuraMente"],
+ "tags": [
+  "estoicismo",
+  "celular",
+  "Epicteto",
+  "1 Coríntios 6:12",
+  "domínio próprio",
+  "fé",
+  "mentalidade",
+  "PuraMente"
+ ],
  "marca": "PURAMENTE",
- "gancho": ["SEU CELULAR", "MANDA", "EM VOCÊ"],
+ "gancho": [
+  "SEU CELULAR",
+  "MANDA",
+  "EM VOCÊ"
+ ],
  "cores": {
-  "vermelho": ["celular", "tela", "entrega", "manda"],
-  "dourado": ["você", "mente", "dominar", "jante", "corpo"]
+  "vermelho": [
+   "celular",
+   "tela",
+   "entrega",
+   "manda"
+  ],
+  "dourado": [
+   "você",
+   "mente",
+   "dominar",
+   "jante",
+   "corpo"
+  ]
  },
  "frases": [
-  {"fala": "Seu celular manda em você."},
-  {"fala": "Você acorda e já pega a tela."},
-  {"fala": "Na mesa, no trânsito, antes de dormir."},
-  {"fala": "Epicteto escreveu: você não entregaria seu corpo a qualquer um. Por que entrega sua mente?", "rotulo": "— EPICTETO"},
-  {"fala": "Primeira Coríntios, seis, doze:", "legenda": "1 CORÍNTIOS 6:12"},
-  {"fala": "Todas as coisas me são lícitas, mas eu não me deixarei dominar por nenhuma."},
-  {"fala": "Hoje, jante sem o celular na mesa."},
-  {"fala": "Manda no WhatsApp pra quem precisa ouvir isso.", "cta": true}
+  {
+   "fala": "Seu celular manda em você."
+  },
+  {
+   "fala": "Você acorda e já pega a tela."
+  },
+  {
+   "fala": "Na mesa, no trânsito, antes de dormir."
+  },
+  {
+   "fala": "Epicteto escreveu: você não entregaria seu corpo a qualquer um. Por que entrega sua mente?",
+   "rotulo": "— EPICTETO"
+  },
+  {
+   "fala": "Primeira Coríntios, seis, doze:",
+   "legenda": "1 CORÍNTIOS 6:12"
+  },
+  {
+   "fala": "Todas as coisas me são lícitas, mas eu não me deixarei dominar por nenhuma."
+  },
+  {
+   "fala": "Hoje, jante sem o celular na mesa."
+  },
+  {
+   "fala": "Manda no WhatsApp pra quem precisa ouvir isso.",
+   "cta": true
+  }
  ],
- "cta": {"youtube": "MANDA NO WHATSAPP", "tiktok": "MANDA PRA ALGUÉM", "sub": "pra quem precisa ouvir isso"},
- "clipes": ["mixkit:14669", "mixkit:4915", "mixkit:32454", "mixkit:4808", "mixkit:100950", "mixkit:32622", "mixkit:2385", "mixkit:40656", "mixkit:4629"],
+ "cta": {
+  "youtube": "MANDA NO WHATSAPP",
+  "tiktok": "MANDA PRA ALGUÉM",
+  "sub": "pra quem precisa ouvir isso"
+ },
+ "clipes": [
+  "mixkit:14669",
+  "mixkit:4915",
+  "mixkit:32454",
+  "mixkit:4808",
+  "mixkit:100950",
+  "mixkit:32622",
+  "mixkit:2385",
+  "mixkit:40656",
+  "mixkit:4629"
+ ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
