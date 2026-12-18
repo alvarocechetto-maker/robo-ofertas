@@ -34,6 +34,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
    c) Verbo forte e concreto (come, arranca, explode, persegue). Evitar "pode ser", "muda", "enche", "já foi".
    d) A imagem do 1º quadro mostra o absurdo acontecendo, não só o animal parado.
    e) Verdadeiro: o gancho não promete mais do que a fonte diz.
+   f) CAPA QUE CHOCA (dono em 18/12: "ficou mais do que provado que thumbnails que chocam viram ótimos ganchos"). A capa e o 1º quadro usam o momento mais chocante do vídeo (o absurdo acontecendo, close no animal) com as 3 a 5 palavras enormes. Chocar pela estranheza, não por sangue ou imagem imprópria, e sem prometer o que o vídeo não mostra.
    Se falhar em um item, refazer antes de programar.
 
 ### Fila de temas
