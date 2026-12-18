@@ -167,6 +167,18 @@ def burp(t,g=.4):
 def hic(t,s=2):add(fx,Q.pitch(_HI,s),t,.55)
 def push(t,d=1.):add(fx,Q.pitch(_HU,.5,1./d),t,.36)
 
+# --- 17/12: o "uau" (Q.AA) terminava em "i" e soava como "ai" ~20x por episodio.
+# Agora: so a parte "a" do som, e no maximo uma exclamacao dessas a cada 8 s.
+_AW=Q.world(2.25,2.84,[470,640,600,540],.42,[.05,.2,.35,.45])
+_YA=Q.world(2.26,2.84,[400,520,560,540,470,390,330],1.55,[.1,.2,.3,.38,.42,.45,.45],breath=1.5)
+_wl=[-99.]
+def wow(t,g=.22):
+    if t-_wl[-1]<8:return
+    _wl.append(t);add(fx,Q.pitch(_AW,var()*.6),t,.46*g/.2)
+def burp(t,g=.4):
+    for i in range(16):pop(t+i*.055,.26,300+45*i+rng.uniform(-40,40),rng.uniform(-.5,.5))
+    for i in range(4):add(fx,Q.pitch(_SQ[3],-4+2*i),t+.1+i*.16,.4)
+    add(fx,Q.pitch(_AW,2.5,1.1),t+.12,.45)
 def HP(o,l):
     for a,d,h in l:hop(o+a,.10+h/4000);land(o+a+d,.13+h/3500)
 def noise(t,d,lo,hi,g,fi=.8,fo=.8):t_=tt(d);add(fx,filt(rng.normal(size=len(t_)),lo=lo,hi=hi)*np.clip(np.minimum(t_/fi,(d-t_)/fo),0,1),t,g)
@@ -231,4 +243,4 @@ v=r(FX)>.03;print('voz-musica dB (mediana):',np.median(20*np.log10(r(FX)[v]/r(MU
 m=MU+FX
 f=np.ones(N);f[-int(2.5*SR):]=np.linspace(1,0,int(2.5*SR));m*=f[:,None]
 m=np.tanh(m/np.percentile(np.abs(m),99.8)*.85)
-wavfile.write('mix3.wav',SR,(m*30000).astype(np.int16));print('ok')
+wavfile.write('mix3.wav',SR,(m*30000).astype(np.int16));print('ok', 'uau mantidos:',len(_wl)-1)
