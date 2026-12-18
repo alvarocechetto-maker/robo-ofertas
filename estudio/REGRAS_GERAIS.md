@@ -28,4 +28,8 @@ Ordem de prioridade: REGRAS DO DONO do canal > AJUSTES DA SEMANA / ORDEM DO ADMI
 - Entregar o que o gancho prometeu antes da metade; nada de isca enganosa.
 - Cada rede com sua versão: vertical, som, letra grande, longe dos botões, sem marca d'água de outra rede.
 - Um único pedido no final.
-- Mudar uma coisa importante por vez e anotar no ADMIN.md do canal: hipótese, métrica, prazo e resultado.
+## Repetir e testar (regra 80/20, pedido do dono em 18/12)
+- Cerca de 8 em cada 10 vídeos repetem o que mais deu certo no canal (gancho, tema, formato e chamada dos campeões).
+- 2 em cada 10 testam algo novo: outro gancho, tema, duração, chamada, capa, horário ou métrica-alvo.
+- Cada teste muda uma coisa só e é anotado no ADMIN.md do canal: hipótese, métrica, prazo e resultado. Quem vencer vira o novo padrão; quem perder sai.
+- Sempre deve haver pelo menos 1 teste rodando em cada canal ativo.
