@@ -25,7 +25,8 @@
 ## VÍDEOS
 | Data | Produto | Oferta | Duração | Posts (Buffer) | Views 48 h TikTok / IG | Cliques |
 |---|---|---|---|---|---|---|
-| 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | | |
+| 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | parcial ~21 h (lido 18/12 09:45): 0 / 2 (IG alcance 2, retenção média 1,9 s) | 0 (Afiliou 17-18/12, todos os links) |
+| 18/12 12:10 | Fita dupla face nanogel | #79 | 25,6 s | TikTok 6b252bc9860507697de8549b, IG 6b252bca3eb12fc3b6f1fbde | | |
 
 ## BASE DE COMPARAÇÃO (08 a 15/12, 100 posts automáticos lidos no Buffer)
 - Vídeos antigos (foto parada): mediana 0 e máximo 2 views, no TikTok (24) e no Instagram (23). Melhor post: carrossel, 11 views.
@@ -34,3 +35,4 @@
 
 ## AJUSTES
 - 17/12: robô automático reduzido de 7 para 3 rodadas por dia e 1 vídeo por dia. Para voltar: cron em .github/workflows/postar.yml e reel_horas em config.yaml.
+- 18/12: sem mudança na FÓRMULA (só 1 vídeo e sem dado de 48 h). Grupo 304721: 3 membros (igual à base). Chamada: 18/12 LINK NO PERFIL; o próximo (19/12) é GRUPO GRÁTIS NO PERFIL. Buffer: 9 de 10 agendados após este.
