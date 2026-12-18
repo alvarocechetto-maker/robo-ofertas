@@ -35,3 +35,30 @@ Fontes das pautas: antihype.com.br (golpes de Natal 2026, citando Serasa e Banco
 O dono pediu: fazer sempre o melhor para o canal, analisar com frequência (tema, concorrência e estilo) e alterar o que for preciso.
 Feito: estilo novo (ver ESTADO.md), Short "Vírus de propaganda" para 17/12 19:00, canal ligado ao nosso app (métricas + envio).
 Conferir: 19/12 em diante, % assistida e views do vírus contra os do estilo antigo.
+
+## Rodada 18/12/2026 (sexta, noite) — administrador na nuvem
+**Números (nosso app, atualizado 18/12 06:17; atraso de 1 a 3 dias):** 4 vídeos públicos com dado, 0 inscritos.
+- wgvTEXZZjUk Vírus de propaganda (estilo celular em tela cheia, 34 s, 17/12 19:00): 634 views e 7 curtidas em ~11 h. % assistida ainda não liberada.
+- S5TjPp_K-AY Air fryer (estilo antigo, 28 s, 16/12): 122 views em ~42 h, 1 curtida.
+- 0alxBOHLDDg Golpe "Oi mãe" (19 s, 15/12): 50 views, 65% assistida, só 3 de 50 views engajadas (6%), 100% vindas do feed. Parou em 50.
+- Wt11Oue5xZ4 Scanner do iPhone (34 s, 14/12): 36 views; 25 das 32 recentes vêm da BUSCA, com 167% a 206% assistidos.
+- Canal por dia (até 15/12): 0 compartilhamentos, 0 inscritos. Público 18/12: 91% celular, Android 60 x iOS 19.
+- Ajustes de 16/12: o estilo novo funcionou (5x views em 1/4 do tempo) → mantido e virou padrão. Gancho curto e título com termo de busca: mantidos (a busca já traz views ao scanner).
+
+**Concorrência (vidIQ, 10 créditos de bônus que já existiam; sobram 2):**
+- Golpe dos Correios: 15 Shorts recentes, todos entre 1,0 e 1,6 mil views, canais de 5 a 4 mil inscritos, 32 s a 1 min 29. Tema saturado → rebaixado.
+- Dicas de celular que mais crescem: "Botão escondido do Android" (FranciscoDicas, 22,5 mil em 4 dias, 69 s), "Como ninguém saber quem eu sigo no Instagram" (35 mil em 14 dias, 49 s, canal de 25 mil).
+  Padrão: título de curiosidade ("escondido", "você não sabia", "por isso seu celular..."), 50 a 75 s, tela do celular o tempo todo. Nosso estilo já tem a tela; falta o ângulo de curiosidade no título.
+
+**AÇÕES (4):**
+1. Fórmula: AJUSTES DA SEMANA (18/12) em estudio/manual/ESTADO.md: estilo celular vira padrão, regra 80/20, mistura suspensa, placar atualizado (com tema Celular/Android). Motivo: 634 x 122 views.
+2. Título do golpe "Oi mãe" (0alxBOHLDDg, 72 h no ar, 50 views paradas, 0 views da busca), via Windsor:
+   - antes: "\"Oi mãe, troquei de número\": é golpe! #shorts #golpe", tags vazias
+   - depois: "Golpe do \"Oi mãe, troquei de número\" no WhatsApp: como identificar #shorts #golpe", descrição com 4 passos e o que fazer se cair, 7 tags.
+   Conferir em 22/12 se aparece tráfego de busca.
+3. Produção: Short "Backup do WhatsApp: faça antes de trocar de celular" (32 s, estilo novo com fundo verde, 9 cenas). Fatos conferidos no Canaltech (testado em out/2026). Quadros, volume (-16,5 dB, igual ao vírus) e duração conferidos.
+   Fontes do estilo: manual/celular/2026-12-24-backup-whatsapp.html (cenas), mix-2026-12-24-backup-whatsapp.py, t-2026-12-24-backup-whatsapp.json.
+4. Envio pelo app para 24/12 19:00 (véspera de Natal: quem ganha celular novo): enviado, ID eM19VpiZkyA. Capa recusada (403, canal sem verificação por telefone); o YouTube usa um quadro do vídeo.
+
+**Não feito e por quê:** só 1 Short novo (a fila já tem 19 a 26/12 com 24/12 agora preenchido; o de 27/12 fica para terça). Pauta "celular perdido" pede conferir os nomes dos botões do Localizador do Google, que mudaram.
+**Conferir em 22/12:** % assistida e compartilhamentos do vírus; ar-condicionado (18/12) e pia (19/12) contra o vírus; busca no golpe com título novo; produzir 27/12 e 28/12 no estilo celular.

@@ -9,13 +9,14 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 |---|---|---|
 | 15/12 19:00 | Golpe "Oi mãe" | programado |
 | 16/12 12:00 | Air fryer | programado (adiantado do dia 19) |
-| 17/12 19:00 | Vírus de propaganda no celular (2026-12-17-virus-propaganda, estilo novo em manual/celular/) | programado, ID wgvTEXZZjUk (capa recusada: canal sem verificação por telefone) |
+| 17/12 19:00 | Vírus de propaganda no celular (2026-12-17-virus-propaganda, estilo novo em manual/celular/) | publicado, ID wgvTEXZZjUk (634 views em 11 h) |
 | 18/12 12:00 | Filtro do ar-condicionado (2026-12-18-ar-condicionado) | programado (enviado 15/12) |
 | 19/12 10:00 | Pia entupida (2026-12-16-pia-entupida) | programado (enviado 15/12) |
 | 20/12 18:00 | Vaso vazando | programado (enviado 15/12) |
 | 21/12 12:00 | Bucha e broca | programado (enviado 15/12) |
 | 22/12 19:00 | Banco nunca liga | programado |
 | 23/12 12:00 | Geladeira, teste da folha | programado (enviado 15/12) |
+| 24/12 19:00 | Backup do WhatsApp (2026-12-24-backup-whatsapp, estilo celular, fundo verde) | programado em 18/12 pelo app, ID eM19VpiZkyA (capa recusada: canal sem verificação por telefone) |
 | 25/12 12:00 | Tapar furo na parede | programado (enviado 15/12) |
 | 26/12 10:00 | Registrato | tarefa própria envia |
 
@@ -24,3 +25,5 @@ Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado à
 IDs: ar qYrkj8RuKAA, pia vVGCNxH1eLU, vaso OGGoiV6YPyI, broca _qQWnLUtPkg, geladeira EJyLnRi4nmQ, furo XdztdWvDGxI.
 
 16/12: canal liberado no nosso app (can_upload = true). Enviar pela seção 3A de estudio/COMO_FUNCIONA.md; não precisa mais do Chrome nem do Windsor.
+
+Estilo celular, um arquivo por vídeo: manual/celular/<slug>.html (cenas), t-<slug>.json (tempos), mix-<slug>.py (som). Rodar film.py/mix.py numa pasta com p.html = <slug>.html e t.json.
