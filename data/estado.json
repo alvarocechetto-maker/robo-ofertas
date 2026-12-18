@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 81,
+  "proximo_codigo": 82,
   "ofertas": [
+    {
+      "id": "58220901761",
+      "nome": "Pisca Pisca Natal 10m 100 LEDs 8 Funções 110V/220V Colorido ou Amarelo Decoração",
+      "preco": 16.9,
+      "preco_original": 35.21,
+      "desconto": 52,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ls-muixqmy72qyp4f",
+      "link": "https://s.shopee.com.br/6fjj5yQzOu",
+      "vendas": 13379,
+      "nota": 4.9,
+      "loja": "Tudo Bom ",
+      "tema": "pisca pisca natal",
+      "codigo": 81,
+      "data": "2026-12-18T13:03:02"
+    },
     {
       "id": "22197514607",
       "nome": "Ventilador de Mesa Prime Air Maxx Force 6 pás 60W AVTE01",
