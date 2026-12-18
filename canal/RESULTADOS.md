@@ -13,7 +13,7 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 | 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.236 | 15 | 0 | 52,3% | 0 | 0 | Formato antigo, 6 cenas; parou de crescer |
 | 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **71,7%** | 1 | 0,8 | 1º no formato novo (corte no meio da cena), 6 cenas: passou da meta de 70% |
 | 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 969 | 12 | 1 | n/d | n/d | — | ~1 dia no ar; 1º comentário do canal ("Não", respondido) |
-| 18/12 | Por que quase todo avião é branco? ✈️ | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º com "Amanhã:" no fim |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º com "Amanhã:" no fim |
 
 Inscritos do canal (18/12, leitura em cache do Windsor): 3 · views totais: 4.193 · 4 vídeos
 
