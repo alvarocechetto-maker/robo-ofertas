@@ -6,7 +6,21 @@ Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fa
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.
 Diário do administrador: `estudio/manual/ADMIN.md`.
 
-## AJUSTES DA SEMANA (16/12)
+## AJUSTES DA SEMANA (18/12)
+Valem acima das instruções gerais e dos ajustes de 16/12, para vídeos NOVOS.
+Base: 4 vídeos públicos com número (dados do app até 18/12 06:17). Ainda poucos dados, mas um sinal forte.
+
+1. **O estilo "celular em tela cheia" venceu o 1º round: vira PADRÃO para temas de celular.** Vírus de propaganda (wgvTEXZZjUk, estilo novo, 34 s):
+   634 views e 7 curtidas em cerca de 11 h. Air fryer (estilo antigo, 28 s): 122 views em 42 h. Golpe "Oi mãe" (antigo, 19 s): 50 views em 3 dias, parado.
+   Cerca de 5x mais views em 1/4 do tempo. Falta a % assistida (o YouTube ainda não liberou): confirmar em 22/12.
+2. **Regra 80/20 neste canal:** ~8 de cada 10 Shorts novos em tema de celular (Android, WhatsApp, golpe pelo celular, serviço pelo celular) no estilo novo;
+   ~2 de cada 10 testam outro tema ou o estilo antigo (casa e faça você mesmo já programados até 25/12 cumprem essa parte).
+   A mistura de 16/12 (2 faça você mesmo a cada 5) fica suspensa até o placar ter 8 vídeos por tema.
+3. **Busca funciona para tutorial:** o scanner do iPhone tem 25 de 32 views recentes vindas da busca do YouTube, com 167% a 206% assistidos. Título com o termo exato no começo continua obrigatório.
+4. **Golpe batido no feed não rende:** "golpe da taxa dos Correios" tem dezenas de Shorts recentes de canais pequenos, todos perto de 1 mil views (vidIQ, 18/12). Golpe só com ângulo novo ou junto de tutorial no celular.
+5. **TESTE em andamento:** backup do WhatsApp (24/12, estilo novo, 32 s, fundo verde em vez de azul). Hipótese: repete o vírus (≥ 300 views em 24 h). Avaliar em 29/12.
+
+## AJUSTES DA SEMANA (16/12) — substituídos em parte pelos de 18/12
 Valem acima das instruções gerais, para vídeos NOVOS. Não autorizam publicar nada além do que o dono já pediu.
 Base: só 2 vídeos no ar, sem retenção disponível. São hipóteses a testar, não conclusões.
 
@@ -37,10 +51,13 @@ TESTE: 2026-12-17-virus-propaganda contra os do estilo antigo. Só vale concluir
 fazer Pix 125 | conta gov 112 | celular na TV 100 | vírus celular 93 | desentupir vaso 82 | tirar mofo 79 | backup WhatsApp 64 | instalar chuveiro 60 | trocar pneu 57 | limpar ar-condicionado 51 | desentupir pia 36 | assinatura gov 29 | recuperar senha gmail 24 | máquina de lavar 23
 Mais abertas para canal novo: conta gov.br (topo tem 2 a 3 anos), backup do WhatsApp e mofo. Celular na TV: só por recorte (marca, sem Wi-Fi, "não aparece na TV").
 
-### Pautas novas (nesta ordem; a fila acaba em 26/12)
+### Pautas novas (nesta ordem; revisado 18/12; fila vai até 26/12, com 24/12 já preenchido)
 | Pauta | Tema | Por que agora |
 |---|---|---|
-| Taxa dos Correios por Pix: é golpe | Golpes | Serasa cita cobranças falsas de R$ 57,65 a R$ 76,51; época de encomendas |
+| Celular perdido? Ache pelo Google (google.com/android/find) | Celular/Android | Estilo novo. CONFERIR os nomes atuais dos botões (o app agora se chama Localizador; support.google.com/android/answer/6160491). Aviso: roubo, não ir atrás; boletim e operadora |
+| Celular na TV sem fio (recorte por marca ou "não aparece na TV") | Celular/Android | Demanda 100 no Trends |
+| Configuração escondida do Android (curiosidade + utilidade) | Celular/Android | Os Shorts de celular que mais crescem no Brasil usam "escondido/secreto/você não sabia" (vidIQ 18/12: 22,5 mil views em 4 dias; 35 mil em 14 dias) |
+| Taxa dos Correios por Pix: é golpe | Golpes | REBAIXADA em 18/12: tema saturado (dezenas de Shorts recentes, todos perto de 1 mil views) |
 | IPVA 2027: como consultar pelo celular | Serviços | RS abriu a consulta em 14/12; datas mudam por estado, mandar ver o site da Fazenda do estado |
 | Caiu no golpe do Pix? Peça o MED ao banco | Golpes | Prazo noticiado de 80 dias: CONFIRMAR no site do Banco Central antes de gravar |
 | Ar-condicionado pingando água dentro de casa | Faça você mesmo | Verão; continua o vídeo do filtro (18/12) |
@@ -53,21 +70,22 @@ Volume de busca do vidIQ não foi conferido (saldo de créditos zerado; renova e
 - Wt11Oue5xZ4: "Como escanear documento no iPhone (grátis, sem app) #shorts #iphone"
 - vVGCNxH1eLU (sai 19/12): "Como desentupir a pia pelo sifão, sem encanador #shorts #dicasdecasa"
 
-## Placar por tema (acumulado até 16/12) — DADOS AINDA INSUFICIENTES
-Só vídeos públicos. Views = contador do vídeo. "—" = o YouTube ainda não liberou o dado.
-
+## Placar por tema (acumulado até 18/12) — DADOS AINDA INSUFICIENTES
+Só vídeos públicos com dado. Fonte: nosso app (yt_videos, yt_video_daily, yt_video_traffic), atualizado 18/12 06:17.
 | Tema | Vídeos | Views médias | % assistida | Compart./1.000 views | Inscritos/vídeo |
 |---|---|---|---|---|---|
-| 1 iPhone/iOS | 1 | 34 | — | — | — |
-| 2 Golpes | 1 | 51 | — | — | — |
+| 1 iPhone/iOS | 1 | 36 (5 dias) | 133% | 0 | 0 |
+| 2 Golpes | 1 | 50 (3 dias) | 65% | 0 | 0 |
 | 3 Serviços e governo pelo celular | 0 | — | — | — | — |
-| 4 Casa, dinheiro e consumo | 0 | — | — | — | — |
-| 5 Faça você mesmo | 0 | — | — | — | — |
-| 6 Outros | 0 | — | — | — | — |
+| 4 Casa, dinheiro e consumo | 1 | 122 (2 dias) | — | — | — |
+| 5 Faça você mesmo | 0 (ar-condicionado saiu 18/12) | — | — | — | — |
+| 6 Celular/Android | 1 | 634 (11 h) | — | — | — |
+| 7 Outros | 0 | — | — | — | — |
 
-Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4.
-Classificação dos programados: air fryer, vaso vazando e geladeira = 4; ar, pia, broca e furo = 5; banco nunca liga = 2; Registrato = 3.
+Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (Celular/Android à frente em views).
+Inscritos do canal: 0 até 15/12 (último dia com dado por dia).
 
 ## Histórico de ajustes
-- 16/12 (tarde): estilo "celular em tela cheia" criado para temas de celular. A medir.
+- 18/12: estilo celular em tela cheia vira padrão (634 views em 11 h contra 122 em 42 h do estilo antigo). Mistura de temas suspensa. Teste: backup do WhatsApp 24/12.
+- 16/12 (tarde): estilo "celular em tela cheia" criado para temas de celular. Resultado em 18/12: venceu em views (falta % assistida).
 - 16/12: primeira semana. Visual variado, gancho até 3 s, 20 a 28 s, título com termo de busca, mistura de temas. Resultado: a medir.
