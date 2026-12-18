@@ -111,8 +111,9 @@ def commons_busca(termo, n=6):
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{termo} filetype:bitmap",
         "gsrnamespace": 6, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|extmetadata|mime|size",
         "iiurlwidth": 1280})
-    pags = list(r.get("query", {}).get("pages", {}).values())
-    return sorted(pags, key=lambda p: p.get("index", 99))
+    pags = sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    print(f"busca '{termo}':", " | ".join(p["title"] for p in pags), flush=True)  # p/ conferir no log
+    return pags
 
 
 def url_miniatura(p, ii):
