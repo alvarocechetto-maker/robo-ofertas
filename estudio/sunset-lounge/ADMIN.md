@@ -53,6 +53,14 @@ Motivo: os dois balearic têm títulos quase iguais e começam sem dizer o estil
 - Descrição: Vocal Balearic lounge for sunset by the sea, dinner and slow evenings with friends. / Música lounge com voz para o pôr do sol, jantar e fim de tarde com amigos.
 - Tags: vocal chillout, vocal lounge music, balearic lounge, beach sunset music, chillout mix 2026, musica lounge
 
+### Aplicado em 18/12/2026 (pelo YouTube Studio, a pedido do dono)
+- 8kWVeNrSsTw → "Bossa Nova Lounge 2026 🌴 Relaxing Brazilian Sunset Music | Beach, Café & Dinner" (só título).
+- KVt698ekmHE → "Balearic Chillout Mix 2026 🌅 Relaxing Beach Sunset Lounge Music | Vol. 1" (só título).
+- PQ6UzDtUxBU → "Vocal Chillout Lounge Mix 2026 🌊 Balearic Beach Sunset Music | Vol. 2" (só título).
+- Descrições e tags ainda não aplicadas.
+- 18/12: 4 reivindicações de Content ID de terceiros (KucFCJh5ekE: The Other Side Of Never/margucci; vfAuYPKY3JM Afterglow City: Full Mix Deep House/Thuank; BRjy6uBP8Ro Golden Static: sem título; ELDaXR3J9D8 Neon Waves: Afterglow/Zoe Macht). Disputadas como conteúdo original (Suno Pro); prazo de resposta 30 dias. As 3 faixas estão no álbum Deep Sunset Vol. 1 (RouteNote, em análise, lançamento 08/01/2027, Content ID da RouteNote DESLIGADO). Dono decidiu aguardar antes de tirar faixas do álbum.
+- Monetização 18/12: 5 inscritos, 11 h válidas (desde 13/12); 2FA da conta já ativa. 76% das views de fora do Brasil; TV 32% das horas.
+
 ### Conferir na semana 2
 - Blue Hour (44 min) contra Vol. 1 (88 min): minutos por view e retenção aos 60 s.
 - Primeiros dados de impressões/CTR e de velocidade dos concorrentes.
