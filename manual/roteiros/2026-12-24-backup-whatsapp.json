@@ -1,0 +1,18 @@
+{
+ "quando": "2026-12-24T19:00",
+ "titulo": "Backup do WhatsApp: faça antes de trocar de celular #shorts",
+ "voz": "pt-BR-AntonioNeural",
+ "obs": "Estilo celular em tela cheia: renderizado por manual/celular/ (não usar render.py). Telas ilustradas.",
+ "cenas": [
+  ["0", "", "Backup do WhatsApp! Faça antes de trocar de celular."],
+  ["1", "", "Senão, as conversas e as fotos ficam no aparelho velho."],
+  ["2", "", "Abra o WhatsApp, toque nos três pontinhos, e em Configurações."],
+  ["3", "", "Agora, Conversas. E lá embaixo, Backup de conversas."],
+  ["4", "", "Confira a sua conta do Google. Quer os vídeos? Ative aqui."],
+  ["5", "", "Toque em Fazer backup, e espere terminar. De preferência, no Wi-Fi."],
+  ["6", "", "No celular novo, use a mesma conta do Google e o mesmo número."],
+  ["7", "", "O WhatsApp acha o backup. Toque em Restaurar, e pronto!"],
+  ["8", "", "Manda pra quem vai ganhar celular novo:"]
+ ],
+ "desc": "Vai trocar de celular? Faça o backup do WhatsApp antes, senão as conversas e as fotos ficam no aparelho antigo.\n\nNo Android:\n1. WhatsApp, três pontinhos, Configurações\n2. Conversas, Backup de conversas\n3. Confira a Conta do Google. Para levar os vídeos, ative Incluir vídeos\n4. Toque em Fazer backup e espere terminar (de preferência no Wi-Fi)\n5. No celular novo: entre na mesma Conta do Google, instale o WhatsApp, confirme o mesmo número e toque em Restaurar\n\nOs nomes dos menus podem mudar com a versão do app. As telas do vídeo são ilustrações.\n\n#shorts #whatsapp #android"
+}
