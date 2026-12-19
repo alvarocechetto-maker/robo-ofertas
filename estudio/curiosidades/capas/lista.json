@@ -6,7 +6,8 @@
    "[OUTRO LADO]"
   ],
   "fonte": "busca:earth from space",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "8ykck280780",
@@ -15,7 +16,8 @@
    "[MENOS DE 40 MIN]"
   ],
   "fonte": "busca:explosion",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "AqChhD2p8ZE",
@@ -24,7 +26,8 @@
    "[PARASSE?]"
   ],
   "fonte": "busca:tornado",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "BdhfYfM5asc",
@@ -34,7 +37,8 @@
    "[DO IPHONE]"
   ],
   "fonte": "busca:pyramids",
-  "t": 10
+  "t": 10,
+  "feito": true
  },
  {
   "id": "EwBHPjlCNlQ",
@@ -44,7 +48,8 @@
    "EM TODO MUNDO"
   ],
   "fonte": "busca:cat face",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "Nmx0r99VOqw",
@@ -54,7 +59,8 @@
    "TODO DIA"
   ],
   "fonte": "busca:waking up#1",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "QRIlDNcDpqM",
@@ -63,7 +69,8 @@
    "[HIPOPÓTAMOS]"
   ],
   "fonte": "busca:hippopotamus",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "RDu2J-3VuR8",
@@ -72,7 +79,8 @@
    "[ANDAM]"
   ],
   "fonte": "busca:desert rocks#0",
-  "t": 2.6
+  "t": 2.6,
+  "feito": true
  },
  {
   "id": "THOJnB-2aZ0",
@@ -81,7 +89,8 @@
    "[IMPOSSÍVEL]"
   ],
   "fonte": "busca:tickling#0",
-  "t": 2.6
+  "t": 2.6,
+  "feito": true
  },
  {
   "id": "Uux29nM8fh4",
@@ -90,7 +99,8 @@
    "[QUE 1 ANO]"
   ],
   "fonte": "busca:planet",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "eVNRPIBvtxg",
@@ -99,7 +109,8 @@
    "[AMAZÔNIA]"
   ],
   "fonte": "busca:rainforest",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "gViK-HwMNbA",
@@ -108,7 +119,8 @@
    "[REJUVENESCE]"
   ],
   "fonte": "busca:jellyfish",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "i5LlhWGVN7M",
@@ -117,7 +129,8 @@
    "[400 ANOS]"
   ],
   "fonte": "busca:shark",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "kFyQOVVTQY4",
@@ -126,7 +139,8 @@
    "[VIRAM ESTÁTUA]"
   ],
   "fonte": "busca:flamingo",
-  "t": 0.3
+  "t": 0.3,
+  "feito": true
  },
  {
   "id": "mtDHQHWNhtM",
@@ -135,7 +149,8 @@
    "[QUE O SOL]"
   ],
   "fonte": "busca:lightning",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "pbTL21_PUXs",
@@ -145,7 +160,8 @@
    "DE LADO"
   ],
   "fonte": "busca:planet",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "yFgAwBps63Q",
@@ -154,7 +170,8 @@
    "[DO NADA]"
   ],
   "fonte": "busca:volcano",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "mwbjrDUj-hY",
@@ -163,7 +180,8 @@
    "[CADÁVERES]"
   ],
   "fonte": "busca:caterpillar#0",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "qpKBRZye-gg",
@@ -173,7 +191,8 @@
    "DA AMIGA"
   ],
   "fonte": "pexels:4108555",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "KDNSBfdDv20",
@@ -182,7 +201,8 @@
    "[EM PÂNICO]"
   ],
   "fonte": "mixkit:9782",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "oIvYklf24WA",
@@ -191,7 +211,8 @@
    "[MUDA DE COR]"
   ],
   "fonte": "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/rena-olho.mp4",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "pxJV1tTdtiw",
@@ -200,6 +221,7 @@
    "[EXPLODIAM]"
   ],
   "fonte": "arquivo:estudio/curiosidades/saida/2026-12-31-champanhe-explicado_capa.jpg",
-  "painel": 1320
+  "painel": 1320,
+  "feito": true
  }
 ]

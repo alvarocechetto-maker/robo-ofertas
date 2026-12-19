@@ -73,7 +73,7 @@ def compor(img, linhas, destino, painel=0):
     img = ImageEnhance.Contrast(ImageEnhance.Color(img).enhance(1.25)).enhance(1.12)
     camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if painel:  # cobre o texto antigo da imagem com uma faixa escura
-        ImageDraw.Draw(camada).rectangle((0, 0, W, painel), fill=(0, 0, 0, 245))
+        ImageDraw.Draw(camada).rectangle((0, 0, W, painel), fill=(0, 0, 0, 255))
     else:
         dc = ImageDraw.Draw(camada)
         for yy in range(0, 1100, 4):
