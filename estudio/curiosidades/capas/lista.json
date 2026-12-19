@@ -223,5 +223,96 @@
   "fonte": "arquivo:estudio/curiosidades/saida/2026-12-31-champanhe-explicado_capa.jpg",
   "painel": 1320,
   "feito": true
+ },
+ {
+  "id": "OwOThHJYGXQ",
+  "texto": [
+   "RAIOS QUASE",
+   "[TODA NOITE]"
+  ],
+  "fonte": "busca:lightning#1",
+  "t": 2
+ },
+ {
+  "id": "2BinzVtu874",
+  "texto": [
+   "GORILAS FAZEM",
+   "[ESCADA VIVA]"
+  ],
+  "fonte": "busca:gorilla",
+  "t": 2
+ },
+ {
+  "id": "73CyEuyQw4g",
+  "texto": [
+   "O ESPAÇO CHEIRA A",
+   "[CARNE QUEIMADA]"
+  ],
+  "fonte": "busca:astronaut",
+  "t": 2
+ },
+ {
+  "id": "KioOPUZTj4I",
+  "texto": [
+   "PEDRA DE GELO",
+   "[DE 1 KG]"
+  ],
+  "fonte": "busca:hail",
+  "t": 2
+ },
+ {
+  "id": "8qibhQJYFQM",
+  "texto": [
+   "MAMUTES",
+   "[VIVOS]",
+   "NO TEMPO DAS PIRÂMIDES"
+  ],
+  "fonte": "busca:pyramids",
+  "t": 10
+ },
+ {
+  "id": "CXuQ471BEN8",
+  "texto": [
+   "DANÇARAM SEM",
+   "[PARAR]"
+  ],
+  "fonte": "busca:dancing crowd",
+  "t": 2
+ },
+ {
+  "id": "8W9oWQxKpxg",
+  "texto": [
+   "A TORRE EIFFEL",
+   "[IA SER DESMONTADA]"
+  ],
+  "fonte": "busca:eiffel tower",
+  "t": 2
+ },
+ {
+  "id": "ueznlCSDaPE",
+  "texto": [
+   "PEGANDO FOGO",
+   "[DESDE 1971]"
+  ],
+  "fonte": "busca:fire",
+  "t": 2
+ },
+ {
+  "id": "vnFqwlTTGaE",
+  "texto": [
+   "ONDA GIGANTE",
+   "[DE MELAÇO]"
+  ],
+  "fonte": "busca:honey",
+  "t": 2
+ },
+ {
+  "id": "q-f_24Z6JHw",
+  "texto": [
+   "CAIR NUM",
+   "[BURACO NEGRO]"
+  ],
+  "fonte": "busca:galaxy",
+  "t": 2
  }
 ]
