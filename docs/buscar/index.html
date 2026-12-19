@@ -64,6 +64,10 @@
   .app b{display:block;font-size:.95rem;color:#0f4c4a}
   .app button{background:#0f4c4a;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
   .app .x{background:none;color:#789;padding:4px 6px;font-size:1.1rem}
+  .sino{margin-top:12px;background:#f3c331;color:#13312f;border:0;border-radius:12px;padding:11px 16px;font-weight:800;font-size:.95rem;cursor:pointer}
+  .sinor{text-align:center;margin:8px 0 18px}
+  .sinolink{background:#fff;border:1px dashed #0f4c4a;color:#0f4c4a;border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer}
+  .avmsg{margin:12px auto 0;max-width:520px;color:#0f4c4a;font-weight:600;line-height:1.4}
   footer{text-align:center;color:#789;font-size:.75rem;padding:0 16px 30px;line-height:1.5}
 </style>
 </head>
@@ -101,6 +105,7 @@
   <a class="shein" id="shein" target="_blank" rel="nofollow sponsored noopener"><span>Procure também na <b>SHEIN</b><br><small id="sheinq"></small></span><span class="go">Ver na Shein ›</span></a>
   <div class="grade" id="grade"></div>
   <button class="mais" id="mais" hidden>Ver mais</button>
+  <div id="sinoR" class="sinor" hidden></div>
 
   <section class="pedido" id="pedido">
     <h2>Não achou o que procura?</h2>
@@ -125,6 +130,30 @@
 <script>
 const SB="https://pprdajddyxsvywgfayjj.supabase.co", KEY="sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX";
 let ITENS=[], cat="", vis=40;
+const VAPID="BONO9gvg-k3B9yJxwq1LMPx1i3v3uDmrPXIzCTUvUtqdKQ4zPT8s2bQv6DwD4GheoxV-bPkBPWqR7xAZ0ya1oIg";
+const NOAPP=matchMedia("(display-mode: standalone)").matches||!!navigator.standalone;
+function ev(tipo,termo,loja){try{fetch(SB+"/rest/v1/achados_eventos",{method:"POST",keepalive:true,headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({tipo,termo:termo?String(termo).slice(0,120):null,loja:loja||null,fonte:FONTE,app:NOAPP})})}catch(_){}}
+const FONTE=(new URLSearchParams(location.search).get("fonte")||(document.referrer?(()=>{try{return new URL(document.referrer).hostname.replace(/^www\./,"")}catch(_){return null}})():"direto")||"").slice(0,40);
+ev("visita");
+let ultimaBusca="",tBusca;
+function contaBusca(q){clearTimeout(tBusca);tBusca=setTimeout(()=>{const t=q.trim().toLowerCase();if(t.length>=3&&t!==ultimaBusca){ultimaBusca=t;ev("busca",t)}},1500)}
+function b64u(s){const p="=".repeat((4-s.length%4)%4),b=atob((s+p).replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from(b,c=>c.charCodeAt(0))}
+async function avisar(termo,el){
+  const msg=t=>{el.outerHTML='<p class="avmsg">'+t+'</p>'};
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  if(ios&&!NOAPP)return msg("No iPhone, o aviso só funciona com o app instalado: toque em <b>Compartilhar</b> e em <b>Adicionar à Tela de Início</b>, abra o Achados pelo ícone e toque no sino de novo.");
+  if(!("serviceWorker" in navigator)||!("PushManager" in window))return msg("Este navegador não recebe avisos. Use o pedido de garimpo aqui embaixo que a resposta sai no grupo.");
+  try{
+    const perm=await Notification.requestPermission();
+    if(perm!=="granted")return msg("Sem permissão de notificação não dá para avisar. Se mudar de ideia, libere nas configurações do navegador.");
+    const reg=await navigator.serviceWorker.ready;
+    const sub=(await reg.pushManager.getSubscription())||await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)});
+    const j=sub.toJSON();
+    const r=await fetch(SB+"/rest/v1/achados_alertas",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({termo:termo.slice(0,80),endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth})});
+    if(r.ok||r.status===409){ev("alerta",termo);msg("🔔 Pronto! Quando aparecer “"+termo.replace(/[<>&]/g,"")+"” bem avaliado, você recebe um aviso no celular.")}
+    else msg("Não deu para ativar agora. Tente de novo em instantes.");
+  }catch(e){msg("Não deu para ativar o aviso neste aparelho. Use o pedido de garimpo aqui embaixo.")}
+}
 const $=id=>document.getElementById(id);
 const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const brl=v=>"R$ "+v.toFixed(2).replace(".",",");
@@ -146,16 +175,19 @@ function render(reset){
   const menor=q&&r.length>1?r.reduce((m,x)=>x.p<m.p?x:m,r[0]):null;
   $("cont").textContent=r.length?`${r.length} produto${r.length>1?"s":""}`+(q?` para “${q}”`:""):"";
   $("vazio").hidden=!!r.length;
-  if(!r.length)$("vazio").innerHTML=`Não achamos “${q.replace(/[<>&]/g,"")}” entre os bem avaliados. <a href="#pedido">Peça que a gente garimpa ↓</a>`;
+  if(!r.length)$("vazio").innerHTML=`Não achamos “${q.replace(/[<>&]/g,"")}” entre os bem avaliados. <a href="#pedido">Peça que a gente garimpa ↓</a><br><button class="sino" id="sinoV">🔔 Me avise quando aparecer</button>`;
+  if(!r.length&&q){const b=$("sinoV");if(b)b.onclick=()=>avisar(q,b)}
   $("grade").innerHTML=r.slice(0,vis).map(x=>`<div class="card">
     <span class="loja ${x.m}">${x.m==="ml"?"Mercado Livre":x.m==="amz"?"Amazon":"Shopee"}</span>${x===menor?'<span class="melhor">Menor preço</span>':""}
     <img loading="lazy" src="${x.i}" alt="">
     <div class="c"><div class="nm">${x.n.replace(/[<>&]/g,"")}</div>
     <div><span class="pr">${brl(x.p)}</span>${x.o&&x.o>x.p?`<span class="de">${brl(x.o)}</span>`:""}</div>
     <div class="info">${x.r?`★ ${x.r.toFixed(1)}`:""}${x.v?` · ${x.v>=1000?(x.v/1000).toFixed(x.v>=10000?0:1).replace(".",",")+" mil":x.v} vendidos`:""}${x.d?` · ${x.d}% off`:""}</div>
-    <a class="btn" href="${x.l}" target="_blank" rel="nofollow sponsored noopener">Ver na loja</a></div></div>`).join("");
+    <a class="btn" href="${x.l}" data-loja="${x.m||"sh"}" target="_blank" rel="nofollow sponsored noopener">Ver na loja</a></div></div>`).join("");
   $("mais").hidden=r.length<=vis;
-  const sh=$("shein"); if(q){sh.style.display="flex";sh.href="https://br.shein.com/pdsearch/"+encodeURIComponent(q)+"/?url_from=affiliate_koc_4057845975";$("sheinq").textContent="“"+q+"” na loja da Shein"}else sh.style.display="none";
+  const sr=$("sinoR"); if(sr){sr.hidden=!(q&&r.length);sr.innerHTML=q?'<button class="sinolink" id="sinoRb">🔔 Avise-me de novas ofertas de “'+q.replace(/[<>&]/g,"")+'”</button>':"";const bb=$("sinoRb");if(bb)bb.onclick=()=>avisar(q,bb)}
+  if(q)contaBusca(q);
+  const sh=$("shein"); sh.onclick=()=>ev("clique",q.toLowerCase(),"shein"); if(q){sh.style.display="flex";sh.href="https://br.shein.com/pdsearch/"+encodeURIComponent(q)+"/?url_from=affiliate_koc_4057845975";$("sheinq").textContent="“"+q+"” na loja da Shein"}else sh.style.display="none";
   if(q&&!r.length)$("ptxt").value=q;
 }
 function chips(){
@@ -172,6 +204,7 @@ Promise.all([fetch("produtos.json",{cache:"no-cache"}).then(r=>r.json()),
 $("f").onsubmit=e=>{e.preventDefault();render(true);const q=$("q").value.trim();history.replaceState(null,"",q?"?q="+encodeURIComponent(q):location.pathname)};
 $("q").oninput=()=>render(true);
 $("ord").onchange=$("ate50").onchange=()=>render(true);
+$("grade").addEventListener("click",e=>{const a=e.target.closest("a.btn");if(a)ev("clique",$("q").value.trim().toLowerCase()||null,a.dataset.loja)});
 $("mais").onclick=()=>{vis+=40;render()};
 $("fp").onsubmit=async e=>{
   e.preventDefault(); if($("hp").value)return;
@@ -202,7 +235,7 @@ if("serviceWorker" in navigator)navigator.serviceWorker.register("/buscar/sw.js"
   addEventListener("beforeinstallprompt",e=>{e.preventDefault();evt=e;box.style.display="flex"});
   if(ios){box.style.display="flex";btn.textContent="Como instalar";}
   btn.onclick=async()=>{
-    if(evt){evt.prompt();const r=await evt.userChoice;if(r.outcome==="accepted")box.style.display="none";evt=null;return}
+    if(evt){evt.prompt();const r=await evt.userChoice;if(r.outcome==="accepted"){box.style.display="none";ev("instalar")}evt=null;return}
     if(ios){txt.innerHTML="No Safari, toque em <b style='display:inline'>Compartilhar</b> (o quadrado com a seta) e depois em <b style='display:inline'>Adicionar à Tela de Início</b>.";btn.style.display="none"}
   };
   document.getElementById("appx").onclick=()=>{box.style.display="none";try{localStorage.setItem("ag_app_x","1")}catch(_){}};
