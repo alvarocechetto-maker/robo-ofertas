@@ -9,13 +9,14 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 934 | 18 | 0 | 52,5% (14–16/12) | 2 | 2,1 | Formato antigo, 7 cenas; parou de crescer |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.236 | 15 | 0 | 52,3% | 0 | 0 | Formato antigo, 6 cenas; parou de crescer |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **71,7%** | 1 | 0,8 | 1º no formato novo (corte no meio da cena), 6 cenas: passou da meta de 70% |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 969 | 12 | 1 | n/d | n/d | — | ~1 dia no ar; 1º comentário do canal ("Não", respondido) |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º com "Amanhã:" no fim |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; parado |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.240 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; parado |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **70,5%** | 1 | 0,8 | 6 cenas; melhor retenção do canal |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.167 | 13 | 1 | 45,7% | 1 | 0,9 | 6 cenas; perde metade do público entre 5 e 8 s (cena do látex) |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 379 | 2 | 0 | n/d | n/d | — | ~1 dia; 6 cenas; 1º com "Amanhã:" no fim |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | — | — | — | — | — | — | Publicado hoje; 5 cenas (1º do grupo de 5) |
 
-Inscritos do canal (18/12, leitura em cache do Windsor): 3 · views totais: 4.193 · 4 vídeos
+Inscritos do canal (19/12, leitura em cache do Windsor): 4 · views totais: 4.764 · 5 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -77,3 +78,12 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Foto do gancho: o para-brisa abria com um limpador, sem os pontinhos à vista. Troquei as cenas 1 e 4 por busca de fotos da faixa pontilhada e o render agora registra no log os candidatos de cada busca, porque a sessão do robô não acessa o Commons direto.
 - Para-brisa (Ep. 1) ficou com status "pausado": as buscas "windshield frit" e "windscreen black dots" não acharam nenhuma foto no Commons. Só volta com uma foto em que os pontinhos aparecem; a série "NÃO é enfeite" foi renumerada na ordem de publicação: cabo Ep. 1, setinha Ep. 2, teclado Ep. 3, para-brisa Ep. 4 (se voltar). Hoje saiu o avião branco no lugar.
 - Fila: 5 vídeos prontos depois de hoje (bueiro, cabo, setinha, micro-ondas, teclado). Não escrevi roteiros novos hoje: a meta é ter 2 prontos, e a fila já cobre quase uma semana. Os próximos roteiros vão sair depois da retenção do pneu e do para-brisa, para usar o formato que vencer o teste de 5 x 6 cenas.
+
+## Aprendizados (atualizado 19/12)
+- O pneu, mesmo com 33 s e formato novo, ficou em 45,7% assistido, o pior do canal. A curva mostra onde: estável até ~4 s e queda de 107% para 57% entre 5 e 8 s, bem na cena 2, que contava história ("a borracha vem do látex..."). O quadril, na mesma janela, caiu menos e segurou 50% até o fim, porque a cena 2 já entregava o culpado ("o pulmão").
+- Regra nova: a cena 2 continua a revelação (o porquê inteiro nos primeiros 8 s). Nada de história, origem ou contexto antes da explicação. Os 2 roteiros novos seguem isso.
+- Pneu: 1 inscrito e o único comentário do canal (já respondido). Nenhum comentário novo hoje.
+- Avião branco: 379 views em ~23 h, contra ~1.000 dos outros na mesma idade. A retenção dele sai na próxima leitura; se vier baixa, o tema avião fica em pausa.
+- Inscritos por mil views: 0,8 na média (4 em 4,8 mil), ainda na fase 1.
+- Fila nova: bolas laranjas no fio de alta tensão ("Por que", 6 cenas) e piso tátil ("NÃO é enfeite | Ep. 4", 5 cenas). O teclado agora anuncia "Amanhã: as bolas laranjas no fio". O para-brisa (pausado) leva o próximo número da série se voltar.
+- Fila depois de hoje: cabo, setinha, micro-ondas, teclado, bolas no fio, piso tátil (6 vídeos).

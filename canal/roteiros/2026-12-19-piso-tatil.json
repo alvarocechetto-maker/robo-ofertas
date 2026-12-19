@@ -1,0 +1,41 @@
+{
+ "titulo": "Essas bolinhas no piso amarelo NÃO são enfeite 🦯 | Ep. 4",
+ "pergunta": "Para que servem as bolinhas no piso?",
+ "descricao": "É o piso tátil. As bolinhas (piso de alerta) avisam pessoas com deficiência visual de um risco ou mudança à frente: escada, rampa, travessia, obstáculo. As linhas (piso direcional) indicam o caminho a seguir. A pessoa percebe o relevo com a bengala ou pela sola do sapato, e a cor contrastante com a calçada ajuda quem tem baixa visão. As regras estão na ABNT NBR 16537.\n\nFontes: Prefeitura de São Paulo; TJSP (Minuto Acessibilidade); Correio Braziliense; ABNT NBR 16537.\n\n#pisotátil #acessibilidade #curiosidades #porquê #shorts",
+ "tags": [
+  "piso tátil",
+  "acessibilidade",
+  "calçada",
+  "deficiência visual",
+  "por que",
+  "curiosidades",
+  "você sabia"
+ ],
+ "cenas": [
+  {
+   "texto": "Essas bolinhas no chão avisam quem não enxerga que tem perigo logo à frente.",
+   "busca": "tactile paving truncated domes",
+   "arquivo": "File:Truncated domes.jpg"
+  },
+  {
+   "texto": "A pessoa sente o relevo com a ponta da bengala ou pela sola do sapato.",
+   "busca": "white cane tactile paving"
+  },
+  {
+   "texto": "Bolinha quer dizer atenção: escada, rampa, travessia ou um obstáculo.",
+   "busca": "tactile paving crossing",
+   "arquivo": "File:Tactile paving on sidewalk at parking lot entrance along Taylor Street, San Jose, California.jpg"
+  },
+  {
+   "texto": "Já as linhas mostram o caminho seguro. E a cor forte ajuda quem enxerga pouco.",
+   "busca": "directional tactile paving",
+   "arquivo": "File:Public transport CENTRUM metro station tactile paving.jpg"
+  },
+  {
+   "texto": "Tem piso desses na sua rua? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
+   "busca": "tactile paving sidewalk",
+   "arquivo": "File:Tactile paving on the sidewalk, Łódź.jpg"
+  }
+ ],
+ "status": "novo"
+}

@@ -1,0 +1,44 @@
+{
+ "titulo": "Por que tem bola laranja no fio de alta tensão? 🟠",
+ "pergunta": "Por que tem bola laranja no fio?",
+ "descricao": "As esferas coloridas nos cabos de alta tensão são esferas de sinalização diurna: mostram o fio para pilotos de aviões e helicópteros. Lá de cima o cabo é fino e quase não aparece; a bola grande, laranja ou vermelha, se destaca do verde. Aparecem principalmente perto de aeroportos e onde a linha atravessa rios e vales. No Brasil, a ABNT NBR 15237 especifica essas esferas.\n\nFontes: Canaltech; ABNT NBR 15237.\n\n#altatensão #aviação #engenharia #curiosidades #porquê #shorts",
+ "tags": [
+  "por que",
+  "fio de alta tensão",
+  "bola laranja",
+  "esfera de sinalização",
+  "aviação",
+  "engenharia",
+  "curiosidades",
+  "você sabia"
+ ],
+ "cenas": [
+  {
+   "texto": "Essas bolas laranjas no fio de alta tensão estão aí por causa dos aviões.",
+   "busca": "aircraft warning marker power line",
+   "arquivo": "File:High voltage transmission line aviation obstruction marker.jpg"
+  },
+  {
+   "texto": "Lá de cima, o cabo é fino demais. O piloto simplesmente não enxerga o fio.",
+   "busca": "transmission line valley aerial"
+  },
+  {
+   "texto": "A bola grande, laranja ou vermelha, se destaca do verde e mostra onde o fio está.",
+   "busca": "aircraft warning spheres power line"
+  },
+  {
+   "texto": "Por isso elas aparecem perto de aeroportos e onde a linha atravessa rios e vales.",
+   "busca": "power line river crossing",
+   "arquivo": "File:Elbekreuzung2.jpg"
+  },
+  {
+   "texto": "Muitas têm cerca de sessenta centímetros e são feitas de fibra de vidro.",
+   "busca": "marker ball overhead line"
+  },
+  {
+   "texto": "Já tinha reparado nelas? Sim ou não? Amanhã: as bolinhas do piso amarelo. Se inscreve!",
+   "busca": "overhead wire markers"
+  }
+ ],
+ "status": "novo"
+}
