@@ -27,7 +27,7 @@ jobs:
         env:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
-        run: python bot/buscador.py
+        run: python -u bot/buscador.py
       - name: Salvar
         run: |
           git config user.name "robo-ofertas"

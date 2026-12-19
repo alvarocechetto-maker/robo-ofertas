@@ -25,7 +25,7 @@ def buscar_ml(termo: str) -> list[dict]:
     if not ML_OK:
         return []
     r = requests.get("https://api.mercadolibre.com/sites/MLB/search",
-                     params={"q": termo, "limit": 50}, timeout=30,
+                     params={"q": termo, "limit": 50}, timeout=10,
                      headers={"User-Agent": "achadosdogarimpo-buscador/1.0"})
     if r.status_code in (401, 403):
         print(f"Mercado Livre recusou a busca ({r.status_code}): seguindo só com a Shopee")
@@ -97,12 +97,21 @@ def passa(p: dict) -> bool:
 
 
 def main():
+    global ML_OK
+    inicio = time.time()
     vistos, itens, falhas = set(), [], 0
     total = sum(len(v) for v in TEMAS.values())
     n = 0
+    acabou = False
     for cat, termos in TEMAS.items():
+        if acabou:
+            break
         for termo in termos:
             n += 1
+            if time.time() - inicio > 25 * 60:
+                print("Tempo limite de 25 min: gravando o que já tem")
+                acabou = True
+                break
             if n > 1:
                 time.sleep(3)
             try:
@@ -110,7 +119,8 @@ def main():
                 try:
                     achados += buscar_ml(termo)
                 except Exception as e:
-                    print(f"  ML falhou em '{termo}': {e}")
+                    ML_OK = False
+                    print(f"  ML falhou em '{termo}': {e} -> seguindo só com a Shopee")
             except Exception as e:
                 falhas += 1
                 print(f"[{n}/{total}] falhou '{termo}': {e}")

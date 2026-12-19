@@ -39,6 +39,8 @@
   .loja{position:absolute;top:8px;left:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;color:#fff}
   .loja.sh{background:#ee4d2d}.loja.ml{background:#ffe600;color:#2d3277}
   .melhor{position:absolute;top:8px;right:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;background:#25d366;color:#0b2e17}
+  .shein{display:none;align-items:center;justify-content:space-between;gap:10px;background:#111;color:#fff;border-radius:14px;padding:12px 14px;margin:0 0 12px;text-decoration:none;font-size:.9rem}
+  .shein b{font-size:.95rem}.shein span.go{background:#fff;color:#111;border-radius:8px;padding:7px 10px;font-weight:800;font-size:.8rem;white-space:nowrap}
   .vazio{background:#fff;border-radius:14px;padding:18px;text-align:center;color:#456;margin:6px 0 14px}
   .pedido{background:#fff;border-radius:16px;padding:18px;margin-top:22px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
   .pedido h2{font-size:1.08rem;color:#0f4c4a;margin-bottom:6px}
@@ -57,7 +59,7 @@
 <header>
   <img src="/links/logo.jpg" alt=""> 
   <h1>Buscador do Achados do Garimpo</h1>
-  <p>Ache o que você precisa para casa só entre produtos bem avaliados, na Shopee e no Mercado Livre. O menor preço da busca aparece em destaque.</p>
+  <p>Ache o que você precisa para casa só entre produtos bem avaliados, na Shopee e no Mercado Livre, e procure também na Shein. O menor preço da busca aparece em destaque.</p>
   <form class="busca" id="f" role="search">
     <input id="q" type="search" placeholder="Ex.: organizador de gaveta, mop, panela…" autocomplete="off" aria-label="O que você procura?">
     <button type="submit">Buscar</button>
@@ -79,6 +81,7 @@
     </span>
   </div>
   <div id="vazio" class="vazio" hidden></div>
+  <a class="shein" id="shein" target="_blank" rel="nofollow sponsored noopener"><span>Procure também na <b>SHEIN</b><br><small id="sheinq"></small></span><span class="go">Ver na Shein ›</span></a>
   <div class="grade" id="grade"></div>
   <button class="mais" id="mais" hidden>Ver mais</button>
 
@@ -135,6 +138,7 @@ function render(reset){
     <div class="info">${x.m==="sh"?`★ ${x.r.toFixed(1)} · ${x.v>=1000?(x.v/1000).toFixed(x.v>=10000?0:1).replace(".",",")+" mil":x.v} vendidos`:"Loja oficial ou catálogo"}${x.d?` · ${x.d}% off`:""}</div>
     <a class="btn" href="${x.l}" target="_blank" rel="nofollow sponsored noopener">Ver na loja</a></div></div>`).join("");
   $("mais").hidden=r.length<=vis;
+  const sh=$("shein"); if(q){sh.style.display="flex";sh.href="https://br.shein.com/pdsearch/"+encodeURIComponent(q)+"/?url_from=affiliate_koc_4057845975";$("sheinq").textContent="“"+q+"” na loja da Shein"}else sh.style.display="none";
   if(q&&!r.length)$("ptxt").value=q;
 }
 function chips(){
