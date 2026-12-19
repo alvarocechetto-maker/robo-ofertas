@@ -48,7 +48,10 @@ select net.http_post(
    - enviado: pronto; link https://youtube.com/shorts/<video_id>. Se `error` falar só da capa, o vídeo está certo.
    - enviando por mais de 5 min, ou incerto: o vídeo PODE ter subido. NÃO repita nem use o vidIQ; avise o dono.
    - erro: não subiu. Corrija e repita com o mesmo slug, ou use 3B. Se nem criou linha, veja o motivo em net._http_response.
-4. Dar permissão a um canal (só o dono): https://pprdajddyxsvywgfayjj.supabase.co/functions/v1/yt-oauth?publicar=1
+4. Consultar agenda ou trocar capa de vídeo já enviado: mesma chamada para `functions/v1/yt-ajuste` com body
+   `{"channel_id": "<ID>", "consultar": ["<video_id>"]}` (devolve privacidade e publishAt) ou
+   `{"channel_id": "<ID>", "capas": [{"id": "<video_id>", "url": "<jpg público até 2 MB>"}]}`. Resposta em net._http_response.
+5. Dar permissão a um canal (só o dono): https://pprdajddyxsvywgfayjj.supabase.co/functions/v1/yt-oauth?publicar=1
 
 ### 3B. Reserva: vidIQ
 - `vidiq_social_account_list` → platformAccountId do canal (YouTube PuraMente = UChvlTWPViq00c9KM21w0Y9w).

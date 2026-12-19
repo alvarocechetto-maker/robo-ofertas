@@ -57,3 +57,12 @@
 - Só pelo título (arquivos no computador do dono): fracos = mamutes, Torre Eiffel, dança de 1518, tubarão, gelo de 1 kg, raios. Alterar depende da aprovação do dono.
 - Golfinho: refazer a abertura com "ELE COME VÔMITO". Pendente: falta o arquivo original. Não gravar links assinados do Canva neste repositório (público).
 - Saara verde: 1.125 views em ~12 h (16/12), melhor início desde 13/12. Um caso só.
+
+### 18/12 (noite) — capas que chocam em todos os vídeos (pedido do dono, "execute tudo")
+- 32 capas trocadas pela função yt-ajuste (nosso app): 3 a 5 palavras enormes, palavra-chave em faixa amarela, quadro limpo do animal/cena. Arquivos e lista em estudio/curiosidades/capas/ (gerador: estudio/capas.py, workflow "Capas").
+- Mantidas: golfinho (capa do dono no Canva), elevador (já forte), polvo, vombate, Saturno e cocô de 700 mil anos (sem clipe grátis do assunto; capa antiga continua).
+- As capas antigas eram quadros do meio do vídeo com texto pequeno ou cortado ("NO CENTRO DA", "MAMUTES,").
+- Lagarta (19/12 18:00): título trocado para "Essa lagarta se veste com pedaços de cadáveres 🐛💀 #shorts #curiosidades" e capa "ELA VESTE CADÁVERES" (exemplo de gancho dado pelo dono).
+- Tubarão de 400 anos (i5LlhWGVN7M) saiu em 18/12 18:00 (estava programado; a tabela do app só atualiza de manhã).
+- Agenda confirmada no YouTube: 19 lagarta, 20 raios, 21 gorilas, 22 espaço, 23 elevador, 24 rena, 25 gelo, 26 mamutes, 27 dança, 28 Eiffel, 29 buraco em chamas, 30 pássaros, 31 champanhe, 01/01 melaço, 02/01 formiga, 05/01 buraco negro.
+- Próximos Shorts: o render gera a capa sozinho a partir do campo "capa" do roteiro.
