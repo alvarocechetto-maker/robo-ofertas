@@ -1,0 +1,17 @@
+{
+  "name": "Buscador do Achados do Garimpo",
+  "short_name": "Achados",
+  "description": "Ache produtos de casa bem avaliados na Shopee, Amazon e Mercado Livre, com o menor preço em destaque.",
+  "lang": "pt-BR",
+  "start_url": "/buscar/?fonte=app",
+  "scope": "/buscar/",
+  "display": "standalone",
+  "background_color": "#0f4c4a",
+  "theme_color": "#0f4c4a",
+  "icons": [
+    {"src": "/buscar/icone-192-any.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/buscar/icone-512-any.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/buscar/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/buscar/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

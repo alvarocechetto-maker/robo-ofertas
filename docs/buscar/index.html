@@ -4,11 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Buscador de achados de casa | Achados do Garimpo</title>
-<meta name="description" content="Procure achados de casa, cozinha, organização e limpeza bem avaliados na Shopee, com o menor preço da busca em destaque. Não achou? Peça que a gente garimpa.">
+<meta name="description" content="Procure achados de casa, cozinha, organização e limpeza bem avaliados na Shopee e na Amazon, com o menor preço da busca em destaque. Não achou? Peça que a gente garimpa.">
 <meta property="og:title" content="Buscador do Achados do Garimpo">
 <meta property="og:description" content="Ache o produto de casa que você precisa, só entre os bem avaliados, com o menor preço em destaque.">
 <meta property="og:image" content="https://ofertas.achadosdogarimpo.com.br/links/logo.jpg">
 <link rel="icon" href="/links/logo.jpg">
+<link rel="manifest" href="/buscar/manifest.webmanifest">
+<meta name="theme-color" content="#0f4c4a">
+<link rel="apple-touch-icon" href="/buscar/icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Achados">
 <link rel="canonical" href="https://ofertas.achadosdogarimpo.com.br/buscar/">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
@@ -53,6 +58,12 @@
   .ok{color:#0e6b3a;font-weight:700}
   .wa{display:block;text-align:center;background:#25d366;color:#0b2e17;text-decoration:none;border-radius:12px;padding:13px;font-weight:800;margin-top:12px}
   .mais{display:block;margin:14px auto 0;background:#fff;border:1px solid #cdd;border-radius:10px;padding:10px 18px;font-weight:700;color:#0f4c4a;cursor:pointer}
+  .app{display:none;max-width:936px;margin:12px auto 0;background:#fff;border:2px solid #f3c331;border-radius:14px;padding:12px 14px;align-items:center;gap:12px}
+  .app img{width:44px;height:44px;border-radius:10px}
+  .app div{flex:1;font-size:.88rem;color:#234;line-height:1.35}
+  .app b{display:block;font-size:.95rem;color:#0f4c4a}
+  .app button{background:#0f4c4a;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .app .x{background:none;color:#789;padding:4px 6px;font-size:1.1rem}
   footer{text-align:center;color:#789;font-size:.75rem;padding:0 16px 30px;line-height:1.5}
 </style>
 </head>
@@ -68,6 +79,11 @@
   <div class="chips" id="chips"></div>
 </header>
 <main>
+  <div class="app" id="app">
+    <img src="/buscar/icone-192.png" alt="">
+    <div><b>Tenha o Achados no seu celular</b><span id="apptxt">Instale grátis, abre como um app, sem loja e sem cadastro.</span></div>
+    <button id="appbtn">Instalar</button><button class="x" id="appx" aria-label="Fechar">✕</button>
+  </div>
   <div class="barra">
     <span id="cont">Carregando…</span>
     <span>
@@ -172,6 +188,25 @@ $("fp").onsubmit=async e=>{
   }catch(_){$("pmsg").hidden=false;$("pmsg").textContent="Não deu para enviar agora. Tente de novo em instantes."}
   b.disabled=false; b.textContent="Pedir garimpo";
 };
+</script>
+<script>
+// App instalável (PWA): sem loja, sem cadastro.
+if("serviceWorker" in navigator)navigator.serviceWorker.register("/buscar/sw.js",{scope:"/buscar/"}).catch(()=>{});
+(function(){
+  const box=document.getElementById("app"),btn=document.getElementById("appbtn"),txt=document.getElementById("apptxt");
+  const instalado=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
+  let fechado=false;try{fechado=localStorage.getItem("ag_app_x")==="1"}catch(_){}
+  if(instalado||fechado)return;
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  let evt=null;
+  addEventListener("beforeinstallprompt",e=>{e.preventDefault();evt=e;box.style.display="flex"});
+  if(ios){box.style.display="flex";btn.textContent="Como instalar";}
+  btn.onclick=async()=>{
+    if(evt){evt.prompt();const r=await evt.userChoice;if(r.outcome==="accepted")box.style.display="none";evt=null;return}
+    if(ios){txt.innerHTML="No Safari, toque em <b style='display:inline'>Compartilhar</b> (o quadrado com a seta) e depois em <b style='display:inline'>Adicionar à Tela de Início</b>.";btn.style.display="none"}
+  };
+  document.getElementById("appx").onclick=()=>{box.style.display="none";try{localStorage.setItem("ag_app_x","1")}catch(_){}};
+})();
 </script>
 </body>
 </html>
