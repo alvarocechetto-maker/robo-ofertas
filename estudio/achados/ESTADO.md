@@ -82,3 +82,9 @@
 - Link próprio sem "afiliou": https://ofertas.achadosdogarimpo.com.br/grupo/ (docs/grupo/index.html redireciona). Usar nas legendas e chamadas daqui em diante.
 - Tráfego pago APROVADO pelo dono (muda a regra antiga "sem anúncio pago"): teste R$ 15/dia por 5 dias, Meta (feed + stories), destino /grupo/. Artes: docs/img/anuncio-grupo-feed.jpg e anuncio-grupo-story.jpg. Adspirer sem cota até 11/01 -> dono cria pelo app.
 - PENDENTE NO PAINEL DO AFILIOU (não dá pela API): as "ofertas automáticas" do 304721 ainda restritas a casa R$ 5-50, e o 304720 ainda tem ofertas automáticas próprias (5/dia). Ajustar no painel: 304721 geral até R$ 300; desligar as do 304720.
+
+## 19/12 20h30 — Conversas unificadas (pedido do dono)
+- O dono tinha duas conversas mexendo no Achados; daqui em diante vale UMA. Fonte da verdade = este ESTADO.md + memória /areas/achados-do-garimpo.md.
+- Direção atual: UM grupo geral (304721, ofertas até R$ 300, 5 em 5 min) + BUSCADOR. Link do grupo sem "afiliou": https://ofertas.achadosdogarimpo.com.br/grupo/ . /entrar agora redireciona para /grupo/.
+- Instagram: bio com um caminho só (grupo); 2º link da bio precisa ser removido pelo dono no app.
+- Canal do WhatsApp (885211) fica como secundário; Threads ainda manda para canal/buscador (ajustar para /grupo/ + buscador se o dono aprovar).
