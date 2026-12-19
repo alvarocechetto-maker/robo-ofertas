@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 85,
+  "proximo_codigo": 86,
   "ofertas": [
+    {
+      "id": "58207663151",
+      "nome": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
+      "preco": 11.99,
+      "preco_original": 26.07,
+      "desconto": 54,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-82626-mm9sym8py58v5c",
+      "link": "https://s.shopee.com.br/6AnQV9hU4y",
+      "vendas": 9814,
+      "nota": 4.8,
+      "loja": "Universo do Lar*",
+      "tema": "air fryer",
+      "codigo": 85,
+      "data": "2026-12-19T18:48:47"
+    },
     {
       "id": "58211424394",
       "nome": "Kit 3 Bolsas Necessaires Washbag Transparente À Prova d’água",
