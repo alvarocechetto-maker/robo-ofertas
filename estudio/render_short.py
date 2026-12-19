@@ -17,7 +17,8 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
      {"fala": "Provérbios dezesseis, trinta e dois:", "legenda": "PROVÉRBIOS 16:32"},
      {"fala": "Inscreva-se ...", "cta": true}
   ],
-  "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo"},
+  "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo",
+          "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}},   # botao: opcional; botão animado com "clique"
   "clipes": ["pexels:18089046", "pexels:15365458", "mixkit:40657", "https://.../x.mp4"],
   (clipes aceita também "foto:<url>" = foto de produto; "tons": "claro" = cores naturais, para vídeos de produto)
   "voz": "edge:pt-BR-AntonioNeural"   ou   "https://... .mp3" (narração pronta; legendas por pausas),
@@ -378,6 +379,26 @@ def small(d, s, y, col=GOLD, size=38):
     d.text(((W - tw(d, s, f)) / 2, y), s, font=f, fill=col, stroke_width=4, stroke_fill=(0, 0, 0))
 
 
+def botao(d, txt, y, age):
+    """Botão vermelho de inscrição: entra crescendo, leva um "clique" e vira cinza com "INSCRITO"."""
+    if age < 0:
+        return
+    clicou = age >= 1.4
+    esc = min(1, age / 0.25) * (0.9 if 1.2 <= age < 1.4 else 1)
+    label = txt["feito"] if clicou and txt.get("feito") else txt["texto"]
+    f = font(max(10, int(64 * esc)), b"Black")
+    w, h = tw(d, label, f) + int(110 * esc), int(118 * esc)
+    x0, y0 = (W - w) / 2, y + (118 - h) / 2
+    cor = (90, 90, 90) if clicou and txt.get("feito") else (230, 33, 23)
+    d.rounded_rectangle((x0 + 6, y0 + 8, x0 + w + 6, y0 + h + 8), h // 2, fill=(0, 0, 0, 150))
+    d.rounded_rectangle((x0, y0, x0 + w, y0 + h), h // 2, fill=cor, outline=(255, 255, 255), width=5)
+    b = d.textbbox((0, 0), label, font=f)
+    d.text(((W - (b[2] - b[0])) / 2 - b[0], y0 + (h - (b[3] - b[1])) / 2 - b[1]), label, font=f, fill=WHITE)
+    if 0.8 <= age < 1.6:  # mãozinha/cursor tocando o botão
+        cx, cy = x0 + w * 0.72, y0 + h * 0.62 + (1.2 - min(age, 1.2)) * 60
+        d.ellipse((cx - 26, cy - 26, cx + 26, cy + 26), fill=(255, 255, 255, 220), outline=(0, 0, 0), width=4)
+
+
 def wrap(toks, f, d, maxw=820):
     lines, cur = [], []
     for t in toks:
@@ -451,6 +472,9 @@ class Legendas:
             y = draw_lines(d, [cta["texto"].split()], 905 if self.r.get("sincronizar") else 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
             if cta.get("sub"):
                 small(d, cta["sub"], y + 20, WHITE)
+                y += 70
+            if cta.get("botao"):
+                botao(d, cta["botao"], y + 50, t - self.cta_start)
             return img
         act = [c for c in self.chunks if c[0]["cs"] <= t < c[0]["ce"]]
         if act:
@@ -516,7 +540,9 @@ def renderizar(arq):
     cta = r.get("cta") or {}
     versoes = {"": cta.get("youtube"), "_tiktok": cta.get("tiktok") or cta.get("youtube")}
     for suf, txt in versoes.items():
-        cc = {"texto": txt, "sub": cta.get("sub")} if txt else None
+        bt = (cta.get("botao") or {}).get("tiktok" if suf else "youtube")
+        cc = {"texto": txt, "sub": cta.get("sub"),
+              "botao": {"texto": bt, "feito": "SEGUINDO" if suf else "INSCRITO"} if bt else None} if txt else None
         mudo = tmp / f"v{suf}.mp4"
         queimar(tmp / "bg.mp4", mudo, leg, dur, cc)
         sh("ffmpeg", "-loglevel", "error", "-y", "-i", str(mudo), "-i", str(voz_wav), "-i", str(tmp / "musica.wav"),

@@ -56,7 +56,11 @@
  "cta": {
   "youtube": "MANDA PRA AMIGA",
   "tiktok": "MANDA PRA AMIGA",
-  "sub": "que faria isso por você"
+  "sub": "que faria isso por você",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
  },
  "clipes": [
   "pexels:4108555",
