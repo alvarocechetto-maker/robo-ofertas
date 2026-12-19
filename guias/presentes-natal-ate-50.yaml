@@ -1,0 +1,48 @@
+slug: presentes-natal-ate-50
+publicar_a_partir: 2026-12-19
+titulo: "Presentes de Natal até R$ 50 na Shopee: os mais vendidos e bem avaliados (atualizado todo dia)"
+titulo_curto: "Presentes até R$ 50"
+descricao: "Ideias de presente de Natal e amigo secreto até R$ 50, só com produtos bem avaliados e muito vendidos na Shopee, com preço atualizado todo dia."
+categoria: "Casa e Cozinha"
+
+buscas:
+  - presente amigo secreto
+  - kit presente feminino
+  - presente masculino criativo
+  - garrafa térmica
+  - luminária decorativa
+filtros:
+  incluir: []
+  excluir: ["infantil", "bebê", "bebe", "brinquedo", "erótic", "erotic", "sex", "arma", "faca", "suplemento", "remédio", "remedio", "réplica", "replica"]
+  nota_minima: 4.7
+  vendas_minimas: 1000
+  preco_minimo: 15
+  preco_maximo: 50
+quantidade: 10
+
+introducao: |
+  Presente bom não precisa ser caro. Separamos ideias de **até R$ 50** para Natal e amigo
+  secreto, só com produtos de **nota 4,7 ou mais** e **pelo menos 1.000 unidades vendidas**.
+  A lista é atualizada todo dia, então os preços são os mais recentes.
+
+como_escolher:
+  - titulo: "Confira o prazo de entrega"
+    texto: |
+      Perto do Natal, o frete demora mais. Veja a **data estimada de entrega** no anúncio antes
+      de comprar e prefira vendedores do Brasil, que costumam entregar mais rápido.
+  - titulo: "Presente útil agrada mais"
+    texto: |
+      Garrafa térmica, organizador, luminária e itens de cozinha costumam agradar quase todo
+      mundo, porque a pessoa usa no dia a dia.
+  - titulo: "Leia as avaliações com foto"
+    texto: |
+      As fotos de quem já comprou mostram o tamanho e a cor de verdade, que nem sempre são
+      iguais às fotos do anúncio.
+
+perguntas:
+  - pergunta: "Dá tempo de chegar antes do Natal?"
+    resposta: "Depende do vendedor e da sua cidade. A data estimada aparece no anúncio antes de finalizar a compra; se não der, vale como presente de Ano Novo."
+  - pergunta: "Qual o valor ideal para amigo secreto?"
+    resposta: "O mais comum fica entre R$ 30 e R$ 50, faixa em que esta lista se concentra."
+
+relacionados: [organizadores-casa, utensilios-cozinha-baratos]

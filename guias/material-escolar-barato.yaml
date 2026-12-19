@@ -1,0 +1,48 @@
+slug: material-escolar-barato
+publicar_a_partir: 2026-12-19
+titulo: "Material escolar barato na Shopee 2027: kits e itens mais bem avaliados (atualizado todo dia)"
+titulo_curto: "Material escolar barato"
+descricao: "Material escolar barato e bem avaliado na Shopee para a volta às aulas de 2027: cadernos, estojos, mochilas e kits, com preço atualizado todo dia."
+categoria: "Casa e Cozinha"
+
+buscas:
+  - material escolar kit
+  - caderno universitário
+  - estojo escolar
+  - mochila escolar
+  - kit canetas marca texto
+filtros:
+  incluir: ["caderno", "estojo", "mochila", "caneta", "lápis", "lapis", "marca texto", "escolar", "fichário", "fichario", "borracha", "apontador"]
+  excluir: ["réplica", "replica", "erótic", "erotic"]
+  nota_minima: 4.7
+  vendas_minimas: 500
+  preco_minimo: 5
+  preco_maximo: 150
+quantidade: 10
+
+introducao: |
+  A lista de material escolar pesa no começo do ano. Comprar com antecedência e comparar
+  preço faz diferença. Aqui ficam só itens com **nota 4,7 ou mais** e **pelo menos 500
+  unidades vendidas**, atualizados todo dia.
+
+como_escolher:
+  - titulo: "Leve a lista da escola"
+    texto: |
+      Compre primeiro o que a lista pede, na quantidade certa. Itens "a mais" de kits grandes
+      muitas vezes ficam parados.
+  - titulo: "Mochila: costas e alças"
+    texto: |
+      Prefira alças largas e acolchoadas e costas com espuma. Com o material dentro, a mochila
+      não deve passar de cerca de 10% do peso da criança, como orientam pediatras.
+  - titulo: "Kit ou avulso"
+    texto: |
+      Kits de canetas, lápis e marca-texto costumam sair mais baratos por unidade. Cadernos e
+      mochila vale comparar avulsos.
+
+perguntas:
+  - pergunta: "Quando comprar o material escolar?"
+    resposta: "Quanto antes, melhor: em janeiro a procura aumenta e o frete pode demorar mais."
+  - pergunta: "Material da Shopee é bom?"
+    resposta: "Depende do vendedor. Os desta lista têm nota alta e muitas vendas; leia as avaliações com foto antes de comprar."
+
+relacionados: [organizadores-casa]
