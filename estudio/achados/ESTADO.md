@@ -97,3 +97,8 @@
 - Threads: bio nova ("Entre no grupo grátis de ofertas no WhatsApp"), link 1 = grupo (/grupo/), link 2 = buscador. Link do canal removido.
 - Tarefa de posts no Threads (trig_014D6xs3G8YFRSPkfeGx21ou) agora divulga /grupo/, ofertas gerais até R$ 300.
 - Conferidas: abastecer, alerta, gestor e pedidos já usam /grupo/ ou o buscador; nenhuma usa afiliou.pro nem o link do canal.
+
+## 19/12 21h — página de ofertas (ofertas.achadosdogarimpo.com.br) com preços conferidos
+- Nova etapa `python bot/main.py atualizar` + workflow atualizar-pagina.yml (6h, 12h, 18h e 0h): confere na Shopee (itemId) cada oferta da página; esgotado ou sem desconto (<10%) sai (campo "fora"); preço mudado é atualizado e a arte refeita. Trava: se >60% sairiam, não altera nada.
+- 1ª rodada: 64 conferidas, 20 preços atualizados, 4 retiradas (2 pisca-pisca, grill Fama, escova Britânia).
+- Corrigido: a limpeza de docs/img apagava artes de divulgação (story-grupo-convite etc.); agora só apaga artes numeradas de oferta.
