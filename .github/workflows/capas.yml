@@ -1,0 +1,37 @@
+name: Capas (thumbnails dos Shorts)
+
+on:
+  push:
+    paths: ["estudio/*/capas/lista.json", "estudio/capas.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estudio
+  cancel-in-progress: false
+
+jobs:
+  capas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install requests Pillow numpy edge-tts yt-dlp
+      - name: Gerar capas
+        run: for l in estudio/*/capas/lista.json; do python estudio/capas.py "$l"; done
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add estudio/*/capas
+          git diff --cached --quiet || git commit -m "Capas geradas"
+          git pull --rebase -X theirs
+          git push
