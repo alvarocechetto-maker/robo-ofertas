@@ -19,6 +19,7 @@ Jogo: https://ze-palito-na-selva.vercel.app (link clicável no perfil do canal, 
 | 4 | A corrida do pôr do sol | 04/01 10:00 | (ver Studio) |
 | 5 | O tesouro do Vovô | 11/01 10:00 | https://youtube.com/shorts/f1XiOybUjPM |
 | — | Como jogar o jogo do Zé (tutorial) | público 15/12 | https://youtube.com/shorts/hl9RvoEyIkQ |
+| Natal | Zé Palito e a Guerra de Neve ⛄🎄 (36 s, fim leva à fase de Natal do jogo: /natal) | 20/12 10:00 | https://youtube.com/shorts/x9iay6CMI9g |
 Os 5 vídeos do formato antigo ("Vamos juntos?") estão privados: não mexer.
 
 ## REESTRUTURAÇÃO (16/12) — vale acima do formato antigo
@@ -31,7 +32,8 @@ Base: estudos dos canais infantis (Bento e Totó, Booba, Turma da CapiMara — v
 6. TEMAS SAZONAIS: Natal (Zé e a estrela perdida na selva) e Férias/praia (Zé e o tesouro na areia), como no Pipo.
 
 ## PENDÊNCIAS
-- [ ] Dono autorizar o canal no nosso app (link acima).
+- [ ] Capa própria recusada pelo YouTube (403: canal sem verificação por telefone). O dono verifica em youtube.com/verify; depois trocar com yt-ajuste (saida/natal-guerra-de-neve_capa.jpg).
+- [x] Dono autorizou o canal no nosso app em 19/12 (can_upload true).
 - [ ] Publicar a temporada completa (público, made_for_kids true, categoria 1, capa capa-temporada.jpg).
 - [ ] Trocar os eps 2–5 programados pelas versões v2 (sem vinheta) e o ep 1 público pela v2 (antigo → privado). Precisa do Studio ou de uma função de atualização de visibilidade no app (deploy bloqueado pelo modo automático em 16/12; pedir aprovação ao dono).
 - [ ] Criar a playlist e trocar os títulos para o padrão novo.
