@@ -16,3 +16,19 @@ Postar SEMPRE como a página, nunca pelo perfil pessoal do dono. No máximo 1 po
 | BAZAR ONLINE LAGUNA E REGIÃO... | 5,9 mil | ler regras |
 
 Post modelo (com imagem das ofertas): "Achados de casa até R$ 50 que chegam aqui no litoral 🛒 3 opções de hoje com preço conferido: ... Quem quiser receber todo dia, tem grupo grátis no WhatsApp: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)". Nunca inventar experiência pessoal ou depoimento.
+
+## Grupos nacionais (entrou em 19/12/2026, 00h)
+Achadinhos da Shopee (público já procura ofertas; ler regras: muitos aceitam link de afiliado):
+| Achadinhos da shoppe | 173 mil |
+| ACHADINHOS DA SHOPEE 2.0 | 56 mil |
+| achadinhos da shopee | 57 mil |
+| 🔥 Achadinhos da SHOPEE 🔥 | 40 mil |
+| Achadinhos da Shopee | 31 mil |
+Casa e cozinha:
+| Achadinhos de Casa & Decoração | 4,5 mil | tende a aceitar oferta |
+| Utensílios de cozinha | 10 mil | tende a aceitar oferta |
+| Casa, Cozinha e Decoração Tudo para sua casa | 11 mil | tende a aceitar oferta |
+| Utensílios de Casa e Cozinha da Cozinha | 7,2 mil | tende a aceitar oferta |
+| ORGANIZA, DECORA REFORMA E LIMPA A MINHA CASA!! | 1,3 mi | GRUPO DE DICAS: só post de valor (dica de organização com foto), sem link; convite só se a regra permitir |
+| Casinha de idéias | 693 mil | GRUPO DE DICAS: idem |
+Regra extra: grupos nacionais = no máximo 1 post por semana em cada, horários de pico (10h-12h ou 19h-21h), sempre conteúdo útil primeiro.
