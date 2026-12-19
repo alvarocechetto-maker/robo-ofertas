@@ -88,3 +88,12 @@
 - Direção atual: UM grupo geral (304721, ofertas até R$ 300, 5 em 5 min) + BUSCADOR. Link do grupo sem "afiliou": https://ofertas.achadosdogarimpo.com.br/grupo/ . /entrar agora redireciona para /grupo/.
 - Instagram: bio com um caminho só (grupo); 2º link da bio precisa ser removido pelo dono no app.
 - Canal do WhatsApp (885211) fica como secundário; Threads ainda manda para canal/buscador (ajustar para /grupo/ + buscador se o dono aprovar).
+
+## 19/12 20h40 — link único /grupo/ em todas as redes
+- Pedido do dono: o link anunciado em todas as redes é o do grupo geral https://ofertas.achadosdogarimpo.com.br/grupo/ (→ 304721).
+- Site: buscador, 92 páginas de busca, guias, /links e /entrar apontam para /grupo/.
+- Afiliou: rodapé do template Padrão (1344) e boas-vindas (post 521) com /grupo/.
+- Instagram: bio convida ao grupo; link 1 → /grupo/. Falta o dono apagar o 2º link no app (o site não deixa).
+- Threads: bio nova ("Entre no grupo grátis de ofertas no WhatsApp"), link 1 = grupo (/grupo/), link 2 = buscador. Link do canal removido.
+- Tarefa de posts no Threads (trig_014D6xs3G8YFRSPkfeGx21ou) agora divulga /grupo/, ofertas gerais até R$ 300.
+- Conferidas: abastecer, alerta, gestor e pedidos já usam /grupo/ ou o buscador; nenhuma usa afiliou.pro nem o link do canal.
