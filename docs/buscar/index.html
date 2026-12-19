@@ -120,7 +120,7 @@ function filtrar(){
     r=r.map(x=>{const hay=norm(x.n+" "+x.t);let s=0;for(const w of q){const ws=w.replace(/s$/,"");if(hay.includes(ws))s+=hay.includes(" "+ws)?2:1;else return null}return [x,s]}).filter(Boolean).map(([x,s])=>(x._s=s,x));
   }else r.forEach(x=>x._s=0);
   const o=$("ord").value;
-  const peso=x=>(x.v||0)*((x.r||4)-3.5);
+  const peso=x=>(x.v||(x.m==="amz"?800:0))*((x.r||4)-3.5);
   r.sort(o==="preco"?(a,b)=>a.p-b.p:o==="desc"?(a,b)=>b.d-a.d:o==="vend"?(a,b)=>b.v-a.v:(a,b)=>(b._s-a._s)||(peso(b)-peso(a)));
   return r;
 }
