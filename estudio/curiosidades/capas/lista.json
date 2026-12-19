@@ -1,234 +1,90 @@
 [
  {
   "id": "Nmx0r99VOqw",
-  "texto": [
-   "VOCÊ",
-   "[ENCOLHE]",
-   "TODO DIA"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "BdhfYfM5asc",
-  "texto": [
-   "CLEÓPATRA",
-   "PERTO DO",
-   "[IPHONE]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "THOJnB-2aZ0",
-  "texto": [
-   "CÓCEGAS",
-   "EM VOCÊ?",
-   "[IMPOSSÍVEL]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "kFyQOVVTQY4",
-  "texto": [
-   "ESSE LAGO",
-   "[PETRIFICA]",
-   "ANIMAIS"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "yFgAwBps63Q",
-  "texto": [
-   "ILHA NASCEU",
-   "[DO NADA]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "wo55VuMPGgg",
-  "texto": [
-   "OS ANÉIS",
-   "[SUMIRAM]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "LSEVz9JBZS0",
-  "texto": [
-   "ELE TEM",
-   "[3 CORAÇÕES]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "Uux29nM8fh4",
-  "texto": [
-   "1 DIA MAIOR",
-   "[QUE 1 ANO]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "mtDHQHWNhtM",
-  "texto": [
-   "MAIS QUENTE",
-   "[QUE O SOL]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "8ykck280780",
-  "texto": [
-   "GUERRA DE",
-   "[40 MINUTOS]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "svr7viyWOeo",
-  "texto": [
-   "COCÔ EM",
-   "[CUBO]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "pbTL21_PUXs",
-  "texto": [
-   "CHOVE",
-   "[VIDRO]",
-   "DE LADO"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "EwBHPjlCNlQ",
-  "texto": [
-   "ELE VÊ",
-   "[UMA GATA]",
-   "EM TODO ROSTO"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "rmaysJeXyQQ",
-  "texto": [
-   "COCÔ DE",
-   "[700 MIL ANOS]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "AqChhD2p8ZE",
-  "texto": [
-   "E SE A TERRA",
-   "[PARASSE?]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "01Gbgdus-go",
-  "texto": [
-   "CAVAR ATÉ O",
-   "[OUTRO LADO]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "eVNRPIBvtxg",
-  "texto": [
-   "PERDIDO NA",
-   "[AMAZÔNIA]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "RDu2J-3VuR8",
-  "texto": [
-   "PEDRAS QUE",
-   "[ANDAM]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "gViK-HwMNbA",
-  "texto": [
-   "ELA",
-   "[REJUVENESCE]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
   "id": "QRIlDNcDpqM",
-  "texto": [
-   "SAARA COM",
-   "[HIPOPÓTAMOS]"
-  ],
-  "fonte": "yt",
-  "t": 1.0
+  "fonte": "atual"
  },
  {
-  "id": "oIvYklf24WA",
-  "texto": [
-   "OLHO QUE",
-   "[MUDA DE COR]"
-  ],
-  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-24-olho-da-rena.mp4",
-  "t": 1.0
+  "id": "i5LlhWGVN7M",
+  "fonte": "atual"
  },
  {
-  "id": "KDNSBfdDv20",
-  "texto": [
-   "PÁSSAROS",
-   "[EM PÂNICO]"
-  ],
-  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-31-passaros-na-virada.mp4",
-  "t": 1.0
- },
- {
-  "id": "pxJV1tTdtiw",
-  "texto": [
-   "GARRAFAS",
-   "[EXPLODIAM]"
-  ],
-  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-31-champanhe-explicado.mp4",
-  "t": 1.0
- },
- {
-  "id": "qpKBRZye-gg",
-  "texto": [
-   "ARRANCA A",
-   "[PERNA]",
-   "DA AMIGA"
-  ],
-  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-30-formiga-arranca-perna.mp4",
-  "t": 1.0
- },
- {
-  "id": "g02edaNVcD8",
-  "texto": [
-   "PRESO NO",
-   "[ELEVADOR]"
-  ],
-  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-29-e-se-elevador.mp4",
-  "t": 1.0
+  "id": "Jf__A4hRahw",
+  "fonte": "atual"
  }
 ]

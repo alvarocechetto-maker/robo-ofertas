@@ -3,7 +3,7 @@ Capas (thumbnails) verticais 1080x1920 para Shorts já enviados.
 
   python estudio/capas.py estudio/<canal>/capas/lista.json
 
-lista.json: [{"id": "<video_id>", "texto": ["ELE COME", "[VÔMITO]"], "fonte": "yt" | "arquivo:<mp4>" | "busca:<termo mixkit>" | "pexels:<id>",
+lista.json: [{"id": "<video_id>", "texto": ["ELE COME", "[VÔMITO]"], "fonte": "atual" (só baixa a capa atual) | "yt" | "arquivo:<mp4>" | "busca:<termo mixkit>" | "pexels:<id>",
               "t": 1.5 (segundo do quadro; opcional), "feito": false}]
   - Linha entre [ ] sai em faixa amarela com letra preta; as outras, brancas com contorno preto.
   - Itens com "feito": true são pulados.
@@ -110,7 +110,9 @@ def main(lista):
         try:
             mp4 = None
             img = None
-            if fonte == "yt":
+            if fonte == "atual":
+                img = foto_yt(vid)
+            elif fonte == "yt":
                 mp4 = video_yt(vid, tmp)
                 if not mp4:
                     img = foto_yt(vid)
@@ -124,6 +126,9 @@ def main(lista):
                 img = quadro(mp4, it.get("t", 1.0), tmp / "q.jpg")
             if img is None:
                 print("  sem imagem:", vid)
+                continue
+            if not it.get("texto"):  # só baixa a capa atual, para revisar
+                img.save(pasta / f"{vid}_atual.jpg", quality=88)
                 continue
             compor(img, it["texto"], pasta / f"{vid}.jpg")
         except Exception as e:  # noqa
