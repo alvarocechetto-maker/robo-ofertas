@@ -233,7 +233,7 @@
   "fonte": "busca:lightning#1",
   "t": 4.2,
   "cx": 0.7,
-  "feito": false
+  "feito": true
  },
  {
   "id": "2BinzVtu874",
@@ -263,7 +263,7 @@
   ],
   "fonte": "busca:ice",
   "t": 2,
-  "feito": false
+  "feito": true
  },
  {
   "id": "8qibhQJYFQM",
@@ -284,7 +284,7 @@
   ],
   "fonte": "busca:people dancing",
   "t": 2,
-  "feito": false
+  "feito": true
  },
  {
   "id": "8W9oWQxKpxg",
@@ -295,7 +295,7 @@
   "fonte": "busca:eiffel tower",
   "t": 6.9,
   "cx": 0.88,
-  "feito": false
+  "feito": true
  },
  {
   "id": "ueznlCSDaPE",
