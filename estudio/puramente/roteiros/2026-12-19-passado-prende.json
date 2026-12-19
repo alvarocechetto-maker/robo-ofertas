@@ -1,0 +1,32 @@
+{
+ "titulo": "O passado ainda prende você #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nO passado ainda prende você.\n\n\"Tudo o que você quer alcançar por caminhos longos, pode ter agora, se deixar todo o passado para trás, confiar o futuro à providência e viver o presente com piedade e justiça.\" — Marco Aurélio, Meditações 12.1 (paráfrase)\n\n\"Não vos lembreis das coisas passadas, nem considereis as antigas. Eis que faço uma coisa nova.\" — Isaías 43:18-19 (Almeida Corrigida Fiel)\n\nPrática para hoje: quando aquela lembrança voltar, troque-a por um passo à frente.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "tags": ["estoicismo", "passado", "Marco Aurélio", "Isaías 43:18", "recomeçar", "fé", "mentalidade", "PuraMente"],
+ "marca": "PURAMENTE",
+ "gancho": ["O PASSADO", "AINDA", "PRENDE VOCÊ"],
+ "cores": {"vermelho": ["passado", "prende", "doeu", "erro"], "dourado": ["você", "presente", "nova", "frente"]},
+ "frases": [
+  {"fala": "O passado ainda prende você."},
+  {"fala": "Você repete aquela conversa na cabeça."},
+  {"fala": "O erro antigo. A frase que doeu."},
+  {"fala": "Marco Aurélio ensinou: deixe todo o passado para trás e viva o presente.", "rotulo": "— MARCO AURÉLIO"},
+  {"fala": "Isaías quarenta e três, dezoito e dezenove:", "legenda": "ISAÍAS 43:18-19"},
+  {"fala": "Não vos lembreis das coisas passadas. Eis que faço uma coisa nova."},
+  {"fala": "Hoje, troque a lembrança por um passo à frente."},
+  {"fala": "Manda no WhatsApp pra quem precisa ouvir isso.", "cta": true}
+ ],
+ "cta": {"youtube": "MANDA NO WHATSAPP", "tiktok": "MANDA PRA ALGUÉM", "sub": "pra quem precisa ouvir isso"},
+ "clipes": [
+  "mixkit:35426",
+  "mixkit:2846",
+  "mixkit:28096",
+  "mixkit:34041",
+  "mixkit:30976",
+  "mixkit:4397",
+  "mixkit:52452",
+  "mixkit:41574",
+  "mixkit:33968"
+ ],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
