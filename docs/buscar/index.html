@@ -60,7 +60,7 @@
 <header>
   <img src="/links/logo.jpg" alt=""> 
   <h1>Buscador do Achados do Garimpo</h1>
-  <p>Ache o que você precisa para casa só entre produtos bem avaliados da Shopee, e procure também na Shein. O menor preço da busca aparece em destaque.</p>
+  <p>Ache o que você precisa para casa só entre produtos bem avaliados da Shopee e do Mercado Livre, e procure também na Shein. O menor preço da busca aparece em destaque.</p>
   <form class="busca" id="f" role="search">
     <input id="q" type="search" placeholder="Ex.: organizador de gaveta, mop, panela…" autocomplete="off" aria-label="O que você procura?">
     <button type="submit">Buscar</button>
@@ -120,7 +120,7 @@ function filtrar(){
     r=r.map(x=>{const hay=norm(x.n+" "+x.t);let s=0;for(const w of q){const ws=w.replace(/s$/,"");if(hay.includes(ws))s+=hay.includes(" "+ws)?2:1;else return null}return [x,s]}).filter(Boolean).map(([x,s])=>(x._s=s,x));
   }else r.forEach(x=>x._s=0);
   const o=$("ord").value;
-  const peso=x=>x.m==="ml"?2000:x.v*(x.r-3.5);
+  const peso=x=>(x.v||0)*((x.r||4)-3.5);
   r.sort(o==="preco"?(a,b)=>a.p-b.p:o==="desc"?(a,b)=>b.d-a.d:o==="vend"?(a,b)=>b.v-a.v:(a,b)=>(b._s-a._s)||(peso(b)-peso(a)));
   return r;
 }
@@ -136,7 +136,7 @@ function render(reset){
     <img loading="lazy" src="${x.i}" alt="">
     <div class="c"><div class="nm">${x.n.replace(/[<>&]/g,"")}</div>
     <div><span class="pr">${brl(x.p)}</span>${x.o&&x.o>x.p?`<span class="de">${brl(x.o)}</span>`:""}</div>
-    <div class="info">${x.m==="sh"?`★ ${x.r.toFixed(1)} · ${x.v>=1000?(x.v/1000).toFixed(x.v>=10000?0:1).replace(".",",")+" mil":x.v} vendidos`:"Loja oficial ou catálogo"}${x.d?` · ${x.d}% off`:""}</div>
+    <div class="info">${x.r?`★ ${x.r.toFixed(1)}`:""}${x.v?` · ${x.v>=1000?(x.v/1000).toFixed(x.v>=10000?0:1).replace(".",",")+" mil":x.v} vendidos`:""}${x.d?` · ${x.d}% off`:""}</div>
     <a class="btn" href="${x.l}" target="_blank" rel="nofollow sponsored noopener">Ver na loja</a></div></div>`).join("");
   $("mais").hidden=r.length<=vis;
   const sh=$("shein"); if(q){sh.style.display="flex";sh.href="https://br.shein.com/pdsearch/"+encodeURIComponent(q)+"/?url_from=affiliate_koc_4057845975";$("sheinq").textContent="“"+q+"” na loja da Shein"}else sh.style.display="none";
@@ -147,8 +147,9 @@ function chips(){
   $("chips").innerHTML=['<button data-c="" class="on">Tudo</button>',...cats.map(c=>`<button data-c="${c}">${c}</button>`)].join("");
   $("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;[...$("chips").children].forEach(x=>x.classList.toggle("on",x===b));render(true)};
 }
-fetch("produtos.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
-  ITENS=d.itens; $("atu").textContent="Lista atualizada em "+d.atualizado+".";
+Promise.all([fetch("produtos.json",{cache:"no-cache"}).then(r=>r.json()),
+  fetch("produtos_ml.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{itens:[]}).catch(()=>({itens:[]}))]).then(([d,ml])=>{
+  ITENS=d.itens.concat((ml.itens||[]).map(x=>(x.m="ml",x))); $("atu").textContent="Lista atualizada em "+d.atualizado+".";
   chips(); const u=new URLSearchParams(location.search).get("q"); if(u)$("q").value=u; render(true);
 }).catch(()=>{$("cont").textContent="Não deu para carregar a lista agora. Tente de novo em instantes."});
 $("f").onsubmit=e=>{e.preventDefault();render(true);const q=$("q").value.trim();history.replaceState(null,"",q?"?q="+encodeURIComponent(q):location.pathname)};
