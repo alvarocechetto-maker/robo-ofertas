@@ -74,3 +74,11 @@
 - Bio trocada pelo site (19/12 20h): "Achadinhos de casa até 50 reais / Bem avaliados e com preço conferido / Mande GRUPO no direct e receba o link / Canal grátis no WhatsApp abaixo". O site recusa salvar bio com emoji; sem emoji salva.
 - FÓRMULA dos vídeos (vale a partir do próximo): abrir SEMPRE com a mesma assinatura visual de 1 s (mãos + texto "ACHADO DO GARIMPO" em amarelo) para o público reconhecer o perfil como reconhece um rosto; gancho de problema no mesmo quadro; legenda termina com "Mande GRUPO no direct".
 - Não seguir de volta para ganhar seguidor (seguidor por reciprocidade não entra no grupo).
+
+## 19/12 20h20 — Um grupo só, ofertas gerais até R$ 300, a cada 5 min (decisões do dono)
+- Grupo único = Afiliou 304721 (o que tem mais gente), renomeado no WhatsApp para "Achados do Garimpo 🛒 Ofertas e Cupons", descrição nova. Link de entrada (conjunto 63) aponta para ele. Grupo 304720 aposentado (nenhuma tarefa publica nele).
+- Nicho: ofertas GERAIS até R$ 300 (não mais casa até R$ 50). Ritmo: 1 a cada 5 min (mínimo do Afiliou), 08:00-22:00, até 150/dia — pedido explícito do dono ("menor tempo possível").
+- Tarefa nova "Achados: abastecer o grupo geral" (6h37, 9h37, 12h37, 15h37, 18h37) mantém ~45 ofertas na fila. Alerta diário e gestor atualizados para 304721.
+- Link próprio sem "afiliou": https://ofertas.achadosdogarimpo.com.br/grupo/ (docs/grupo/index.html redireciona). Usar nas legendas e chamadas daqui em diante.
+- Tráfego pago APROVADO pelo dono (muda a regra antiga "sem anúncio pago"): teste R$ 15/dia por 5 dias, Meta (feed + stories), destino /grupo/. Artes: docs/img/anuncio-grupo-feed.jpg e anuncio-grupo-story.jpg. Adspirer sem cota até 11/01 -> dono cria pelo app.
+- PENDENTE NO PAINEL DO AFILIOU (não dá pela API): as "ofertas automáticas" do 304721 ainda restritas a casa R$ 5-50, e o 304720 ainda tem ofertas automáticas próprias (5/dia). Ajustar no painel: 304721 geral até R$ 300; desligar as do 304720.
