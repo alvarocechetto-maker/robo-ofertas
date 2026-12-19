@@ -273,10 +273,10 @@ def preparar(buscar, fotos=None):
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")
 
     # página mostra só as mais recentes; apaga artes antigas
-    na_pagina = estado["ofertas"][:MAX_NA_PAGINA]
+    na_pagina = [o for o in estado["ofertas"] if not o.get("fora")][:MAX_NA_PAGINA]
     manter = {f"{o['codigo']}.jpg" for o in na_pagina} | {f"{o['codigo']}_story.jpg" for o in na_pagina}
     for arq in (DOCS / "img").glob("*.jpg"):
-        if arq.name not in manter:
+        if arq.name not in manter and arq.stem.split("_")[0].isdigit():  # só artes de oferta
             arq.unlink()
     # guarda só os 10 Reels mais recentes (economiza espaço no repositório)
     reels = sorted((DOCS / "reels").glob("*.mp4"), key=lambda f: int(f.stem)) if (DOCS / "reels").exists() else []
@@ -452,6 +452,85 @@ def publicar_tiktok():
             print(f"AVISO: TikTok não publicou: {e}")
 
 
+ITEM_QUERY = """
+query Item($itemId: Int64) {
+  productOfferV2(itemId: $itemId, page: 1, limit: 1) {
+    nodes { itemId productName price priceMin priceMax priceDiscountRate imageUrl offerLink sales ratingStar shopName }
+  }
+}
+"""
+
+
+def atualizar_pagina():
+    """Confere na Shopee o preço de cada oferta da página de links (ofertas.achadosdogarimpo.com.br).
+    Produto que saiu do ar ou ficou sem desconto sai da página; preço mudado é atualizado (e a arte refeita)."""
+    import shopee
+    cfg, estado = carregar_cfg(), carregar_estado()
+    agora = datetime.now()
+    visiveis, conferidas, tiradas, mudadas = 0, 0, 0, 0
+    for o in estado["ofertas"]:
+        if visiveis >= MAX_NA_PAGINA:
+            break
+        if o.get("fora"):
+            continue
+        try:
+            nodes = None
+            for t in range(3):
+                try:
+                    nodes = shopee.consulta(ITEM_QUERY, {"itemId": int(o["id"])})["productOfferV2"]["nodes"] or []
+                    break
+                except RuntimeError as e:
+                    if t == 2 or ("10000" not in str(e) and "System Error" not in str(e)):
+                        raise
+                    time.sleep(3 + t * 4)
+        except Exception as e:  # API instável: mantém como está e segue
+            print(f"AVISO #{o['codigo']}: não conferido ({e})")
+            visiveis += 1
+            continue
+        conferidas += 1
+        time.sleep(0.4)
+        if not nodes:
+            o["fora"] = "indisponivel"; tiradas += 1
+            print(f"#{o['codigo']} fora (indisponível): {o['nome'][:50]}")
+            continue
+        n = shopee.normalizar(nodes[0])
+        if n["desconto"] < 10 or (cfg["preco_maximo"] and n["preco"] > cfg["preco_maximo"]):
+            o["fora"] = "sem_desconto"; tiradas += 1
+            print(f"#{o['codigo']} fora (desconto {n['desconto']}%): {o['nome'][:50]}")
+            continue
+        arte = DOCS / "img" / f"{o['codigo']}.jpg"
+        mudou = abs(n["preco"] - o["preco"]) >= 0.01 or n["desconto"] != o["desconto"]
+        if mudou:
+            mudadas += 1
+            print(f"#{o['codigo']}: R$ {o['preco']} -> R$ {n['preco']} ({n['desconto']}%)")
+            for k in ("preco", "preco_original", "desconto", "vendas", "nota"):
+                o[k] = n[k]
+            if n.get("link"):
+                o["link"] = n["link"]
+        o["conferido"] = agora.isoformat(timespec="seconds")
+        if mudou or not arte.exists():
+            try:
+                imagem.gerar(o, o["codigo"], cfg["nome_loja"], arte)
+                imagem.gerar_story(arte, o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", cfg["pagina_links"])
+            except Exception as e:
+                print(f"AVISO #{o['codigo']}: arte não refeita ({e})")
+                if not arte.exists():
+                    o["fora"] = "sem_arte"; tiradas += 1
+                    continue
+        visiveis += 1
+    if conferidas >= 10 and tiradas > conferidas * 0.6:
+        raise SystemExit(f"Seguranca: {tiradas} de {conferidas} sairiam da pagina; nada foi alterado.")
+    na_pagina = [o for o in estado["ofertas"] if not o.get("fora")][:MAX_NA_PAGINA]
+    manter = {f"{o['codigo']}.jpg" for o in na_pagina} | {f"{o['codigo']}_story.jpg" for o in na_pagina}
+    for arq in (DOCS / "img").glob("*.jpg"):
+        if arq.name not in manter and arq.stem.split("_")[0].isdigit():
+            arq.unlink()
+    pagina.gerar(na_pagina, cfg, DOCS / "index.html")
+    divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
+    salvar(DADOS, estado)
+    print(f"Conferidas {conferidas}, preço mudado {mudadas}, tiradas {tiradas}, na página {len(na_pagina)}.")
+
+
 def teste():
     """Simula uma rodada com produtos fictícios e fotos geradas localmente."""
     from PIL import Image, ImageDraw
@@ -479,6 +558,8 @@ if __name__ == "__main__":
         preparar(lambda p: [shopee.normalizar(x) for x in shopee.buscar(p)])
     elif etapa == "publicar":
         publicar()
+    elif etapa == "atualizar":
+        atualizar_pagina()
     elif etapa == "tiktok":
         publicar_tiktok()
     else:

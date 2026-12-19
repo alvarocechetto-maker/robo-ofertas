@@ -1,6 +1,6 @@
 """Gera a página 'link na bio' (docs/index.html) com as ofertas e seus códigos."""
 import html
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 
@@ -27,7 +27,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
         </div>
       </a>""")
 
-    atualizado = datetime.now().strftime("%d/%m/%Y %H:%M")
+    atualizado = (datetime.utcnow() - timedelta(hours=3)).strftime("%d/%m/%Y %H:%M")
     pagina = f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -71,7 +71,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
 <input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">{''.join(cards)}
 </main>
-<footer>Atualizado em {atualizado} · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
+<footer>Preços conferidos em {atualizado} (podem mudar) · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
   // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
   const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');

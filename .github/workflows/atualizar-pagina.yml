@@ -1,0 +1,37 @@
+name: Conferir preços da página de ofertas
+
+on:
+  schedule:
+    # 19/12/2026: confere preços da página de links 4x por dia (6h, 12h, 18h, 0h de Brasília)
+    - cron: "33 9,15,21,3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar
+  cancel-in-progress: false
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Conferir preços na Shopee e refazer a página
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python bot/main.py atualizar
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Página de ofertas: preços conferidos"
+          git pull --rebase -q || true
+          git push
