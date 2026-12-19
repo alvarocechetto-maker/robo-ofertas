@@ -87,3 +87,4 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Inscritos por mil views: 0,8 na média (4 em 4,8 mil), ainda na fase 1.
 - Fila nova: bolas laranjas no fio de alta tensão ("Por que", 6 cenas) e piso tátil ("NÃO é enfeite | Ep. 4", 5 cenas). O teclado agora anuncia "Amanhã: as bolas laranjas no fio". O para-brisa (pausado) leva o próximo número da série se voltar.
 - Fila depois de hoje: cabo, setinha, micro-ondas, teclado, bolas no fio, piso tátil (6 vídeos).
+- Fotos: as bolas no fio saíram primeiro com um golfista e 2 cenas sem foto, e abrindo com um cone em vez de bola. Corrigido: abre com a bola laranja em close. No piso tátil, a foto com as bolinhas mais visíveis passou para o 1º quadro. Os dois estão renderizados e conferidos.
