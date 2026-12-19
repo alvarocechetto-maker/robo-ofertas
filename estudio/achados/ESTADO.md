@@ -71,6 +71,6 @@
 - Nome do perfil trocado para "Achadinhos de Casa | Ofertas" (busca do Instagram). @ continua o mesmo.
 - Post "Como funciona o Achados do Garimpo" (carrossel de 5 telas) publicado em 19/12: https://www.instagram.com/p/DhJbwWNnEeK/ . O dono precisa FIXAR pelo app (o site não tem a opção).
 - ManyChat: a automação GRUPO agora também responde a comentários nesse post (palavras GRUPO e PROMO). É o único post com comentário automático (limite do plano grátis). Nos outros posts NÃO usar "comente PROMO": use "mande GRUPO no direct".
-- Bio: o site do Instagram recusou salvar ("Ocorreu um problema"). Texto pronto para o dono colar no app: "🏠 Achadinhos de casa até 50 reais / ✅ Bem avaliados, preço conferido / 💬 Mande GRUPO no direct e receba o link / 👇 Canal grátis no WhatsApp". A bio atual ainda diz "Comente PROMO" (só funciona no post do Como funciona).
+- Bio trocada pelo site (19/12 20h): "Achadinhos de casa até 50 reais / Bem avaliados e com preço conferido / Mande GRUPO no direct e receba o link / Canal grátis no WhatsApp abaixo". O site recusa salvar bio com emoji; sem emoji salva.
 - FÓRMULA dos vídeos (vale a partir do próximo): abrir SEMPRE com a mesma assinatura visual de 1 s (mãos + texto "ACHADO DO GARIMPO" em amarelo) para o público reconhecer o perfil como reconhece um rosto; gancho de problema no mesmo quadro; legenda termina com "Mande GRUPO no direct".
 - Não seguir de volta para ganhar seguidor (seguidor por reciprocidade não entra no grupo).
