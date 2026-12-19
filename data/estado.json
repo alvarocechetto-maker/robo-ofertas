@@ -14,7 +14,8 @@
       "loja": "Universo do Lar*",
       "tema": "air fryer",
       "codigo": 85,
-      "data": "2026-12-19T18:48:47"
+      "data": "2026-12-19T18:48:47",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58211424394",
@@ -29,7 +30,8 @@
       "loja": "Cozinha em Casa",
       "tema": "kit maquiagem",
       "codigo": 84,
-      "data": "2026-12-19T12:54:53"
+      "data": "2026-12-19T12:54:53",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "21798200941",
@@ -44,7 +46,8 @@
       "loja": "TOP LOJA ELETRONICO",
       "tema": "fone bluetooth",
       "codigo": 83,
-      "data": "2026-12-19T01:04:51"
+      "data": "2026-12-19T01:04:51",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "19499664683",
@@ -59,7 +62,8 @@
       "loja": "MUNDO DA LELE",
       "tema": "óleo capilar",
       "codigo": 82,
-      "data": "2026-12-18T18:56:55"
+      "data": "2026-12-18T18:56:55",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58220901761",
@@ -74,7 +78,8 @@
       "loja": "Tudo Bom ",
       "tema": "pisca pisca natal",
       "codigo": 81,
-      "data": "2026-12-18T13:03:02"
+      "data": "2026-12-18T13:03:02",
+      "fora": "sem_desconto"
     },
     {
       "id": "22197514607",
@@ -89,7 +94,8 @@
       "loja": "Britânia Oficial",
       "tema": "ventilador",
       "codigo": 80,
-      "data": "2026-12-18T01:05:54"
+      "data": "2026-12-18T01:05:54",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "21899049199",
@@ -104,7 +110,8 @@
       "loja": "STAR BAZAR ECOMMERCE",
       "tema": "fita dupla face",
       "codigo": 79,
-      "data": "2026-12-17T18:54:56"
+      "data": "2026-12-17T18:54:56",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "17240531291",
@@ -119,22 +126,24 @@
       "loja": "Casa_Completa_Enxovais",
       "tema": "jogo de lençol",
       "codigo": 78,
-      "data": "2026-12-17T12:59:43"
+      "data": "2026-12-17T12:59:43",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "20699758504",
       "nome": "Guarda Chuva Automático Abre e Fecha Grande Reforçado Contra Vento Com Proteção Solar Blackout Haste Dupla Cabe na Bolsa",
-      "preco": 32.8,
-      "preco_original": 49.7,
-      "desconto": 34,
+      "preco": 29.9,
+      "preco_original": 49.83,
+      "desconto": 40,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratq-ma319xguvrkp75",
-      "link": "https://s.shopee.com.br/9KkRbmShE3",
-      "vendas": 10017,
+      "link": "https://s.shopee.com.br/4qI7EP9H6h",
+      "vendas": 9099,
       "nota": 4.9,
       "loja": "i8fplmev53",
       "tema": "guarda chuva automático",
       "codigo": 77,
-      "data": "2026-12-17T01:24:38"
+      "data": "2026-12-17T01:24:38",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23299372913",
@@ -149,22 +158,24 @@
       "loja": "Marca Texto e Papel Fotográfico",
       "tema": "percarbonato tira manchas",
       "codigo": 76,
-      "data": "2026-12-16T22:53:59"
+      "data": "2026-12-16T22:53:59",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58264179277",
       "nome": "Jogo De Lençol 400 Fios Micropercal 3 Peças Cama Casal Queen King Solteiro Elástico Toque Macio",
-      "preco": 25.9,
-      "preco_original": 35.0,
-      "desconto": 26,
+      "preco": 29.49,
+      "preco_original": 34.69,
+      "desconto": 15,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtb3g1rx9p1cf5",
-      "link": "https://s.shopee.com.br/8fUkoZMNJ3",
-      "vendas": 10921,
+      "link": "https://s.shopee.com.br/4qI3JWKqZL",
+      "vendas": 11542,
       "nota": 4.9,
       "loja": "Woops Decor",
       "tema": "jogo de lençol",
       "codigo": 75,
-      "data": "2026-12-16T20:58:33"
+      "data": "2026-12-16T20:58:33",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23997182498",
@@ -179,22 +190,24 @@
       "loja": "Luxo Real",
       "tema": "palmilha ortopédica",
       "codigo": 74,
-      "data": "2026-12-16T19:06:33"
+      "data": "2026-12-16T19:06:33",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22394412338",
       "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
-      "preco": 10.0,
-      "preco_original": 25.0,
-      "desconto": 60,
+      "preco": 12.89,
+      "preco_original": 30.69,
+      "desconto": 58,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-824j2-mej1dpheg6pubc",
-      "link": "https://s.shopee.com.br/4fya0Aplga",
-      "vendas": 21090,
+      "link": "https://s.shopee.com.br/7fcF581a6L",
+      "vendas": 23329,
       "nota": 4.8,
       "loja": "Good Vibes Moment Variedade Mochila",
       "tema": "fita dupla face",
       "codigo": 73,
-      "data": "2026-12-16T17:01:43"
+      "data": "2026-12-16T17:01:43",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58219153968",
@@ -209,37 +222,40 @@
       "loja": "Tudo Barato e Bom-_",
       "tema": "pisca pisca natal",
       "codigo": 72,
-      "data": "2026-12-16T15:07:54"
+      "data": "2026-12-16T15:07:54",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58210338832",
       "nome": "Papel De Parede Adesivo Ripado Com Faixa Para Meia Parede Quarto Infantil Decoração Espátula",
-      "preco": 11.9,
-      "preco_original": 17.0,
-      "desconto": 30,
+      "preco": 11.53,
+      "preco_original": 17.21,
+      "desconto": 33,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mnzp0xhh0irk2d",
-      "link": "https://s.shopee.com.br/9V3onUpAiM",
-      "vendas": 8225,
+      "link": "https://s.shopee.com.br/AAJdaDB6lw",
+      "vendas": 8517,
       "nota": 4.8,
       "loja": "Seven-Decor",
       "tema": "papel de parede adesivo",
       "codigo": 71,
-      "data": "2026-12-16T13:22:28"
+      "data": "2026-12-16T13:22:28",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "19472058506",
       "nome": "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com Ponto Palito",
-      "preco": 17.9,
-      "preco_original": 29.83,
-      "desconto": 40,
+      "preco": 12.79,
+      "preco_original": 29.74,
+      "desconto": 57,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn2-lmxhsa24dgyr30",
-      "link": "https://s.shopee.com.br/qlsC1zaw0",
-      "vendas": 15267,
+      "link": "https://s.shopee.com.br/3g65vNPHvw",
+      "vendas": 16755,
       "nota": 4.8,
       "loja": "Casa_Completa_Enxovais",
       "tema": "travesseiro",
       "codigo": 70,
-      "data": "2026-12-16T01:32:17"
+      "data": "2026-12-16T01:32:17",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22392662498",
@@ -254,7 +270,8 @@
       "loja": "WHOO-HOO!! LOJA OFICIAL",
       "tema": "palmilha ortopédica",
       "codigo": 69,
-      "data": "2026-12-15T23:39:39"
+      "data": "2026-12-15T23:39:39",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23898692172",
@@ -269,7 +286,8 @@
       "loja": "LUZORA",
       "tema": "ventilador",
       "codigo": 68,
-      "data": "2026-12-15T21:32:57"
+      "data": "2026-12-15T21:32:57",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23398127241",
@@ -284,7 +302,8 @@
       "loja": "LSCC-SHOP1",
       "tema": "papel de parede adesivo",
       "codigo": 67,
-      "data": "2026-12-15T19:51:46"
+      "data": "2026-12-15T19:51:46",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58209701577",
@@ -299,7 +318,8 @@
       "loja": "Marca Texto e Papel Fotográfico",
       "tema": "percarbonato tira manchas",
       "codigo": 66,
-      "data": "2026-12-15T17:48:14"
+      "data": "2026-12-15T17:48:14",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23794938691",
@@ -314,7 +334,8 @@
       "loja": "Vencedora ",
       "tema": "mini mop",
       "codigo": 65,
-      "data": "2026-12-15T15:56:32"
+      "data": "2026-12-15T15:56:32",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22599532878",
@@ -329,7 +350,8 @@
       "loja": "M Flower",
       "tema": "fita dupla face",
       "codigo": 64,
-      "data": "2026-12-15T14:08:35"
+      "data": "2026-12-15T14:08:35",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "25946709329",
@@ -344,22 +366,24 @@
       "loja": "Distribuidora Oficial Fina Maria",
       "tema": "óleo capilar",
       "codigo": 63,
-      "data": "2026-12-15T02:04:03"
+      "data": "2026-12-15T02:04:03",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58268174348",
       "nome": "Cortina de Luz LED 300 LEDs 3x3m e 4x3m USB com Controle Remoto, Branco Frio Quente ou Colorido",
-      "preco": 25.19,
-      "preco_original": 31.49,
-      "desconto": 20,
+      "preco": 23.19,
+      "preco_original": 32.66,
+      "desconto": 29,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mt5m8ywa8kjq4b",
-      "link": "https://s.shopee.com.br/20xnrhZj6p",
-      "vendas": 32347,
+      "link": "https://s.shopee.com.br/40j0Et3Nhu",
+      "vendas": 30754,
       "nota": 4.8,
       "loja": "EXCELAYES COMERCIO IMPORTACAO DE EL",
       "tema": "cortina de luz led",
       "codigo": 62,
-      "data": "2026-12-14T23:41:59"
+      "data": "2026-12-14T23:41:59",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23592590684",
@@ -374,7 +398,8 @@
       "loja": "Kaym Black",
       "tema": "umidificador",
       "codigo": 61,
-      "data": "2026-12-14T21:28:24"
+      "data": "2026-12-14T21:28:24",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22492675357",
@@ -389,22 +414,24 @@
       "loja": "FELIZ SHOP",
       "tema": "guarda chuva automático",
       "codigo": 60,
-      "data": "2026-12-14T19:48:22"
+      "data": "2026-12-14T19:48:22",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "27794250681",
       "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "preco": 16.9,
-      "preco_original": 33.14,
-      "desconto": 49,
+      "preco": 12.79,
+      "preco_original": 33.66,
+      "desconto": 62,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
-      "link": "https://s.shopee.com.br/AAJTqOl3Zz",
-      "vendas": 19129,
+      "link": "https://s.shopee.com.br/2BHI8cUzyZ",
+      "vendas": 23030,
       "nota": 4.8,
       "loja": "Nosso Lar Enxovais",
       "tema": "jogo de lençol",
       "codigo": 59,
-      "data": "2026-12-14T17:55:00"
+      "data": "2026-12-14T17:55:00",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58219171745",
@@ -419,7 +446,8 @@
       "loja": "Casa Feliz-Boa",
       "tema": "pisca pisca natal",
       "codigo": 58,
-      "data": "2026-12-14T16:27:35"
+      "data": "2026-12-14T16:27:35",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58256810554",
@@ -434,7 +462,8 @@
       "loja": "bo.store",
       "tema": "suporte banheiro",
       "codigo": 57,
-      "data": "2026-12-14T14:19:21"
+      "data": "2026-12-14T14:19:21",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58209705072",
@@ -449,7 +478,8 @@
       "loja": "PAPEL.PAPELARIA",
       "tema": "percarbonato tira manchas",
       "codigo": 56,
-      "data": "2026-12-14T02:09:54"
+      "data": "2026-12-14T02:09:54",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "20099498532",
@@ -464,22 +494,24 @@
       "loja": "ANJIN IMPORTS",
       "tema": "pisca pisca natal",
       "codigo": 55,
-      "data": "2026-12-13T23:22:45"
+      "data": "2026-12-13T23:22:45",
+      "fora": "indisponivel"
     },
     {
       "id": "58200253216",
       "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "preco": 30.9,
-      "preco_original": 90.88,
+      "preco": 30.99,
+      "preco_original": 91.15,
       "desconto": 66,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
-      "link": "https://s.shopee.com.br/AUwKF0jmu1",
-      "vendas": 26634,
-      "nota": 4.6,
+      "link": "https://s.shopee.com.br/20xvrDWvQB",
+      "vendas": 28677,
+      "nota": 4.5,
       "loja": "Debela Home",
       "tema": "travesseiro",
       "codigo": 54,
-      "data": "2026-12-13T21:24:23"
+      "data": "2026-12-13T21:24:23",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58212716558",
@@ -494,22 +526,24 @@
       "loja": "L'Oréal Paris - Loja Oficial",
       "tema": "óleo capilar",
       "codigo": 53,
-      "data": "2026-12-13T19:37:20"
+      "data": "2026-12-13T19:37:20",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "16692338189",
       "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "preco": 15.9,
-      "preco_original": 30.0,
-      "desconto": 47,
+      "preco": 12.79,
+      "preco_original": 29.74,
+      "desconto": 57,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-      "link": "https://s.shopee.com.br/6q2zsuKrvM",
-      "vendas": 57895,
+      "link": "https://s.shopee.com.br/2Vu8XETjIb",
+      "vendas": 58033,
       "nota": 4.9,
       "loja": "Casa_Completa_Enxovais",
       "tema": "jogo de lençol",
       "codigo": 52,
-      "data": "2026-12-13T17:29:12"
+      "data": "2026-12-13T17:29:12",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23798560672",
@@ -524,7 +558,8 @@
       "loja": "Atacado BP",
       "tema": "veda porta",
       "codigo": 51,
-      "data": "2026-12-13T15:32:22"
+      "data": "2026-12-13T15:32:22",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "48668048663",
@@ -539,7 +574,8 @@
       "loja": "APUS LED",
       "tema": "ventilador",
       "codigo": 50,
-      "data": "2026-12-13T13:51:16"
+      "data": "2026-12-13T13:51:16",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23025155762",
@@ -554,52 +590,56 @@
       "loja": "Britânia Oficial",
       "tema": "sanduicheira",
       "codigo": 49,
-      "data": "2026-12-13T02:07:49"
+      "data": "2026-12-13T02:07:49",
+      "fora": "sem_desconto"
     },
     {
       "id": "58219972030",
       "nome": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
-      "preco": 59.9,
-      "preco_original": 115.19,
-      "desconto": 48,
+      "preco": 69.9,
+      "preco_original": 114.59,
+      "desconto": 39,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
-      "link": "https://s.shopee.com.br/6L6joTR9ns",
-      "vendas": 45989,
+      "link": "https://s.shopee.com.br/907eGbtJBZ",
+      "vendas": 29407,
       "nota": 5.0,
       "loja": "L'Oréal Paris - Loja Oficial",
       "tema": "óleo capilar",
       "codigo": 48,
-      "data": "2026-12-12T23:20:52"
+      "data": "2026-12-12T23:20:52",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23097665129",
       "nome": "Cortina de Luz LED 3x3m Branco Quente 300 LEDs USB com Controle Remoto e 8 Modos",
-      "preco": 26.04,
-      "preco_original": 55.4,
-      "desconto": 53,
+      "preco": 26.5,
+      "preco_original": 50.0,
+      "desconto": 47,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxa-ly58kn0dlmr881",
-      "link": "https://s.shopee.com.br/9AQtNuzz83",
-      "vendas": 32291,
+      "link": "https://s.shopee.com.br/6L6shMSG4g",
+      "vendas": 27420,
       "nota": 4.8,
       "loja": "PICOMERCE",
       "tema": "cortina de luz led",
       "codigo": 47,
-      "data": "2026-12-12T21:32:18"
+      "data": "2026-12-12T21:32:18",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "20999203046",
       "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-      "preco": 128.99,
-      "preco_original": 201.55,
-      "desconto": 36,
+      "preco": 129.99,
+      "preco_original": 199.98,
+      "desconto": 35,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-      "link": "https://s.shopee.com.br/9pgbSPnNf8",
-      "vendas": 34175,
+      "link": "https://s.shopee.com.br/9pgk4afvOI",
+      "vendas": 22119,
       "nota": 4.9,
       "loja": "LOI BRASIL",
       "tema": "ventilador",
       "codigo": 46,
-      "data": "2026-12-12T19:38:58"
+      "data": "2026-12-12T19:38:58",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22494391164",
@@ -614,22 +654,24 @@
       "loja": "Encanto de Beleza",
       "tema": "percarbonato tira manchas",
       "codigo": 45,
-      "data": "2026-12-12T17:28:21"
+      "data": "2026-12-12T17:28:21",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22893738408",
       "nome": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "preco": 11.99,
-      "preco_original": 39.97,
-      "desconto": 70,
+      "preco": 12.79,
+      "preco_original": 49.19,
+      "desconto": 74,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
-      "link": "https://s.shopee.com.br/6L6jHzMlwF",
-      "vendas": 75201,
+      "link": "https://s.shopee.com.br/2LaiKvUMdY",
+      "vendas": 66060,
       "nota": 4.8,
       "loja": "Nosso Lar Enxovais",
       "tema": "jogo de lençol",
       "codigo": 44,
-      "data": "2026-12-12T15:27:38"
+      "data": "2026-12-12T15:27:38",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "40331456554",
@@ -644,7 +686,8 @@
       "loja": "Brand Choice",
       "tema": "fone bluetooth",
       "codigo": 43,
-      "data": "2026-12-12T13:46:37"
+      "data": "2026-12-12T13:46:37",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58268277624",
@@ -659,22 +702,24 @@
       "loja": "CASA NOVA BR ",
       "tema": "suporte banheiro",
       "codigo": 42,
-      "data": "2026-12-12T02:03:07"
+      "data": "2026-12-12T02:03:07",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "20199206047",
       "nome": "Air Fryer Britânia 4,2L Dura Mais 1500W BFR38",
-      "preco": 199.0,
-      "preco_original": 248.75,
-      "desconto": 20,
+      "preco": 209.9,
+      "preco_original": 249.88,
+      "desconto": 16,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
-      "link": "https://s.shopee.com.br/9AQqyYNBGL",
-      "vendas": 14668,
+      "link": "https://s.shopee.com.br/5VXmezamt0",
+      "vendas": 16972,
       "nota": 4.9,
       "loja": "Britânia Oficial",
       "tema": "air fryer",
       "codigo": 41,
-      "data": "2026-12-11T23:28:37"
+      "data": "2026-12-11T23:28:37",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23392681148",
@@ -689,7 +734,8 @@
       "loja": "Luxo Real",
       "tema": "palmilha ortopédica",
       "codigo": 40,
-      "data": "2026-12-11T21:51:16"
+      "data": "2026-12-11T21:51:16",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58256439593",
@@ -704,7 +750,8 @@
       "loja": "Papel fotografico e Papelaria",
       "tema": "percarbonato tira manchas",
       "codigo": 39,
-      "data": "2026-12-11T20:13:10"
+      "data": "2026-12-11T20:13:10",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "41557489268",
@@ -719,7 +766,8 @@
       "loja": "Distribuidora Oficial Fina Maria",
       "tema": "óleo capilar",
       "codigo": 38,
-      "data": "2026-12-11T18:42:23"
+      "data": "2026-12-11T18:42:23",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22392646521",
@@ -734,7 +782,8 @@
       "loja": "Britânia Oficial",
       "tema": "escova secadora",
       "codigo": 37,
-      "data": "2026-12-11T16:40:34"
+      "data": "2026-12-11T16:40:34",
+      "fora": "indisponivel"
     },
     {
       "id": "19697980846",
@@ -749,7 +798,8 @@
       "loja": "SKY MALL",
       "tema": "luminária led",
       "codigo": 36,
-      "data": "2026-12-11T13:49:10"
+      "data": "2026-12-11T13:49:10",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "50506030654",
@@ -764,7 +814,8 @@
       "loja": "MADO STORE",
       "tema": "jogo de ferramentas",
       "codigo": 35,
-      "data": "2026-12-11T01:48:03"
+      "data": "2026-12-11T01:48:03",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "18298157728",
@@ -779,37 +830,40 @@
       "loja": "Transflux",
       "tema": "comedouro pet",
       "codigo": 34,
-      "data": "2026-12-10T22:25:06"
+      "data": "2026-12-10T22:25:06",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "20399323829",
       "nome": "Creatina Monohidratado Pura 600g Dark Lab - 100% Pura",
-      "preco": 49.99,
-      "preco_original": 119.02,
-      "desconto": 58,
+      "preco": 56.7,
+      "preco_original": 120.64,
+      "desconto": 53,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-ms0d4wq8sj5x7b",
-      "link": "https://s.shopee.com.br/7AfnMoVJkS",
-      "vendas": 5220,
+      "link": "https://s.shopee.com.br/8Krxsdwksk",
+      "vendas": 4292,
       "nota": 4.9,
       "loja": "Dark Lab Oficial",
       "tema": "creatina",
       "codigo": 33,
-      "data": "2026-12-10T19:36:12"
+      "data": "2026-12-10T19:36:12",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "26980788215",
       "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml/1.2L Garrafa Térmica Inoxidável com Tampa e Canudo",
-      "preco": 34.98,
-      "preco_original": 69.96,
+      "preco": 34.99,
+      "preco_original": 69.98,
       "desconto": 50,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
-      "link": "https://s.shopee.com.br/907RMXCL2X",
-      "vendas": 6927,
+      "link": "https://s.shopee.com.br/6L6teLKb4U",
+      "vendas": 8231,
       "nota": 5.0,
       "loja": "Romantic.Crown.07",
       "tema": "garrafa térmica",
       "codigo": 32,
-      "data": "2026-12-10T16:46:35"
+      "data": "2026-12-10T16:46:35",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23592875532",
@@ -824,7 +878,8 @@
       "loja": "Zyoou Market",
       "tema": "air fryer",
       "codigo": 31,
-      "data": "2026-12-10T14:44:54"
+      "data": "2026-12-10T14:44:54",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58254975111",
@@ -839,37 +894,40 @@
       "loja": "Abcshop.br",
       "tema": "kit maquiagem",
       "codigo": 30,
-      "data": "2026-12-10T12:32:43"
+      "data": "2026-12-10T12:32:43",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22794271989",
       "nome": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
-      "preco": 18.87,
-      "preco_original": 29.03,
-      "desconto": 35,
+      "preco": 20.89,
+      "preco_original": 29.01,
+      "desconto": 28,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdym-mctjrn6q55a16e",
-      "link": "https://s.shopee.com.br/qlezdtgb2",
-      "vendas": 7400,
+      "link": "https://s.shopee.com.br/20xuL0grdp",
+      "vendas": 6659,
       "nota": 4.8,
       "loja": "WU DI Mãe loja",
       "tema": "fone bluetooth",
       "codigo": 29,
-      "data": "2026-12-10T01:49:10"
+      "data": "2026-12-10T01:49:10",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "45963749827",
       "nome": "ROMANTIC CROWN Copo Térmico Inox Portátil 1200ml/600ml com Tampa e Canudo Garrafa Térmica Inoxidável",
-      "preco": 34.98,
-      "preco_original": 69.96,
+      "preco": 34.99,
+      "preco_original": 69.98,
       "desconto": 50,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
-      "link": "https://s.shopee.com.br/907OOpkSjM",
-      "vendas": 7819,
+      "link": "https://s.shopee.com.br/60U3FjLrkO",
+      "vendas": 10150,
       "nota": 5.0,
       "loja": "Romantic.Crown.07",
       "tema": "garrafa térmica",
       "codigo": 28,
-      "data": "2026-12-09T22:21:23"
+      "data": "2026-12-09T22:21:23",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22497773735",
@@ -884,22 +942,24 @@
       "loja": "Romantic Crown 02",
       "tema": "bolsa feminina",
       "codigo": 27,
-      "data": "2026-12-09T19:12:29"
+      "data": "2026-12-09T19:12:29",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58204705757",
       "nome": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B",
-      "preco": 315.9,
-      "preco_original": 478.64,
-      "desconto": 34,
+      "preco": 329.9,
+      "preco_original": 388.12,
+      "desconto": 15,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bb-muw81q77356v3f",
-      "link": "https://s.shopee.com.br/20xdRSpNs8",
-      "vendas": 13900,
+      "link": "https://s.shopee.com.br/4LLpGqfEFc",
+      "vendas": 15153,
       "nota": 5.0,
       "loja": "Philco Oficial",
       "tema": "air fryer",
       "codigo": 26,
-      "data": "2026-12-09T16:19:39"
+      "data": "2026-12-09T16:19:39",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22892833180",
@@ -914,7 +974,8 @@
       "loja": "RISESHOP_brasil",
       "tema": "jogo de ferramentas",
       "codigo": 25,
-      "data": "2026-12-09T13:14:10"
+      "data": "2026-12-09T13:14:10",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22597349492",
@@ -929,22 +990,24 @@
       "loja": "HELLOBRASIL",
       "tema": "escova secadora",
       "codigo": 24,
-      "data": "2026-12-09T13:11:38"
+      "data": "2026-12-09T13:11:38",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "22092998564",
       "nome": "Creatina Monohidratada Pura 1kg, 500g, 600, 300g, 300g Refil e 150g - Dark Lab",
-      "preco": 29.9,
-      "preco_original": 71.19,
+      "preco": 32.9,
+      "preco_original": 78.33,
       "desconto": 58,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-ms0e8jfsnb45e1",
-      "link": "https://s.shopee.com.br/40iil4N2ht",
-      "vendas": 12133,
+      "link": "https://s.shopee.com.br/AAJc40pmA1",
+      "vendas": 10774,
       "nota": 4.9,
       "loja": "Dark Lab Oficial",
       "tema": "creatina",
       "codigo": 23,
-      "data": "2026-12-09T00:54:28"
+      "data": "2026-12-09T00:54:28",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "23397600706",
@@ -959,7 +1022,8 @@
       "loja": "ES Official Shop",
       "tema": "organizador cozinha",
       "codigo": 22,
-      "data": "2026-12-08T21:43:18"
+      "data": "2026-12-08T21:43:18",
+      "conferido": "2026-12-19T23:56:14"
     },
     {
       "id": "58254975674",
