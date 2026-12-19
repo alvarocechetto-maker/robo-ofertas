@@ -54,3 +54,7 @@
 - Contador anônimo: Supabase public.achados_eventos (visita, busca, clique por loja, instalar, alerta; fonte via ?fonte= ou referrer). Sem IP nem dado pessoal.
 - Alertas push: botão "🔔 Me avise quando aparecer" (sem resultado) e "Avise-me de novas ofertas" (com resultado). Tabela achados_alertas; Edge Function achados-alertas (VAPID em achados_config, só service role); pg_cron 'achados-alertas-2x-dia' 8h40 e 18h40 BRT. Notifica 1 vez e desativa. iPhone só com app instalado.
 - 92 páginas de busca /buscar/<termo>/ + /buscar/todas/ (bot/paginas_busca.py, roda no workflow buscador.yml); sitemap reenviado no Search Console: 114 páginas encontradas.
+
+## 19/12 18h — Canal e AliExpress
+- Canal do WhatsApp "Achados do Garimpo" (https://whatsapp.com/channel/0029VbE5rOX3AzNbPm4CSc35) ligado no Afiliou como groupId 885211: máx. 3/dia, 10h–20h30. Recebe o alerta de preço diário (tarefa atualizada com ok do dono). Link no buscador, páginas de busca e /links.
+- AliExpress: afiliado aprovado, Tracking ID "achadosdogarimpo" criado. Conta no Open Platform criada; app da API PAUSADO pelo dono (exige documento de identidade; nicho casa até R$50 rende pouco no AliExpress). Retomar só se o contador mostrar demanda.
