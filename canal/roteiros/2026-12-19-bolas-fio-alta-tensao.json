@@ -16,7 +16,7 @@
   {
    "texto": "Essas bolas laranjas no fio de alta tensão estão aí por causa dos aviões.",
    "busca": "aircraft warning marker power line",
-   "arquivo": "File:High voltage transmission line aviation obstruction marker.jpg"
+   "arquivo": "File:Flugwarnkugel.jpg"
   },
   {
    "texto": "Lá de cima, o cabo é fino demais. O piloto simplesmente não enxerga o fio.",
@@ -24,9 +24,9 @@
    "arquivo": "File:Overhead Power Line in Tin Wan.jpg"
   },
   {
-   "texto": "A bola grande, laranja ou vermelha, se destaca do verde e mostra onde o fio está.",
+   "texto": "A bola grande, laranja ou vermelha, aparece de longe e mostra onde o fio está.",
    "busca": "aircraft warning spheres power line",
-   "arquivo": "File:Flugwarnkugel.jpg"
+   "arquivo": "File:Electricity pylons and overhead wire markers, 2021 Nagytétény.jpg"
   },
   {
    "texto": "Por isso elas aparecem perto de aeroportos e onde a linha atravessa rios e vales.",
@@ -40,9 +40,9 @@
   },
   {
    "texto": "Já tinha reparado nelas? Sim ou não? Amanhã: as bolinhas do piso amarelo. Se inscreve!",
-   "busca": "overhead wire markers",
-   "arquivo": "File:Electricity pylons and overhead wire markers, 2021 Nagytétény.jpg"
+   "busca": "Flugwarnkugel",
+   "arquivo": "File:Egg-over Bregenzer Ache (Tuppenbruecke)-Overhead wire markers-02ASD.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
