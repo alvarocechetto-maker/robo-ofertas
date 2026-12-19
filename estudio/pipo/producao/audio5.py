@@ -222,6 +222,16 @@ def fsad(t,g=.12):t_=tt(.5);add(fx,edge(np.sin(2*np.pi*np.cumsum(np.interp(t_,[0
 def fizz(t):
     for i in range(4):pop(t+i*.08,.11,900-120*i)
 def sad(t,g=.36):add(fx,Q.pitch(Q.world(4.1,4.43,[470,450,380,320],.9,[.4,.6,.7,.6]),0),t,g)
+# --- 19/12: o dono ainda ouvia "ai, ai, ai". Regra nova: a VOZ do Pipo fica so com risadinha,
+# "hum", "ooo", bocejo e ronco. Espanto, esforco e tristeza viram sons de desenho, sem voz.
+def _glide(t,d,f0,f1,g):
+    t_=tt(d);f=np.interp(t_,[0,d],[f0,f1]);add(fx,edge(np.sin(2*np.pi*np.cumsum(f)/SR)*np.sin(np.pi*t_/d)),t,g)
+def wow(t,g=.22):_wl.append(t);_glide(t,.32,650,1300,g*.32);magic(t+.06,.05)
+def push(t,d=1.):_glide(t,max(.3,d*.8),180,260,.05);pop(t+max(.3,d*.8),.12,520)
+def sad(t,g=.36):_glide(t,.7,900,450,.09)
+def burp(t,g=.4):
+    for k in range(16):pop(t+k*.055,.26,300+45*k+rng.uniform(-40,40),rng.uniform(-.5,.5))
+    pop(t+.95,.3,250)
 o=0
 rumble(.05,.35,.2);ooh(.65,.18);mm(1.3);pop(2.45,.5,330);whoosh(2.45,.7,.16);wow(2.5,.28);magic(2.6,.1);land(3.25,.4);boing(3.3,.24);giggle(3.6,4,.17);ooh(4.4,.15)
 whoosh(5.4,.6);hop(5.4);land(6.1,.2);wow(5.9,.24);giggle(6.9,5,.17);hop(7.9);land(8.3,.15);hop(8.35,.22);whoosh(8.4,.6);land(9.1,.3);boing(9.15,.2);giggle(9.3,3,.13)

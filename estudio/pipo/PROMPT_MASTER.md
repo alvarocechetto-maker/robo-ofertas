@@ -17,7 +17,8 @@ Regra única de produção de cada episódio. Quem produzir um episódio novo (t
 | 2:30–3:30 | Solução gentil: ajudar, dividir, arrumar. Um amigo pequeno (bicho) participa. |
 | últimos 10 s | Recompensa visual (cor, luz, festa) e fechamento calmo. Sem tela "inscreva-se". |
 
-## 3. Som e voz do Pipo (regra de 17/12)
+## 3. Som e voz do Pipo (regra de 17/12, endurecida em 19/12)
+- 19/12: o dono ainda ouvia "ai, ai, ai". Agora NENHUMA exclamação com voz: espanto, esforço e tristeza são apito/plim/boing (bloco de 19/12 no audio5.py). Voz só em risadinha, "hum", "ôoo", bocejo e ronco. Vale para Shorts e episódios.
 - O Pipo NÃO fala palavras e NÃO diz "ai". O som de espanto/alegria é só a vogal "a" ou "ô" (clip `_AW` dos scripts audio*.py), nunca o clip antigo `Q.AA`, que termina em "i" e soava como "ai".
 - No máximo UMA exclamação a cada 8 s (a função `wow()` já limita; o script imprime "uau mantidos"). Meta: até ~15 por episódio de 4 min. Antes de 17/12 eram ~20.
 - Reações variadas valem mais que repetidas: risadinha, "hum?", "ôoo", "plim" de ideia, bocejo. Nunca o mesmo som duas vezes seguidas.

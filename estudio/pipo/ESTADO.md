@@ -2,6 +2,15 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## REMODELAÇÃO (19/12/2026, pedido do dono) — vale ACIMA de tudo abaixo
+- FORMATO NOVO: Shorts verticais de 30 a 60 s (1080x1920), 2 por semana (terça e sexta, 10:00), feitos só na nuvem pela tarefa "Pipo: Short novo (nuvem)". Os episódios longos param depois do ep. 5 (o ep. 6 praia NÃO será feito).
+  Motivos: canal sem verificação (Short não depende de capa própria); conteúdo infantil rende pouco e não pode tomar a produção do Tonelada; teste barato.
+- SEM FALA e SEM "AI": a voz do Pipo é só risadinha, "hum", "ôoo", bocejo e ronco. Espanto, esforço e tristeza são sons de desenho (apito, plim, boing), nunca voz. Já aplicado no audio5.py (funções wow, push, sad e burp trocadas em 19/12). Em produção nova, copiar esse bloco.
+- UNIVERSAL: nada de texto na tela; a graça é toda visual (estilo Booba), para funcionar em qualquer país e no Bilibili. Título curto + emoji, com a versão em inglês junto: "Pipo e a bolha gigante 🫧 | Pipo and the giant bubble #shorts".
+- Cada Short: 1 gag só. 0–1 s Pipo já se mexendo em close; até 3 s o objeto; virada engraçada no meio; final que volta ao começo (loop). Nunca reaproveitar corte de episódio antigo (os 4 cortes de teste fizeram 43 views no total).
+- TESTE DE 30 DIAS (19/12 a 18/01/2027): seguir se os Shorts tiverem mediana de 1.000+ views ou 70%+ que continuaram assistindo; senão, PAUSAR o canal (decisão final do dono).
+- EP. 5 SEM "AI": versão nova em episodios/v2/Pipo_Ep5_Estrela_de_Natal_v3.mp4 (mesmo vídeo, som novo). Trocar pelo JIS2zGuGaSc (programado 24/12 10:00) SÓ se o app tiver a permissão de gerenciar (yt-ajuste): deixar o JIS2zGuGaSc privado e programar a v3 no mesmo horário, com a mesma descrição e playlist. Sem a permissão, não enviar (sairiam duas versões): avisar o dono.
+
 ## PUBLICAÇÃO (16/12) — ler antes de enviar qualquer episódio
 - **17/12 (22h): eps. 3, 4 e 5 REENVIADOS com som novo (sem "ai"), arquivos em `episodios/v2/`: ep3 cLxyL7hl3Wk (18/12 10:00), ep4 GZpSHHWYyzo (19/12 10:00), ep5 JIS2zGuGaSc (24/12 10:00), já com descrição + link da playlist. As versões antigas (nBD5lUByLHg, MOs001rALx0, vdjXhEw2MPk) devem ficar PRIVADAS e sair da playlist; as novas entram nela. Eps. 1 e 2 já estavam no ar e ficaram com o som antigo. NÃO reenviar nada disso. Enviar SEMPRE um por vez: 3 juntos estouram a memória do app.**
 - **16/12 21:50, a pedido do dono: um episódio por dia. Datas trocadas no Studio: ep. 2 = 17/12, ep. 3 = 18/12, ep. 4 = 19/12 (10:00); Natal segue 24/12. O `publish_at` e os slugs em `yt_uploads` ficaram com as datas antigas: vale o calendário abaixo.**
@@ -47,7 +56,7 @@ Base: o canal ainda não tem episódio longo com dados (43 views no total, todas
 | 3 | Pipo e o Arco-Íris | 18/12 10:00 | v2 (som novo): https://youtu.be/cLxyL7hl3Wk — antigo nBD5lUByLHg a tornar privado |
 | 4 | Pipo no Supermercado | 19/12 10:00 | v2 (som novo): https://youtu.be/GZpSHHWYyzo — antigo MOs001rALx0 a tornar privado |
 | 5 | Pipo e a Estrela de Natal | 24/12 10:00 | v2 (som novo): https://youtu.be/JIS2zGuGaSc — antigo vdjXhEw2MPk a tornar privado |
-| 6 | Praia (férias) | 26/12 10:00 (previsto) | a produzir em 23/12 13:20 pela tarefa "Pipo: criar o episódio 6, praia (nuvem)" |
+| 6 | Praia (férias) | cancelado em 19/12 | o canal passou para Shorts (ver REMODELAÇÃO) |
 
 ## Roteiro por segundo (a produção preenche; sem isto não dá para ligar abandono à cena)
 Eps. 1 a 4 descritos por quadros a cada 3 s (margem de ±3 s). Os quatro abrem com vinheta de ~6 s (logo + nome), ao contrário do ajuste 3: serve de comparação com o ep. 5.
