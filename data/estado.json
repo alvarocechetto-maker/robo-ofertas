@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 84,
+  "proximo_codigo": 85,
   "ofertas": [
+    {
+      "id": "58211424394",
+      "nome": "Kit 3 Bolsas Necessaires Washbag Transparente À Prova d’água",
+      "preco": 23.98,
+      "preco_original": 49.96,
+      "desconto": 52,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
+      "link": "https://s.shopee.com.br/60U2Iej56b",
+      "vendas": 8659,
+      "nota": 4.9,
+      "loja": "Cozinha em Casa",
+      "tema": "kit maquiagem",
+      "codigo": 84,
+      "data": "2026-12-19T12:54:53"
+    },
     {
       "id": "21798200941",
       "nome": "Fone P47 Headphone Sem Fio Estéreo Redução de Ruídos Bluetooth 5.0 Universal",
