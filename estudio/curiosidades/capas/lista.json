@@ -231,7 +231,9 @@
    "[TODA NOITE]"
   ],
   "fonte": "busca:lightning#1",
-  "t": 2
+  "t": 4.2,
+  "cx": 0.7,
+  "feito": false
  },
  {
   "id": "2BinzVtu874",
@@ -240,7 +242,8 @@
    "[ESCADA VIVA]"
   ],
   "fonte": "busca:gorilla",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "73CyEuyQw4g",
@@ -249,7 +252,8 @@
    "[CARNE QUEIMADA]"
   ],
   "fonte": "busca:astronaut",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "KioOPUZTj4I",
@@ -257,8 +261,9 @@
    "PEDRA DE GELO",
    "[DE 1 KG]"
   ],
-  "fonte": "busca:hail",
-  "t": 2
+  "fonte": "busca:ice",
+  "t": 2,
+  "feito": false
  },
  {
   "id": "8qibhQJYFQM",
@@ -268,7 +273,8 @@
    "NO TEMPO DAS PIRÂMIDES"
   ],
   "fonte": "busca:pyramids",
-  "t": 10
+  "t": 10,
+  "feito": true
  },
  {
   "id": "CXuQ471BEN8",
@@ -276,8 +282,9 @@
    "DANÇARAM SEM",
    "[PARAR]"
   ],
-  "fonte": "busca:dancing crowd",
-  "t": 2
+  "fonte": "busca:people dancing",
+  "t": 2,
+  "feito": false
  },
  {
   "id": "8W9oWQxKpxg",
@@ -286,7 +293,9 @@
    "[IA SER DESMONTADA]"
   ],
   "fonte": "busca:eiffel tower",
-  "t": 2
+  "t": 6.9,
+  "cx": 0.88,
+  "feito": false
  },
  {
   "id": "ueznlCSDaPE",
@@ -295,7 +304,8 @@
    "[DESDE 1971]"
   ],
   "fonte": "busca:fire",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "vnFqwlTTGaE",
@@ -304,7 +314,8 @@
    "[DE MELAÇO]"
   ],
   "fonte": "busca:honey",
-  "t": 2
+  "t": 2,
+  "feito": true
  },
  {
   "id": "q-f_24Z6JHw",
@@ -313,6 +324,7 @@
    "[BURACO NEGRO]"
   ],
   "fonte": "busca:galaxy",
-  "t": 2
+  "t": 2,
+  "feito": true
  }
 ]

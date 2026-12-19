@@ -68,8 +68,8 @@ def contato(mp4, destino):
     folha.save(destino, quality=80)
 
 
-def compor(img, linhas, destino, painel=0):
-    img = ImageOps.fit(img, (W, H), centering=(0.5, 0.45))
+def compor(img, linhas, destino, painel=0, cx=0.5):
+    img = ImageOps.fit(img, (W, H), centering=(cx, 0.45))
     img = ImageEnhance.Contrast(ImageEnhance.Color(img).enhance(1.25)).enhance(1.12)
     camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     if painel:  # cobre o texto antigo da imagem com uma faixa escura
@@ -152,7 +152,7 @@ def main(lista):
             if not it.get("texto"):  # só baixa a capa atual, para revisar
                 img.save(pasta / f"{vid}_atual.jpg", quality=88)
                 continue
-            compor(img, it["texto"], pasta / f"{vid}.jpg", it.get("painel", 0))
+            compor(img, it["texto"], pasta / f"{vid}.jpg", it.get("painel", 0), it.get("cx", 0.5))
         except Exception as e:  # noqa
             print("  falhou:", vid, e)
     subprocess.run(["rm", "-rf", str(tmp)])
