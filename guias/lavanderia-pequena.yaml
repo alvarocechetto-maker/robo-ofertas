@@ -1,0 +1,54 @@
+slug: lavanderia-pequena
+publicar_a_partir: '2026-12-19'
+titulo: 'Organização de lavanderia pequena: achados baratos'
+titulo_curto: Lavanderia pequena
+descricao: 'Achados baratos para organizar a lavanderia pequena: varais, cestos, prateleiras
+  e organizadores bem avaliados na Shopee.'
+categoria: Casa e Cozinha
+buscas:
+- varal de chão
+- cesto de roupa
+- prateleira lavanderia
+- varal de teto
+- prendedor de roupa
+filtros:
+  incluir: []
+  excluir:
+  - carro
+  - automotivo
+  - pet
+  - ração
+  - racao
+  - maquiagem
+  - pincel
+  - bolsa
+  - mala
+  - celular
+  - capinha
+  nota_minima: 4.6
+  vendas_minimas: 300
+  preco_minimo: 5
+  preco_maximo: 150
+quantidade: 10
+introducao: 'Lavanderia pequena precisa de tudo no lugar para não virar depósito.
+
+
+  A lista tem só produtos com **nota 4,6 ou mais** e **pelo menos 300 vendidos**.
+
+  '
+como_escolher:
+- titulo: Varal certo
+  texto: 'Varal de **chão dobrável** serve para quem tem pouco espaço; o de **teto**
+    libera o chão.
+
+    '
+- titulo: Cesto com tampa
+  texto: 'Cesto com tampa e ventilação evita cheiro na roupa suja.
+
+    '
+perguntas:
+- pergunta: Qual o melhor varal para apartamento pequeno?
+  resposta: O de teto, quando dá para instalar. Se não dá, o de chão dobrável.
+relacionados:
+- limpeza-faxina-facil
+- casa-pequena-kitnet

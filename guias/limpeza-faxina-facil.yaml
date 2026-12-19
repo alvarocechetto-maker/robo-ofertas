@@ -1,0 +1,62 @@
+slug: limpeza-faxina-facil
+publicar_a_partir: '2026-12-19'
+titulo: 'Produtos que facilitam a faxina: achados de limpeza baratos'
+titulo_curto: Achados de limpeza
+descricao: 'Achados de limpeza baratos e bem avaliados na Shopee para deixar a faxina
+  mais rápida: mops, escovas e acessórios.'
+categoria: Casa e Cozinha
+buscas:
+- mop giratório
+- escova elétrica limpeza
+- rodo mágico
+- esponja limpeza
+- escova sanitária silicone
+filtros:
+  incluir:
+  - mop
+  - escova
+  - rodo
+  - esponja
+  - limpeza
+  - vassoura
+  excluir:
+  - carro
+  - automotivo
+  - pet
+  - ração
+  - racao
+  - maquiagem
+  - pincel
+  - bolsa
+  - mala
+  - celular
+  - capinha
+  nota_minima: 4.6
+  vendas_minimas: 300
+  preco_minimo: 5
+  preco_maximo: 150
+quantidade: 10
+introducao: 'Faxina mais rápida depende menos de força e mais da ferramenta certa.
+
+
+  Só entram produtos com **nota 4,6 ou mais** e **pelo menos 300 vendidos**, com preço
+  atualizado todo dia.
+
+  '
+como_escolher:
+- titulo: Mop para cada piso
+  texto: 'Mop **giratório** é bom para piso frio. Para madeira, use o de **spray**
+    com pouca água.
+
+    '
+- titulo: Escova elétrica
+  texto: 'Ajuda muito em rejunte e box, mas confira a duração da bateria.
+
+    '
+perguntas:
+- pergunta: Mop giratório vale a pena?
+  resposta: 'Para casa com piso frio, sim: limpa mais rápido e você não encosta na
+    água suja.'
+relacionados:
+- lavanderia-pequena
+- organizadores-casa

@@ -1,0 +1,61 @@
+slug: morar-sozinho
+publicar_a_partir: '2026-12-19'
+titulo: 'O que comprar para morar sozinho: achados baratos e úteis'
+titulo_curto: Morar sozinho
+descricao: Lista do que comprar para morar sozinho com achados baratos e úteis da
+  Shopee, bem avaliados e com preço atualizado todo dia.
+categoria: Casa e Cozinha
+buscas:
+- mini processador de alimentos
+- sanduicheira
+- garrafa térmica
+- caixa organizadora
+- cortina blackout
+filtros:
+  incluir: []
+  excluir:
+  - carro
+  - automotivo
+  - pet
+  - ração
+  - racao
+  - maquiagem
+  - pincel
+  - bolsa
+  - mala
+  - celular
+  - capinha
+  nota_minima: 4.6
+  vendas_minimas: 300
+  preco_minimo: 5
+  preco_maximo: 150
+quantidade: 10
+introducao: 'Morar sozinho é aprender a resolver a casa com pouco. Alguns achados
+  baratos economizam tempo e dinheiro todo dia.
+
+
+  A lista tem só produtos com **nota 4,6 ou mais** e **pelo menos 300 vendidos**.
+
+  '
+como_escolher:
+- titulo: Pense em porção pequena
+  texto: 'Para uma pessoa, eletroportáteis **pequenos** gastam menos e ocupam menos
+    espaço.
+
+    '
+- titulo: Multiuso primeiro
+  texto: 'Prefira o que serve para várias coisas, como um mini processador ou uma
+    sanduicheira.
+
+    '
+- titulo: Organização desde o início
+  texto: 'Caixas organizadoras evitam que o espaço pequeno vire bagunça.
+
+    '
+perguntas:
+- pergunta: Qual o primeiro eletrodoméstico para quem mora sozinho?
+  resposta: Uma sanduicheira ou uma air fryer pequena costumam ser os mais usados
+    por quem cozinha pouco.
+relacionados:
+- kit-primeiro-apartamento
+- casa-pequena-kitnet
