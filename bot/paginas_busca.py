@@ -44,15 +44,18 @@ def carregar() -> list[dict]:
 
 
 def do_termo(itens, termo):
-    ws = [w for w in norm(termo).split() if len(w) > 1 and w not in STOP]
-    r = [x for x in itens if x.get("t") == termo or (ws and all(w in x["_n"] for w in ws))]
-    vistos, out = set(), []
+    ws = [w.rstrip("s") for w in norm(termo).split() if len(w) > 1 and w not in STOP]
+    r = [x for x in itens if ws and all(w in x["_n"] for w in ws)]
+    if len(r) < 4:
+        r += [x for x in itens if x.get("t") == termo and x not in r]
+    vistos, uniq = set(), []
     for x in r:
         if x["l"] not in vistos:
-            vistos.add(x["l"]); out.append(x)
-    # bem avaliados e mais vendidos primeiro, depois preço
-    out.sort(key=lambda x: (not (x.get("r") or 0) >= 4.5, -((x.get("v") or (800 if x["m"] == "amz" else 0))), x["p"]))
-    return out[:24]
+            vistos.add(x["l"]); uniq.append(x)
+    chave = lambda x: (not (x.get("r") or 0) >= 4.5, -(x.get("v") or 0), x["p"])
+    amz = sorted([x for x in uniq if x["m"] == "amz"], key=chave)[:6]
+    outros = sorted([x for x in uniq if x["m"] != "amz"], key=chave)[:24 - len(amz)]
+    return sorted(outros + amz, key=lambda x: (not (x.get("r") or 0) >= 4.5, x["p"] > 50, -(x.get("v") or 900)))
 
 
 CSS = """*{box-sizing:border-box;margin:0;padding:0}body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#123;background:#f4f7f6}
