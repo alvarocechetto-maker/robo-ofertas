@@ -4,6 +4,8 @@ on:
   schedule:
     # todo dia às 4h40 (Brasília) = 7h40 UTC, depois dos guias
     - cron: "40 7 * * *"
+    # e às 14h40 (Brasília) = 17h40 UTC, para os preços não ficarem velhos
+    - cron: "40 17 * * *"
   workflow_dispatch:
 
 permissions:

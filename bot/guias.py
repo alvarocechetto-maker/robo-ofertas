@@ -294,6 +294,10 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
 
   {relacionados}
 
+  <div class="cta" style="background:#0f4c4a">Procurando outra coisa para casa?<br>
+    <a href="/buscar/" rel="noopener">Abrir o buscador de achados</a><br>
+    <small>Só produtos bem avaliados. Não achou? Peça que a gente garimpa.</small></div>
+
   <div class="cta">Receba achados assim no WhatsApp, todo dia.<br>
     <a href="{WHATSAPP}" rel="noopener">Entrar no grupo de ofertas (grátis)</a><br>
     <small>Só os administradores postam. Saia quando quiser.</small></div>
@@ -347,7 +351,7 @@ def gerar_indice(guias: list[dict], base: str) -> str:
 
 
 def gerar_sitemap(guias: list[dict], base: str, atualizado: str) -> str:
-    urls = [f"{base}/", f"{base}/guias/"] + [f"{base}/guias/{g['slug']}/" for g in guias]
+    urls = [f"{base}/", f"{base}/guias/", f"{base}/buscar/"] + [f"{base}/guias/{g['slug']}/" for g in guias]
     itens = "".join(f"  <url><loc>{u}</loc><lastmod>{atualizado}</lastmod></url>\n" for u in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + itens + "</urlset>\n")

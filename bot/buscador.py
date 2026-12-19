@@ -100,6 +100,8 @@ def main():
     global ML_OK
     import random
     inicio = time.time()
+    hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%Y-%m-%d")
+    ontem = (datetime.now(timezone.utc) - timedelta(hours=27)).strftime("%Y-%m-%d")
     anteriores = []
     if SAIDA.exists():
         try:
@@ -146,12 +148,13 @@ def main():
                     "n": p["nome"][:140], "p": round(p["preco"], 2),
                     "o": p["preco_original"], "d": p["desconto"], "i": p["imagem"],
                     "l": p["link"], "v": p["vendas"], "r": round(p["nota"], 1),
-                    "c": cat, "t": termo, "m": "ml" if p.get("loja") == "ml" else "sh",
+                    "c": cat, "t": termo, "s": hoje, "m": "ml" if p.get("loja") == "ml" else "sh",
                 })
             print(f"[{n}/{total}] {termo}: {bons}")
     for x in anteriores:  # temas que não deu tempo de atualizar hoje
         if x.get("t") not in feitos and ("ml" + "") and x.get("l") and x["l"] not in {i["l"] for i in itens[:0]}:
-            if x.get("t") in {t for _, t in ordem}:
+            # só fica o que foi visto ontem ou hoje; produto mais antigo sai da página
+            if x.get("t") in {t for _, t in ordem} and x.get("s", "") >= ontem:
                 itens.append(x)
     if len(itens) < 300 and SAIDA.exists():
         print(f"Só {len(itens)} itens ({falhas} falhas): mantendo o catálogo anterior")
