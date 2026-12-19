@@ -75,7 +75,9 @@ def compor(img, linhas, destino, painel=0):
     if painel:  # cobre o texto antigo da imagem com uma faixa escura
         ImageDraw.Draw(camada).rectangle((0, 0, W, painel), fill=(0, 0, 0, 245))
     else:
-        ImageDraw.Draw(camada).rectangle((0, 0, W, 900), fill=(0, 0, 0, 70))
+        dc = ImageDraw.Draw(camada)
+        for yy in range(0, 1100, 4):
+            dc.rectangle((0, yy, W, yy + 4), fill=(0, 0, 0, int(150 * max(0, 1 - yy / 1100))))
     img = Image.alpha_composite(img.convert("RGBA"), camada).convert("RGB")
     d = ImageDraw.Draw(img)
     y = 300
@@ -123,6 +125,21 @@ def main(lista):
                 img = Image.open(fonte.split(":", 1)[1]).convert("RGB")
             elif fonte.startswith("arquivo:"):
                 mp4 = Path(fonte.split(":", 1)[1])
+            elif fonte.startswith("busca:") and ("#" in fonte or it.get("explorar")):
+                from render_short import mixkit_busca
+                termo, _, k = fonte.split(":", 1)[1].partition("#")
+                ids = mixkit_busca(termo)
+                if it.get("explorar"):  # folhas de quadros dos 4 primeiros resultados, sem capa
+                    for j, n in enumerate(ids[:4]):
+                        try:
+                            m = tmp / f"{vid}_{j}.mp4"
+                            baixar_clipe(f"mixkit:{n}", m)
+                            contato(m, pasta / f"{vid}_explorar{j}_mixkit{n}.jpg")
+                        except Exception as e:  # noqa
+                            print("  explorar falhou", n, e)
+                    continue
+                mp4 = tmp / f"{vid}_src.mp4"
+                baixar_clipe(f"mixkit:{ids[int(k or 0)]}", mp4)
             else:
                 mp4 = tmp / f"{vid}_src.mp4"
                 baixar_clipe(fonte, mp4)
