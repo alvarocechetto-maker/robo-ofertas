@@ -9,7 +9,8 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
   "titulo": "Quem te irrita, te controla #shorts #estoicismo",
   "descricao": "...", "tags": ["..."],
   "marca": "PURAMENTE",
-  "gancho": ["QUEM TE", "IRRITA,", "TE CONTROLA"],          # aparece já no 1º quadro (capa)
+  "gancho": ["QUEM TE", "IRRITA,", "TE CONTROLA"],          # aparece já no 1º quadro
+  "capa": ["QUEM TE IRRITA", "[TE CONTROLA]"],               # opcional: capa à parte, quadro limpo + palavras enormes ("capa_t": segundo do quadro)
   "cores": {"vermelho": ["irrita"], "dourado": ["paz", "controla"]},
   "frases": [                                                  # narração, na ordem
      {"fala": "Quem te irrita, te controla."},
@@ -552,6 +553,14 @@ def renderizar(arq):
            "-movflags", "+faststart", "-shortest", str(saida / f"{slug}{suf}.mp4"))
     sh("ffmpeg", "-loglevel", "error", "-y", "-ss", "0.5", "-i", str(saida / f"{slug}.mp4"), "-frames:v", "1",
        "-q:v", "3", str(saida / f"{slug}_capa.jpg"))
+    if r.get("capa"):  # capa que choca: quadro limpo (sem legenda) + 3 a 5 palavras enormes; "[PALAVRA]" = faixa amarela
+        try:
+            from capas import compor
+            sh("ffmpeg", "-loglevel", "error", "-y", "-ss", str(r.get("capa_t", 0.5)), "-i", str(tmp / "bg.mp4"),
+               "-frames:v", "1", "-q:v", "2", str(tmp / "capa_bg.jpg"))
+            compor(Image.open(tmp / "capa_bg.jpg").convert("RGB"), r["capa"], saida / f"{slug}_capa.jpg")
+        except Exception as e:  # noqa
+            print("capa nova falhou, fica o 1º quadro:", e)
     meta = {"titulo": r["titulo"], "descricao": r.get("descricao", ""), "tags": r.get("tags", []),
             "duracao": dur, "clipes": fontes, "legenda_tiktok": r.get("legenda_tiktok", ""),
             "tempos": [[round(a, 2), round(b, 2)] for a, b in limites],

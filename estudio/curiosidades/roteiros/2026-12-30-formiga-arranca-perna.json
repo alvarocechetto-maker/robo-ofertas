@@ -71,5 +71,10 @@
   "mixkit:7959"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "renderizado",
+ "capa": [
+  "ARRANCA A",
+  "[PERNA]",
+  "DA AMIGA"
+ ]
 }
