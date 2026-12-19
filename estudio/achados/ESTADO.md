@@ -58,3 +58,10 @@
 ## 19/12 18h — Canal e AliExpress
 - Canal do WhatsApp "Achados do Garimpo" (https://whatsapp.com/channel/0029VbE5rOX3AzNbPm4CSc35) ligado no Afiliou como groupId 885211: máx. 3/dia, 10h–20h30. Recebe o alerta de preço diário (tarefa atualizada com ok do dono). Link no buscador, páginas de busca e /links.
 - AliExpress: afiliado aprovado, Tracking ID "achadosdogarimpo" criado. Conta no Open Platform criada; app da API PAUSADO pelo dono (exige documento de identidade; nicho casa até R$50 rende pouco no AliExpress). Retomar só se o contador mostrar demanda.
+
+## 19/12 19h40 — Buscador como marca fixa
+- App: nome "Buscador" (manifest short_name), ícone próprio (lupa amarela com "AG" em fundo verde), atalho "Buscar achados".
+- Botão flutuante "Buscador" (com ícone) fixo no canto de todas as páginas: home, guias (template bot/guias.py + páginas atuais), links; bot/pagina.py também.
+- /links: Buscador em 1º, canal em 2º, grupo em 3º.
+- Threads: links do perfil = 1º Buscador, 2º canal; bio cita os dois. Tarefa de posts do Threads convida para canal/buscador (sem link do grupo).
+- Canal do WhatsApp: não tem mensagem fixada para canais; buscador está na descrição e no rodapé de cada post.
