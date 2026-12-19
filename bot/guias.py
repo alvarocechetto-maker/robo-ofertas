@@ -352,6 +352,9 @@ def gerar_indice(guias: list[dict], base: str) -> str:
 
 def gerar_sitemap(guias: list[dict], base: str, atualizado: str) -> str:
     urls = [f"{base}/", f"{base}/guias/", f"{base}/buscar/"] + [f"{base}/guias/{g['slug']}/" for g in guias]
+    pb = DOCS / "buscar" / "paginas.json"
+    if pb.exists():
+        urls += [f"{base}/buscar/todas/"] + [f"{base}/buscar/{s}/" for s in json.loads(pb.read_text(encoding="utf-8"))]
     itens = "".join(f"  <url><loc>{u}</loc><lastmod>{atualizado}</lastmod></url>\n" for u in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + itens + "</urlset>\n")

@@ -30,6 +30,8 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python -u bot/buscador.py
+      - name: Páginas de busca para o Google
+        run: python bot/paginas_busca.py
       - name: Salvar
         run: |
           git config user.name "robo-ofertas"
