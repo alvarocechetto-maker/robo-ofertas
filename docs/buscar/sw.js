@@ -1,5 +1,5 @@
 // Achados do Garimpo — app do buscador. Páginas e listas: rede primeiro, cópia guardada se estiver sem internet.
-const C="achados-v2";
+const C="achados-v3";
 self.addEventListener("install",e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(["/buscar/","/buscar/icone-192.png"])));self.skipWaiting()});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))));self.clients.claim()});
 self.addEventListener("fetch",e=>{
