@@ -45,7 +45,8 @@ def carregar() -> list[dict]:
 
 def do_termo(itens, termo):
     ws = [w.rstrip("s") for w in norm(termo).split() if len(w) > 1 and w not in STOP]
-    r = [x for x in itens if ws and all(w in x["_n"] for w in ws)]
+    moveis = [m for m in ("penteadeira", "comoda", "guarda roupa", "gaveteiro", "rack", "cama", "escrivaninha", "mesa") if m not in norm(termo)]
+    r = [x for x in itens if ws and all(w in x["_n"] for w in ws) and not any(x["_n"].lstrip().startswith(m) for m in moveis)]
     if len(r) < 4:
         r += [x for x in itens if x.get("t") == termo and x not in r]
     vistos, uniq = set(), []
