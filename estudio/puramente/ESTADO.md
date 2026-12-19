@@ -2,6 +2,17 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## PEDIDO DO DONO (18/12) — LIVRO "O IMPÉRIO DA MENTE" (vale para TODAS as tarefas do PuraMente, junto com as outras seções)
+Motivo: em 30 dias o livro teve 0 vendas e 0 tentativas de pagamento na Cakto (ninguém chega ao checkout); o PuraMente é o público certo para ele.
+1. TODO Short novo: a PRIMEIRA linha da descrição é exatamente
+   "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app"
+   e depois uma linha em branco e a descrição normal. (Link em descrição de Short não é clicável; o clicável está nos links do perfil do canal, posto em 18/12.)
+2. TODO vídeo longo: primeira linha "📖 Livro O Império da Mente — estoicismo + Bíblia para vencer a procrastinação: https://o-imperio-da-mente.vercel.app".
+3. Comentário fixado (quando a tarefa fixar um): termine com "📖 O plano de 30 dias está no meu livro O Império da Mente. Link no perfil do canal."
+4. NÃO transformar os Shorts em propaganda: a chamada falada/escrita para o livro dentro do vídeo só em no máximo 1 de cada 7 Shorts, e só quando o tema for procrastinação, adiar, disciplina ou domínio de si. Gancho e regras acima continuam valendo.
+5. Feito em 18/12 (conversa com o dono): linha do livro nas descrições dos 22 vídeos públicos, link no perfil, chamada nos 4 comentários fixados mais vistos (6PHS3PR1334, RMBotb4ldZc, KT52Gqx_Otk, CHHTZdzP5O0) e o Short "Eu adiava até arrumar a cama" (lL1XRJs_ozA, só texto, 32 s) programado para QUA 23/12 19:00 — dia sem Short das outras tarefas; não programe outro Short em 23/12.
+6. Medição: vendas e checkouts na Cakto em 25/12 (lembrete agendado na conversa do dono).
+
 ## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
 1. MANTER o gancho de controle/domínio: os 3 Shorts com esse gancho ("Quem te irrita, te controla", "Quem não domina a si mesmo vira escravo", "Você vive preso e nem percebe") trouxeram 33 dos 46 inscritos dos últimos 28 dias (15 a 20 por 1.000 views engajadas; média do canal 16,4).
 2. SÉRIE "PRISÕES INVISÍVEIS" COM CONTINUAÇÃO: em todo Short da série, a última frase anuncia a próxima prisão ("Amanhã: a prisão do <tema>. Se inscreve pra não perder."), conferindo que o tema anunciado é mesmo o próximo da fila; título com "Prisões invisíveis #N" depois do gancho, antes das hashtags. Na vez do pedido de compartilhamento pelo WhatsApp, o anúncio do próximo vem antes, em uma frase curta.
