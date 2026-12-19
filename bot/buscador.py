@@ -1,0 +1,141 @@
+"""
+Buscador do Achados do Garimpo (página ofertas.achadosdogarimpo.com.br/buscar/)
+  python bot/buscador.py   -> busca ~100 temas de casa na Shopee e grava docs/buscar/produtos.json
+
+A busca da página roda no navegador, sobre este catálogo (sem chave de API no site).
+Só entram produtos bem avaliados e muito vendidos; o link já é o de afiliado.
+"""
+import json
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import shopee  # noqa: E402
+import requests  # noqa: E402
+
+ML_TAG = "matt_tool=83763357&matt_word=achadosdogarimpo"  # tag de afiliado do Mercado Livre (a mesma do Afiliou)
+ML_OK = True
+
+
+def buscar_ml(termo: str) -> list[dict]:
+    """Busca pública do Mercado Livre. Só entra anúncio de loja oficial ou de catálogo (mais confiável)."""
+    global ML_OK
+    if not ML_OK:
+        return []
+    r = requests.get("https://api.mercadolibre.com/sites/MLB/search",
+                     params={"q": termo, "limit": 50}, timeout=30,
+                     headers={"User-Agent": "achadosdogarimpo-buscador/1.0"})
+    if r.status_code in (401, 403):
+        print(f"Mercado Livre recusou a busca ({r.status_code}): seguindo só com a Shopee")
+        ML_OK = False
+        return []
+    r.raise_for_status()
+    out = []
+    for x in r.json().get("results", []):
+        if x.get("condition") != "new" or not (x.get("official_store_id") or x.get("catalog_listing")):
+            continue
+        preco = float(x.get("price") or 0)
+        orig = x.get("original_price")
+        link = x.get("permalink") or ""
+        if not link or preco <= 0:
+            continue
+        link += ("&" if "?" in link else "?") + ML_TAG
+        out.append({"id": "ml" + x["id"], "nome": x.get("title", ""), "preco": preco,
+                    "preco_original": float(orig) if orig else None,
+                    "desconto": int(round((1 - preco / orig) * 100)) if orig and orig > preco else 0,
+                    "imagem": (x.get("thumbnail") or "").replace("http://", "https://").replace("-I.jpg", "-O.jpg"),
+                    "link": link, "vendas": 0, "nota": 0, "loja": "ml"})
+    return out
+
+RAIZ = Path(__file__).resolve().parent.parent
+SAIDA = RAIZ / "docs" / "buscar" / "produtos.json"
+
+TEMAS = {
+    "Cozinha": ["utensílios de cozinha silicone", "jogo de panelas", "frigideira antiaderente", "panela de pressão",
+                "potes herméticos", "pote de vidro com tampa", "porta temperos", "escorredor de louça",
+                "tábua de corte", "jogo de facas", "descascador", "ralador", "abridor de latas", "espremedor",
+                "mini processador", "mixer", "batedeira", "sanduicheira", "air fryer", "forma de silicone air fryer",
+                "garrafa térmica", "jogo de copos", "jogo de xícaras", "jogo de pratos", "jogo de talheres",
+                "assadeira", "forma de bolo", "fouet", "peneira", "porta frios", "porta ovos geladeira",
+                "lixeira cozinha", "pano de prato", "avental", "luva térmica", "dispenser detergente",
+                "suporte para esponja", "cesto de frutas", "galheteiro", "jarra de vidro"],
+    "Organização": ["organizador de gaveta", "organizador de geladeira", "organizador de armário",
+                    "caixa organizadora", "colmeia organizadora", "cabide veludo", "organizador de sapatos",
+                    "sapateira", "organizador de porta", "prateleira adesiva", "gancho adesivo",
+                    "cesto organizador", "organizador de cabos", "saco a vácuo", "organizador de bolsas",
+                    "porta joias", "organizador de pia", "nicho de parede", "estante pequena"],
+    "Limpeza": ["mop giratório", "mop spray", "vassoura mágica", "rodo", "escova de limpeza elétrica",
+                "esponja de limpeza", "pano microfibra", "balde", "luva de limpeza", "pá de lixo",
+                "limpa vidros", "desentupidor", "escova sanitária silicone", "aspirador de pó portátil",
+                "percarbonato tira manchas", "saco de lixo"],
+    "Lavanderia": ["varal de chão", "varal de teto", "cesto de roupa", "prendedor de roupa",
+                   "organizador lavanderia", "tábua de passar", "ferro de passar", "removedor de bolinhas",
+                   "saco para lavar roupa"],
+    "Banheiro": ["suporte de canto banheiro", "porta shampoo", "tapete banheiro", "toalha de banho",
+                 "porta escova de dente", "dispenser sabonete", "porta papel higiênico", "cortina de box",
+                 "kit banheiro", "chuveiro"],
+    "Quarto e sala": ["jogo de lençol", "travesseiro", "edredom", "manta sofá", "capa de sofá",
+                      "almofada", "cortina blackout", "luminária led", "fita led", "relógio de parede",
+                      "espelho", "tapete sala", "veda porta", "protetor de colchão"],
+    "Utilidades": ["fita dupla face", "cola instantânea", "kit ferramentas", "parafusadeira",
+                   "trena", "lâmpada led", "extensão elétrica", "pilha recarregável", "fechadura digital",
+                   "câmera de segurança", "umidificador", "ventilador", "repelente elétrico", "termômetro"],
+}
+
+EXCLUIR = ["réplica", "replica", "+18", "adulto", "sexy", "arma", "faca tática", "canivete"]
+
+
+def passa(p: dict) -> bool:
+    nome = p["nome"].lower()
+    if any(w in nome for w in EXCLUIR) or not (p.get("link") and p.get("imagem") and p["preco"] > 0):
+        return False
+    if p.get("loja") == "ml":
+        return True  # já filtrado: loja oficial ou catálogo
+    return p["nota"] >= 4.5 and p["vendas"] >= 100
+
+
+def main():
+    vistos, itens, falhas = set(), [], 0
+    total = sum(len(v) for v in TEMAS.values())
+    n = 0
+    for cat, termos in TEMAS.items():
+        for termo in termos:
+            n += 1
+            if n > 1:
+                time.sleep(3)
+            try:
+                achados = [shopee.normalizar(x) for x in shopee.buscar(termo, 50)]
+                try:
+                    achados += buscar_ml(termo)
+                except Exception as e:
+                    print(f"  ML falhou em '{termo}': {e}")
+            except Exception as e:
+                falhas += 1
+                print(f"[{n}/{total}] falhou '{termo}': {e}")
+                continue
+            bons = 0
+            for p in achados:
+                if p["id"] in vistos or not passa(p):
+                    continue
+                vistos.add(p["id"])
+                bons += 1
+                itens.append({
+                    "n": p["nome"][:140], "p": round(p["preco"], 2),
+                    "o": p["preco_original"], "d": p["desconto"], "i": p["imagem"],
+                    "l": p["link"], "v": p["vendas"], "r": round(p["nota"], 1),
+                    "c": cat, "t": termo, "m": "ml" if p.get("loja") == "ml" else "sh",
+                })
+            print(f"[{n}/{total}] {termo}: {bons}")
+    if len(itens) < 300 and SAIDA.exists():
+        print(f"Só {len(itens)} itens ({falhas} falhas): mantendo o catálogo anterior")
+        return
+    agora = (datetime.now(timezone.utc) - timedelta(hours=3)).strftime("%d/%m/%Y %H:%M")
+    SAIDA.write_text(json.dumps({"atualizado": agora, "itens": itens}, ensure_ascii=False,
+                                separators=(",", ":")), encoding="utf-8")
+    print(f"{len(itens)} produtos gravados ({falhas} buscas falharam)")
+
+
+if __name__ == "__main__":
+    main()

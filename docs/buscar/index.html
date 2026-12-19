@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buscador de achados de casa | Achados do Garimpo</title>
+<meta name="description" content="Procure achados de casa, cozinha, organização e limpeza bem avaliados na Shopee e no Mercado Livre, com o menor preço da busca em destaque. Não achou? Peça que a gente garimpa.">
+<meta property="og:title" content="Buscador do Achados do Garimpo">
+<meta property="og:description" content="Ache o produto de casa que você precisa, só entre os bem avaliados, com o menor preço em destaque.">
+<meta property="og:image" content="https://ofertas.achadosdogarimpo.com.br/links/logo.jpg">
+<link rel="icon" href="/links/logo.jpg">
+<link rel="canonical" href="https://ofertas.achadosdogarimpo.com.br/buscar/">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#123;background:#f4f7f6;min-height:100vh}
+  header{background:linear-gradient(180deg,#0f4c4a,#0d3b39);color:#fff;padding:22px 16px 18px;text-align:center}
+  header img{width:56px;height:56px;border-radius:50%;border:2px solid #f3c331;vertical-align:middle}
+  header h1{font-size:1.25rem;margin:8px 0 4px}
+  header p{color:#cfe7e4;font-size:.9rem;max-width:520px;margin:0 auto}
+  .busca{max-width:720px;margin:14px auto 0;display:flex;gap:8px}
+  .busca input{flex:1;font-size:1.05rem;padding:14px 16px;border-radius:14px;border:0;outline:none}
+  .busca button{background:#f3c331;color:#13312f;border:0;border-radius:14px;padding:0 18px;font-weight:800;font-size:1rem;cursor:pointer}
+  .chips{max-width:720px;margin:12px auto 0;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+  .chips button{flex:none;background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 13px;font-size:.85rem;cursor:pointer}
+  .chips button.on{background:#fff;color:#0f4c4a;font-weight:700}
+  main{max-width:960px;margin:0 auto;padding:14px 12px 40px}
+  .barra{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:4px 2px 12px;font-size:.88rem;color:#456}
+  .barra select,.barra label{font-size:.88rem}
+  .barra select{padding:6px 8px;border-radius:8px;border:1px solid #cdd}
+  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08);display:flex;flex-direction:column;position:relative}
+  .card img{width:100%;aspect-ratio:1;object-fit:cover;background:#eee}
+  .card .c{padding:9px 10px 11px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .card .nm{font-size:.83rem;line-height:1.25;color:#234;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;min-height:3.1em}
+  .card .pr{font-size:1.12rem;font-weight:800;color:#0f4c4a}
+  .card .de{font-size:.75rem;color:#889;text-decoration:line-through;margin-left:4px;font-weight:500}
+  .card .info{font-size:.72rem;color:#678}
+  .card a.btn{margin-top:auto;display:block;text-align:center;background:#0f4c4a;color:#fff;text-decoration:none;border-radius:10px;padding:9px;font-weight:700;font-size:.85rem}
+  .loja{position:absolute;top:8px;left:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;color:#fff}
+  .loja.sh{background:#ee4d2d}.loja.ml{background:#ffe600;color:#2d3277}
+  .melhor{position:absolute;top:8px;right:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;background:#25d366;color:#0b2e17}
+  .vazio{background:#fff;border-radius:14px;padding:18px;text-align:center;color:#456;margin:6px 0 14px}
+  .pedido{background:#fff;border-radius:16px;padding:18px;margin-top:22px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .pedido h2{font-size:1.08rem;color:#0f4c4a;margin-bottom:6px}
+  .pedido p{font-size:.88rem;color:#456;margin-bottom:10px;line-height:1.4}
+  .pedido form{display:grid;gap:8px}
+  .pedido input,.pedido select{font-size:1rem;padding:12px;border-radius:10px;border:1px solid #cdd}
+  .pedido button{background:#f3c331;border:0;border-radius:10px;padding:12px;font-weight:800;font-size:1rem;color:#13312f;cursor:pointer}
+  .hp{position:absolute;left:-9999px}
+  .ok{color:#0e6b3a;font-weight:700}
+  .wa{display:block;text-align:center;background:#25d366;color:#0b2e17;text-decoration:none;border-radius:12px;padding:13px;font-weight:800;margin-top:12px}
+  .mais{display:block;margin:14px auto 0;background:#fff;border:1px solid #cdd;border-radius:10px;padding:10px 18px;font-weight:700;color:#0f4c4a;cursor:pointer}
+  footer{text-align:center;color:#789;font-size:.75rem;padding:0 16px 30px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <img src="/links/logo.jpg" alt=""> 
+  <h1>Buscador do Achados do Garimpo</h1>
+  <p>Ache o que você precisa para casa só entre produtos bem avaliados, na Shopee e no Mercado Livre. O menor preço da busca aparece em destaque.</p>
+  <form class="busca" id="f" role="search">
+    <input id="q" type="search" placeholder="Ex.: organizador de gaveta, mop, panela…" autocomplete="off" aria-label="O que você procura?">
+    <button type="submit">Buscar</button>
+  </form>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div class="barra">
+    <span id="cont">Carregando…</span>
+    <span>
+      <label><input type="checkbox" id="ate50"> Só até R$ 50</label>
+      &nbsp;
+      <select id="ord" aria-label="Ordenar">
+        <option value="rel">Mais relevantes</option>
+        <option value="preco">Menor preço</option>
+        <option value="desc">Maior desconto</option>
+        <option value="vend">Mais vendidos</option>
+      </select>
+    </span>
+  </div>
+  <div id="vazio" class="vazio" hidden></div>
+  <div class="grade" id="grade"></div>
+  <button class="mais" id="mais" hidden>Ver mais</button>
+
+  <section class="pedido" id="pedido">
+    <h2>Não achou o que procura?</h2>
+    <p>Diga o produto que a gente garimpa para você. A resposta sai no grupo grátis do WhatsApp, normalmente em até 1 dia.</p>
+    <form id="fp">
+      <input id="ptxt" maxlength="200" required placeholder="Ex.: suporte de panela para armário pequeno">
+      <select id="pfx" aria-label="Até quanto quer pagar">
+        <option value="">Até quanto quer pagar? (opcional)</option>
+        <option>até R$ 30</option><option>até R$ 50</option><option>até R$ 100</option><option>até R$ 200</option><option>sem limite</option>
+      </select>
+      <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Pedir garimpo</button>
+    </form>
+    <p id="pmsg" style="margin-top:10px" hidden></p>
+    <a class="wa" href="https://afiliou.pro/g/achadosdogarimpo">📲 Entrar no grupo grátis do WhatsApp</a>
+  </section>
+</main>
+<footer>
+  <span id="atu"></span><br>
+  Preços e estoque mudam rápido: confira na loja antes de comprar. Contém links de afiliado: se comprar por eles, o Achados ganha uma comissão, sem custo a mais para você.
+</footer>
+<script>
+const SB="https://pprdajddyxsvywgfayjj.supabase.co", KEY="sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX";
+let ITENS=[], cat="", vis=40;
+const $=id=>document.getElementById(id);
+const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const brl=v=>"R$ "+v.toFixed(2).replace(".",",");
+const STOP=new Set(["de","da","do","para","pra","com","e","o","a","os","as","um","uma","em","no","na"]);
+function filtrar(){
+  const q=norm($("q").value).split(/\s+/).filter(w=>w&&!STOP.has(w));
+  let r=ITENS.filter(x=>(!cat||x.c===cat)&&(!$("ate50").checked||x.p<=50));
+  if(q.length){
+    r=r.map(x=>{const hay=norm(x.n+" "+x.t);let s=0;for(const w of q){const ws=w.replace(/s$/,"");if(hay.includes(ws))s+=hay.includes(" "+ws)?2:1;else return null}return [x,s]}).filter(Boolean).map(([x,s])=>(x._s=s,x));
+  }else r.forEach(x=>x._s=0);
+  const o=$("ord").value;
+  const peso=x=>x.m==="ml"?2000:x.v*(x.r-3.5);
+  r.sort(o==="preco"?(a,b)=>a.p-b.p:o==="desc"?(a,b)=>b.d-a.d:o==="vend"?(a,b)=>b.v-a.v:(a,b)=>(b._s-a._s)||(peso(b)-peso(a)));
+  return r;
+}
+function render(reset){
+  if(reset)vis=40;
+  const r=filtrar(), q=$("q").value.trim();
+  const menor=q&&r.length>1?r.reduce((m,x)=>x.p<m.p?x:m,r[0]):null;
+  $("cont").textContent=r.length?`${r.length} produto${r.length>1?"s":""}`+(q?` para “${q}”`:""):"";
+  $("vazio").hidden=!!r.length;
+  if(!r.length)$("vazio").innerHTML=`Não achamos “${q.replace(/[<>&]/g,"")}” entre os bem avaliados. <a href="#pedido">Peça que a gente garimpa ↓</a>`;
+  $("grade").innerHTML=r.slice(0,vis).map(x=>`<div class="card">
+    <span class="loja ${x.m}">${x.m==="ml"?"Mercado Livre":"Shopee"}</span>${x===menor?'<span class="melhor">Menor preço</span>':""}
+    <img loading="lazy" src="${x.i}" alt="">
+    <div class="c"><div class="nm">${x.n.replace(/[<>&]/g,"")}</div>
+    <div><span class="pr">${brl(x.p)}</span>${x.o&&x.o>x.p?`<span class="de">${brl(x.o)}</span>`:""}</div>
+    <div class="info">${x.m==="sh"?`★ ${x.r.toFixed(1)} · ${x.v>=1000?(x.v/1000).toFixed(x.v>=10000?0:1).replace(".",",")+" mil":x.v} vendidos`:"Loja oficial ou catálogo"}${x.d?` · ${x.d}% off`:""}</div>
+    <a class="btn" href="${x.l}" target="_blank" rel="nofollow sponsored noopener">Ver na loja</a></div></div>`).join("");
+  $("mais").hidden=r.length<=vis;
+  if(q&&!r.length)$("ptxt").value=q;
+}
+function chips(){
+  const cats=[...new Set(ITENS.map(x=>x.c))];
+  $("chips").innerHTML=['<button data-c="" class="on">Tudo</button>',...cats.map(c=>`<button data-c="${c}">${c}</button>`)].join("");
+  $("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;[...$("chips").children].forEach(x=>x.classList.toggle("on",x===b));render(true)};
+}
+fetch("produtos.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{
+  ITENS=d.itens; $("atu").textContent="Lista atualizada em "+d.atualizado+".";
+  chips(); const u=new URLSearchParams(location.search).get("q"); if(u)$("q").value=u; render(true);
+}).catch(()=>{$("cont").textContent="Não deu para carregar a lista agora. Tente de novo em instantes."});
+$("f").onsubmit=e=>{e.preventDefault();render(true);const q=$("q").value.trim();history.replaceState(null,"",q?"?q="+encodeURIComponent(q):location.pathname)};
+$("q").oninput=()=>render(true);
+$("ord").onchange=$("ate50").onchange=()=>render(true);
+$("mais").onclick=()=>{vis+=40;render()};
+$("fp").onsubmit=async e=>{
+  e.preventDefault(); if($("hp").value)return;
+  const t=$("ptxt").value.trim(); if(t.length<3)return;
+  let feitos=0;try{feitos=+localStorage.getItem("ag_pedidos_"+new Date().toDateString())||0}catch(_){}
+  if(feitos>=3){$("pmsg").hidden=false;$("pmsg").textContent="Você já fez 3 pedidos hoje. Amanhã tem mais!";return}
+  const b=e.target.querySelector("button"); b.disabled=true; b.textContent="Enviando…";
+  try{
+    const r=await fetch(SB+"/rest/v1/achados_pedidos",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({texto:t,faixa_preco:$("pfx").value||null})});
+    if(!r.ok)throw 0;
+    try{const k="ag_pedidos_"+new Date().toDateString();localStorage.setItem(k,(+localStorage.getItem(k)||0)+1)}catch(_){}
+    $("pmsg").hidden=false;$("pmsg").className="ok";$("pmsg").textContent="Pedido recebido! A resposta sai no grupo do WhatsApp. Entre lá para ver 👇";
+    e.target.reset();
+  }catch(_){$("pmsg").hidden=false;$("pmsg").textContent="Não deu para enviar agora. Tente de novo em instantes."}
+  b.disabled=false; b.textContent="Pedir garimpo";
+};
+</script>
+</body>
+</html>

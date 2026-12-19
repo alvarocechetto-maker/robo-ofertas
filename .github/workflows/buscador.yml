@@ -1,0 +1,38 @@
+name: Atualizar buscador
+
+on:
+  schedule:
+    # todo dia às 4h40 (Brasília) = 7h40 UTC, depois dos guias
+    - cron: "40 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar
+  cancel-in-progress: false
+
+jobs:
+  buscador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Montar catálogo do buscador
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python bot/buscador.py
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add -A docs/buscar
+          git diff --cached --quiet || git commit -m "Buscador atualizado"
+          git pull --rebase
+          git push
