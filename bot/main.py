@@ -453,8 +453,8 @@ def publicar_tiktok():
 
 
 ITEM_QUERY = """
-query Item($itemId: Int64) {
-  productOfferV2(itemId: $itemId, page: 1, limit: 1) {
+query Item {
+  productOfferV2(itemId: ITEMID, page: 1, limit: 1) {
     nodes { itemId productName price priceMin priceMax priceDiscountRate imageUrl offerLink sales ratingStar shopName }
   }
 }
@@ -477,7 +477,7 @@ def atualizar_pagina():
             nodes = None
             for t in range(3):
                 try:
-                    nodes = shopee.consulta(ITEM_QUERY, {"itemId": int(o["id"])})["productOfferV2"]["nodes"] or []
+                    nodes = shopee.consulta(ITEM_QUERY.replace("ITEMID", str(int(o["id"]))), {})["productOfferV2"]["nodes"] or []
                     break
                 except RuntimeError as e:
                     if t == 2 or ("10000" not in str(e) and "System Error" not in str(e)):
