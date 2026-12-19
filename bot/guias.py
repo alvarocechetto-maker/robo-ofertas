@@ -299,7 +299,7 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
     <small>Só produtos bem avaliados. Não achou? Peça que a gente garimpa.</small></div>
 
   <div class="cta">Receba achados assim no WhatsApp, todo dia.<br>
-    <a href="{WHATSAPP}" rel="noopener">Entrar no grupo de ofertas (grátis)</a><br>
+    <a href="{WHATSAPP}" rel="noopener">Seguir o canal de ofertas no WhatsApp (grátis, sem expor seu número)</a><br>
     <small>Só os administradores postam. Saia quando quiser.</small></div>
 </main>
 """ + RODAPE
@@ -310,7 +310,7 @@ DEPARTAMENTOS = {
     "Casa e Cozinha": "🍳",
     "Beleza e Perfumes": "💄",
 }
-WHATSAPP = "https://afiliou.pro/g/achadosdogarimpo"
+WHATSAPP = "https://whatsapp.com/channel/0029VbE5rOX3AzNbPm4CSc35"  # canal (não expõe o número)
 
 
 def gerar_indice(guias: list[dict], base: str) -> str:
@@ -344,7 +344,7 @@ def gerar_indice(guias: list[dict], base: str) -> str:
   <nav class="chips">{atalhos}</nav>
   {secoes}
   <div class="cta">Quer receber ofertas assim todo dia?<br>
-    <a href="{WHATSAPP}" rel="noopener">Entre no grupo do WhatsApp (grátis)</a>
+    <a href="{WHATSAPP}" rel="noopener">Siga o canal no WhatsApp (grátis, sem expor seu número)</a>
     ou veja as <a href="/">ofertas do dia</a>.</div>
 </main>
 """ + RODAPE
