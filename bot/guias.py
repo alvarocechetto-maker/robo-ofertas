@@ -384,9 +384,37 @@ def rodar(buscar):
     (DOCS / "guias").mkdir(parents=True, exist_ok=True)
     (DOCS / "guias" / "index.html").write_text(gerar_indice(no_ar, base), encoding="utf-8")
     (DOCS / "sitemap.xml").write_text(gerar_sitemap(no_ar, base, hoje.isoformat()), encoding="utf-8")
+    (DOCS / "guias" / "feed.xml").write_text(gerar_feed(no_ar, cache, base), encoding="utf-8")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     CACHE.parent.mkdir(parents=True, exist_ok=True)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def gerar_feed(guias: list[dict], cache: dict, base: str) -> str:
+    """RSS para o Pinterest criar pins sozinho (1 item por produto do topo de cada guia; link = página do guia, que tem o convite do grupo)."""
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    agora = format_datetime(datetime.now(timezone.utc))
+    itens = []
+    for g in guias:
+        dados = cache.get(g["slug"], {})
+        for p in (dados.get("produtos") or [])[:3]:
+            if not p.get("imagem"):
+                continue
+            url = f"{base}/guias/{g['slug']}/"
+            preco = f"R$ {p['preco']:.2f}".replace(".", ",") if p.get("preco") else ""
+            titulo = f"{g.get('titulo_curto', g['slug'])}: {p['nome'][:70]}"
+            desc = f"{p['nome'][:200]} {('— a partir de ' + preco) if preco else ''}. Lista atualizada todo dia com os mais bem avaliados da Shopee. Grupo grátis de achados de casa no WhatsApp na página."
+            itens.append(
+                f"<item><title>{html.escape(titulo)}</title><link>{html.escape(url)}</link>"
+                f"<guid isPermaLink=\"false\">{html.escape(g['slug'] + '-' + str(p['id']) + '-' + str(dados.get('atualizado','')))}</guid>"
+                f"<description>{html.escape(desc)}</description>"
+                f"<enclosure url=\"{html.escape(p['imagem'])}\" type=\"image/jpeg\" length=\"0\"/>"
+                f"<pubDate>{agora}</pubDate></item>")
+    return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel>"
+            "<title>Achados do Garimpo: achados de casa</title>"
+            f"<link>{base}/guias/</link><description>Os produtos mais bem avaliados da Shopee, atualizados todo dia.</description>"
+            + "".join(itens) + "</channel></rss>\n")
 
 
 def teste():
