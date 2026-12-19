@@ -1,90 +1,232 @@
 [
  {
-  "id": "Nmx0r99VOqw",
-  "fonte": "atual"
- },
- {
-  "id": "BdhfYfM5asc",
-  "fonte": "atual"
- },
- {
-  "id": "THOJnB-2aZ0",
-  "fonte": "atual"
- },
- {
-  "id": "kFyQOVVTQY4",
-  "fonte": "atual"
- },
- {
-  "id": "yFgAwBps63Q",
-  "fonte": "atual"
- },
- {
-  "id": "wo55VuMPGgg",
-  "fonte": "atual"
- },
- {
-  "id": "LSEVz9JBZS0",
-  "fonte": "atual"
- },
- {
-  "id": "Uux29nM8fh4",
-  "fonte": "atual"
- },
- {
-  "id": "mtDHQHWNhtM",
-  "fonte": "atual"
+  "id": "01Gbgdus-go",
+  "texto": [
+   "CAVAR ATÉ O",
+   "[OUTRO LADO]"
+  ],
+  "fonte": "busca:earth from space",
+  "t": 2.0
  },
  {
   "id": "8ykck280780",
-  "fonte": "atual"
- },
- {
-  "id": "svr7viyWOeo",
-  "fonte": "atual"
- },
- {
-  "id": "pbTL21_PUXs",
-  "fonte": "atual"
- },
- {
-  "id": "EwBHPjlCNlQ",
-  "fonte": "atual"
- },
- {
-  "id": "rmaysJeXyQQ",
-  "fonte": "atual"
+  "texto": [
+   "GUERRA DE",
+   "[MENOS DE 40 MIN]"
+  ],
+  "fonte": "busca:explosion",
+  "t": 2.0
  },
  {
   "id": "AqChhD2p8ZE",
-  "fonte": "atual"
+  "texto": [
+   "E SE A TERRA",
+   "[PARASSE?]"
+  ],
+  "fonte": "busca:tornado",
+  "t": 2.0
  },
  {
-  "id": "01Gbgdus-go",
-  "fonte": "atual"
+  "id": "BdhfYfM5asc",
+  "texto": [
+   "CLEÓPATRA",
+   "MAIS PERTO",
+   "[DO IPHONE]"
+  ],
+  "fonte": "busca:pyramids",
+  "t": 2.0
  },
  {
-  "id": "eVNRPIBvtxg",
-  "fonte": "atual"
+  "id": "EwBHPjlCNlQ",
+  "texto": [
+   "ELE VÊ",
+   "[CARA DE GATA]",
+   "EM TODO MUNDO"
+  ],
+  "fonte": "busca:cat face",
+  "t": 2.0
  },
  {
-  "id": "RDu2J-3VuR8",
-  "fonte": "atual"
+  "id": "LSEVz9JBZS0",
+  "texto": [
+   "ELE TEM",
+   "[3 CORAÇÕES]"
+  ],
+  "fonte": "busca:octopus",
+  "t": 2.0
  },
  {
-  "id": "gViK-HwMNbA",
-  "fonte": "atual"
+  "id": "Nmx0r99VOqw",
+  "texto": [
+   "VOCÊ",
+   "[ENCOLHE]",
+   "TODO DIA"
+  ],
+  "fonte": "busca:measuring height",
+  "t": 2.0
  },
  {
   "id": "QRIlDNcDpqM",
-  "fonte": "atual"
+  "texto": [
+   "SAARA COM",
+   "[HIPOPÓTAMOS]"
+  ],
+  "fonte": "busca:hippopotamus",
+  "t": 2.0
+ },
+ {
+  "id": "RDu2J-3VuR8",
+  "texto": [
+   "PEDRAS QUE",
+   "[ANDAM]"
+  ],
+  "fonte": "busca:desert",
+  "t": 2.0
+ },
+ {
+  "id": "THOJnB-2aZ0",
+  "texto": [
+   "CÓCEGAS EM SI",
+   "[IMPOSSÍVEL]"
+  ],
+  "fonte": "busca:laughing",
+  "t": 2.0
+ },
+ {
+  "id": "Uux29nM8fh4",
+  "texto": [
+   "1 DIA MAIOR",
+   "[QUE 1 ANO]"
+  ],
+  "fonte": "busca:planet",
+  "t": 2.0
+ },
+ {
+  "id": "eVNRPIBvtxg",
+  "texto": [
+   "PERDIDO NA",
+   "[AMAZÔNIA]"
+  ],
+  "fonte": "busca:rainforest",
+  "t": 2.0
+ },
+ {
+  "id": "gViK-HwMNbA",
+  "texto": [
+   "ELA",
+   "[REJUVENESCE]"
+  ],
+  "fonte": "busca:jellyfish",
+  "t": 2.0
  },
  {
   "id": "i5LlhWGVN7M",
-  "fonte": "atual"
+  "texto": [
+   "ELE PODE TER",
+   "[400 ANOS]"
+  ],
+  "fonte": "busca:shark",
+  "t": 2.0
  },
  {
-  "id": "Jf__A4hRahw",
-  "fonte": "atual"
+  "id": "kFyQOVVTQY4",
+  "texto": [
+   "ANIMAIS",
+   "[VIRAM ESTÁTUA]"
+  ],
+  "fonte": "busca:flamingo",
+  "t": 2.0
+ },
+ {
+  "id": "mtDHQHWNhtM",
+  "texto": [
+   "MAIS QUENTE",
+   "[QUE O SOL]"
+  ],
+  "fonte": "busca:lightning",
+  "t": 2.0
+ },
+ {
+  "id": "pbTL21_PUXs",
+  "texto": [
+   "CHOVE",
+   "[VIDRO]",
+   "DE LADO"
+  ],
+  "fonte": "busca:planet",
+  "t": 2.0
+ },
+ {
+  "id": "rmaysJeXyQQ",
+  "texto": [
+   "COCÔ DE",
+   "[700 MIL ANOS]"
+  ],
+  "fonte": "busca:cave",
+  "t": 2.0
+ },
+ {
+  "id": "svr7viyWOeo",
+  "texto": [
+   "COCÔ EM",
+   "[CUBO]"
+  ],
+  "fonte": "busca:wombat",
+  "t": 2.0
+ },
+ {
+  "id": "wo55VuMPGgg",
+  "texto": [
+   "OS ANÉIS",
+   "[SUMIRAM]"
+  ],
+  "fonte": "busca:saturn",
+  "t": 2.0
+ },
+ {
+  "id": "yFgAwBps63Q",
+  "texto": [
+   "ILHA NASCEU",
+   "[DO NADA]"
+  ],
+  "fonte": "busca:volcano",
+  "t": 2.0
+ },
+ {
+  "id": "qpKBRZye-gg",
+  "texto": [
+   "ARRANCA A",
+   "[PERNA]",
+   "DA AMIGA"
+  ],
+  "fonte": "pexels:4108555",
+  "t": 2.0
+ },
+ {
+  "id": "KDNSBfdDv20",
+  "texto": [
+   "PÁSSAROS",
+   "[EM PÂNICO]"
+  ],
+  "fonte": "mixkit:9782",
+  "t": 2.0
+ },
+ {
+  "id": "oIvYklf24WA",
+  "texto": [
+   "OLHO QUE",
+   "[MUDA DE COR]"
+  ],
+  "fonte": "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/rena-olho.mp4",
+  "t": 2.0
+ },
+ {
+  "id": "pxJV1tTdtiw",
+  "texto": [
+   "GARRAFAS",
+   "[EXPLODIAM]"
+  ],
+  "fonte": "arquivo:estudio/curiosidades/saida/2026-12-31-champanhe-explicado_capa.jpg",
+  "painel": 1060
  }
 ]

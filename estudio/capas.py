@@ -68,11 +68,14 @@ def contato(mp4, destino):
     folha.save(destino, quality=80)
 
 
-def compor(img, linhas, destino):
+def compor(img, linhas, destino, painel=0):
     img = ImageOps.fit(img, (W, H), centering=(0.5, 0.45))
     img = ImageEnhance.Contrast(ImageEnhance.Color(img).enhance(1.25)).enhance(1.12)
     camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ImageDraw.Draw(camada).rectangle((0, 0, W, 900), fill=(0, 0, 0, 70))
+    if painel:  # cobre o texto antigo da imagem com uma faixa escura
+        ImageDraw.Draw(camada).rectangle((0, 0, W, painel), fill=(0, 0, 0, 245))
+    else:
+        ImageDraw.Draw(camada).rectangle((0, 0, W, 900), fill=(0, 0, 0, 70))
     img = Image.alpha_composite(img.convert("RGBA"), camada).convert("RGB")
     d = ImageDraw.Draw(img)
     y = 300
@@ -116,6 +119,8 @@ def main(lista):
                 mp4 = video_yt(vid, tmp)
                 if not mp4:
                     img = foto_yt(vid)
+            elif fonte.startswith("arquivo:") and fonte.endswith((".jpg", ".png")):
+                img = Image.open(fonte.split(":", 1)[1]).convert("RGB")
             elif fonte.startswith("arquivo:"):
                 mp4 = Path(fonte.split(":", 1)[1])
             else:
@@ -130,7 +135,7 @@ def main(lista):
             if not it.get("texto"):  # só baixa a capa atual, para revisar
                 img.save(pasta / f"{vid}_atual.jpg", quality=88)
                 continue
-            compor(img, it["texto"], pasta / f"{vid}.jpg")
+            compor(img, it["texto"], pasta / f"{vid}.jpg", it.get("painel", 0))
         except Exception as e:  # noqa
             print("  falhou:", vid, e)
     subprocess.run(["rm", "-rf", str(tmp)])
