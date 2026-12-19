@@ -101,7 +101,7 @@ def pagina(termo, cat, itens, relacionados, agora):
 <p>{len(itens)} opções de {t} em {', '.join(lojas)}, escolhidas pela nota dos compradores. Lista atualizada em {agora}.</p></header>
 <main><div class="dest">💰 <b>Menor preço hoje:</b> {html.escape(menor['n'][:90])} por <b>{brl(menor['p'])}</b> na {LOJA[menor['m']]}.</div>
 <div class="grade">{''.join(cards)}</div>
-<div class="acoes"><a href="/buscar/?q={q}&amp;fonte=pagina">🔎 Buscar outro modelo</a><a class="s" href="/buscar/?q={q}&amp;fonte=pagina-alerta">🔔 Ativar aviso de novas ofertas</a><a class="s" href="https://whatsapp.com/channel/0029VbE5rOX3AzNbPm4CSc35">📢 Canal no WhatsApp</a></div>
+<div class="acoes"><a href="/buscar/?q={q}&amp;fonte=pagina">🔎 Buscar outro modelo</a><a class="s" href="/buscar/?q={q}&amp;fonte=pagina-alerta">🔔 Ativar aviso de novas ofertas</a><a class="s" href="https://ofertas.achadosdogarimpo.com.br/grupo/">📲 Grupo de ofertas no WhatsApp</a></div>
 <div class="rel"><b>Também em {html.escape(cat)}:</b><br>{rel}</div></main>
 <footer>Preços e estoque mudam rápido: confira na loja antes de comprar. Contém links de afiliado: se comprar por eles, o Achados do Garimpo ganha uma comissão.</footer></body></html>"""
 
