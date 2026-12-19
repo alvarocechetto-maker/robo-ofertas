@@ -48,3 +48,9 @@
 - Buscador: produtos_amz.json (97 itens) + selo Amazon; tarefa trig_0119… agora atualiza ML e Amazon (5h07/15h07).
 - Diagnóstico: 4 entraram e 4 saíram em 19/12 (grupo de 3 pessoas recebendo ~15 ofertas/dia). Ajuste: grupos 304721 e 304720 com máx. 6/dia, intervalo 110 min, janela 9h–21h.
 - Enquetes (posts 777–782) às 12h15 em 20, 21, 22, 23, 26 e 27/12 nos dois grupos. Rever ritmo quando passar de 50 membros.
+
+## 19/12 17h — Buscador como foco (decisão do dono)
+- App instalável (PWA): /buscar/manifest.webmanifest, sw.js, ícones; faixa "Instalar" (Android) / instruções (iPhone).
+- Contador anônimo: Supabase public.achados_eventos (visita, busca, clique por loja, instalar, alerta; fonte via ?fonte= ou referrer). Sem IP nem dado pessoal.
+- Alertas push: botão "🔔 Me avise quando aparecer" (sem resultado) e "Avise-me de novas ofertas" (com resultado). Tabela achados_alertas; Edge Function achados-alertas (VAPID em achados_config, só service role); pg_cron 'achados-alertas-2x-dia' 8h40 e 18h40 BRT. Notifica 1 vez e desativa. iPhone só com app instalado.
+- 92 páginas de busca /buscar/<termo>/ + /buscar/todas/ (bot/paginas_busca.py, roda no workflow buscador.yml); sitemap reenviado no Search Console: 114 páginas encontradas.
