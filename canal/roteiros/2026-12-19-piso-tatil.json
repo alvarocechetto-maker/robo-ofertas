@@ -19,7 +19,8 @@
   },
   {
    "texto": "A pessoa sente o relevo com a ponta da bengala ou pela sola do sapato.",
-   "busca": "white cane tactile paving"
+   "busca": "white cane tactile paving",
+   "arquivo": "File:International White Cane Day Queen Street Mall and Queen St Brisbane P1340307.jpg"
   },
   {
    "texto": "Bolinha quer dizer atenção: escada, rampa, travessia ou um obstáculo.",
@@ -37,5 +38,5 @@
    "arquivo": "File:Tactile paving on the sidewalk, Łódź.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }

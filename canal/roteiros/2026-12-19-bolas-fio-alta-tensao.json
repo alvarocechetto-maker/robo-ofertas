@@ -33,12 +33,18 @@
   },
   {
    "texto": "Muitas têm cerca de sessenta centímetros e são feitas de fibra de vidro.",
-   "busca": "marker ball overhead line"
+   "busca": "marker ball overhead line",
+   "arquivo": "File:DSC 6982 Golfer in mid-swing preparing to drive the ball off the tee on a sunny day at a tree-lined course.jpg"
   },
   {
    "texto": "Já tinha reparado nelas? Sim ou não? Amanhã: as bolinhas do piso amarelo. Se inscreve!",
-   "busca": "overhead wire markers"
+   "busca": "overhead wire markers",
+   "arquivo": "File:Electricity pylons and overhead wire markers, 2021 Nagytétény.jpg"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  1,
+  2
+ ]
 }
