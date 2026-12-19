@@ -3,6 +3,19 @@
 Versão 3 do prompt master (18/12/2026). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
 Ordem de prioridade: REGRAS DO DONO do canal > AJUSTES DA SEMANA / ORDEM DO ADMINISTRADOR GERAL do canal > este arquivo > instruções da tarefa.
 
+## REGRA DO DONO (18/12/2026), vale para TODOS os canais. Não remover nem enfraquecer na revisão de domingo
+CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento mais forte e inesperado do vídeo, e o vídeo inteiro é construído para chegar nesse momento e provar que ele é real.
+1. Escolher a capa ANTES de escrever o roteiro: qual é a imagem mais chocante que o vídeo consegue mostrar de verdade? O roteiro existe para levar até ela e explicá-la.
+2. A cena da capa aparece no vídeo, de preferência no 1º quadro e de novo na prova, antes da metade. Nada de capa com algo que o vídeo não mostra.
+3. Teste antes de programar: quem viu a capa e assistiu até o fim sente que a capa era verdade? Se não, trocar a capa ou o roteiro.
+4. "Chocar" muda conforme o canal:
+   - Fatos/curiosidades (Curiosidades Curiosas, E SE, Achados): o absurdo acontecendo, em close, com 3 a 5 palavras enormes.
+   - Dicas (Manual do Dia a Dia): o erro ou o estrago visível (sujeira, vazamento, conta alta), e o vídeo mostra a solução.
+   - Infantil (Tonelada, Capy Tico, Pipo, Zé Palito): SURPRESA e engraçado, nunca medo, sangue ou perigo real; personagem com cara de espanto e a situação absurda.
+   - Fé e reflexão (PuraMente, Refúgio de Louvor, Paz Diária): uma frase forte que contraria o esperado, sem sensacionalismo nem medo.
+   - Música e relaxamento (Noite Serena, Sunset Lounge): sem choque; capa que para o dedo pelo contraste e pela beleza da cena. O vídeo é a cena da capa.
+5. Limites: sem sangue, nojo gratuito ou imagem imprópria, e sem prometer mais que a fonte. O YouTube pune capa enganosa (mais saídas logo no início e risco de política).
+
 ## Prioridade nº 1 agora: inscritos
 - Meta de cada canal: inscritos por 1.000 views engajadas. Repita o que os 3 vídeos que mais converteram têm em comum.
 - Dado de 18/12 (últimos 28 dias): PuraMente 16,4 inscritos por 1.000 views engajadas (46 inscritos), Curiosidades Curiosas 9,2 (39). Os demais canais ainda têm views demais de poucas para medir.
