@@ -38,7 +38,7 @@
   .card .info{font-size:.72rem;color:#678}
   .card a.btn{margin-top:auto;display:block;text-align:center;background:#0f4c4a;color:#fff;text-decoration:none;border-radius:10px;padding:9px;font-weight:700;font-size:.85rem}
   .loja{position:absolute;top:8px;left:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;color:#fff}
-  .loja.sh{background:#ee4d2d}.loja.ml{background:#ffe600;color:#2d3277}
+  .loja.sh{background:#ee4d2d}.loja.ml{background:#ffe600;color:#2d3277}.loja.amz{background:#232f3e;color:#ff9900}
   .melhor{position:absolute;top:8px;right:8px;font-size:.68rem;font-weight:800;padding:3px 7px;border-radius:6px;background:#25d366;color:#0b2e17}
   .shein{display:none;align-items:center;justify-content:space-between;gap:10px;background:#111;color:#fff;border-radius:14px;padding:12px 14px;margin:0 0 12px;text-decoration:none;font-size:.9rem}
   .shein b{font-size:.95rem}.shein span.go{background:#fff;color:#111;border-radius:8px;padding:7px 10px;font-weight:800;font-size:.8rem;white-space:nowrap}
@@ -60,7 +60,7 @@
 <header>
   <img src="/links/logo.jpg" alt=""> 
   <h1>Buscador do Achados do Garimpo</h1>
-  <p>Ache o que você precisa para casa só entre produtos bem avaliados da Shopee, e procure também na Shein. O menor preço da busca aparece em destaque.</p>
+  <p>Ache o que você precisa para casa só entre produtos bem avaliados da Shopee e da Amazon, e procure também na Shein. O menor preço da busca aparece em destaque.</p>
   <form class="busca" id="f" role="search">
     <input id="q" type="search" placeholder="Ex.: organizador de gaveta, mop, panela…" autocomplete="off" aria-label="O que você procura?">
     <button type="submit">Buscar</button>
@@ -132,7 +132,7 @@ function render(reset){
   $("vazio").hidden=!!r.length;
   if(!r.length)$("vazio").innerHTML=`Não achamos “${q.replace(/[<>&]/g,"")}” entre os bem avaliados. <a href="#pedido">Peça que a gente garimpa ↓</a>`;
   $("grade").innerHTML=r.slice(0,vis).map(x=>`<div class="card">
-    <span class="loja ${x.m}">${x.m==="ml"?"Mercado Livre":"Shopee"}</span>${x===menor?'<span class="melhor">Menor preço</span>':""}
+    <span class="loja ${x.m}">${x.m==="ml"?"Mercado Livre":x.m==="amz"?"Amazon":"Shopee"}</span>${x===menor?'<span class="melhor">Menor preço</span>':""}
     <img loading="lazy" src="${x.i}" alt="">
     <div class="c"><div class="nm">${x.n.replace(/[<>&]/g,"")}</div>
     <div><span class="pr">${brl(x.p)}</span>${x.o&&x.o>x.p?`<span class="de">${brl(x.o)}</span>`:""}</div>
@@ -148,8 +148,9 @@ function chips(){
   $("chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c;[...$("chips").children].forEach(x=>x.classList.toggle("on",x===b));render(true)};
 }
 Promise.all([fetch("produtos.json",{cache:"no-cache"}).then(r=>r.json()),
-  fetch("produtos_ml.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{itens:[]}).catch(()=>({itens:[]}))]).then(([d,ml])=>{
-  ITENS=d.itens.concat((ml.itens||[]).map(x=>(x.m="ml",x))); $("atu").textContent="Lista atualizada em "+d.atualizado+".";
+  fetch("produtos_ml.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{itens:[]}).catch(()=>({itens:[]})),
+  fetch("produtos_amz.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{itens:[]}).catch(()=>({itens:[]}))]).then(([d,ml,amz])=>{
+  ITENS=d.itens.concat((ml.itens||[]).map(x=>(x.m="ml",x)),(amz.itens||[]).map(x=>(x.m="amz",x))); $("atu").textContent="Lista atualizada em "+d.atualizado+".";
   chips(); const u=new URLSearchParams(location.search).get("q"); if(u)$("q").value=u; render(true);
 }).catch(()=>{$("cont").textContent="Não deu para carregar a lista agora. Tente de novo em instantes."});
 $("f").onsubmit=e=>{e.preventDefault();render(true);const q=$("q").value.trim();history.replaceState(null,"",q?"?q="+encodeURIComponent(q):location.pathname)};
