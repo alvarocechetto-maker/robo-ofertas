@@ -30,6 +30,9 @@ Base: 4 vídeos públicos com número (dados do app até 18/12 06:17). Ainda pou
    A mistura de 16/12 (2 faça você mesmo a cada 5) fica suspensa até o placar ter 8 vídeos por tema.
 3. **Busca funciona para tutorial:** o scanner do iPhone tem 25 de 32 views recentes vindas da busca do YouTube, com 167% a 206% assistidos. Título com o termo exato no começo continua obrigatório.
 4. **Golpe batido no feed não rende:** "golpe da taxa dos Correios" tem dezenas de Shorts recentes de canais pequenos, todos perto de 1 mil views (vidIQ, 18/12). Golpe só com ângulo novo ou junto de tutorial no celular.
+6. **Pedido do dono (18/12): divulgar o grupo de ofertas.** Em TODO vídeo novo, antes das hashtags da descrição, acrescente a linha:
+   "🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)".
+   Vídeos já publicados não puderam ser editados (o app tem só permissão de envio e o vidIQ não tem acesso a este canal).
 5. **TESTE em andamento:** backup do WhatsApp (24/12, estilo novo, 32 s, fundo verde em vez de azul). Hipótese: repete o vírus (≥ 300 views em 24 h). Avaliar em 29/12.
 
 ## AJUSTES DA SEMANA (16/12) — substituídos em parte pelos de 18/12
