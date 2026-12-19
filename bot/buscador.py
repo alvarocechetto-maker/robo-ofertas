@@ -98,12 +98,22 @@ def passa(p: dict) -> bool:
 
 def main():
     global ML_OK
+    import random
     inicio = time.time()
+    anteriores = []
+    if SAIDA.exists():
+        try:
+            anteriores = json.loads(SAIDA.read_text(encoding="utf-8")).get("itens", [])
+        except Exception:
+            anteriores = []
+    feitos = set()
+    ordem = [(c, t) for c, ts in TEMAS.items() for t in ts]
+    random.shuffle(ordem)  # cada dia começa por temas diferentes; o que não der tempo fica com a lista de ontem
     vistos, itens, falhas = set(), [], 0
     total = sum(len(v) for v in TEMAS.values())
     n = 0
     acabou = False
-    for cat, termos in TEMAS.items():
+    for cat, termos in [(c, [t]) for c, t in ordem]:
         if acabou:
             break
         for termo in termos:
@@ -125,6 +135,7 @@ def main():
                 falhas += 1
                 print(f"[{n}/{total}] falhou '{termo}': {e}")
                 continue
+            feitos.add(termo)
             bons = 0
             for p in achados:
                 if p["id"] in vistos or not passa(p):
@@ -138,6 +149,10 @@ def main():
                     "c": cat, "t": termo, "m": "ml" if p.get("loja") == "ml" else "sh",
                 })
             print(f"[{n}/{total}] {termo}: {bons}")
+    for x in anteriores:  # temas que não deu tempo de atualizar hoje
+        if x.get("t") not in feitos and ("ml" + "") and x.get("l") and x["l"] not in {i["l"] for i in itens[:0]}:
+            if x.get("t") in {t for _, t in ordem}:
+                itens.append(x)
     if len(itens) < 300 and SAIDA.exists():
         print(f"Só {len(itens)} itens ({falhas} falhas): mantendo o catálogo anterior")
         return
