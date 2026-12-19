@@ -32,3 +32,16 @@ Casa e cozinha:
 | ORGANIZA, DECORA REFORMA E LIMPA A MINHA CASA!! | 1,3 mi | GRUPO DE DICAS: só post de valor (dica de organização com foto), sem link; convite só se a regra permitir |
 | Casinha de idéias | 693 mil | GRUPO DE DICAS: idem |
 Regra extra: grupos nacionais = no máximo 1 post por semana em cada, horários de pico (10h-12h ou 19h-21h), sempre conteúdo útil primeiro.
+
+## Registro de posts
+### 19/12/2026 (10h20–10h50, como a página; ofertas: mini mop R$ 15,99, tábua de corte R$ 17,29, porta-shampoo de canto a partir de R$ 11,45)
+Postado (próximo post permitido a partir de 26/12):
+- 🌟TUBARÃO SC> DIVULGAÇÃO (204991342950761), TUBARÃO E REGIÃO DIVULGUE AQUI (416896601710292), compra vendas imarui (560245382411625), imbituba negocios (421523551306739), Comercio de produtos em geral Imbituba (1155260724491442), Laguna Negócios (162916013882082)
+- Achadinhos da shoppe 173k (1368572490180094) SEM o link do grupo (regra proíbe autopromoção; pode ficar em moderação)
+- Achadinhos de Casa & Decoração (1049035263941654), Utensílios de cozinha (858754598865249), Casa, Cozinha e Decoração (871188912112465), Utensílios de Casa e Cozinha da Cozinha (1196519241286826, com dica de organização antes)
+Pulados por regra (não postar link de afiliado lá):
+- Negócio fechado - Tubarão: só pessoa física, foto obrigatória, 1 produto por anúncio
+- Compra venda e troca imbituba, BAZAR ONLINE LAGUNA: exigem foto do produto próprio
+- Negócios e Oportunidades Garopaba-Imbituba: proíbe propaganda de outro grupo e exige foto
+- ACHADINHOS DA SHOPEE 2.0: proíbe autopromoção/links (os links são dos admins). Os outros 3 "Achadinhos da Shopee" ainda não lidos: conferir regras antes.
+- ORGANIZA... e Casinha de idéias: só dica com foto, sem link (não postado ainda)
