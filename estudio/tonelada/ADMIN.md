@@ -20,3 +20,4 @@ TESTE aberto (regra 80/20): abertura "flash do clímax" nos eps. 3 e 4. Hipótes
 Também: pedido de inscrição com motivo logo depois do clímax (métrica: inscritos por 1.000 views; base 0,8).
 Ações: (1) AJUSTES DA SEMANA (20/12) no ESTADO.md; (2) tabela de episódios: ep. 2 no ar. Prompt da produção já manda ler o ESTADO.md e seguir os AJUSTES: sem mudança. Títulos/descrições: sem mudança (sem número que justifique).
 Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor para público geral; vidIQ não usado para não gastar créditos.
+- 20/12 (noite): o jogo não tem medição (sem Web Analytics e sem eventos) e nenhuma view do canal veio de link externo até agora. Dono decidiu NÃO instalar medição por enquanto ("seguimos analisando com o tempo"). Não propor de novo toda semana; usar só o sinal indireto (views de link externo no YouTube).
