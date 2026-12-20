@@ -112,3 +112,9 @@
 - /grupo/ agora registra tipo 'grupo' em achados_eventos com a fonte (?fonte=, utm_source, fbclid→"meta" ou site de origem). Link do anúncio: https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=anuncio&utm_campaign=teste1
 - Gerenciador de Anúncios (conta act=2265540186951213) não carregou no navegador; caminho escolhido: turbinar o carrossel "Como funciona" pelo app do Instagram, R$ 15/dia por 5 dias, destino o link acima.
 - Critério: ~R$ 1,50 por membro que fica = continuar; acima de R$ 5 = parar e trocar o anúncio.
+
+## 19/12 23h20 — resposta automática em comentários: travada na Meta
+- Objetivo: responder "PROMO"/"GRUPO" nos comentários de todos os posts, na hora, pelo nosso app Meta (Achados do Garimpo Robo, 1024378980724292), sem ManyChat.
+- Pronto: função ig-comentarios no Supabase, tabela achados_ig_comentarios, permissões no app, configuração "API do Instagram (login unificado)" (config 1203947368735582), @achadosdogarimpopromo adicionado e aceito como Testador do Instagram do app (IG id 17841422993403629).
+- Travado: toda tentativa de ligar o IG à Página "Achados do Garimpo" (1512725348585364) ou de gerar o token deu "Ocorreu um erro" / "Login Error" (app do IG, Página, 3 portfólios, Meta Business Suite, Gerar token). Provável trava temporária da Meta após a união na Central de Contas no mesmo dia. Tentar de novo UMA vez em 20/12 à tarde pelo "Conectar Instagram" do Meta Business Suite (logado como Alvaro, não pelo Instagram).
+- Enquanto isso: chamada dos posts continua "Mande PROMO no direct" (bot/main.py, imagem, reel, comparações já usam isso; ManyChat responde DM). Exceção: o carrossel "Como funciona" (18427679887159144) tem legenda "Comente GRUPO aqui" — a API não edita legenda; o dono troca no app.
