@@ -38,15 +38,15 @@
    "fala": "Você descansa com a cabeça no trabalho."
   },
   {
-   "fala": "Pascal viu: a infelicidade do homem é não saber ficar quieto num quarto.",
+   "fala": "Pascal: nossa infelicidade é não saber ficar quieto num quarto.",
    "rotulo": "— PASCAL"
   },
   {
-   "fala": "Sêneca ensinou: a mente precisa de descanso, e volta mais forte.",
+   "fala": "Sêneca: a mente que descansa volta mais forte.",
    "rotulo": "— SÊNECA"
   },
   {
-   "fala": "Jesus disse em Marcos seis, trinta e um: vinde vós, aqui à parte, e repousai um pouco.",
+   "fala": "Jesus disse: vinde vós, aqui à parte, e repousai um pouco.",
    "legenda": "MARCOS 6:31"
   },
   {
@@ -67,16 +67,15 @@
   }
  },
  "clipes": [
-  "mixkit:16145",
+  "mixkit:25896",
   "mixkit:49876",
   "mixkit:21144",
   "mixkit:51600",
   "mixkit:51662",
-  "mixkit:25896",
   "mixkit:529",
   "mixkit:4374",
   "mixkit:15919"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
