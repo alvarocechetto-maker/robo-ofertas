@@ -196,7 +196,7 @@ def pegar_imagem(cena, usados):
 
 
 def quadro(img, pergunta):
-    """Fundo desfocado + pergunta fixa no topo + foto inteira abaixo dela."""
+    """Foto em tela cheia (fundo desfocado só onde a foto não alcança) + pergunta fixa no topo."""
     fundo = img.copy()
     esc = max(W / fundo.width, H / fundo.height)
     fundo = fundo.resize((int(fundo.width * esc) + 1, int(fundo.height * esc) + 1))
@@ -214,17 +214,26 @@ def quadro(img, pergunta):
         else:
             atual = t
     linhas = (linhas + [atual])[:3]
-    topo = 250 + 92 * len(linhas) + 40
-    caixa = 1440 - topo
-    larg = W - 60
-    alt = int(img.height * larg / img.width)
-    if alt > caixa:
-        alt = caixa
-        larg = int(img.width * alt / img.height)
+    # 20/12: foto em tela (quase) cheia. Antes ocupava só uma faixa no meio e ~60% passava o vídeo.
+    # Preenche a tela toda; foto deitada aumenta até no máximo 1,8x a largura (mostra ~55% dela, centro)
+    # e o que sobrar em cima/embaixo fica com o fundo desfocado.
+    esc = max(W / img.width, min(H / img.height, 1.8 * W / img.width))
+    larg, alt = int(img.width * esc) + 1, int(img.height * esc) + 1
     frente = img.resize((larg, alt))
-    mask = Image.new("L", frente.size, 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, larg, alt), 36, fill=255)
-    fundo.paste(frente, ((W - larg) // 2, topo + (caixa - alt) // 2), mask)
+    vis_l, vis_a = min(W, larg), min(H, alt)
+    frente = frente.crop(((larg - vis_l) // 2, (alt - vis_a) // 2, (larg - vis_l) // 2 + vis_l, (alt - vis_a) // 2 + vis_a))
+    fundo.paste(frente, ((W - vis_l) // 2, (H - vis_a) // 2))
+    # sombra suave no topo (pergunta) e embaixo (legenda) para o texto ler sobre a foto
+    sombra = Image.new("L", (1, H), 0)
+    for yy in range(H):
+        a = 0
+        if yy < 650:
+            a = int(150 * (1 - yy / 650))
+        elif yy > H - 800:
+            a = int(170 * (yy - (H - 800)) / 800)
+        sombra.putpixel((0, yy), a)
+    fundo.paste(Image.new("RGB", (W, H), (0, 0, 0)), (0, 0), sombra.resize((W, H)))
+    d = ImageDraw.Draw(fundo)
     y = 250
     for ln in linhas:
         bw = d.textlength(ln, font=f)
