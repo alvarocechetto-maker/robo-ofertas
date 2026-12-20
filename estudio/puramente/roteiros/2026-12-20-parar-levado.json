@@ -61,7 +61,10 @@
   "youtube": "INSCREVA-SE",
   "tiktok": "SIGA O PERFIL",
   "sub": "e incentive mais conteúdo",
-  "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
  },
  "clipes": [
   "mixkit:16145",
@@ -75,5 +78,5 @@
   "mixkit:15919"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
