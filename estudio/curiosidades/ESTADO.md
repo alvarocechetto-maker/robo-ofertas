@@ -22,7 +22,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 1. Duração: 20 a 32 segundos (conferir com ffprobe; passou de 32, encurtar e renderizar de novo).
 2. Gancho absurdo e concreto no primeiro quadro.
 3. Nenhum nome, lugar ou data entre os segundos 3 e 10. Segundo gancho ESCRITO NA TELA nesse trecho (campo "legenda" na 2ª frase do roteiro).
-4. Priorizar animais fazendo algo absurdo, com estudo de 2025 ou 2026. Fonte na descrição (instituição, revista, ano e link do DOI).
+4. TEMAS AMPLOS (dono em 20/12/2026: "não precisa restringir tanto os assuntos; pesquise outras coisas absurdas e desconhecidas"): qualquer fato real, absurdo e pouco conhecido — animais, plantas, corpo humano, natureza, lugares, objetos, comida, ciência, tecnologia, história curiosa. Animal continua valendo, mas não é obrigatório. Estudo de 2025 ou 2026 quando houver; fora isso, fonte confiável (revista científica, universidade, museu, órgão oficial). Fonte na descrição (instituição, revista/site, ano e link do DOI ou da página).
 5. Terminar pedindo para compartilhar.
 6. Nunca repetir um fato já publicado (listas abaixo).
 7. Meta: 55% continuaram assistindo.
@@ -82,7 +82,7 @@ TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se
    Dado: 6 Shorts de 56–57 s = média de ~126 views; 9 Shorts de 21–32 s (até 13/12) = ~838.
 3. UM SHORT POR DIA: episódio do E SE ocupa a vaga do dia, não soma com o Short normal. Vale para novos agendamentos; não mexer nos já programados.
    Dado: Short das 18h sozinho no dia (10, 11 e 12/12): 1.463, 1.480 e 970 views. Com E SE no mesmo dia (13 e 14/12): 319 e 345. Só 2 casos, o de 14/12 ainda novo: é hipótese em teste.
-4. TEMA: priorizar fato real que se entende numa imagem só, com título "Esse animal..." / "Existe um lugar...". Evitar data, guerra e comparação numérica como gancho. Não repetir a mesma palavra-chave em menos de 7 dias (foram 2 de cocô em 3 dias: 1.463 → 319).
+4. TEMA: fato real que se entende numa imagem só (de qualquer assunto, ver REGRAS DO DONO item 4), com título "Esse..." / "Existe um lugar...". Evitar data, guerra e comparação numérica como gancho. Não repetir a mesma palavra-chave em menos de 7 dias (foram 2 de cocô em 3 dias: 1.463 → 319).
    Dado: fatos de 10–13/12 = 6,2 inscritos por 1.000 views; E SE = 2,6. "Guerra mais curta" 271 e "Vênus" 184 views. No concorrente Curiosidade Shorts, títulos com animal têm média de 4.307 views contra 2.511 do resto.
 5. CHAMADA: terminar com escolha de dois lados e envio para alguém ("Você ficaria do lado do sol ou da noite? Manda pra quem escolheria o outro").
    Dado: só 3 compartilhamentos em 7.243 views; 2 deles no "Terra parasse de girar", que traz essa pergunta de escolha na descrição. Amostra pequena: testar.
