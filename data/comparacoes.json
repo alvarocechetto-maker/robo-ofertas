@@ -81,8 +81,8 @@
       "nota": "Mesmo modelo: Philco PES25SR Advance 1300W Bivolt",
       "hashtags": "#escovasecadora #philco #cabelo #beleza #shopee #ofertas #achadosdogarimpo #promocao",
       "shopee": {
-        "shop_id": 1512106181,
-        "item_id": 22094060336
+        "shop_id": 1083800536,
+        "item_id": 58259349971
       },
       "loja": {
         "nome": "Site oficial",
@@ -90,6 +90,27 @@
         "base": "https://www.philco.com.br",
         "busca": "PES25SR",
         "nome_produto": "PES25SR"
+      }
+    },
+    {
+      "id": "liquidificador-philco-plq1300",
+      "segmento": "cozinha",
+      "titulo": [
+        "Liquidificador Philco",
+        "Reverse PLQ1300 1200W"
+      ],
+      "nota": "Mesmo modelo: Liquidificador Philco Reverse PLQ1300 1200W",
+      "hashtags": "#liquidificador #philco #cozinha #utilidadesdomesticas #shopee #ofertas #achadosdogarimpo #promocao",
+      "shopee": {
+        "shop_id": 1334973483,
+        "item_id": 58272460096
+      },
+      "loja": {
+        "nome": "Site oficial",
+        "dominio": "philco.com.br",
+        "base": "https://www.philco.com.br",
+        "busca": "PLQ1300",
+        "nome_produto": "PLQ1300"
       }
     },
     {

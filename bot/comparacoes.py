@@ -33,6 +33,7 @@ PASTA = RAIZ / "docs" / "comparacoes"
 FONTE = RAIZ / "fonts" / "Montserrat.ttf"
 TOLERANCIA = 1.00          # R$ de diferença que ainda conta como "mesmo preço"
 ECONOMIA_MINIMA = 10.00    # abaixo disso a comparação não vale um post
+MAX_ATIVOS = 4             # 20/12/2026: dono pediu mais comparações no ar (segmentos diferentes)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
 
 
@@ -303,6 +304,21 @@ def verificar():
                    f"que ainda valha a pena.\n\nPost para apagar no Instagram: {item.get('post')}\n\n"
                    f"Para novos candidatos, peça ao Claude ou edite data/comparacoes.json.")
             hist.append({"data": hoje().isoformat(), "acao": f"{item['id']} saiu ({motivo}); sem candidato."})
+    # 20/12/2026: completa até MAX_ATIVOS com candidatos (de preferência de segmentos novos) -> posts novos
+    while len(ativos_novos) < MAX_ATIVOS:
+        novo = trocar(dados, {a["segmento"] for a in ativos_novos}) or trocar(dados, set())
+        if not novo:
+            break
+        n_item, n_sp, n_lj = novo
+        arq, leg = publicar(n_item, n_sp, n_lj, None)
+        n_item["referencia_api"] = {"data": hoje().isoformat(), "shopee": n_sp["preco"], "loja": n_lj["preco"]}
+        n_item["publicado"] = {"data": hoje().isoformat(), "shopee": n_sp["preco"], "loja": n_lj["preco"]}
+        n_item["post"] = None
+        ativos_novos.append(n_item)
+        fila.append({"arquivo": arq, "legenda": leg, "id": n_item["id"], "apagar": None,
+                     "motivo": f"comparação nova ({n_item['id']})"})
+        hist.append({"data": hoje().isoformat(), "acao": f"{n_item['id']}: comparação nova publicada."})
+        mudou = True
     dados["ativos"] = ativos_novos
     dados["historico"] = hist[-60:]
     ARQ.write_text(json.dumps(dados, ensure_ascii=False, indent=2), encoding="utf-8")
