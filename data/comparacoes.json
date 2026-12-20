@@ -68,9 +68,7 @@
         "shopee": 190.0,
         "loja": 204.08
       }
-    }
-  ],
-  "candidatos": [
+    },
     {
       "id": "escova-secadora-philco-pes25sr",
       "segmento": "beleza",
@@ -82,7 +80,8 @@
       "hashtags": "#escovasecadora #philco #cabelo #beleza #shopee #ofertas #achadosdogarimpo #promocao",
       "shopee": {
         "shop_id": 1083800536,
-        "item_id": 58259349971
+        "item_id": 58259349971,
+        "link": "https://s.shopee.com.br/60U5OPpVjP"
       },
       "loja": {
         "nome": "Site oficial",
@@ -90,7 +89,18 @@
         "base": "https://www.philco.com.br",
         "busca": "PES25SR",
         "nome_produto": "PES25SR"
-      }
+      },
+      "referencia_api": {
+        "data": "2026-12-20",
+        "shopee": 138.83,
+        "loja": 179.9
+      },
+      "publicado": {
+        "data": "2026-12-20",
+        "shopee": 138.83,
+        "loja": 179.9
+      },
+      "post": null
     },
     {
       "id": "liquidificador-philco-plq1300",
@@ -103,7 +113,8 @@
       "hashtags": "#liquidificador #philco #cozinha #utilidadesdomesticas #shopee #ofertas #achadosdogarimpo #promocao",
       "shopee": {
         "shop_id": 1334973483,
-        "item_id": 58272460096
+        "item_id": 58272460096,
+        "link": "https://s.shopee.com.br/4B2RD35Dj7"
       },
       "loja": {
         "nome": "Site oficial",
@@ -111,8 +122,21 @@
         "base": "https://www.philco.com.br",
         "busca": "PLQ1300",
         "nome_produto": "PLQ1300"
-      }
-    },
+      },
+      "referencia_api": {
+        "data": "2026-12-20",
+        "shopee": 162.99,
+        "loja": 189.9
+      },
+      "publicado": {
+        "data": "2026-12-20",
+        "shopee": 162.99,
+        "loja": 189.9
+      },
+      "post": null
+    }
+  ],
+  "candidatos": [
     {
       "id": "air-fryer-oven-philco-paf11b",
       "segmento": "cozinha",
@@ -163,6 +187,14 @@
     {
       "data": "2026-12-17",
       "acao": "100-whey-max-titanium-900g: preços mudaram, arte nova publicada."
+    },
+    {
+      "data": "2026-12-20",
+      "acao": "escova-secadora-philco-pes25sr: comparação nova publicada."
+    },
+    {
+      "data": "2026-12-20",
+      "acao": "liquidificador-philco-plq1300: comparação nova publicada."
     }
   ]
 }
