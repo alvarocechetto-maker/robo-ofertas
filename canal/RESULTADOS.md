@@ -9,14 +9,15 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; parado |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.240 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; parado |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **70,5%** | 1 | 0,8 | 6 cenas; melhor retenção do canal |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.167 | 13 | 1 | 45,7% | 1 | 0,9 | 6 cenas; perde metade do público entre 5 e 8 s (cena do látex) |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 379 | 2 | 0 | n/d | n/d | — | ~1 dia; 6 cenas; 1º com "Amanhã:" no fim |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | — | — | — | — | — | — | Publicado hoje; 5 cenas (1º do grupo de 5) |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 934 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; parado |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.236 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; parado |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.213 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.167 | 13 | 1 | 44,0% | 1 | 0,9 | 6 cenas; cena 2 contava história |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 394 | 2 | 0 | 46,6% | 1 | 2,5 | 6 cenas; 1º com "Amanhã:"; travou em ~400 views |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.233 | 17 | 0 | n/d | n/d | — | 5 cenas; ~1 dia; 1,4% de curtidas |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 30 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º da série "NÃO é enfeite" |
 
-Inscritos do canal (19/12, leitura em cache do Windsor): 4 · views totais: 4.764 · 5 vídeos antes de hoje
+Inscritos do canal (20/12, leitura em cache do Windsor): 5 · views totais: 6.177 · 6 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -88,3 +89,13 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Fila nova: bolas laranjas no fio de alta tensão ("Por que", 6 cenas) e piso tátil ("NÃO é enfeite | Ep. 4", 5 cenas). O teclado agora anuncia "Amanhã: as bolas laranjas no fio". O para-brisa (pausado) leva o próximo número da série se voltar.
 - Fila depois de hoje: cabo, setinha, micro-ondas, teclado, bolas no fio, piso tátil (6 vídeos).
 - Fotos: as bolas no fio saíram primeiro com um golfista e 2 cenas sem foto, e abrindo com um cone em vez de bola. Corrigido: abre com a bola laranja em close. No piso tátil, a foto com as bolinhas mais visíveis passou para o 1º quadro. Os dois estão renderizados e conferidos.
+
+## Aprendizados (atualizado 20/12)
+- Avião branco fechou em 46,6% assistido e travou em ~400 views, um terço dos outros. Como o pneu (44%), abre com contexto antes do porquê. Tema avião em pausa, como combinado; não há avião na fila.
+- Bueiro (5 cenas, 30 s): 1.233 views em ~1 dia e 1,4% de curtidas, o melhor ritmo de 1º dia do canal. A retenção dele sai na próxima leitura e é o 1º dado do grupo de 5 cenas.
+- Quadril segue o único acima de 70%. O padrão dos 2 melhores (quadril e bueiro): o culpado ou a resposta aparece já na 2ª frase.
+- Inscritos: 5 no total (+1, vindo do avião branco). Média de 0,8 por mil views; fase 1 ainda.
+- Nenhum comentário novo; o do pneu já foi respondido.
+- Hoje estreou a série "NÃO é enfeite" (cabo, Ep. 1). Primeira comparação de título "NÃO é enfeite" contra "Por que...?" depois que a setinha (Ep. 2) sair.
+- Fila depois de hoje: setinha, micro-ondas, teclado, bolas no fio, piso tátil (5 vídeos, acima da meta de 2). Sem roteiros novos hoje; os próximos esperam a retenção do bueiro e do cabo para decidir entre 5 e 6 cenas.
+- nichos.json: sem atualização nova até segunda (21/12).
