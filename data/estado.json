@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 88,
+  "proximo_codigo": 89,
   "ofertas": [
+    {
+      "id": "49912454334",
+      "nome": "Maria 5D Wm Curl Cílios Fácil Ventilador Extensões De Atacado Volume Pré-Fabricado Estilo W Natural Macio",
+      "preco": 23.97,
+      "preco_original": 34.24,
+      "desconto": 30,
+      "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mpj7tsq5r0gb60",
+      "link": "https://s.shopee.com.br/qlvM3EBeb",
+      "vendas": 13731,
+      "nota": 4.7,
+      "loja": "Maria sasha eyelashes",
+      "tema": "ventilador",
+      "codigo": 88,
+      "data": "2026-12-20T18:57:05"
+    },
     {
       "id": "58205941719",
       "nome": "Rodinho de Pia Mini Mop Mágico Retrátil Dobrável + Refil de Borracha para Cozinha",
