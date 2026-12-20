@@ -2,6 +2,12 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## LIMPEZA DE DUPLICADOS (20/12 17h) — PENDENTE, fazer antes de 24/12 10:00
+Conferido no YouTube pelo yt-ajuste (consultar). FICAM: L1djLtWdqTA (ep1), pvLP2hF52zk (ep2), cLxyL7hl3Wk (ep3 v2), GZpSHHWYyzo (ep4 v2), JIS2zGuGaSc (Natal, programado 24/12), 1s4bViRbVBw (Short).
+TORNAR PRIVADOS e tirar da playlist: nBD5lUByLHg (ep3 antigo, público), MOs001rALx0 (ep4 antigo, público), vdjXhEw2MPk (Natal antigo, PROGRAMADO 24/12), e os 3 envios quebrados de 18/12 01:01 (0 s, enviados juntos): 05CECXWMoaE (público), ljiyzOZCYMg (público), 569SURBhY7I (PROGRAMADO 24/12).
+Tentado em 20/12: 403 insufficient scopes. Falta o dono abrir yt-oauth?gerenciar=1 (conta ajcncontas, canal Pipo). Assim que o Pipo tiver a permissão, rodar yt-ajuste com "privado" nesses 6. Não apagar nada sem o dono pedir.
+Causa: reenvio de 3 episódios ao mesmo tempo em 18/12 (deu 3 vídeos vazios) e versões antigas que não foram tiradas do ar. Regra: um envio por vez; nunca reenviar sem antes tornar o antigo privado.
+
 ## REMODELAÇÃO (19/12/2026, pedido do dono) — vale ACIMA de tudo abaixo
 - FORMATO NOVO: Shorts verticais de 30 a 60 s (1080x1920), 2 por semana (terça e sexta, 10:00), feitos só na nuvem pela tarefa "Pipo: Short novo (nuvem)". Os episódios longos param depois do ep. 5 (o ep. 6 praia NÃO será feito).
   Motivos: canal sem verificação (Short não depende de capa própria); conteúdo infantil rende pouco e não pode tomar a produção do Tonelada; teste barato.
