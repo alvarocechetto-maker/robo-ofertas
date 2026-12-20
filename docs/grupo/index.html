@@ -9,7 +9,7 @@
 <meta property="og:description" content="Grupo grátis de ofertas no WhatsApp: os melhores achados e cupons do dia.">
 <meta property="og:image" content="https://ofertas.achadosdogarimpo.com.br/img/story-buscador-ig.jpg">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://afiliou.pro/g/achadosdogarimpo">
+<meta http-equiv="refresh" content="2; url=https://afiliou.pro/g/achadosdogarimpo">
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#128c4a;color:#fff;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:16px}
 a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight:800;padding:14px 24px;border-radius:30px;text-decoration:none}
@@ -20,6 +20,19 @@ a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight
 <p>Abrindo o grupo de ofertas no WhatsApp…</p>
 <a href="https://afiliou.pro/g/achadosdogarimpo">Entrar no grupo</a>
 </div>
-<script>location.replace("https://afiliou.pro/g/achadosdogarimpo");</script>
+<script>
+// conta de onde veio a pessoa (anúncio, instagram, threads...) e abre o grupo
+(function(){
+  var G="https://afiliou.pro/g/achadosdogarimpo";
+  try{
+    var u=new URLSearchParams(location.search);
+    var f=u.get("fonte")||u.get("utm_source")||(u.get("fbclid")?"meta":"")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"direto");
+    fetch("https://pprdajddyxsvywgfayjj.supabase.co/rest/v1/achados_eventos",{method:"POST",keepalive:true,
+      headers:{apikey:"sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX",Authorization:"Bearer sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX","Content-Type":"application/json",Prefer:"return=minimal"},
+      body:JSON.stringify({tipo:"grupo",fonte:String(f).slice(0,40),termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):null})});
+  }catch(e){}
+  setTimeout(function(){location.replace(G)},350);
+})();
+</script>
 </body>
 </html>
