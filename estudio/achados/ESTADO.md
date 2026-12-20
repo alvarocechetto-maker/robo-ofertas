@@ -102,3 +102,7 @@
 - Nova etapa `python bot/main.py atualizar` + workflow atualizar-pagina.yml (6h, 12h, 18h e 0h): confere na Shopee (itemId) cada oferta da página; esgotado ou sem desconto (<10%) sai (campo "fora"); preço mudado é atualizado e a arte refeita. Trava: se >60% sairiam, não altera nada.
 - 1ª rodada: 64 conferidas, 20 preços atualizados, 4 retiradas (2 pisca-pisca, grill Fama, escova Britânia).
 - Corrigido: a limpeza de docs/img apagava artes de divulgação (story-grupo-convite etc.); agora só apaga artes numeradas de oferta.
+
+## 19/12 21h15 — buscador e ManyChat
+- Buscador: botão "Como instalar" agora abre passo a passo (iPhone Safari, Android, e dentro do Instagram/WhatsApp com "Abrir no Chrome"/copiar link). "Mais relevantes" intercala Shopee/Amazon/ML. produtos_ml.json está VAZIO (0 itens): a tarefa ML+Amazon ainda não encheu.
+- ManyChat: comentário PROMO/GRUPO só funciona em 1 post específico (plano grátis) e esse post (DhJbwWNnEeK, "Como funciona") não existe mais; o ManyChat mostra "Publicação não encontrada / Não conseguimos encontrar uma conexão". DM e resposta de story com PROMO/GRUPO continuam funcionando.
