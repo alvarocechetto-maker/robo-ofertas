@@ -82,9 +82,21 @@ TEMAS = {
     "Utilidades": ["fita dupla face", "cola instantânea", "kit ferramentas", "parafusadeira",
                    "trena", "lâmpada led", "extensão elétrica", "pilha recarregável", "fechadura digital",
                    "câmera de segurança", "umidificador", "ventilador", "repelente elétrico", "termômetro"],
+    "Eletrônicos": ["fone bluetooth", "fone de ouvido sem fio", "caixa de som bluetooth", "smartwatch",
+                    "carregador turbo", "cabo usb c", "power bank", "suporte de celular", "mouse sem fio",
+                    "teclado sem fio", "lâmpada inteligente", "ring light", "capinha de celular", "headset gamer"],
+    "Beleza": ["secador de cabelo", "prancha alisadora", "escova secadora", "pincel de maquiagem",
+               "perfume masculino", "perfume feminino", "barbeador elétrico", "aparador de pelos",
+               "hidratante corporal", "necessaire"],
+    "Moda": ["tênis masculino", "tênis feminino", "chinelo", "mochila", "bolsa feminina", "relógio masculino",
+             "óculos de sol", "kit meias", "camiseta básica", "carteira masculina"],
+    "Esporte": ["garrafa térmica", "tapete de yoga", "halteres", "elástico de exercício", "corda de pular",
+                "balança digital"],
+    "Pet": ["comedouro pet", "cama pet", "arranhador gato", "coleira cachorro", "tapete higiênico"],
+    "Lazer": ["lego", "quebra-cabeça", "controle sem fio", "caderno", "marca texto", "caneta"],
 }
 
-EXCLUIR = ["réplica", "replica", "+18", "adulto", "sexy", "arma", "faca tática", "canivete"]
+EXCLUIR = ["réplica", "replica", "remédio", "suplemento", "emagrec", "+18", "adulto", "sexy", "arma", "faca tática", "canivete"]
 
 
 def passa(p: dict) -> bool:

@@ -125,9 +125,9 @@ def main():
         f'<a href="/buscar/{slug(t)}/">{html.escape(t)}</a>' for cc, t in feitas if cc == c) for c in TEMAS)
     (BUSCAR / "todas").mkdir(exist_ok=True)
     (BUSCAR / "todas" / "index.html").write_text(f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Todas as buscas de achados de casa | Achados do Garimpo</title><meta name="description" content="Listas atualizadas de produtos de casa bem avaliados e baratos: cozinha, organização, limpeza, lavanderia e banheiro.">
+<title>Todas as buscas de ofertas | Achados do Garimpo</title><meta name="description" content="Listas atualizadas de ofertas bem avaliadas: casa, cozinha, eletrônicos, beleza, moda, esporte e pet.">
 <link rel="canonical" href="{BASE}/buscar/todas/"><link rel="icon" href="/links/logo.jpg"><style>{CSS}</style></head><body>
-<header><a href="/buscar/">← Buscador do Achados do Garimpo</a><h1>Todas as listas de achados de casa</h1><p>{len(feitas)} listas atualizadas todo dia.</p></header>
+<header><a href="/buscar/">← Buscador do Achados do Garimpo</a><h1>Todas as listas de ofertas</h1><p>{len(feitas)} listas atualizadas todo dia.</p></header>
 <main class="rel">{blocos}</main></body></html>""", encoding="utf-8")
     (BUSCAR / "paginas.json").write_text(json.dumps([slug(t) for _, t in feitas]), encoding="utf-8")
     print(f"{len(feitas)} páginas de busca geradas")
