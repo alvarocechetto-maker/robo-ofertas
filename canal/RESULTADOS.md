@@ -99,3 +99,4 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Hoje estreou a série "NÃO é enfeite" (cabo, Ep. 1). Primeira comparação de título "NÃO é enfeite" contra "Por que...?" depois que a setinha (Ep. 2) sair.
 - Fila depois de hoje: setinha, micro-ondas, teclado, bolas no fio, piso tátil (5 vídeos, acima da meta de 2). Sem roteiros novos hoje; os próximos esperam a retenção do bueiro e do cabo para decidir entre 5 e 6 cenas.
 - nichos.json: sem atualização nova até segunda (21/12).
+- Mudança visual (20/12, aprovada pelo dono): a foto passou a ocupar a tela quase inteira, em vez de uma faixa no meio com fundo cinza. Motivo: só 35 a 43% das views viravam "engajadas", ou seja, a maioria passava o vídeo antes da 1ª frase. A fila inteira (setinha, micro-ondas, teclado, bolas no fio, piso tátil) foi renderizada de novo e conferida quadro a quadro. Comparar a % engajada a partir da setinha (21/12) com os 6 primeiros vídeos.
