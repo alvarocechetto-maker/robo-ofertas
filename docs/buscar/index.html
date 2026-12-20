@@ -166,6 +166,18 @@ const $=id=>document.getElementById(id);
 const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const brl=v=>"R$ "+v.toFixed(2).replace(".",",");
 const STOP=new Set(["de","da","do","para","pra","com","e","o","a","os","as","um","uma","em","no","na"]);
+// "Mais relevantes": intercala as lojas (Shopee, Amazon, Mercado Livre) dentro de cada faixa de relevância
+function misturar(r){
+  const out=[];let i=0;
+  while(i<r.length){
+    let j=i;while(j<r.length&&r[j]._s===r[i]._s)j++;
+    const g={};for(const x of r.slice(i,j))(g[x.m||"sh"]=g[x.m||"sh"]||[]).push(x);
+    const ls=Object.values(g);
+    for(let k=0;out.length<j;k++)for(const l of ls)if(l[k])out.push(l[k]);
+    i=j;
+  }
+  return out;
+}
 function filtrar(){
   const q=norm($("q").value).split(/\s+/).filter(w=>w&&!STOP.has(w));
   let r=ITENS.filter(x=>(!cat||x.c===cat)&&(!$("ate50").checked||x.p<=50));
@@ -175,6 +187,7 @@ function filtrar(){
   const o=$("ord").value;
   const peso=x=>(x.v||(x.m==="amz"?800:0))*((x.r||4)-3.5);
   r.sort(o==="preco"?(a,b)=>a.p-b.p:o==="desc"?(a,b)=>b.d-a.d:o==="vend"?(a,b)=>b.v-a.v:(a,b)=>(b._s-a._s)||(peso(b)-peso(a)));
+  if(o==="rel")r=misturar(r);
   return r;
 }
 function render(reset){
