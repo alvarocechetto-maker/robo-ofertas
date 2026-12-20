@@ -125,3 +125,9 @@
 - Token de Página (não expira) guardado em achados_config (ig_page_token, ig_user_id, ig_page_id). Função ig-comentarios v3 usa graph.facebook.com, lê os 50 posts mais recentes, responde por private reply + resposta pública; pronta também para webhook (ig_webhook_verify).
 - Limite encontrado: app "Achados do Garimpo Robo" está sem Análise de App → a API devolve comments_count mas lista vazia para comentários de quem não tem função no app. Sem App Review (verificação da empresa + vídeo) não responde comentários de terceiros.
 - Decisão do dono (20/12): opção 3 — não pagar ManyChat Pro nem fazer App Review agora; chamada dos posts segue "Mande PROMO no direct" (ManyChat responde DM e story). pg_cron ig-comentarios-1min DESLIGADO (para religar: cron.schedule a cada minuto chamando a função com x-cron-token). Reavaliar quando houver comentários com frequência.
+
+## 20/12 8h40 — vídeos 2x/dia, comparações e Duelo do dia
+- config.yaml reel_horas [9, 21]: 2 vídeos por dia por 2 semanas (medir alcance).
+- Limpeza de posts antigos: API não deixa apagar (nosso app sem App Review; Windsor conectado por Login do Instagram). 138 posts, só 34 de foto com mais de 7 dias. Dono arquiva no app se quiser; vídeos antigos ficam.
+- Comparações (bot/comparacoes.py): MAX_ATIVOS=4, completa com candidatos. 20/12 entraram escova Philco PES25SR (Shopee Casas Bahia R$ 138,83 x site R$ 179,90) e liquidificador PLQ1300 (R$ 162,99 x R$ 189,90); publicadas via Buffer.
+- Dono liberou (20/12) disputa entre afiliadas como DEMONSTRAÇÃO: "Duelo do dia" Shopee x Mercado Livre (nunca Amazon com preço na imagem). bot/duelo.py gera story 1080x1920 e feed 1080x1350. Tarefa "Achados: Duelo do dia e comparações (nuvem)" trig_01LavfUkH433o82VfZ73TGJF, seg/qua/sex 18h41: story toda vez (modelo A, sem link clicável, "Responda PROMO"), feed às quartas, vencedora no grupo 304721; às sextas acrescenta candidatos Shopee x site oficial.
