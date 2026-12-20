@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 86,
+  "proximo_codigo": 87,
   "ofertas": [
+    {
+      "id": "21198286873",
+      "nome": "Cortina De led Fio De Fada 300 LED 3X3M 8 Modos Com Controle Para Decoração Quarto/Natal/Casamento",
+      "preco": 27.3,
+      "preco_original": 39.0,
+      "desconto": 30,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-me7jhbi32byad0",
+      "link": "https://s.shopee.com.br/5frEIYZlQn",
+      "vendas": 33292,
+      "nota": 4.8,
+      "loja": "Yasmin Universal",
+      "tema": "cortina de luz led",
+      "codigo": 86,
+      "data": "2026-12-20T01:03:36"
+    },
     {
       "id": "58207663151",
       "nome": "Kit 50 a 300 Formas Descartável Para Airfryer Antiaderente Não Suja Cozinha Fritadedira Promoção",
@@ -1329,5 +1344,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-18"
+  "ultimo_carrossel": "2026-12-19"
 }
