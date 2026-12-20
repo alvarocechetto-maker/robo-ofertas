@@ -7,7 +7,7 @@
 <meta property="og:title" content="Achados do Garimpo — grupo de ofertas no WhatsApp">
 <meta property="og:description" content="Ofertas do dia bem avaliadas, com preço conferido. Grupo grátis, só admins postam.">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://ofertas.achadosdogarimpo.com.br/grupo/">
+<meta http-equiv="refresh" content="2; url=https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=entrar">
 <link rel="icon" href="/links/logo.jpg">
 <style>
   body{font-family:system-ui,-apple-system,sans-serif;background:#0f4c4a;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;margin:0}
@@ -19,6 +19,11 @@
   <h1>Abrindo o grupo de ofertas…</h1>
   <p>Se o WhatsApp não abrir sozinho, toque no botão:</p>
   <a href="https://ofertas.achadosdogarimpo.com.br/grupo/">Entrar no grupo grátis</a>
-  <script>location.replace("https://ofertas.achadosdogarimpo.com.br/grupo/");</script>
+  <script>
+// repassa a origem (anúncio da Meta = fbclid; bio do Instagram = sem nada) para a contagem em /grupo/
+(function(){var u=new URLSearchParams(location.search);
+if(!u.get("fonte"))u.set("fonte",u.get("fbclid")?"anuncio_meta":(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"bio_instagram"));
+location.replace("https://ofertas.achadosdogarimpo.com.br/grupo/?"+u.toString());})();
+</script>
 </body>
 </html>
