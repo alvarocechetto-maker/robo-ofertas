@@ -106,3 +106,9 @@
 ## 19/12 21h15 — buscador e ManyChat
 - Buscador: botão "Como instalar" agora abre passo a passo (iPhone Safari, Android, e dentro do Instagram/WhatsApp com "Abrir no Chrome"/copiar link). "Mais relevantes" intercala Shopee/Amazon/ML. produtos_ml.json está VAZIO (0 itens): a tarefa ML+Amazon ainda não encheu.
 - ManyChat: comentário PROMO/GRUPO só funciona em 1 post específico (plano grátis) e esse post (DhJbwWNnEeK, "Como funciona") não existe mais; o ManyChat mostra "Publicação não encontrada / Não conseguimos encontrar uma conexão". DM e resposta de story com PROMO/GRUPO continuam funcionando.
+
+## 19/12 21h40 — tráfego pago: preparação
+- Dono manteve o ritmo do grupo (5 em 5 min) durante o teste.
+- /grupo/ agora registra tipo 'grupo' em achados_eventos com a fonte (?fonte=, utm_source, fbclid→"meta" ou site de origem). Link do anúncio: https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=anuncio&utm_campaign=teste1
+- Gerenciador de Anúncios (conta act=2265540186951213) não carregou no navegador; caminho escolhido: turbinar o carrossel "Como funciona" pelo app do Instagram, R$ 15/dia por 5 dias, destino o link acima.
+- Critério: ~R$ 1,50 por membro que fica = continuar; acima de R$ 5 = parar e trocar o anúncio.
