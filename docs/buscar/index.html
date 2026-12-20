@@ -64,6 +64,13 @@
   .app b{display:block;font-size:.95rem;color:#0f4c4a}
   .app button{background:#0f4c4a;color:#fff;border:0;border-radius:10px;padding:10px 14px;font-weight:700;cursor:pointer;white-space:nowrap}
   .app .x{background:none;color:#789;padding:4px 6px;font-size:1.1rem}
+  .inst{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:flex-end;justify-content:center;z-index:99}
+  .inst .cx{background:#fff;color:#123;width:100%;max-width:520px;border-radius:18px 18px 0 0;padding:22px 20px 28px;font-size:1rem;line-height:1.45}
+  .inst h3{color:#0f4c4a;font-size:1.2rem;margin:0 0 12px}
+  .inst ol{margin:0 0 14px;padding-left:22px}.inst li{margin:8px 0}
+  .inst .ic{display:inline-block;background:#eef4f3;border-radius:6px;padding:0 6px;font-weight:700}
+  .inst .bt{display:block;width:100%;text-align:center;background:#0f4c4a;color:#fff;border:0;border-radius:12px;padding:13px;font-weight:700;font-size:1rem;margin-top:8px;text-decoration:none;cursor:pointer}
+  .inst .bt.sec{background:#eef4f3;color:#0f4c4a}
   .sino{margin-top:12px;background:#f3c331;color:#13312f;border:0;border-radius:12px;padding:11px 16px;font-weight:800;font-size:.95rem;cursor:pointer}
   .sinor{text-align:center;margin:8px 0 18px}
   .sinolink{background:#fff;border:1px dashed #0f4c4a;color:#0f4c4a;border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer}
@@ -88,6 +95,7 @@
     <div><b>Tenha o Buscador no seu celular</b><span id="apptxt">Instale grátis, abre como um app, sem loja e sem cadastro.</span></div>
     <button id="appbtn">Instalar</button><button class="x" id="appx" aria-label="Fechar">✕</button>
   </div>
+  <div class="inst" id="inst" role="dialog" aria-modal="true"><div class="cx" id="instcx"></div></div>
   <div class="barra">
     <span id="cont">Carregando…</span>
     <span>
@@ -227,16 +235,41 @@ $("fp").onsubmit=async e=>{
 if("serviceWorker" in navigator)navigator.serviceWorker.register("/buscar/sw.js",{scope:"/buscar/"}).catch(()=>{});
 (function(){
   const box=document.getElementById("app"),btn=document.getElementById("appbtn"),txt=document.getElementById("apptxt");
+  const inst=document.getElementById("inst"),cx=document.getElementById("instcx");
   const instalado=matchMedia("(display-mode: standalone)").matches||navigator.standalone;
   let fechado=false;try{fechado=localStorage.getItem("ag_app_x")==="1"}catch(_){}
-  if(instalado||fechado)return;
-  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  if(instalado)return;
+  const ua=navigator.userAgent;
+  const ios=/iphone|ipad|ipod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  const android=/android/i.test(ua);
+  const dentroApp=/Instagram|FBAN|FBAV|FB_IAB|Threads|WhatsApp|Line\/|TikTok|musical_ly|Bytedance/i.test(ua);
+  const url="https://ofertas.achadosdogarimpo.com.br/buscar/?fonte=app";
   let evt=null;
-  addEventListener("beforeinstallprompt",e=>{e.preventDefault();evt=e;box.style.display="flex"});
-  if(ios){box.style.display="flex";btn.textContent="Como instalar";}
+  addEventListener("beforeinstallprompt",e=>{e.preventDefault();evt=e;if(!fechado)box.style.display="flex";btn.textContent="Instalar"});
+  if(!fechado&&(ios||android||dentroApp)){box.style.display="flex";if(!evt)btn.textContent="Como instalar"}
+  const fechar=()=>{inst.style.display="none"};
+  inst.onclick=e=>{if(e.target===inst)fechar()};
+  function copiar(){try{navigator.clipboard.writeText(url);return true}catch(_){return false}}
+  function mostrar(){
+    let h="";
+    if(dentroApp&&ios){
+      h=`<h3>Primeiro, abra no Safari</h3><ol><li>Toque nos <span class="ic">···</span> no canto da tela.</li><li>Escolha <b>Abrir no navegador externo</b> (ou <b>Abrir no Safari</b>).</li><li>No Safari, toque em <span class="ic">Compartilhar ⬆︎</span> e depois em <b>Adicionar à Tela de Início</b>.</li></ol><button class="bt sec" id="instcp">Copiar o link (para colar no Safari)</button>`;
+    }else if(dentroApp&&android){
+      h=`<h3>Abra no Chrome para instalar</h3><p>Dentro do Instagram/WhatsApp não dá para instalar. Toque no botão abaixo e, no Chrome, em <b>Instalar</b>.</p><a class="bt" href="intent://ofertas.achadosdogarimpo.com.br/buscar/?fonte=app#Intent;scheme=https;package=com.android.chrome;end">Abrir no Chrome</a><button class="bt sec" id="instcp">Copiar o link</button>`;
+    }else if(ios){
+      h=`<h3>Instalar no iPhone</h3><ol><li>Toque em <span class="ic">Compartilhar ⬆︎</span> (o quadrado com a seta, na barra do navegador).</li><li>Role e toque em <b>Adicionar à Tela de Início</b>.</li><li>Toque em <b>Adicionar</b>. Pronto: o ícone do Buscador fica junto dos seus apps.</li></ol>`;
+    }else{
+      h=`<h3>Instalar no celular</h3><ol><li>Toque no menu <span class="ic">⋮</span> do navegador (canto de cima).</li><li>Toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li><li>Confirme. O ícone do Buscador fica junto dos seus apps.</li></ol>`;
+    }
+    cx.innerHTML=h+`<button class="bt" id="instok">Entendi</button>`;
+    inst.style.display="flex";
+    document.getElementById("instok").onclick=fechar;
+    const cp=document.getElementById("instcp");
+    if(cp)cp.onclick=()=>{cp.textContent=copiar()?"Link copiado ✓":url};
+  }
   btn.onclick=async()=>{
     if(evt){evt.prompt();const r=await evt.userChoice;if(r.outcome==="accepted"){box.style.display="none";ev("instalar")}evt=null;return}
-    if(ios){txt.innerHTML="No Safari, toque em <b style='display:inline'>Compartilhar</b> (o quadrado com a seta) e depois em <b style='display:inline'>Adicionar à Tela de Início</b>.";btn.style.display="none"}
+    mostrar();
   };
   document.getElementById("appx").onclick=()=>{box.style.display="none";try{localStorage.setItem("ag_app_x","1")}catch(_){}};
 })();
