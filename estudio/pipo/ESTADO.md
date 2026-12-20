@@ -2,7 +2,7 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
-## LIMPEZA DE DUPLICADOS (20/12 17h) — PENDENTE, fazer antes de 24/12 10:00
+## LIMPEZA DE DUPLICADOS (20/12 17h) — FEITA 20/12 17:10 (dono deu a permissão de gerenciar). Os 6 abaixo estão privados, sem programação e fora da playlist; os 5 episódios certos estão na playlist. yt-ajuste v4 agora cancela a programação ao tornar privado. NÃO reenviar nada.
 Conferido no YouTube pelo yt-ajuste (consultar). FICAM: L1djLtWdqTA (ep1), pvLP2hF52zk (ep2), cLxyL7hl3Wk (ep3 v2), GZpSHHWYyzo (ep4 v2), JIS2zGuGaSc (Natal, programado 24/12), 1s4bViRbVBw (Short).
 TORNAR PRIVADOS e tirar da playlist: nBD5lUByLHg (ep3 antigo, público), MOs001rALx0 (ep4 antigo, público), vdjXhEw2MPk (Natal antigo, PROGRAMADO 24/12), e os 3 envios quebrados de 18/12 01:01 (0 s, enviados juntos): 05CECXWMoaE (público), ljiyzOZCYMg (público), 569SURBhY7I (PROGRAMADO 24/12).
 Tentado em 20/12: 403 insufficient scopes. Falta o dono abrir yt-oauth?gerenciar=1 (conta ajcncontas, canal Pipo). Assim que o Pipo tiver a permissão, rodar yt-ajuste com "privado" nesses 6. Não apagar nada sem o dono pedir.
