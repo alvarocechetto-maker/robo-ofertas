@@ -1,5 +1,12 @@
 # Pipo — Estado do canal (@pipodatela, UCdHToTV0QSSYwEJCQzRuUGA)
 
+## CANAL PAUSADO (20/12/2026, decisão do dono) — vale ACIMA de tudo abaixo
+- Nada de produção nova: nem Shorts, nem episódios. Tarefas "Pipo: Short novo (nuvem)" e "Admin sênior — Pipo" DESLIGADAS em 20/12. Não religar, não criar tarefa nova para o Pipo e não publicar nada sem pedido do dono.
+- Fica como está: 5 episódios e 1 Short públicos, playlist arrumada, ep. 5 de Natal (JIS2zGuGaSc) programado para 24/12 10:00. Não apagar vídeos.
+- Motivo: ~20 views reais nos 5 episódios; conteúdo infantil rende pouco e tirava foco do Tonelada. Revisar em ~20/02/2027: se algum vídeo crescer sozinho, propor a volta ao dono.
+- Código, voz e episódios continuam em estudio/pipo/ para retomar.
+
+
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
 ## LIMPEZA DE DUPLICADOS (20/12 17h) — FEITA 20/12 17:10 (dono deu a permissão de gerenciar). Os 6 abaixo estão privados, sem programação e fora da playlist; os 5 episódios certos estão na playlist. yt-ajuste v4 agora cancela a programação ao tornar privado. NÃO reenviar nada.
