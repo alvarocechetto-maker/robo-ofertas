@@ -7,3 +7,16 @@ Metas: 65% continuaram assistindo, 60% de porcentagem média assistida.
 - Ep. 2 enviado e privado até 19/12 18:00.
 - Jogo corrigido e com final (ver JOGO no ESTADO.md).
 - Análise passa a ser domingo e quarta à noite, antes das produções de segunda e quinta.
+
+## 20/12/2026 (domingo) — análise completa
+Operação: ep. 1 (16/12) e ep. 2 (19/12 18:00) no ar. Ep. 3 (23/12) ainda não feito: normal, a produção roda segunda 21/12 14:23 (última execução 17/12 sem falha; app com permissão de envio). Jogo no ar e igual ao index.html do main (sha256 48aa2d51…).
+Dados (Supabase, atraso de 2–3 dias; só o ep. 1 tem números diários, 16 e 17/12):
+- Ep. 1 (42 s): 1.221 views no total; nos 2 dias medidos 1.210 views, 590 engajadas = 48,8% continuaram assistindo (meta 65%). % média assistida nos Shorts ~102% até 20/12 (meta 60%: OK, revê). 17 curtidas, 1 comentário, 0 compartilhamentos, 1 inscrito (~0,8 por 1.000 views). Origem: 97% feed de Shorts.
+- Curva do ep. 1: queda aos 4–6 s (1,51→1,34; 1ª troca de cena), aos ~18–20 s (1,03→0,95; virada para pedra/vulcão) e no fim (0,81→0,62, normal). Desempenho relativo 0,53–0,69 (acima da média de vídeos parecidos no fim).
+- Ep. 2 (31 s): 1.017 views em ~12 h, 7 curtidas, 0 comentários; retenção e engajadas ainda sem dado.
+Leitura: com 1 episódio medido, nada de conclusão forte. O ponto fraco é o 1º segundo (51% passam), não o miolo; e a conversão em inscritos é muito baixa.
+Veredito: SEGUIR (há só 1 episódio com dados; o critério para PARAR exige 3 com 7+ dias).
+TESTE aberto (regra 80/20): abertura "flash do clímax" nos eps. 3 e 4. Hipótese: continuaram assistindo ≥55%. Métrica: engaged/views aos 2 dias contra eps. 1 e 2. Prazo: domingo 27/12 (ep. 3) e quarta 30/12 (ep. 4). Vence: vira padrão. Perde: volta ao perigo puro no 1º quadro.
+Também: pedido de inscrição com motivo logo depois do clímax (métrica: inscritos por 1.000 views; base 0,8).
+Ações: (1) AJUSTES DA SEMANA (20/12) no ESTADO.md; (2) tabela de episódios: ep. 2 no ar. Prompt da produção já manda ler o ESTADO.md e seguir os AJUSTES: sem mudança. Títulos/descrições: sem mudança (sem número que justifique).
+Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor para público geral; vidIQ não usado para não gastar créditos.

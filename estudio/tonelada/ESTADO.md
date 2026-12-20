@@ -21,6 +21,13 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil).
 
 ## AJUSTES DA SEMANA
 (a tarefa "Admin sênior — Tonelada" escreve aqui; vale acima da fórmula)
+
+### AJUSTES DA SEMANA (20/12) — administrador, valem para os eps. 3 (23/12) e 4 (26/12)
+Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), mas quem fica assiste em média ~100% do vídeo (revê). O problema é o DEDO PASSAR no 1º segundo, não o meio do vídeo. Inscritos: 1 em ~1.200 views.
+1. TESTE DA VEZ: ABERTURA "FLASH DO CLÍMAX". Os primeiros 0,8 a 1,2 s mostram o MAIOR momento de força do próprio episódio (plano fechado: Tonelada erguendo a coisa impossível, legenda grande com o peso, ex.: "40 TONELADAS?!"). Depois corte seco com legenda "8 segundos antes..." e o episódio segue normal, com o perigo na tela. A cena do flash tem que aparecer de novo, inteira, no clímax (regra da capa). Hipótese: sobe "continuaram assistindo" de ~49% para 55%+. Medir eps. 3 e 4 contra eps. 1 e 2 na mesma idade (2 dias). Só isso muda na abertura; o resto da fórmula fica igual.
+2. PEDIDO DE INSCRIÇÃO com motivo, logo DEPOIS do clímax (não no fim): legenda de ~1,5 s "Inscreva-se: toda quarta e sábado tem carga nova!". A última legenda continua "Jogue grátis!" / "Link no perfil". Métrica: inscritos por 1.000 views (ep. 1: ~0,8).
+3. Duração: 30 a 35 s (o ep. 2 tem 31 s e o ep. 1, 42 s; a curva do ep. 1 perde gente aos ~19 s). Tirar respiros entre obstáculos.
+4. No ep. 1 há queda aos 4–6 s (primeira troca de cena). O 1º obstáculo começa a ser resolvido até os 5 s; nada de cena só de "apresentação".
 - 18/12/2026, pedido do dono: episódio especial "MUNDO GIGANTE" de vez em quando (1 a cada 4 episódios). Mesmo Tonelada, mesmo caminhão, mesmo traço 2D, mesma fórmula e bordão, mas visto como miniatura num lugar comum que vira gigante (quintal, cozinha, banheira, mesa de lanche): câmera baixa, no chão, objetos do dia a dia enormes ao fundo (formigas viram feras, uma gota d'água vira tsunami, um cachorro vira monstro). Obstáculos resolvidos no braço com o peso em toneladas (ex.: "Uma ervilha de 3 t! Só no braço!"). Inspiração: perfil Tiny Ride (carrinho minúsculo em cenários enormes), sem copiar e sem nada realista. Nada pago.
 - Primeiro "Mundo Gigante" = ep. 5 (30/12): "O quintal gigante" (formiga gigante, mangueira-cachoeira, regador-tempestade; carga: uma joaninha bebê). Deserto passa para o ep. 7.
 - MUNDO GIGANTE se passa SEMPRE numa mesma casa (aprovado pelo dono em 18/12/2026): quintal, cozinha, sala, banheiro, garagem, jardim. Os perigos vêm de quem vive ali: HUMANOS (só pés, mãos e sombras gigantes, nunca o rosto: chinelo pisando, vassoura varrendo, aspirador, cortador de grama, mangueira), INSETOS e bichos (formigas, aranha, besouro, abelha, lagartixa, gato, cachorro) e objetos (gota da torneira, ralo, ventilador, bola). Nada de violência realista: os bichos são vilões cômicos e no fim às vezes viram amigos.
@@ -56,7 +63,7 @@ Jogo: https://tonelada-jogo.vercel.app (link no perfil).
 | Ep | Data | Título | Link | Obstáculos | Carga |
 |---|---|---|---|---|---|
 | 1 | 16/12/2026 | Ele fez TUDO isso por um patinho?! 🦆 | https://youtube.com/shorts/i5USqK4qhzA | ponte, pedra, vulcão | 17 patinhos |
-| 2 | 19/12/2026 18:00 (programado) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
+| 2 | 19/12/2026 18:00 (no ar) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
 
 ## FILA DE TEMAS
 3. Tornado que leva o caminhão (23/12)
