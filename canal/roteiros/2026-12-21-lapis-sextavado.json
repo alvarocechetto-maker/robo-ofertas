@@ -14,24 +14,29 @@
  "cenas": [
   {
    "texto": "O lápis tem seis lados para não rolar da mesa.",
-   "busca": "hexagonal pencil end"
+   "busca": "hexagonal pencil end",
+   "arquivo": "File:Post-Medieval Slate Pencil (FindID 991478).jpg"
   },
   {
    "texto": "O redondo rola fácil. Com seis lados, ele para logo.",
-   "busca": "pencils on table"
+   "busca": "pencils on table",
+   "arquivo": "File:Pencil on a table.jpg"
   },
   {
    "texto": "E os lados retos deixam o lápis mais fácil de segurar.",
-   "busca": "hand holding pencil"
+   "busca": "hand holding pencil",
+   "arquivo": "File:Ambigram Escher and tessellation background - photomontage with reversible hands.jpg"
   },
   {
    "texto": "Na fábrica, da mesma tábua de madeira saem nove lápis de seis lados, contra só oito redondos.",
-   "busca": "pencil manufacturing"
+   "busca": "pencil manufacturing",
+   "arquivo": "File:Cane and Sons pencil manufacturing plant, Newmarket 1927.jpg"
   },
   {
    "texto": "O seu lápis é redondo ou de seis lados? Se inscreve: todo dia tem um porquê novo.",
-   "busca": "pencils"
+   "busca": "pencils",
+   "arquivo": "File:Colouring pencils.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }
