@@ -15,7 +15,7 @@
   {
    "texto": "Essas bolinhas no chão avisam quem não enxerga que tem perigo logo à frente.",
    "busca": "tactile paving truncated domes",
-   "arquivo": "File:Tactile paving on sidewalk at parking lot entrance along Taylor Street, San Jose, California.jpg"
+   "arquivo": "File:Truncated domes.jpg"
   },
   {
    "texto": "A pessoa sente o relevo com a ponta da bengala ou pela sola do sapato.",
@@ -25,7 +25,7 @@
   {
    "texto": "Bolinha quer dizer atenção: escada, rampa, travessia ou um obstáculo.",
    "busca": "tactile paving crossing",
-   "arquivo": "File:Truncated domes.jpg"
+   "arquivo": "File:Tactile paving on sidewalk at parking lot entrance along Taylor Street, San Jose, California.jpg"
   },
   {
    "texto": "Já as linhas mostram o caminho seguro. E a cor forte ajuda quem enxerga pouco.",
@@ -33,10 +33,10 @@
    "arquivo": "File:Public transport CENTRUM metro station tactile paving.jpg"
   },
   {
-   "texto": "Tem piso desses na sua rua? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
+   "texto": "Tem piso desses na sua rua? Sim ou não? Amanhã: o bolsinho da calça jeans. Se inscreve!",
    "busca": "tactile paving sidewalk",
    "arquivo": "File:Tactile paving on the sidewalk, Łódź.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }

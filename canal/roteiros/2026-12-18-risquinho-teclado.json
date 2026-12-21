@@ -14,8 +14,8 @@
  "cenas": [
   {
    "texto": "Passa o dedo no F e no J do teclado. Esse risquinho não é enfeite.",
-   "busca": "keyboard F J keys close up",
-   "arquivo": "File:Keyboard Close Up.jpg"
+   "busca": "ASDFGHJKL keys keyboard",
+   "arquivo": "File:ASDFGHJKL keys on a MacBook Pro's keyboard.jpg"
   },
   {
    "texto": "Ele serve para achar o lugar certo sem olhar.",
@@ -38,5 +38,5 @@
    "arquivo": "File:A hand is pressing keys on a laptop keyboard.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
