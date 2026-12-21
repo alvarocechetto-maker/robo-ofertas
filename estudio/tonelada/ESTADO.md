@@ -54,6 +54,7 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.
 
 ## COMO PRODUZIR
+- Peças do ep. 3 em `cenas_ep3.js` (reaproveitáveis): tornado(x,gy,k,T,m) com cara (bravo/susto/tonto/feliz), celeiro, fardo, ovelha, nuvem, campo/campoFrente (trigal), vento, palha, peso('40 t'), fromHero (posição da mão no mundo).
 - `base.js`: personagens e peças (sky, truck, hero, face, duck, shark, giant, sea, splash, boia, barco, boulder, lava, rain, cap, zoom, start, hearts). `cenas_ep2.js` é o modelo: uma função por cena, SC com os tempos e frame(t).
 - `somkit.py`: sons sintetizados; `som_ep2.py` é o modelo. Trilha sempre original.
 - Testar quadros: `bash fazer.sh ep3 31 0,1,2,3,5,7,9,12` → olhar `quadros_ep3.jpg`. Vídeo: `bash fazer.sh ep3 31` → `saida/ep3.mp4`.
@@ -65,9 +66,9 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 |---|---|---|---|---|---|
 | 1 | 16/12/2026 | Ele fez TUDO isso por um patinho?! 🦆 | https://youtube.com/shorts/i5USqK4qhzA | ponte, pedra, vulcão | 17 patinhos |
 | 2 | 19/12/2026 18:00 (no ar) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
+| 3 | 23/12/2026 18:00 (programado) | O TORNADO jogou um CELEIRO nele?! 🌪️ | https://youtube.com/shorts/S-b_0kLnuMY | fardo (2 t), cabo de guerra pelo caminhão (15 t), celeiro (40 t); abertura FLASH DO CLÍMAX | ovelhinha (o tornado achou que era nuvem) |
 
 ## FILA DE TEMAS
-3. Tornado que leva o caminhão (23/12)
 4. Nevasca e avalanche (26/12)
 5. MUNDO GIGANTE: o quintal gigante (30/12)
 6. Cidade com um robô gigante (02/01)
