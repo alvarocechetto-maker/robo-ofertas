@@ -9,13 +9,14 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 934 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; parado |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.236 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; parado |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.213 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.167 | 13 | 1 | 44,0% | 1 | 0,9 | 6 cenas; cena 2 contava história |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 394 | 2 | 0 | 46,6% | 1 | 2,5 | 6 cenas; 1º com "Amanhã:"; travou em ~400 views |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.233 | 17 | 0 | n/d | n/d | — | 5 cenas; ~1 dia; 1,4% de curtidas |
-| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 30 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; 1º da série "NÃO é enfeite" |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.239 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.168 | 13 | 1 | 45,8% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 398 | 2 | 0 | 47,0% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.235 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **1** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; 1 view em ~21 h (ver Aprendizados 21/12) |
+| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | — | — | — | — | — | — | Publicado hoje; 5 cenas; 1º com foto em tela cheia |
 
 Inscritos do canal (20/12, leitura em cache do Windsor): 5 · views totais: 6.177 · 6 vídeos antes de hoje
 
@@ -100,3 +101,15 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Fila depois de hoje: setinha, micro-ondas, teclado, bolas no fio, piso tátil (5 vídeos, acima da meta de 2). Sem roteiros novos hoje; os próximos esperam a retenção do bueiro e do cabo para decidir entre 5 e 6 cenas.
 - nichos.json: sem atualização nova até segunda (21/12).
 - Mudança visual (20/12, aprovada pelo dono): a foto passou a ocupar a tela quase inteira, em vez de uma faixa no meio com fundo cinza. Motivo: só 35 a 43% das views viravam "engajadas", ou seja, a maioria passava o vídeo antes da 1ª frase. A fila inteira (setinha, micro-ondas, teclado, bolas no fio, piso tátil) foi renderizada de novo e conferida quadro a quadro. Comparar a % engajada a partir da setinha (21/12) com os 6 primeiros vídeos.
+
+## Aprendizados (atualizado 21/12)
+- Alerta: o cabo (Ep. 1, publicado 20/12) tem 1 view em ~21 h, público e sem restrição. Todos os outros tinham centenas no 1º dia. O vídeo usa o layout antigo, então não é efeito da tela cheia. Pode ser atraso do contador ou o YouTube não ter colocado o vídeo no feed de Shorts. Se amanhã continuar perto de zero, o dono deve olhar no YouTube Studio se há aviso no vídeo; o robô não vê isso pelo Windsor.
+- Bueiro fechou em 43,4% assistido, abaixo do quadril (70,7%), mas teve a maior taxa de views engajadas do canal: 57% (701 de 1.233), contra 34 a 43% dos outros. O gancho segurou o começo; a queda veio depois.
+- Views engajadas (engaged_views/views), linha de base dos 6 primeiros, foto em faixa: 41%, 43%, 36%, 42%, 34%, 57%; média ~43%. A setinha (hoje) é o 1º vídeo com foto em tela cheia; comparar a partir de amanhã.
+- Teste de 5 x 6 cenas: até agora 5 cenas = bueiro (43%); 6 cenas = quadril (71%), pneu (46%), avião (47%). Ainda não dá para escolher; o tema e a 2ª frase pesam mais que o número de cenas.
+- Inscritos: 5 no total; 0,8 por mil views na média. Fase 1 ainda.
+- Comentários: só o do pneu ("Não"), já respondido. Nada novo.
+- Fotos de abertura (regra de 20/12): o teclado abria com um teclado sem o risquinho visível; agora abre com o close das teclas F e J (foto do MacBook). O piso tátil passou a abrir com o close amarelo das bolinhas, que estava na cena 3. Os dois voltaram para renderizar.
+- Fila nova: "bolsinho da calça jeans" (NÃO é enfeite, Ep. 5, 6 cenas) e "lápis de seis lados" (Por que, 5 cenas), com fatos conferidos (Levi Strauss & Co.; 11Alive). O "fundo da latinha" foi escrito e descartado: o Commons não tem foto do fundo da lata, e a capa não pode prometer o que o vídeo não mostra. O piso agora anuncia "Amanhã: o bolsinho da calça jeans".
+- Fila depois de hoje: micro-ondas, teclado, bolas no fio, piso tátil, bolsinho, lápis (6).
+- nichos.json (21/12): Desarmado segue entre os que mais crescem (mediana ~690 mil views). Os maiores acertos dele contradizem o óbvio no título ("o gelo da pista NÃO é branco: é pintado"; "essa barra NÃO é para sentar"). A série "NÃO é enfeite" já segue esse molde; mantida.
