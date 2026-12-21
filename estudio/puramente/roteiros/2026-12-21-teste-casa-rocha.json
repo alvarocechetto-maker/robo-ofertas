@@ -1,0 +1,74 @@
+{
+ "titulo": "A tempestade não derruba quem está na rocha #shorts #estoicismo",
+ "descricao": "TESTE de formato (metáfora desenhada, v2) — não programado.",
+ "tags": [
+  "estoicismo",
+  "teste"
+ ],
+ "marca": "PURAMENTE",
+ "gancho": [
+  "A TEMPESTADE",
+  "NÃO DERRUBA QUEM",
+  "ESTÁ NA ROCHA"
+ ],
+ "cores": {
+  "vermelho": [
+   "tempestade",
+   "problemas",
+   "força"
+  ],
+  "dourado": [
+   "rocha",
+   "casa",
+   "você",
+   "fica"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "A tempestade não derruba quem está na rocha."
+  },
+  {
+   "fala": "A casa é você. A tempestade, os problemas."
+  },
+  {
+   "fala": "As ondas batem com força. O vento não para."
+  },
+  {
+   "fala": "Mas ela não cai. Não por ser forte: por estar na rocha."
+  },
+  {
+   "fala": "Mateus sete, vinte e cinco: combateram aquela casa, e não caiu, porque estava edificada sobre a rocha.",
+   "legenda": "MATEUS 7:25"
+  },
+  {
+   "fala": "Marco Aurélio dizia: seja como o rochedo, onde as ondas quebram.",
+   "rotulo": "— MARCO AURÉLIO"
+  },
+  {
+   "fala": "A tempestade passa. A rocha fica."
+  },
+  {
+   "fala": "Manda no WhatsApp pra quem está no meio da tempestade.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "MANDA NO WHATSAPP",
+  "tiktok": "MANDA PRA ALGUÉM",
+  "sub": "pra quem está na tempestade"
+ },
+ "sincronizar": true,
+ "clipes": [
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena1.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena2.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena3.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena4.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena5.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena6.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena7.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-21-casa-rocha/cena8.mp4"
+ ],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
