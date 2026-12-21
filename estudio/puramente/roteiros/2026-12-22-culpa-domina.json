@@ -37,13 +37,13 @@
    "fala": "Sua culpa ainda domina você."
   },
   {
-   "fala": "Você repassa o mesmo erro antes de dormir."
+   "fala": "Você repassa o erro antes de dormir."
   },
   {
    "fala": "Pede perdão a Deus, mas não se perdoa."
   },
   {
-   "fala": "Epicteto ensinou: culpar a si mesmo é só o começo. Quem aprendeu, já não se acusa.",
+   "fala": "Epicteto: culpar a si mesmo é só o começo. Quem aprendeu, não se acusa.",
    "rotulo": "— EPICTETO"
   },
   {
@@ -51,10 +51,10 @@
    "legenda": "ROMANOS 8:1"
   },
   {
-   "fala": "Hoje, peça perdão uma vez, conserte o que der e solte o resto."
+   "fala": "Hoje, peça perdão, conserte o que der e solte o resto."
   },
   {
-   "fala": "Inscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. A próxima prisão é o medo.",
+   "fala": "Inscreva-se: isso incentiva o canal a trazer mais conteúdo. Próxima prisão: o medo.",
    "cta": true
   }
  ],
@@ -74,10 +74,10 @@
   "mixkit:35889",
   "mixkit:15777",
   "mixkit:47532",
-  "mixkit:46558",
+  "mixkit:16087",
   "mixkit:46762",
   "mixkit:11919"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo"
 }
