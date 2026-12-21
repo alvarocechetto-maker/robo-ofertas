@@ -1,0 +1,24 @@
+{
+ "titulo": "Sua língua manda em você #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nSua língua manda em você.\n\nPalavra dita na raiva é como raio: não volta.\n\n\"Fique em silêncio na maior parte do tempo, ou diga só o necessário, e em poucas palavras.\" — Epicteto, Manual (Enchiridion) 33 (paráfrase)\n\n\"A brevidade é irmã do talento.\" — Anton Tchékhov, carta ao irmão Aleksandr, 11 de abril de 1889 (tradução livre)\n\n\"O que guarda a sua boca e a sua língua guarda a sua alma das angústias.\" — Provérbios 21:23 (Almeida Corrigida Fiel)\n\nPrática para hoje: antes de responder no calor do momento, respire e conte até três.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "tags": ["estoicismo", "autocontrole", "Epicteto", "Tchékhov", "Provérbios 21:23", "fé", "mentalidade", "PuraMente"],
+ "marca": "PURAMENTE",
+ "gancho": ["SUA LÍNGUA", "MANDA", "EM VOCÊ"],
+ "cores": {
+  "vermelho": ["raiva", "raio", "angústias"],
+  "dourado": ["silêncio", "necessário", "guarda", "três", "talento"]
+ },
+ "frases": [
+  {"fala": "Sua língua manda em você."},
+  {"fala": "Palavra dita na raiva é raio: não volta."},
+  {"fala": "Epicteto: fique em silêncio quase sempre, ou diga só o necessário.", "rotulo": "— EPICTETO"},
+  {"fala": "Tchékhov escreveu ao irmão: a brevidade é irmã do talento.", "rotulo": "— TCHÉKHOV"},
+  {"fala": "O que guarda a sua boca e a sua língua guarda a sua alma das angústias.", "legenda": "PROVÉRBIOS 21:23"},
+  {"fala": "Hoje, conte até três antes de responder."},
+  {"fala": "Manda no WhatsApp pra quem precisa ouvir isso.", "cta": true}
+ ],
+ "cta": {"youtube": "MANDA NO WHATSAPP", "tiktok": "MANDA PRA ALGUÉM", "sub": "pra quem precisa ouvir isso"},
+ "clipes": ["mixkit:4422", "mixkit:99839", "mixkit:35421", "mixkit:48822", "mixkit:31942", "mixkit:35830", "mixkit:924", "mixkit:35899", "mixkit:5002"],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
