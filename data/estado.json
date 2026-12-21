@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 91,
+  "proximo_codigo": 92,
   "ofertas": [
+    {
+      "id": "19199838517",
+      "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
+      "preco": 8.1,
+      "preco_original": 15.0,
+      "desconto": 46,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb2u1eh3a07j9b",
+      "link": "https://s.shopee.com.br/6VQMvJriqE",
+      "vendas": 8133,
+      "nota": 4.8,
+      "loja": "MANGO-SHOP",
+      "tema": "fita dupla face",
+      "codigo": 91,
+      "data": "2026-12-21T18:59:06"
+    },
     {
       "id": "58210632044",
       "nome": "2kg Percarbonato de sódio 100% Puro - Tira Manchas de roupas brancas e coloridas - AlvejaPro",
