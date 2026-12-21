@@ -27,8 +27,9 @@
 ## VÍDEOS
 | Data | Produto | Oferta | Duração | Posts (Buffer) | Views 48 h TikTok / IG | Cliques |
 |---|---|---|---|---|---|---|
-| 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | parcial ~21 h (lido 18/12 09:45): 0 / 2 (IG alcance 2, retenção média 1,9 s) | 0 (Afiliou 17-18/12, todos os links) |
-| 18/12 12:10 | Fita dupla face nanogel | #79 | 25,6 s | TikTok 6b252bc9860507697de8549b, IG 6b252bca3eb12fc3b6f1fbde | | |
+| 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | parcial ~21 h: 0 / 2. Lido 21/12 (~4 dias): 1 / 3 (IG média 1,6 s) | 0 (Afiliou 17-18/12, todos os links) |
+| 18/12 12:10 | Fita dupla face nanogel | #79 | 25,6 s | TikTok 6b252bc9860507697de8549b, IG 6b252bca3eb12fc3b6f1fbde | lido 21/12 (~3 dias, sem leitura de 48 h): 91 / 7 (TikTok média 2,4 s; IG 7,4 s) | Afiliou 17-21/12: 2 cliques no total (ambos 20/12), nenhum atribuível ao vídeo |
+| 21/12 12:10 | Rodinho de pia mini mop LeFer | #87 | 25,5 s | TikTok 6b2921d4fecddc73fe9eb7f5, IG 6b2921d44241eed151a124d2, Facebook Reel 1716591149843722 | | |
 
 ## BASE DE COMPARAÇÃO (08 a 15/12, 100 posts automáticos lidos no Buffer)
 - Vídeos antigos (foto parada): mediana 0 e máximo 2 views, no TikTok (24) e no Instagram (23). Melhor post: carrossel, 11 views.
@@ -42,6 +43,10 @@
 - 18/12 22h: Afiliou grupo 304721 limitado a 10 ofertas/dia, intervalo 75 min (±10), 08:00-21:30 (antes 20/dia a cada 40 min), para segurar quem entra. ManyChat GRUPO testado pelo dono: funcionou. Link de entrada: 76 cliques em 7 dias e o grupo continua com 3 membros -> quem clica não entra; medir se isso muda com a chamada GRUPO. Grupo 304720 (5 membros) não recebe ofertas: a origem dos envios é configurada no painel do Afiliou, não pela API.
 - 19/12 (autorizado pelo dono): FACEBOOK. Depois de programar no Buffer, publique o MESMO vídeo _tiktok.mp4 (URL raw do GitHub fixada no commit) como Reel na página do Facebook "Achados do Garimpo" pelo Windsor (conector Windsor_ai_for_Social_Media, ferramenta facebook_organic_create_reel, conta 1512725348585364), com a mesma legenda do Instagram trocando a chamada por "Grupo grátis de achados de casa no WhatsApp: https://afiliou.pro/g/achadosdogarimpo". Marque no texto "Cenas ilustrativas feitas com IA" e "#publi link de afiliado". Se o Windsor recusar, anote o erro aqui e siga; não tente outro caminho. Registre o id do Reel na tabela.
 - 19/12 11h AFILIOU PAINEL: ofertas automáticas do grupo 304721 restritas a casa (cozinha, organização, limpeza, lavanderia, banheiro), R$ 5 a R$ 50, sem eletrônicos/moda/beleza/perfume/pet (antes vinha relógio, câmera, power bank, secador, shampoo). Grupo 304720 (5 membros) ganhou ofertas automáticas próprias: mesmo nicho, até R$ 50, 5 por dia. Modelo Padrão ganhou rodapé "📲 Conhece alguém que ia gostar? Encaminhe. Grupo grátis: https://afiliou.pro/g/achadosdogarimpo". Mensagem de boas-vindas (post 521, seg e qui 9h) atualizada para 10/dia, casa até R$ 50.
+
+- 21/12 (rodada do vídeo): 19 e 20/12 ficaram sem vídeo de produto em uso (nenhum roteiro no repositório). Medição: fita #79 com 91 views no TikTok, mas os posts automáticos de foto também passaram a ter 75-107 views no TikTok desde 18/12, então o salto é da conta, não do formato; média assistida 2,4 s de 25,6 s = o problema é o gancho. Grupo 304721: 9 membros (base 3). Cliques Afiliou 17-21/12: 2. Com 2 vídeos, sem conclusão forte.
+- 21/12 MUDANÇA NA FÓRMULA (uma só): o 1º quadro agora é a cena de prova (o rodinho empurrando a água para a pia), antes da apresentação do produto, seguindo a regra CAPA. Medir a média assistida contra 2,4 s.
+- 21/12 PRONÚNCIA: dicionário PRONUNCIA em estudio/render_short.py ("Shopee" -> "Xópi"; legenda volta para a grafia original). Transcrição (vidIQ, 1 crédito) do vídeo #87 ouviu "na shop." = som "xóp(i)", não "Shoppey"/"Xopê"; grafia "Xópi" mantida. Chamada: 21/12 GRUPO GRÁTIS NO PERFIL; os 2 próximos LINK NO PERFIL. Buffer: 4 de 10 agendados após este.
 
 ## 19/12 16h30 — Amazon + ritmo do grupo
 - Amazon Associados criada: tag achadosdog00a-20 (salva no Afiliou via API, o botão do painel travava). Falta o dono preencher dados fiscais/recebimento na Central. Regra: 1º pedido em até 180 dias.
