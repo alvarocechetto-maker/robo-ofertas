@@ -67,8 +67,20 @@ def duracao(arq):
 
 
 # ------------------------------------------------------------------ voz
+PRONUNCIA = {"Shopee": "Xópi", "shopee": "xópi", "SHOPEE": "Xópi"}
+
+
+def _pronuncia(texto):
+    """Troca marcas estrangeiras pela grafia que a voz lê certo (a legenda continua com a grafia original)."""
+    for chave, valor in PRONUNCIA.items():
+        texto = re.sub(rf"\b{chave}\b", valor, texto)
+    return texto
+
+
 async def _edge(texto, mp3, voz, ritmo="+3%"):
     import edge_tts
+    volta = {b: a for a, b in PRONUNCIA.items()}
+    texto = _pronuncia(texto)
     com = edge_tts.Communicate(texto, voz, rate=ritmo, pitch="-6Hz", boundary="WordBoundary")
     pal = []
     with open(mp3, "wb") as f:
@@ -76,7 +88,7 @@ async def _edge(texto, mp3, voz, ritmo="+3%"):
             if ch["type"] == "audio":
                 f.write(ch["data"])
             elif ch["type"] == "WordBoundary":
-                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, volta.get(ch["text"], ch["text"])))
     return pal
 
 
