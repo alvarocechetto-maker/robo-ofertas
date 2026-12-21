@@ -1,0 +1,70 @@
+{
+ "titulo": "A tempestade não manda em quem é rocha #shorts #estoicismo",
+ "descricao": "TESTE de formato (metáfora desenhada) — não programado.",
+ "tags": [
+  "estoicismo",
+  "teste"
+ ],
+ "marca": "PURAMENTE",
+ "gancho": [
+  "A TEMPESTADE",
+  "NÃO MANDA EM",
+  "QUEM É ROCHA"
+ ],
+ "cores": {
+  "vermelho": [
+   "tempestade",
+   "gritando",
+   "força"
+  ],
+  "dourado": [
+   "rocha",
+   "firme",
+   "passar",
+   "casa"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "A tempestade não manda em quem é rocha."
+  },
+  {
+   "fala": "Toda onda chega gritando, e bate com força."
+  },
+  {
+   "fala": "Mas toda onda vai embora."
+  },
+  {
+   "fala": "Marco Aurélio: seja como o rochedo. As ondas quebram, e ele acalma a água ao redor.",
+   "rotulo": "— MARCO AURÉLIO"
+  },
+  {
+   "fala": "Mateus sete, vinte e cinco: assopraram ventos, combateram aquela casa, e não caiu.",
+   "legenda": "MATEUS 7:25"
+  },
+  {
+   "fala": "A tempestade de hoje também vai passar."
+  },
+  {
+   "fala": "Manda no WhatsApp pra quem está no meio da tempestade.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "MANDA NO WHATSAPP",
+  "tiktok": "MANDA PRA ALGUÉM",
+  "sub": "pra quem está na tempestade"
+ },
+ "sincronizar": true,
+ "clipes": [
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena1.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena2.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena3.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena4.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena5.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena6.mp4",
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena7.mp4"
+ ],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
