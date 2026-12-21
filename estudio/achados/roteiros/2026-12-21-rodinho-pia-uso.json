@@ -41,7 +41,7 @@
    "legenda": "A PARTIR DE R$13,89"
   },
   {
-   "fala": "Quer achados assim todo dia? O grupo grátis está no perfil.",
+   "fala": "O grupo grátis de achados está no perfil.",
    "cta": true
   }
  ],
@@ -81,7 +81,7 @@
  ],
  "tons": "claro",
  "voz": "edge:pt-BR-FranciscaNeural",
- "status": "renderizado",
+ "status": "novo",
  "aviso": "cenas ilustrativas feitas com IA",
  "sincronizar": true,
  "ritmo": "+10%",
