@@ -14,11 +14,13 @@
  "cenas": [
   {
    "texto": "O fundo da latinha é curvo para dentro para a lata não estufar.",
-   "busca": "aluminum can bottom"
+   "busca": "aluminum can bottom",
+   "arquivo": "File:Round aluminum ash trays; 3 indentations on raised rim Embossed in bottom- \"Superior Bath House, Hot Springs, Arkansas.\" (cf125393-7924-4d66-9f8f-460ce1e6bf4a).jpg"
   },
   {
    "texto": "O gás do refrigerante empurra a lata por dentro com até seis vezes a pressão do ar.",
-   "busca": "soda can"
+   "busca": "soda can",
+   "arquivo": "File:Can of Diet Sierra Mist lemon-lime soda, 2011.jpg"
   },
   {
    "texto": "A parede é mais fina que um décimo de milímetro. Um fundo reto ia ceder; a curva aguenta.",
@@ -26,12 +28,17 @@
   },
   {
    "texto": "E a borda mais estreita embaixo deixa empilhar uma lata em cima da outra.",
-   "busca": "stacked beverage cans"
+   "busca": "stacked beverage cans",
+   "arquivo": "File:202601 A Coffee beverage can with French marigolds garden of orange.jpg"
   },
   {
    "texto": "Já tinha reparado? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
-   "busca": "aluminium cans"
+   "busca": "aluminium cans",
+   "arquivo": "File:Aluminium bar surface etched.jpg"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  2
+ ]
 }

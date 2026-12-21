@@ -14,15 +14,18 @@
  "cenas": [
   {
    "texto": "Esse bolsinho da calça jeans foi feito para guardar relógio.",
-   "busca": "jeans watch pocket"
+   "busca": "jeans watch pocket",
+   "arquivo": "File:Jeans-pocket-watch.jpg"
   },
   {
    "texto": "Relógio de bolso, aquele com corrente, comum no fim dos anos mil e oitocentos.",
-   "busca": "pocket watch chain"
+   "busca": "pocket watch chain",
+   "arquivo": "File:MontreGousset001.jpg"
   },
   {
    "texto": "Ele já estava na primeira calça jeans da Levi's, de mil oitocentos e setenta e três.",
-   "busca": "Levi's jeans pocket"
+   "busca": "Levi's jeans pocket",
+   "arquivo": "File:Women's Levi's jeans inside out.jpg"
   },
   {
    "texto": "Na Segunda Guerra, a marca até tirou os rebites desse bolsinho para economizar metal.",
@@ -34,8 +37,13 @@
   },
   {
    "texto": "Você usa esse bolsinho? Sim ou não? Amanhã: o fundo da latinha. Se inscreve!",
-   "busca": "blue jeans front pocket"
+   "busca": "blue jeans front pocket",
+   "arquivo": "File:Blue jeans pocket and belt loop.jpg"
   }
  ],
- "status": "novo"
+ "status": "novo",
+ "sem_foto": [
+  3,
+  4
+ ]
 }
