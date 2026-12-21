@@ -50,6 +50,7 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 - O caminhão nunca pode estar numa situação que não faz sentido no cenário (o dono achou esquisito ele com as rodas dentro d'água em 16/12/2026). Se o lugar não é estrada, dê um jeito visível e engraçado: na água ele anda sobre `barco()` (boia gigante com motor).
 - 3 patinhos escondidos por episódio (exatamente 3, em cenas diferentes, visíveis) e a pergunta "Achou os 3 patinhos escondidos?".
 - Última legenda: "Jogue grátis!" / "Link no perfil". Só escreva "Fase nova no jogo" se a fase já estiver no ar.
+- Pedido do dono (20/12/2026): o baú do caminhão traz "INSCREVA-SE!" na faixa vermelha, abaixo de "FRÁGIL" (já está em truck() do base.js). Não tirar; conferir nos quadros que aparece legível.
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.
 
 ## COMO PRODUZIR

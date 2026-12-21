@@ -25,7 +25,7 @@ function truck(x,y,rot,wa,t,mood,k=1,bob=0,drv=true){at(x,y,()=>{
  box(-205,-52,390,18,5,'#3b3f58');
  c.save();c.translate(0,bob);
  box(-212,-196,262,146,12,'#f4f6fb');c.save();c.beginPath();c.roundRect(-209,-193,256,140,10);c.clip();c.fillStyle='#e63946';c.fillRect(-212,-110,270,22);c.fillStyle='#ffd43b';c.fillRect(-212,-88,270,10);c.fillStyle='rgba(26,28,44,.10)';c.fillRect(-212,-72,270,30);c.restore();
- at(-82,-146,()=>{txt('FRÁGIL',0,14,38,'#e63946',null);txt('TONELADA TRANSPORTES',0,90,16,INK,null)});
+ at(-82,-146,()=>{txt('FRÁGIL',0,14,38,'#e63946',null);txt('INSCREVA-SE!',0,55,25,'#fff',INK,6);txt('TONELADA TRANSPORTES',0,90,16,INK,null)});
  box(62,-222,13,90,5,'#cfd5e3');box(58,-228,21,12,4,'#9aa3b8');
  c.beginPath();c.moveTo(72,-50);c.lineTo(72,-176);c.quadraticCurveTo(74,-190,90,-190);c.lineTo(142,-190);c.quadraticCurveTo(154,-188,160,-172);c.lineTo(174,-118);c.lineTo(202,-110);c.quadraticCurveTo(212,-106,212,-94);c.lineTo(212,-50);c.closePath();P('#e63946');
  c.beginPath();c.moveTo(94,-174);c.lineTo(138,-174);c.lineTo(156,-118);c.lineTo(94,-118);c.closePath();P('#a9def9');
