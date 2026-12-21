@@ -60,7 +60,7 @@ TEMAS = {
                 "garrafa térmica", "jogo de copos", "jogo de xícaras", "jogo de pratos", "jogo de talheres",
                 "assadeira", "forma de bolo", "fouet", "peneira", "porta frios", "porta ovos geladeira",
                 "lixeira cozinha", "pano de prato", "avental", "luva térmica", "dispenser detergente",
-                "suporte para esponja", "cesto de frutas", "galheteiro", "jarra de vidro"],
+                "suporte para esponja", "cesto de frutas", "galheteiro", "jarra de vidro", "porta copos"],
     "Organização": ["organizador de gaveta", "organizador de geladeira", "organizador de armário",
                     "caixa organizadora", "colmeia organizadora", "cabide veludo", "organizador de sapatos",
                     "sapateira", "organizador de porta", "prateleira adesiva", "gancho adesivo",
@@ -91,12 +91,12 @@ TEMAS = {
     "Moda": ["tênis masculino", "tênis feminino", "chinelo", "mochila", "bolsa feminina", "relógio masculino",
              "óculos de sol", "kit meias", "camiseta básica", "carteira masculina"],
     "Esporte": ["garrafa térmica", "tapete de yoga", "halteres", "elástico de exercício", "corda de pular",
-                "balança digital"],
+                "balança digital", "creatina", "whey protein"],
     "Pet": ["comedouro pet", "cama pet", "arranhador gato", "coleira cachorro", "tapete higiênico"],
     "Lazer": ["lego", "quebra-cabeça", "controle sem fio", "caderno", "marca texto", "caneta"],
 }
 
-EXCLUIR = ["réplica", "replica", "remédio", "suplemento", "emagrec", "+18", "adulto", "sexy", "arma", "faca tática", "canivete"]
+EXCLUIR = ["réplica", "replica", "remédio", "emagrec", "+18", "adulto", "sexy", "arma", "faca tática", "canivete"]
 
 
 def passa(p: dict) -> bool:
