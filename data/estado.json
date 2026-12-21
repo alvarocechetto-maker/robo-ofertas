@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 90,
+  "proximo_codigo": 91,
   "ofertas": [
+    {
+      "id": "58210632044",
+      "nome": "2kg Percarbonato de sódio 100% Puro - Tira Manchas de roupas brancas e coloridas - AlvejaPro",
+      "preco": 55.9,
+      "preco_original": 71.67,
+      "desconto": 22,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mwvrehv7v66808",
+      "link": "https://s.shopee.com.br/1Ctf4cLog",
+      "vendas": 13540,
+      "nota": 5.0,
+      "loja": "AlvejaPro",
+      "tema": "percarbonato tira manchas",
+      "codigo": 90,
+      "data": "2026-12-21T13:10:31"
+    },
     {
       "id": "58216689260",
       "nome": "CeraVe, Loção Hidratante Corporal, Textura Fluida e Ácido Hialurônico, 473ml",
