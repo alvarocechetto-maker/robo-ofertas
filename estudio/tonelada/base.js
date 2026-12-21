@@ -21,11 +21,12 @@ function sky(cam){c.fillStyle=PAL[0];c.fillRect(-250,-250,W+500,H+500);c.fillSty
  for(const [f,yy,col,n] of [[.12,600,PAL[3],250],[.28,670,PAL[4],210]]){const o=cam*f,b=Math.floor(o/n)-1;for(let i=b-1;i<b+6;i++){const x=i*n-o,h=130+rnd(i+n)*110;poly([[x-60,1250],[x-10,yy-h*.6],[x+28,yy-h],[x+n*.45,yy-h*.94],[x+n*.62,yy-h*.45],[x+n+60,1250]],col,null)}}}
 function wheel(x,y,r,a){circ(x,y,r,'#2b2d42');circ(x,y,r*.52,'#dfe4ee',INK,4);for(let i=0;i<5;i++){const t=a+i*1.2566;circ(x+C(t)*r*.3,y+S(t)*r*.3,2.6,INK,null)}}
 // origem: chao, centro do caminhao; frente p/ direita
+let INSC=false;
 function truck(x,y,rot,wa,t,mood,k=1,bob=0,drv=true){at(x,y,()=>{
  box(-205,-52,390,18,5,'#3b3f58');
  c.save();c.translate(0,bob);
  box(-212,-196,262,146,12,'#f4f6fb');c.save();c.beginPath();c.roundRect(-209,-193,256,140,10);c.clip();c.fillStyle='#e63946';c.fillRect(-212,-110,270,22);c.fillStyle='#ffd43b';c.fillRect(-212,-88,270,10);c.fillStyle='rgba(26,28,44,.10)';c.fillRect(-212,-72,270,30);c.restore();
- at(-82,-146,()=>{txt('FRÁGIL',0,14,38,'#e63946',null);txt('INSCREVA-SE!',0,55,25,'#fff',INK,6);txt('TONELADA TRANSPORTES',0,90,16,INK,null)});
+ at(-82,-146,()=>{if(INSC){txt('INSCREVA-SE',0,10,33,'#e63946',null);txt('NO CANAL!',0,55,21,'#fff',INK,6)}else txt('FRÁGIL',0,14,38,'#e63946',null);txt('TONELADA TRANSPORTES',0,90,16,INK,null)});
  box(62,-222,13,90,5,'#cfd5e3');box(58,-228,21,12,4,'#9aa3b8');
  c.beginPath();c.moveTo(72,-50);c.lineTo(72,-176);c.quadraticCurveTo(74,-190,90,-190);c.lineTo(142,-190);c.quadraticCurveTo(154,-188,160,-172);c.lineTo(174,-118);c.lineTo(202,-110);c.quadraticCurveTo(212,-106,212,-94);c.lineTo(212,-50);c.closePath();P('#e63946');
  c.beginPath();c.moveTo(94,-174);c.lineTo(138,-174);c.lineTo(156,-118);c.lineTo(94,-118);c.closePath();P('#a9def9');
@@ -144,3 +145,16 @@ const leap=(q,x0,x1,y0,h)=>[lerp(x0,x1,q),y0-4*h*q*(1-q)];
 // boia gigante listrada: caminhao que precisa andar na agua. y = linha d'agua
 function boia(x0,x1,y,h=54){box(x0,y-h/2,x1-x0,h,h/2,'#ffd43b');c.save();c.beginPath();c.roundRect(x0+3,y-h/2+3,x1-x0-6,h-6,h/2);c.clip();for(let x=x0+34;x<x1-20;x+=84)poly([[x,y-h],[x+34,y-h],[x+24,y+h],[x-10,y+h]],'#ff7b1c',null);c.fillStyle='rgba(255,255,255,.45)';c.fillRect(x0,y-h/2+8,x1-x0,7);c.restore();box(x0,y-h/2,x1-x0,h,h/2,null)}
 function barco(x,y,r,t,mood,k,drv,motor=true){at(x,y,()=>{if(motor){box(-284,-72,40,50,9,'#e63946');box(-290,-80,52,14,6,'#3b3f58');box(-270,-24,14,60,4,'#9aa3b8',INK,4);line([[-246,-48],[-214,-40]],9)}boia(-246,246,-9,64);truck(0,-39,0,0,t,mood,1,0,drv)},k,r)}
+
+// --- FIM COM INSCRICAO (pedido do dono 20/12/2026): ultima cena de TODO episodio ---
+// Tonelada ergue o caminhao acima da cabeca; o bau mostra "INSCREVA-SE NO CANAL!".
+// Uso: na ultima cena, chame fimInscricao(u) (u = tempo desde o inicio da cena, ~3 s).
+// Usa a paleta atual (PAL/BGX) do episodio. Legenda de cima: "Jogue grátis!" / "Link no perfil".
+function fimInscricao(u,leg=['Jogue grátis!','Link no perfil']){
+ c.save();sky(u*30);const GY=860;c.fillStyle='#3b3f58';c.fillRect(-50,GY,W+100,H);c.fillStyle='#ffd43b';for(let x=-40;x<W+60;x+=90)c.fillRect(x-((u*40)%90),GY+40,50,8);
+ const up=ez(u/.7),k=.9,hx=W/2,hy=GY+18,shake=u<.7?S(u*60)*2:0;
+ const ty=hy+k*(-104-lerp(200,236,up))+14+S(u*3)*3,rot=S(u*2.2)*.04;
+ hero(hx,hy,k,{m:u<1.1?'forca':'feliz',lh:[-112,lerp(-200,-236,up)],rh:[112,lerp(-200,-236,up)],lb:-1,rb:1,flex:1,strain:u<1.1?.8:0,st:50},u);
+ INSC=true;truck(hx+shake,ty,rot,0,u,true,.84,0,true);INSC=false;
+ if(u>.7)for(let i=0;i<6;i++){const t=-2.6+i*.3,rr=250+S(u*20+i)*6;line([[hx+C(t)*rr,ty-90+S(t)*rr*.6],[hx+C(t)*(rr+28),ty-90+S(t)*(rr+28)*.6]],6,'#fff')}
+ c.restore();cap(leg,pop(u/.4))}
