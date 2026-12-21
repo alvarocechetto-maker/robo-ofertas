@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados do Garimpo Suplementos — Grupo no WhatsApp</title>
+<meta name="description" content="Grupo grátis no WhatsApp com ofertas de suplementos e do mundo fitness.">
+<meta property="og:title" content="Achados do Garimpo Suplementos — Grupo no WhatsApp">
+<meta property="og:description" content="Grupo grátis no WhatsApp com ofertas de suplementos e do mundo fitness.">
+<meta property="og:image" content="https://ofertas.achadosdogarimpo.com.br/img/logo-suplementos.png">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="2; url=https://afiliou.pro/g/achadossuplementos">
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f4c4a;color:#fff;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:16px}
+a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight:800;padding:14px 24px;border-radius:30px;text-decoration:none}
+</style>
+</head>
+<body>
+<div>
+<p>Abrindo o grupo de suplementos no WhatsApp…</p>
+<a href="https://afiliou.pro/g/achadossuplementos">Entrar no grupo</a>
+</div>
+<script>
+// conta de onde veio a pessoa (anúncio, instagram, threads...) e abre o grupo
+(function(){
+  var G="https://afiliou.pro/g/achadossuplementos";
+  try{
+    var u=new URLSearchParams(location.search);
+    var f=u.get("fonte")||u.get("utm_source")||(u.get("fbclid")?"meta":"")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"direto");
+    fetch("https://pprdajddyxsvywgfayjj.supabase.co/rest/v1/achados_eventos",{method:"POST",keepalive:true,
+      headers:{apikey:"sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX",Authorization:"Bearer sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX","Content-Type":"application/json",Prefer:"return=minimal"},
+      body:JSON.stringify({tipo:"grupo",fonte:String(f).slice(0,40),loja:"suplementos",termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):null})});
+  }catch(e){}
+  setTimeout(function(){location.replace(G)},350);
+})();
+</script>
+</body>
+</html>
