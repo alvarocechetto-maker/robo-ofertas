@@ -4,9 +4,9 @@
 
 ## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
 1. MANTER fato visual e absurdo de animal ou natureza com título "Esse..." / "Um...": os 4 que mais converteram nos últimos 28 dias foram "cocô de 700 mil anos" (21,7 inscritos por 1.000 views engajadas), "raio 5x mais quente que o Sol" (19,8), "homem vê a cara da gata" (13,9) e "cocô em formato de cubo" (13,0). Média do canal: 9,2. E SE ficou entre 3,6 e 5,5; "guerra mais curta" 0.
-2. CHAMADA FINAL ALTERNADA: nos dias pares, terminar com a escolha de dois lados + envio (item 5 dos AJUSTES); nos dias ímpares, pedir a inscrição com o motivo: "Todo dia às 18h tem um fato desses. Se inscreve." (cta "SE INSCREVE").
+2. CHAMADA FINAL: SUBSTITUÍDO em 20/12/2026 pela REGRA DO DONO item 5 (pedir inscrição em todo Short). Antes: alternava escolha de dois lados e pedido de inscrição.
    Motivo: compartilhamentos estão perto de zero (0 em 6 dos 8 melhores Shorts), enquanto inscritos já vêm a 9,2 por 1.000 views; o pedido direto com motivo deve converter mais.
-3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição x com chamada de escolha.
+3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição (desde 30/12) x os anteriores com chamada de compartilhar/escolha.
 
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.
@@ -23,7 +23,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 2. Gancho absurdo e concreto no primeiro quadro.
 3. Nenhum nome, lugar ou data entre os segundos 3 e 10. Segundo gancho ESCRITO NA TELA nesse trecho (campo "legenda" na 2ª frase do roteiro).
 4. TEMAS AMPLOS (dono em 20/12/2026: "não precisa restringir tanto os assuntos; pesquise outras coisas absurdas e desconhecidas"): qualquer fato real, absurdo e pouco conhecido — animais, plantas, corpo humano, natureza, lugares, objetos, comida, ciência, tecnologia, história curiosa. Animal continua valendo, mas não é obrigatório. Estudo de 2025 ou 2026 quando houver; fora isso, fonte confiável (revista científica, universidade, museu, órgão oficial). Fonte na descrição (instituição, revista/site, ano e link do DOI ou da página).
-5. Terminar pedindo para compartilhar.
+5. FINAL = PEDIR INSCRIÇÃO, em todo Short (dono em 20/12/2026: "vamos começar a pedir inscrição no canal"). Última frase com o motivo, variando as palavras, ex.: "Todo dia às 18h tem um fato desses. Se inscreve." (cta "SE INSCREVE", com o botão animado do item 10b). Não pedir mais para compartilhar.
 6. Nunca repetir um fato já publicado (listas abaixo).
 7. Meta: 55% continuaram assistindo.
 8. Tema "como é feito" ou "por que acontece": explicar em causa e efeito, uma ideia por frase, sem pular o porquê. Escrever as etapas numeradas na tela (1, 2, 3) e nomear o que aparece com setas. O dono reprovou a 1ª versão do champanhe por não explicar (16/12). Modelo a seguir: 2026-12-31-champanhe-explicado.json; animação em extras/champ3.cjs, sincronizada pelos campos "tempos" e "palavras" do JSON em saida/.
@@ -84,7 +84,7 @@ TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se
    Dado: Short das 18h sozinho no dia (10, 11 e 12/12): 1.463, 1.480 e 970 views. Com E SE no mesmo dia (13 e 14/12): 319 e 345. Só 2 casos, o de 14/12 ainda novo: é hipótese em teste.
 4. TEMA: fato real que se entende numa imagem só (de qualquer assunto, ver REGRAS DO DONO item 4), com título "Esse..." / "Existe um lugar...". Evitar data, guerra e comparação numérica como gancho. Não repetir a mesma palavra-chave em menos de 7 dias (foram 2 de cocô em 3 dias: 1.463 → 319).
    Dado: fatos de 10–13/12 = 6,2 inscritos por 1.000 views; E SE = 2,6. "Guerra mais curta" 271 e "Vênus" 184 views. No concorrente Curiosidade Shorts, títulos com animal têm média de 4.307 views contra 2.511 do resto.
-5. CHAMADA: terminar com escolha de dois lados e envio para alguém ("Você ficaria do lado do sol ou da noite? Manda pra quem escolheria o outro").
+5. CHAMADA: SUBSTITUÍDO em 20/12/2026 — terminar pedindo inscrição (REGRAS DO DONO item 5). A pergunta de escolha pode ir na descrição, não na fala final.
    Dado: só 3 compartilhamentos em 7.243 views; 2 deles no "Terra parasse de girar", que traz essa pergunta de escolha na descrição. Amostra pequena: testar.
 
 ### Busca e título
