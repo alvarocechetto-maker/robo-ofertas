@@ -48,6 +48,8 @@
 - 21/12 MUDANÇA NA FÓRMULA (uma só): o 1º quadro agora é a cena de prova (o rodinho empurrando a água para a pia), antes da apresentação do produto, seguindo a regra CAPA. Medir a média assistida contra 2,4 s.
 - 21/12 PRONÚNCIA: dicionário PRONUNCIA em estudio/render_short.py ("Shopee" -> "Xópi"; legenda volta para a grafia original). Transcrição (vidIQ, 1 crédito) do vídeo #87 ouviu "na shop." = som "xóp(i)", não "Shoppey"/"Xopê"; grafia "Xópi" mantida. Chamada: 21/12 GRUPO GRÁTIS NO PERFIL; os 2 próximos LINK NO PERFIL. Buffer: 4 de 10 agendados após este.
 
+- 21/12 10h40 (pedido do dono): canal do WhatsApp 885211 RELIGADO no Afiliou (estava desligado desde 20/12, só 3 envios): máx. 3/dia, 10:00-20:30, intervalo 180 min. Atenção: nenhuma tarefa nem o Espião manda ofertas para ele ainda; sem fonte, ele fica parado.
+
 ## 19/12 16h30 — Amazon + ritmo do grupo
 - Amazon Associados criada: tag achadosdog00a-20 (salva no Afiliou via API, o botão do painel travava). Falta o dono preencher dados fiscais/recebimento na Central. Regra: 1º pedido em até 180 dias.
 - Buscador: produtos_amz.json (97 itens) + selo Amazon; tarefa trig_0119… agora atualiza ML e Amazon (5h07/15h07).
