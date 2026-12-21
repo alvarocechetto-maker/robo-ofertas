@@ -1,24 +1,72 @@
 {
  "titulo": "Sua culpa ainda domina você | Prisões invisíveis #3 #shorts #estoicismo",
  "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nSua culpa ainda domina você.\n\n\"Culpar os outros pelos próprios males é de quem não aprendeu; culpar a si mesmo é de quem começou a aprender; não culpar nem a si nem aos outros é de quem já aprendeu.\" — Epicteto, Manual 5 (paráfrase)\n\n\"Portanto, agora nenhuma condenação há para os que estão em Cristo Jesus.\" — Romanos 8:1 (Almeida Corrigida Fiel)\n\nPrática para hoje: peça perdão uma vez, conserte o que der e solte o resto.\n\nInscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. Próxima prisão invisível: o medo.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
- "tags": ["estoicismo", "culpa", "perdão", "Epicteto", "Romanos 8:1", "prisões invisíveis", "fé", "mentalidade", "PuraMente"],
+ "tags": [
+  "estoicismo",
+  "culpa",
+  "perdão",
+  "Epicteto",
+  "Romanos 8:1",
+  "prisões invisíveis",
+  "fé",
+  "mentalidade",
+  "PuraMente"
+ ],
  "marca": "PURAMENTE",
- "gancho": ["SUA CULPA", "AINDA DOMINA", "VOCÊ"],
+ "gancho": [
+  "SUA CULPA",
+  "AINDA DOMINA",
+  "VOCÊ"
+ ],
  "cores": {
-  "vermelho": ["culpa", "domina", "erro", "acusa"],
-  "dourado": ["perdão", "condenação", "solte", "aprendeu"]
+  "vermelho": [
+   "culpa",
+   "domina",
+   "erro",
+   "acusa"
+  ],
+  "dourado": [
+   "perdão",
+   "condenação",
+   "solte",
+   "aprendeu"
+  ]
  },
  "frases": [
-  {"fala": "Sua culpa ainda domina você."},
-  {"fala": "Você repassa o mesmo erro antes de dormir."},
-  {"fala": "Pede perdão a Deus, mas não se perdoa."},
-  {"fala": "Epicteto ensinou: culpar a si mesmo é só o começo. Quem aprendeu, já não se acusa.", "rotulo": "— EPICTETO"},
-  {"fala": "Romanos oito, um: nenhuma condenação há para os que estão em Cristo Jesus.", "legenda": "ROMANOS 8:1"},
-  {"fala": "Hoje, peça perdão uma vez, conserte o que der e solte o resto."},
-  {"fala": "Inscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. A próxima prisão é o medo.", "cta": true}
+  {
+   "fala": "Sua culpa ainda domina você."
+  },
+  {
+   "fala": "Você repassa o mesmo erro antes de dormir."
+  },
+  {
+   "fala": "Pede perdão a Deus, mas não se perdoa."
+  },
+  {
+   "fala": "Epicteto ensinou: culpar a si mesmo é só o começo. Quem aprendeu, já não se acusa.",
+   "rotulo": "— EPICTETO"
+  },
+  {
+   "fala": "Romanos oito, um: nenhuma condenação há para os que estão em Cristo Jesus.",
+   "legenda": "ROMANOS 8:1"
+  },
+  {
+   "fala": "Hoje, peça perdão uma vez, conserte o que der e solte o resto."
+  },
+  {
+   "fala": "Inscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. A próxima prisão é o medo.",
+   "cta": true
+  }
  ],
- "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo",
-         "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}},
+ "cta": {
+  "youtube": "INSCREVA-SE",
+  "tiktok": "SIGA O PERFIL",
+  "sub": "e incentive mais conteúdo",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
+ },
  "clipes": [
   "mixkit:4701",
   "mixkit:35909",
@@ -31,5 +79,5 @@
   "mixkit:11919"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
