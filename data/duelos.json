@@ -1,0 +1,20 @@
+[
+  {
+    "data": "2026-12-21",
+    "id": "camera-intelbras-im3c-black-20261221",
+    "produto": "Câmera Inteligente iM3 C Black Intelbras",
+    "shopee": 259.9,
+    "ml": 160.0,
+    "vencedor": "mercadolivre",
+    "diferenca": 99.9,
+    "links": {
+      "shopee": "https://shopee.com.br/product/859766415/19161663389",
+      "ml": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id:MLB3456025603",
+      "afiliado_vencedor": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id%3AMLB3456025603&matt_tool=83763357&matt_word=achadosdogarimpo&forceInApp=true"
+    },
+    "imagens": [
+      "docs/duelos/camera-intelbras-im3c-black-20261221_story.jpg",
+      "docs/duelos/camera-intelbras-im3c-black-20261221_feed.jpg"
+    ]
+  }
+]
