@@ -7,6 +7,8 @@
 2. CHAMADA FINAL: SUBSTITUÍDO em 20/12/2026 pela REGRA DO DONO item 5 (pedir inscrição em todo Short). Antes: alternava escolha de dois lados e pedido de inscrição.
    Motivo: compartilhamentos estão perto de zero (0 em 6 dos 8 melhores Shorts), enquanto inscritos já vêm a 9,2 por 1.000 views; o pedido direto com motivo deve converter mais.
 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição (desde 30/12) x os anteriores com chamada de compartilhar/escolha.
+4. FREQUÊNCIA (dono em 20/12/2026: "vamos vendo como fica; se achar melhor espaçar as postagens, tudo bem também"). Na avaliação de 04/01/2027, decidir também a frequência: se as views engajadas por Short estiverem caindo, a fila de temas fraca ou os temas sendo trocados por falta de fonte/clipe, passar para dias alternados. Frequência atual: DIÁRIA. Para mudar, trocar a linha abaixo e avisar o dono.
+   FREQUÊNCIA: diária
 
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.
