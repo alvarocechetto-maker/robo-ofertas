@@ -14,13 +14,13 @@
  "cenas": [
   {
    "texto": "O lápis tem seis lados para não rolar da mesa.",
-   "busca": "hexagonal pencil end",
-   "arquivo": "File:Post-Medieval Slate Pencil (FindID 991478).jpg"
+   "busca": "pencil on a table",
+   "arquivo": "File:Pencil on a table.jpg"
   },
   {
    "texto": "O redondo rola fácil. Com seis lados, ele para logo.",
    "busca": "pencils on table",
-   "arquivo": "File:Pencil on a table.jpg"
+   "arquivo": "File:Pencils (26307419256).jpg"
   },
   {
    "texto": "E os lados retos deixam o lápis mais fácil de segurar.",
@@ -38,5 +38,5 @@
    "arquivo": "File:Colouring pencils.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
