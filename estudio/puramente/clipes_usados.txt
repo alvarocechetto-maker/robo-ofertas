@@ -110,3 +110,10 @@ mixkit:51662
 mixkit:529
 mixkit:4374
 mixkit:15919
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena1.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena2.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena3.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena4.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena5.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena6.mp4
+https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/puramente/desenhos/2026-12-20-rocha/cena7.mp4
