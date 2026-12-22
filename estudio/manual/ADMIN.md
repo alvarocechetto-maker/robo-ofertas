@@ -73,3 +73,27 @@ Feito:
 Para o dono colar (o administrador não comenta):
 - Comentário fixado no vírus e nos próximos: "Qual truque do celular você quer no próximo vídeo? Responde aqui 👇"
 - Descrição do canal: "Todo dia um truque do celular, um golpe para não cair e um conserto que você mesmo faz. Sem enrolação, em menos de 40 segundos."
+
+## Rodada 22/12/2026 (terça, noite) — administrador na nuvem
+**Números (nosso app; totais 22/12 09:17, por dia até 19/12):** 7 públicos com dado, ~4.100 views no total. Canal: 637 views em 17/12, 1.300 em 18/12, 1.235 em 19/12. Inscritos: +6 / -1. Compartilhamentos: 3.
+- MELHOR: wgvTEXZZjUk Vírus (estilo celular): 1.144 views, 95% assistida, 73% chegam ao fim, 395 views da BUSCA (110% assistida), 3 inscritos, 2 compart.
+- Ar-condicionado qYrkj8RuKAA: 1.264 views (951 feed, 70 busca), 56%, 3 inscritos; 972 no 1º dia, 51 no 2º. Pia vVGCNxH1eLU: 1.214, 66%, 0 inscritos.
+- Vaso OGGoiV6YPyI 634 e broca _qQWnLUtPkg 607 (ainda sem dado por dia).
+- PIOR: golpe "Oi mãe" 0alxBOHLDDg: 53 views. Título novo de 18/12 não trouxe busca (1 view). Manter, não mexer mais.
+- Retenção (curva): faça você mesmo perde ~40% entre 10% e 30% do vídeo; o vírus quase não perde.
+- Ajustes anteriores: estilo celular (18/12) mantido, confirmado pela retenção. Suspensão da mistura de temas: revista (faça você mesmo pega feed bem; volta como os 2 em 10). Título do golpe (18/12): sem efeito.
+
+**Concorrência:** vidIQ com 1 crédito (renova 17/01; cada busca custa 5): não deu para medir concorrentes nem volume nesta rodada. Usei os termos de busca reais dos nossos vídeos (yt_video_search_terms) como medida de demanda: "como tirar vírus do celular" 40, "como tirar anúncios do celular" 12, "vírus no celular" 7, "pia entupida o que fazer" 5, e várias buscas de marca no ar ("samsung/lg não gela").
+
+**AÇÕES (5):**
+1. Fórmula: AJUSTES DA SEMANA (22/12) e placar em estudio/manual/ESTADO.md. Motivo: 73% x 21-26% no fim do vídeo; 395 views de busca no vírus.
+2. Vírus wgvTEXZZjUk (5 dias no ar), via Windsor: título mantido. Descrição antes: a do roteiro (4 passos, sem série, sem grupo, sem termos de busca). Depois: abre com "aparece anúncio no celular toda hora", cita marcas, liga ao nº 4, "Série Android sem mistério, nº 1" e linha do grupo. Tags antes: vazias; depois: 9 (como tirar vírus do celular, como tirar anúncio do celular...). Medir views da busca em 29/12.
+3. Ar-condicionado qYrkj8RuKAA (4 dias), via Windsor: título mantido. Descrição ganhou marcas (Samsung, LG, Gree, Midea, Elgin), aviso "gás e parte elétrica são com o técnico", promessa do canal e linha do grupo. Tags antes: vazias; depois: 8 ("ar condicionado não gela", "samsung/lg não gela"...). Motivo: 70 views de busca com termos de marca.
+4. Produção (2 Shorts, estilo celular, 27 s e 28,6 s, quadros, volume -16,3/-15,6 LUFS e fala de todas as cenas conferidos):
+   - nº 4 "Celular aparecendo anúncio toda hora? Pode ser um site (veja como tirar)": capa/1º quadro = tela cheia de notificações falsas; prova ("é um site, pelo Chrome") aos 4 s. Fontes: support.google.com/chrome/answer/3220216, canaltech (12/08/2026, Chrome Android: Configurações > Notificações) e canaltech 2022 (Configurações do site > Notificações).
+   - nº 5 "O menu escondido que deixa o Android mais ágil (escala de animação)": capa = aviso "Você agora é um desenvolvedor!"; descrição diz que não muda a potência, só encurta as animações. Fontes: developer.android.com/studio/debug/dev-options, tecnoblog (3 escalas, 0,5x).
+5. Envio pelo app: nº 4 em 26/12 19:00 (YacLA0nV5V0), nº 5 em 28/12 19:00 (NqFu_872tf0). Capa recusada de novo (403, canal sem verificação por telefone).
+
+**Atenção:** o Short do Registrato (26/12, tarefa própria de 21/12, ligada ao computador) não existe no canal; a vaga de 26/12 foi usada pelo nº 4 às 19:00.
+**Para o dono colar (o administrador não comenta):** comentário fixado nos nº 4 e 5: "Qual truque do celular você quer no próximo vídeo? Responde aqui 👇". Verificar o canal por telefone (youtube.com/verify) libera as capas.
+**Conferir em 25/12 (sexta):** backup do WhatsApp (24/12) contra o vírus em 24 h; busca no vírus e no ar depois das descrições; produzir 29/12 e 30/12 (1 faça você mesmo abrindo no estrago + 1 celular por termo de busca).

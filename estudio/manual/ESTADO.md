@@ -18,7 +18,21 @@ Fonte: estudio/REGRAS_GERAIS.md v3 (prioridade nº 1: inscritos). Vale para todo
 7. **80/20:** 8 em 10 repetem este padrão; 2 em 10 testam UMA coisa.
 TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra sem pedido (nº 1 e nº 2). Métrica: inscritos por 1.000 views engajadas, na mesma idade (48 h e 7 dias). Vencendo, vira padrão; perdendo, sai.
 
-## AJUSTES DA SEMANA (18/12)
+## AJUSTES DA SEMANA (22/12)
+Valem acima dos ajustes de 18/12, para vídeos NOVOS. Base: nosso app (dados até 19/12 por dia; totais e tráfego até 22/12 09:17).
+
+1. **Estilo celular confirmado pela retenção (era o que faltava em 18/12).** Vírus (wgvTEXZZjUk): 95% assistida, e 73% das pessoas ainda estão lá no último segundo.
+   Faça você mesmo no estilo antigo: ar-condicionado 56% (21% no fim), pia 66% (26% no fim), air fryer 57% (23% no fim). A queda deles é entre 10% e 30% do vídeo (segundos 3 a 10).
+   → Temas de celular: estilo celular, sem mudança. Série "Android sem mistério" segue (nº 4 em 26/12, nº 5 em 28/12).
+2. **Busca é o motor que dura; feed é o pico.** Vírus: 395 de ~1.040 views vieram da busca do YouTube (110% assistida) e ainda fez 92 views no 3º dia. Ar-condicionado: 951 do feed e 70 da busca; caiu de 972 para 51 views no 2º dia.
+   → Toda pauta nova começa por um termo que as pessoas já digitam ("como tirar...", "celular ... toda hora", "não gela"). Pauta nova sai dos termos de busca dos nossos próprios vídeos (yt_video_search_terms) antes de ideia solta.
+   Ex.: o nº 4 (anúncio de site pelo Chrome) nasceu de "como tirar anúncios do celular" (12 buscas), "celular aparecendo anúncio toda hora" (3) e parecidos, no vírus.
+3. **Faça você mesmo pega feed: volta como os "2 em 10", com o 1º quadro mostrando o estrago (REGRA DO DONO).** Ar 1.264 e pia 1.214 views em 1 dia, vaso 634 e broca 607 em 1 a 2 dias: o feed entrega.
+   O problema é a saída nos segundos 3 a 10: no próximo faça você mesmo, abrir JÁ no estrago (sujeira, vazamento) com a solução aparecendo antes da metade, e cortar a cena de "por quê" (a 2ª cena).
+4. **Descrição com os termos reais da busca.** Feito em 22/12 no vírus e no ar-condicionado (antes/depois no ADMIN.md). Medir em 29/12: views da busca nesses dois por dia.
+5. Inscritos até 19/12: 6 ganhos (3 no vírus, 3 no ar-condicionado), 1 perdido; 3 compartilhamentos no canal todo. Prioridade nº 1 continua: TESTE do pedido de inscrição no meio (27/12) e também no nº 4 (26/12) e nº 5 (28/12).
+
+## AJUSTES DA SEMANA (18/12) — mantidos, exceto onde os de 22/12 mudam
 Valem acima das instruções gerais e dos ajustes de 16/12, para vídeos NOVOS.
 Base: 4 vídeos públicos com número (dados do app até 18/12 06:17). Ainda poucos dados, mas um sinal forte.
 
@@ -71,7 +85,7 @@ Mais abertas para canal novo: conta gov.br (topo tem 2 a 3 anos), backup do What
 |---|---|---|
 | Celular perdido? Ache pelo Google (google.com/android/find) | Celular/Android | Estilo novo. CONFERIR os nomes atuais dos botões (o app agora se chama Localizador; support.google.com/android/answer/6160491). Aviso: roubo, não ir atrás; boletim e operadora |
 | Celular na TV sem fio (recorte por marca ou "não aparece na TV") | Celular/Android | Demanda 100 no Trends |
-| Configuração escondida do Android (curiosidade + utilidade) | Celular/Android | Os Shorts de celular que mais crescem no Brasil usam "escondido/secreto/você não sabia" (vidIQ 18/12: 22,5 mil views em 4 dias; 35 mil em 14 dias) |
+| FEITO 22/12 (nº 5, 28/12): Configuração escondida do Android (curiosidade + utilidade) | Celular/Android | Os Shorts de celular que mais crescem no Brasil usam "escondido/secreto/você não sabia" (vidIQ 18/12: 22,5 mil views em 4 dias; 35 mil em 14 dias) |
 | Taxa dos Correios por Pix: é golpe | Golpes | REBAIXADA em 18/12: tema saturado (dezenas de Shorts recentes, todos perto de 1 mil views) |
 | IPVA 2027: como consultar pelo celular | Serviços | RS abriu a consulta em 14/12; datas mudam por estado, mandar ver o site da Fazenda do estado |
 | Caiu no golpe do Pix? Peça o MED ao banco | Golpes | Prazo noticiado de 80 dias: CONFIRMAR no site do Banco Central antes de gravar |
@@ -85,22 +99,22 @@ Volume de busca do vidIQ não foi conferido (saldo de créditos zerado; renova e
 - Wt11Oue5xZ4: "Como escanear documento no iPhone (grátis, sem app) #shorts #iphone"
 - vVGCNxH1eLU (sai 19/12): "Como desentupir a pia pelo sifão, sem encanador #shorts #dicasdecasa"
 
-## Placar por tema (acumulado até 18/12) — DADOS AINDA INSUFICIENTES
-Só vídeos públicos com dado. Fonte: nosso app (yt_videos, yt_video_daily, yt_video_traffic), atualizado 18/12 06:17.
+## Placar por tema (acumulado até 22/12) — DADOS AINDA INSUFICIENTES (nenhum tema com 8 vídeos; canal com 9 dias)
+Só vídeos públicos com dado. Fonte: nosso app (yt_videos 22/12 09:17; % assistida e inscritos por dia até 19/12).
 | Tema | Vídeos | Views médias | % assistida | Compart./1.000 views | Inscritos/vídeo |
 |---|---|---|---|---|---|
-| 1 iPhone/iOS | 1 | 36 (5 dias) | 133% | 0 | 0 |
-| 2 Golpes | 1 | 50 (3 dias) | 65% | 0 | 0 |
+| 1 iPhone/iOS | 1 | 41 (8 dias) | 119% | 0 | 0 |
+| 2 Golpes | 1 (+ "banco nunca liga" saiu 22/12) | 53 (7 dias) | 66% | 0 | 0 |
 | 3 Serviços e governo pelo celular | 0 | — | — | — | — |
-| 4 Casa, dinheiro e consumo | 1 | 122 (2 dias) | — | — | — |
-| 5 Faça você mesmo | 0 (ar-condicionado saiu 18/12) | — | — | — | — |
-| 6 Celular/Android | 1 | 634 (11 h) | — | — | — |
+| 4 Casa, dinheiro e consumo | 1 | 127 (6 dias) | 57% | 0 | 0 |
+| 5 Faça você mesmo | 4 (ar, pia, vaso, broca) | 930 (1 a 4 dias) | 56% a 66% (2 com dado) | 0,4 | 0,75 |
+| 6 Celular/Android | 1 | 1.144 (5 dias) | 95% | 1,7 | 3 |
 | 7 Outros | 0 | — | — | — | — |
 
-Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (Celular/Android à frente em views).
-Inscritos do canal: 0 até 15/12 (último dia com dado por dia).
+Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (iPhone pausado; Celular/Android e Faça você mesmo à frente).
 
 ## Histórico de ajustes
+- 22/12: retenção confirma o estilo celular (73% até o fim x 21-26%). Busca vira fonte de pauta. Faça você mesmo volta como os 2 em 10, abrindo no estrago. Descrições do vírus e do ar com termos de busca.
 - 18/12: estilo celular em tela cheia vira padrão (634 views em 11 h contra 122 em 42 h do estilo antigo). Mistura de temas suspensa. Teste: backup do WhatsApp 24/12.
 - 16/12 (tarde): estilo "celular em tela cheia" criado para temas de celular. Resultado em 18/12: venceu em views (falta % assistida).
 - 16/12: primeira semana. Visual variado, gancho até 3 s, 20 a 28 s, título com termo de busca, mistura de temas. Resultado: a medir.
