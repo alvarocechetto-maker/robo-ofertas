@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 94,
+  "proximo_codigo": 95,
   "ofertas": [
+    {
+      "id": "22398461149",
+      "nome": "Fita Adesiva Dupla Face Super Forte Lavável Gel Auto Colante",
+      "preco": 10.0,
+      "preco_original": 27.03,
+      "desconto": 63,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc4g1om0jwzpb9",
+      "link": "https://s.shopee.com.br/2qX4Ya5gHh",
+      "vendas": 7694,
+      "nota": 4.9,
+      "loja": "Luxor Comercial",
+      "tema": "fita dupla face",
+      "codigo": 94,
+      "data": "2026-12-22T19:04:52"
+    },
     {
       "id": "23809869000",
       "nome": "Cortina 300 Leds 3X3 Metros Festa Casamento Eventos Natal - Abcshop",
