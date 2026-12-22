@@ -64,15 +64,16 @@
   "sub": "pra quem precisa ouvir isso"
  },
  "clipes": [
-  "mixkit:35896",
   "mixkit:2501",
+  "mixkit:35896",
   "mixkit:22729",
   "mixkit:2026",
-  "mixkit:4059",
+  "mixkit:4396",
   "mixkit:40657",
   "mixkit:4633",
   "mixkit:1183"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo",
+ "ritmo": "+9%"
 }
