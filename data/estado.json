@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 92,
+  "proximo_codigo": 93,
   "ofertas": [
+    {
+      "id": "19199382343",
+      "nome": "Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoração Natal Estrela Lua Papai Noel Neve Sacada",
+      "preco": 31.99,
+      "preco_original": 54.22,
+      "desconto": 41,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdyvmiiv7j7l50",
+      "link": "https://s.shopee.com.br/4B2ThzEJvv",
+      "vendas": 10891,
+      "nota": 4.8,
+      "loja": "SKY MALL",
+      "tema": "pisca pisca natal",
+      "codigo": 92,
+      "data": "2026-12-22T01:09:30"
+    },
     {
       "id": "19199838517",
       "nome": "Fita Dupla Face Extra Forte Transparente NanoGel Silicone Mágica Adesiva Cola na Parede Móvel Porta",
@@ -1426,5 +1441,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-20"
+  "ultimo_carrossel": "2026-12-21"
 }
