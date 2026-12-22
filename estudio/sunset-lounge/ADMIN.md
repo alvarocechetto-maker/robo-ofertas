@@ -65,3 +65,39 @@ Motivo: os dois balearic têm títulos quase iguais e começam sem dizer o estil
 - Blue Hour (44 min) contra Vol. 1 (88 min): minutos por view e retenção aos 60 s.
 - Primeiros dados de impressões/CTR e de velocidade dos concorrentes.
 - Se a bossa segue dominando a busca; se saiu vídeo novo; se os textos foram colados (anotar a data).
+
+## Semana 2 — 22/12/2026
+Analytics de 14 a 19/12 (6 dias; atraso de 2–3 dias). Comparação com 08 a 13/12 (6 dias).
+
+**Canal:** 312 views (antes 212, +47%), 3.086 min = 51 h (antes 967 min, ×3,2), +3 inscritos / −2.
+**Monetização (estimativa do painel, o número oficial é o do Studio):** vídeos longos somam 3.746 min ≈ 62 h de 4.000 h (1,6%). Ritmo da semana ≈ 8,6 h/dia; para 4.000 h em 12 meses são precisos ~11 h/dia. Inscritos: +7 ganhos e −2 perdidos desde 08/12 (≈ 5–7 no total; meta 1.000). Shorts não contam.
+
+| Vídeo | Dur. | Views sem. | Min sem. | Min/view | CTR | Nota |
+|---|---|---|---|---|---|---|
+| PQ6UzDtUxBU Vocal Chillout Vol. 2 | 54 | 121 | 1.809 | 15,0 | 5,1% (1.081 imp.) | vencedor; 81 views de sugeridos |
+| 8kWVeNrSsTw Bossa Nova Lounge | 35 | 94 | 894 | 9,5 | 11% (459 imp.) | 82 de sugeridos |
+| KucFCJh5ekE Golden Hour Vocal Deep House (Vol. 1) | 88 | 15 | 214 | 14,3 | 2% (1.116 imp. no total) | título já mudado por outra sessão |
+| t_JjMEPrJV0 Blue Hour | 44 | 11 | 45 | 4,1 | 5% | fraco |
+| KVt698ekmHE Calm Waves (Balearic instrumental) | 52 | 7 | 42 | 6,0 | 3% | título voltou para "Calm Waves" |
+| uN49Mf8RyfM Sunset Terrace (18/12) | 39 | 17 | 22 | 1,3 | 5% | perde 63% nos primeiros 2% |
+| JrmYGp6BQ9M Seaside Bossa in English (18/12) | 36 | 9 | 40 | 4,4 | 3% | |
+| LPTjnfIKPRY Sunset Duet sax (18/12) | 65 | 5 | 0 | 0,4 | 2% | pior: 22 s de média |
+| Jazz 1h, Sunset Jazz 2h, Sunset Focus (20–21/12) | — | — | — | — | — | sem dados ainda |
+
+**Vídeos novos:** sim, muitos (outra conversa do dono): 6 longos públicos de 18 a 21/12 (sax, chill lounge, bossa em inglês, jazz 1 h, jazz ambiente 2 h, instrumental focus), 1 longo privado (bossa em português 1 h), 1 jazz privado duplicado e ~17 Shorts (a maioria privada/programada).
+**Origem:** sugeridos 211 views / 2.463 min (80% dos minutos; antes 53/343). Busca caiu 59→28 views e só 19 min (quase tudo Shorts de bossa: "bossa nova", "bossa nova portuguese"). Feed de Shorts 49→1.
+**Público (28 dias):** Brasil 105 de 524 views (20%) e 591 de 4.060 min (15%). TV 112 views e 1.426 min (35%), 12,7 min/view; celular 5,4.
+**Semana passada funcionou?** Título em inglês: sim (público 80–85% de fora). "Pausar balearic": errado — o balearic COM VOZ virou o vencedor (o sem voz não). Duração 80–100: não seguida e o dado mostra que o estilo pesa mais. Abertura em 5 s: não seguida nos mixes de sax/terrace, que perderam todo mundo no início. Os 3 títulos de 18/12: o crescimento começou em 16/12, antes da troca; efeito não isolável.
+**Concorrência:** nada cresce na lista do painel (maior ganho: um remix EDM do African Sunset Lounge, +96 views). A lista está ruim para este nicho; os vídeos que mandam tráfego para nós (sugeridos: yUD0W8sjCoI, JP9EU2FuLFM, 3AzZUPDGlQ8, RRP4Tmf-q0s, l-CMNnMfxZ4) são os vizinhos reais — trocar a lista de concorrentes por esses canais (só o dono/app do painel pode).
+
+### Ações
+1. Fórmula nova no ESTADO.md: AJUSTES DA SEMANA (22/12) — vocal chillout como linha principal, sax/jazz/instrumental pausados, abertura vocal em 5 s, 50–90 min, título estilo primeiro, máx. 2 mixes/semana.
+2. Próximo vídeo e orientação para o "Blue Hour refeito" escritos no ESTADO.md.
+3. Tentei acrescentar ao lembrete "Gerar o Blue Hour refeito" (trig_01FWXHiHZhH3ycNaEaP99SBp, 27/12) a leitura do ESTADO.md: **recusado** (mudar tarefa agendada numa execução automática exige aprovação do dono). Não há tarefa recorrente de produção deste canal.
+4. Títulos/descrições: **nenhuma alteração**. Motivos: o canal não está no vidIQ (só PuraMente; saldo 1 crédito) nem no Windsor, e o app do painel só troca capa; além disso as miniaturas foram trocadas em 19/12 e outra tarefa mede o CTR — mexer agora estragaria a medida.
+
+### Conferir na semana 3
+- Se o PQ6UzDtUxBU continua puxando sugeridos (meta: ≥ 1.500 min/semana) e se o Vol. 3 de chillout saiu.
+- Jazz 1 h, Sunset Jazz 2 h e Sunset Focus com 7 dias: min/view e retenção aos 2%. Abaixo de 3 min/view = estilo fora.
+- CTR depois das miniaturas de 19/12 (Vol. 1 estava em 2%).
+- Ritmo de horas/dia contra a meta de ~11 h/dia.

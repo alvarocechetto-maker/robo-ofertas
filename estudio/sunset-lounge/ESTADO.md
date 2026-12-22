@@ -2,21 +2,24 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
-## AJUSTES DA SEMANA (16/12) — quem produzir (pessoa ou tarefa) segue isto ACIMA das outras instruções
-Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar, não certezas.
+## AJUSTES DA SEMANA (22/12) — quem produzir (pessoa ou tarefa) segue isto ACIMA das outras instruções
+Base: Analytics de 14 a 19/12 (6 dias): 312 views, 3.086 min (51 h), contra 212 views e 967 min de 08 a 13/12. Ainda é amostra pequena.
 
-1. **Duração: 80 a 100 min por mix; nunca abaixo de 60.**
-   Dado: Vol. 1 (88 min) deu 679 min em 60 views (11,3 min/view); Balearic Vol. 2 (54 min) deu 12 min em 13 views. No concorrente Sunset Lounge House, o mix mais visto (9.996 views) tem 92 min.
-2. **Abertura: a melhor faixa com voz começa em até 5 s**, imagem já no pôr do sol; sem vinheta, sem fade longo, sem tela de título.
-   Dado: no Vol. 1 só 42% seguem aos ~1:46; no Balearic Vol. 2, 30% aos ~1:05 e 10% aos ~1:37.
-3. **Estilo: vocal deep house é a linha principal; bossa nova lounge/house é a segunda linha, para busca.** Pausar o balearic até a abertura nova ser testada. Testar 1 mix com toque afro house.
-   Dado: deep house = 75% dos minutos por vídeo (679 de 900); 6 das 8 views com termo de busca identificado são de bossa nova; os mixes "Afro House" do concorrente Sunset Lounge (9.000 inscritos) têm de 769 a 4.145 views.
-4. **Título em inglês**, estilo + ano + momento primeiro, "Vol. N" no fim. Português no 2º parágrafo da descrição e nos Shorts de bossa.
-   Dado: o Brasil aparece com 77 de 224 views (34%) e 349 de 1.064 min (33%); o YouTube não revelou o país do resto.
-   - `Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. N`
+1. **Estilo: a linha principal passa a ser VOCAL CHILLOUT LOUNGE (balearic com voz); bossa nova lounge é a segunda; vocal deep house, a terceira.**
+   Dado: "Vocal Chillout Lounge Mix 2026 Vol. 2" (PQ6UzDtUxBU, 54 min) fez 121 views e 1.809 min na semana (59% dos minutos do canal), 15 min por view e retenção acima de vídeos parecidos no começo (76% a 86% do padrão nos primeiros 10%). Bossa (8kWVeNrSsTw): 94 views, 894 min, CTR 11%. Deep house Vol. 1: 15 views, 214 min, CTR 2%.
+   **Pausar sax, jazz, "chill lounge" e instrumental de foco** até os que já saíram terem 7 dias de dados: "Sunset Duet" (sax) teve 5 views, 0 min e 22 s de média; "Sunset Terrace" 17 views e 78 s de média. Nada de estilo novo antes de medir.
+2. **Abertura: a faixa vocal mais forte nos primeiros 5 s.** Sem intro de sax, ambiente, ondas ou tela de título.
+   Dado: Sunset Terrace perde 63% da audiência nos primeiros 2% do vídeo; o vencedor ainda segura 58% aos 5%.
+3. **Duração: 50 a 90 min.** O estilo pesa mais que o tamanho: 54 min deu 15 min/view, 88 min deu 14, 35 min (bossa) deu 9,5. Mix de 2 h só depois de o "Sunset Jazz 2 Hours" provar.
+4. **Título em inglês, ESTILO PRIMEIRO, no formato do vencedor:**
+   - `Vocal Chillout Lounge Mix 2026 🌊 Balearic Beach Sunset Music | Vol. N`
    - `Bossa Nova Lounge 2026 🌴 Relaxing Brazilian Sunset Music | Vol. N`
-5. **Miniatura: laranja/rosa quente, espaço de lounge à beira-mar, 2 a 4 palavras enormes + ano.** O estilo musical na palavra grande; nada cinza; legível na TV.
-   Dado: TV = 32 views (15%) mas 236 min (23%), 7,4 min/view contra 4,2 no celular. Sem CTR ainda: o estilo vem dos dois mixes longos mais vistos do Sunset Lounge House. Blue Hour saiu acinzentada e sem "hora azul".
+   Nunca começar com nome poético ("Sunset Duet", "Sunset Terrace", "Calm Waves", "Blue Hour"): esses ficaram com 22 a 78 s de média ou CTR de 2% a 5%.
+   Dado: o Brasil é só 105 de 524 views (20%) e 591 de 4.060 min (15%) em 28 dias: o público é de fora.
+5. **Ritmo: no máximo 2 mixes longos por semana, um de cada linha (chillout vocal + bossa).**
+   Dado: de 18 a 21/12 saíram 6 mixes longos de estilos diferentes; cada um recebeu só 25 a 240 impressões, enquanto o vencedor sozinho teve 1.081 na semana. Muitos lançamentos dividem a recomendação.
+
+Miniatura: manter laranja/rosa quente e 2 a 4 palavras grandes; a TV deu 1.426 de 4.060 min (35%), com 12,7 min/view contra 5,4 no celular. Não mexer nas miniaturas trocadas em 19/12 antes de medir o CTR (outra tarefa está medindo).
 
 ### Padrão fixo
 - Locais: 4K real de praia, pôr do sol filmado até o crepúsculo, 6 a 10 tomadas variadas por mix. Só citar praia/cidade se a imagem for mesmo de lá.
@@ -27,10 +30,10 @@ Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar
 - Músicas próprias (Suno Pro). Cada mix com faixas, imagens e ordem diferentes: conteúdo repetitivo em massa não monetiza.
 
 ## Próximo vídeo sugerido
-"Vocal Deep House Mix 2026 🌅 Beach Sunset Lounge | Vol. 2", ~90 min, continuação do vencedor.
+"Vocal Chillout Lounge Mix 2026 🌊 Balearic Beach Sunset Music | Vol. 3", 60 a 80 min, continuação do vencedor (PQ6UzDtUxBU), voz em 5 s. O "Blue Hour refeito" (programado para 3/1) deve sair com título de estilo primeiro, ex.: "Vocal Chillout Lounge Mix 2026 🌙 Blue Hour Beach Music | Night Sunset Vol. 1".
 
 ## Produção automática (desde 16/12, pedido do dono: "faça tudo sozinho, sem perder qualidade")
-**A TAREFA SEMANAL AINDA NÃO EXISTE**: a criação foi bloqueada em 16/12 e espera a aprovação do dono. Proposta: sexta 10:18 de Brasília, com o computador ligado só por causa do Suno. Processo:
+**A TAREFA SEMANAL AINDA NÃO EXISTE** (22/12: continua sem tarefa recorrente; os mixes de 18–21/12 e o "Blue Hour refeito" de 3/1 vêm de outra conversa do dono, com o Chrome e o Suno do PC): a criação foi bloqueada em 16/12 e espera a aprovação do dono. Proposta: sexta 10:18 de Brasília, com o computador ligado só por causa do Suno. Processo:
 1. **Músicas:** 15 a 16 faixas NOVAS no Suno Pro (nunca reusar as de outro mix). Baixar em WAV. Nunca comprar créditos.
 2. **Imagens:** `clipes.txt` = IDs do Pexels aprovados, do dourado ao crepúsculo. Trocar ou acrescentar pelo menos 5 por semana; o push gera `clipes_folha.jpg` e `clipes_info.txt` (só clipes com largura >= 2160, sem marca, sem rosto reconhecível). Pexels não é acessível pelo GitHub para trazer o clipe: baixar em https://www.pexels.com/download/video/ID/ .
 3. **Montagem:** `python3 mix_longo.py projeto.json` (formato no topo do script). Sai 2560x1440 a 24 fps, áudio AAC 320k codificado uma vez, só ganho linear, crossfade de 6 s, capítulos e capa. Testado em 16/12 com material sintético; ainda não com um mix real.
@@ -46,5 +49,6 @@ Amostra ainda pequena (5 dias de Analytics, 224 views): são hipóteses a testar
 (a tarefa acrescenta aqui: data, título, link, faixas, clipes)
 
 ## Histórico de ajustes
+- 22/12: linha principal vira vocal chillout (o balearic com voz venceu); sax/jazz/instrumental pausados; 50–90 min; título estilo primeiro; máx. 2 mixes por semana.
 - 16/12: primeira fórmula (mix de 80–100 min, abertura em 5 s, deep house + bossa, título em inglês, miniatura quente).
 - 16/12 (tarde): montagem na nuvem criada e testada; tarefa semanal proposta, aguardando aprovação do dono.
