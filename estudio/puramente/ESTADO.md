@@ -2,6 +2,13 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## SHORTS DE AUTOCONTROLE 24–30/12 (feitos em 22/12 na conversa com o dono)
+Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no final. Roteiros, vídeos e capas em roteiros/ e saida/.
+- JÁ PROGRAMADOS no YouTube (não criar outro Short para estas datas): 25/12 19:00 MEDO, "Prisões invisíveis #4" (OesWLox8r_k; anuncia "o prazer fácil") · 27/12 18:00 vingança (zTdiuBUbitM) · 30/12 19:00 o que você não domina vai mandar em 2027 (P784bgLflbI).
+- PRONTOS, MAS AINDA NÃO ENVIADOS, aguardando o ok do dono: 24/12 19:00 sem-muro · 26/12 11:00 dinheiro-manda · 28/12 19:00 habito-controla · 29/12 19:00 prazer-prende ("Prisões invisíveis #5"). Não enviar estes arquivos sem esse ok.
+- Rascunhos vazios (0 s) de um envio interrompido, NÃO são vídeos válidos: Z1bB1zW0Mbw, Fjap8koPeJ0, XwxfF2xOh1s, ntrduiKxbf4, fY8hynm-CyY.
+- yt-upload: enviar UM vídeo por vez e esperar "enviado"; vários juntos estouram a memória da função.
+
 ## PEDIDO DO DONO (18/12) — LIVRO "O IMPÉRIO DA MENTE" (vale para TODAS as tarefas do PuraMente, junto com as outras seções)
 Motivo: em 30 dias o livro teve 0 vendas e 0 tentativas de pagamento na Cakto (ninguém chega ao checkout); o PuraMente é o público certo para ele.
 1. TODO Short novo: a PRIMEIRA linha da descrição é exatamente
