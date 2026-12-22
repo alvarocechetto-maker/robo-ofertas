@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 93,
+  "proximo_codigo": 94,
   "ofertas": [
+    {
+      "id": "23809869000",
+      "nome": "Cortina 300 Leds 3X3 Metros Festa Casamento Eventos Natal - Abcshop",
+      "preco": 24.9,
+      "preco_original": 59.29,
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-22120-xtaneyoyyukv65",
+      "link": "https://s.shopee.com.br/115OjyrWuT",
+      "vendas": 10762,
+      "nota": 4.9,
+      "loja": "Abcshop.br",
+      "tema": "cortina de luz led",
+      "codigo": 93,
+      "data": "2026-12-22T13:06:55"
+    },
     {
       "id": "19199382343",
       "nome": "Cascata Led Pisca Pisca Cortina Luz RGB Amarela Decoração Natal Estrela Lua Papai Noel Neve Sacada",
