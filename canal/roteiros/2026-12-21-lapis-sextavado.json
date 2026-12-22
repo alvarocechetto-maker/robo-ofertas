@@ -14,8 +14,7 @@
  "cenas": [
   {
    "texto": "O lápis tem seis lados para não rolar da mesa.",
-   "busca": "pencil on a table",
-   "arquivo": "File:Pencil on a table.jpg"
+   "busca": "hexagonal pencils"
   },
   {
    "texto": "O redondo rola fácil. Com seis lados, ele para logo.",
@@ -38,5 +37,5 @@
    "arquivo": "File:Colouring pencils.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
