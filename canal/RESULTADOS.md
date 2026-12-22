@@ -122,5 +122,5 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Inscritos: 6 (+1). Média ~0,8 por mil views. Fase 1 ainda (só o quadril passou de 70%).
 - Comentários: nenhum novo; o do pneu já foi respondido.
 - Teste 5 x 6 cenas: hoje sai o micro-ondas (6 cenas, 33 s). Ainda sem retenção da setinha (5 cenas) para comparar.
-- Fila: o lápis abria com um lápis inteiro, sem os seis lados à vista. Troquei a busca da cena 1 para "hexagonal pencils" e mandei renderizar de novo (sai em 27/12; dá tempo de mais uma tentativa).
+- Fila: o lápis abria com um lápis inteiro, sem os seis lados à vista. A 1ª troca ("hexagonal pencils") trouxe uma caneta de metal em fundo preto, pior. Na 2ª, a abertura passou a ser um close de pontas de lápis de cor apontados, com o contorno de seis lados bem visível ("Colored Pencil.JPG"). Renderizado e conferido.
 - Sem roteiros novos hoje: a fila tem 5 prontos (teclado, bolas no fio, piso tátil, bolsinho, lápis), acima da meta de 2, e a retenção dos vídeos de tela cheia ainda não chegou para orientar o próximo lote.
