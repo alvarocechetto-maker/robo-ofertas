@@ -31,3 +31,25 @@
 - Retenção no minuto 1 e 4, CTR (se yt_reach_daily tiver dados) e crescimento real dos concorrentes.
 
 **Atualização 16/12 (dono aprovou na conversa):** tarefa de produção RELIGADA (próxima: sex 18/12 14:23). O texto dela NÃO mudou: exige aprovação numa conversa ligada ao computador DESKTOP-QCO7EG6 (needs_device_approval). Até lá ela segue a fórmula antiga (1 h, sem ler este repositório).
+
+## Semana de 22/12/2026
+**Os ajustes de 16/12 funcionaram?** Não deu para testar: nenhum vídeo novo saiu. A tarefa de produção na nuvem (trig_01PLQ79kARra4oKw7T4PzxeD, criada 18/12) está DESLIGADA e nunca rodou; o prazo do vídeo de fogos (22/12) passou.
+
+**ALERTA:** os 2 vídeos (7vR6C_ncuh0 e 9T-bwxf3_gA) estão NÃO LISTADOS (yt_videos, 22/12 09:17 UTC); em 16/12 eram públicos. Não achei registro de quem mudou nem por quê. Impressões: 179 em 16/12 → 3 em 17/12, 2 em 18/12, 1 em 19/12. yt_channel_daily não tem nenhum dia depois de 16/12 (outros canais vão até 19/12), ou seja, ~0 views. O Short xK3NnYwy1o4 sumiu de yt_videos. Não mexi na privacidade (fora do meu escopo).
+
+**Números** (dados até 16/12 no diário; tráfego até 20/12)
+- 10–16/12: 16 views. Chuva 3h15: 12 views, 309 min, 28min55 por view. Zen 1 h: 4 views, 18 min, 4min51 por view. 0 inscritos.
+- CTR (yt_reach_daily, novo): chuva 1,7% no 1º dia (802 impressões); zen 1,1% (263); 16/12: 1,1% (179). Baixa: meta 4%.
+- Origem até 20/12: sugeridos 36 views/269 min; inscritos 6/51; página do canal 5/0; busca 5/0; playlist 1/11.
+- Nenhum termo de busca novo registrado.
+- Concorrentes (crescimento real 16→22/12): "Binaural Beats... 8 Horas" +18.323; "12 Horas de Música Relajante" +33.128; "¿NO PUEDES DORMIR?..." (1 h) +4.202; "Sueño Profundo 432Hz" (3 h) +2.806; demais de 3 h entre +328 e +899. Fogos/cães e gatos: +187 (antes do pico de 31/12). Quanto mais longo, mais cresce.
+- vidIQ: não usei (pesquisa custa créditos; regra: nada pago).
+
+**Ações**
+1. ESTADO.md: aviso de situação no topo (vídeos não listados; não publicar até o dono decidir) e AJUSTES DA SEMANA (22/12): fogos com prazo novo de 29/12 (ou pular), 3 h mínimo, miniatura como prioridade (CTR 1,1–1,7%).
+2. Tarefa de produção: prompt já manda ler ESTADO.md e seguir AJUSTES; NÃO alterei e NÃO religuei (canal com vídeos não listados; religar é decisão do dono).
+3. Vídeos publicados: nenhuma mudança de título/descrição (estão não listados; editar agora não traz dado).
+
+**Conferir em 29/12**
+- Os vídeos voltaram a público? A tarefa foi religada? Saiu o vídeo de fogos até 29/12?
+- CTR e impressões depois da volta; retenção no minuto 1 e 4 de um vídeo novo de 3 h.
