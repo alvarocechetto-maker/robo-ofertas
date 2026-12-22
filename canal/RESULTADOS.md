@@ -10,15 +10,16 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
 | 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.239 | 15 | 0 | 52,7% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.214 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.168 | 13 | 1 | 45,8% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 398 | 2 | 0 | 47,0% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.235 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
-| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **1** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; 1 view em ~21 h (ver Aprendizados 21/12) |
-| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | — | — | — | — | — | — | Publicado hoje; 5 cenas; 1º com foto em tela cheia |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.238 | 15 | 0 | 52,8% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.216 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.172 | 13 | 1 | 45,8% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 402 | 2 | 0 | 46,3% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.237 | 17 | 0 | 43,3% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; não entrou no feed (4 views em 2 dias) |
+| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.061 | 10 | 0 | n/d | n/d | — | 5 cenas; 1º com foto em tela cheia; 1.061 views em ~1 dia |
+| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; tela cheia |
 
-Inscritos do canal (20/12, leitura em cache do Windsor): 5 · views totais: 6.177 · 6 vídeos antes de hoje
+Inscritos do canal (22/12, Windsor): 6 · views totais: 7.272 · 8 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -114,3 +115,12 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Fila depois de hoje: micro-ondas, teclado, bolas no fio, piso tátil, bolsinho, lápis (6).
 - nichos.json (21/12): Desarmado segue entre os que mais crescem (mediana ~690 mil views). Os maiores acertos dele contradizem o óbvio no título ("o gelo da pista NÃO é branco: é pintado"; "essa barra NÃO é para sentar"). A série "NÃO é enfeite" já segue esse molde; mantida.
 - Conferência de quadros (21/12): teclado abre com F e J grandes (o relevo ainda aparece pequeno; foi a melhor foto disponível); piso tátil abre com o close amarelo; bolsinho abre com o bolso da frente e o bolsinho à vista. O lápis abre com um lápis sextavado inteiro, mas os seis lados aparecem pouco: revisar a abertura antes de 27/12 (busca nova, ex. "pencil cross section").
+
+## Aprendizados (atualizado 22/12)
+- Setinha (Ep. 2, 1º vídeo com foto em tela cheia): 1.061 views em ~1 dia, no ritmo dos melhores (bueiro e caneta fizeram ~1,2 mil no 1º dia). Curtidas 0,9%. As métricas de análise (retenção, views engajadas, inscritos) ainda não saíram para ela; a comparação de engajadas (tela cheia x média ~43% dos 6 primeiros) fica para a próxima leitura.
+- Cabo (Ep. 1): 4 views em 2 dias. Não entrou no feed de Shorts. Como a setinha, publicada no dia seguinte com o mesmo método, fez mil views, o problema é deste vídeo, não do canal. **Pedido ao dono:** abrir o vídeo 7jvyZIaO5ps no YouTube Studio e ver se há aviso (restrição, direitos autorais, "conteúdo reutilizado"). O robô não vê isso pelo Windsor. Não vou republicá-lo sem saber a causa.
+- Inscritos: 6 (+1). Média ~0,8 por mil views. Fase 1 ainda (só o quadril passou de 70%).
+- Comentários: nenhum novo; o do pneu já foi respondido.
+- Teste 5 x 6 cenas: hoje sai o micro-ondas (6 cenas, 33 s). Ainda sem retenção da setinha (5 cenas) para comparar.
+- Fila: o lápis abria com um lápis inteiro, sem os seis lados à vista. Troquei a busca da cena 1 para "hexagonal pencils" e mandei renderizar de novo (sai em 27/12; dá tempo de mais uma tentativa).
+- Sem roteiros novos hoje: a fila tem 5 prontos (teclado, bolas no fio, piso tátil, bolsinho, lápis), acima da meta de 2, e a retenção dos vídeos de tela cheia ainda não chegou para orientar o próximo lote.
