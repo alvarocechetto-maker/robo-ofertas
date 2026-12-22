@@ -42,3 +42,39 @@ Fontes: Supabase (dados até 13/12; totais públicos até 16/12 ~06:00) e Windso
 - Velocidade dos concorrentes (já haverá 6 dias de dados) e CTR, se chegar.
 
 **16/12, pedido do dono: publicar pelo nosso app.** Criadas a função yt-upload e a tabela yt_uploads no Supabase; yt-oauth ganhou ?publicar=1. Testado: recusa sem chave e recusa canal sem permissão. Falta o dono autorizar o PuraMente; o primeiro envio real ainda não foi feito. Em 22/12, conferir yt_uploads.
+
+## 22/12/2026 (2ª semana)
+Fontes: Supabase (diários até 19/12; totais públicos até 22/12 09:17 UTC). TikTok: sem conexão na nuvem (igual à semana passada). CTR: yt_reach_daily continua vazio.
+
+**Semana 14–19/12 vs 07–13/12:** views 1.423 vs 7.343 (−81%) · engajadas 273 vs 2.405 · compartilhamentos 2 vs 30 · inscritos +8 vs +37. 15 e 16/12 ficaram sem Short novo.
+
+| Publicado | Vídeo | Views (22/12) | Parou para ver | Retenção relativa (início → fim) | Compart. | Inscritos |
+|---|---|---|---|---|---|---|
+| 17/12 19:00 | Sua pressa decide por você (35 s, 8 clipes) | 119 | 21% | 0,19 → 0,05 | 0 | 1 |
+| 18/12 19:00 | Seu celular manda em você (34 s, 9 clipes) | 157 | 14% | 0,30 → 0,60 | 0 | 0 |
+| 19/12 11:00 | O passado ainda prende você (36 s, 9) | 357 | 19% | 0,45 → 0,77 | 0 | 1 |
+| 20/12 18:00 | Quem não sabe parar, é levado (34 s, 8) | 151 | sem dado | sem dado | — | — |
+| 21/12 19:00 | Sua língua manda em você (32 s, 8; abre com RAIO) | 994 em ~11 h | sem dado | sem dado | — | — |
+| 17/12 | Vídeo longo "Quem anda com você decide…" (13 min) | 10 | — | — | 0 | 0 |
+Referência: "Quem não domina" e "Quem te irrita" tinham 36–37% de quem parou para ver e retenção relativa de 0,50 → 0,79.
+
+**Diagnóstico**
+- Ajustes de 16/12 não funcionaram: com 8–9 clipes e 2ª frase "cena do dia a dia", quem parou para ver ficou em 14–21% (meta 30%). "Pressa" perdeu 56% do público até 14 s.
+- O que deu certo foi "língua": abertura com imagem forte (raio) explicada por uma metáfora na 2ª frase, e gancho com gatilho concreto (falar na raiva). Ganchos abstratos (pressa, parar, passado) não pararam ninguém, mesmo com verbo de domínio.
+- Duração: os de 34–36 s caíram para metade em 15 s. Os vencedores tinham 29–32 s.
+- Origem: feed de Shorts 1.352 de 1.420 (95%), busca 42. Termos de busca sem relação com o canal, exceto "estoicismo" (16).
+- Concorrência: Valor Estoico domina (+66 mil em "No necesitarás a nadie"). Também cresceram 50/60+ (+20 mil), família no Natal (+10 mil em 4 dias) e "Quien te enfada te controla" (+5,7 mil). Estoicismo Todo Dia: "O Caminho Simples… Vida em Ordem" +2 mil em 4 dias.
+- Público: igual à semana passada (35–64 anos 62%, celular, Brasil).
+
+**Ações**
+1. AJUSTES DA SEMANA (22/12) reescritos. Saem a 2ª frase do dia a dia e os 8–9 clipes. Entram abertura com imagem forte + metáfora (proibido abrir com cena calma), 6–8 clipes e texto de 25–30 s. Gancho de domínio mantido, agora com gatilho concreto. Novas pautas com raiva/orgulho/provocação e 50+.
+2. Títulos/descrições/tags: nenhum alterado. Sem CTR, 95% vem do feed e a busca não traz termo aproveitável. "Língua" já está indo bem e mexer no título agora atrapalharia a leitura.
+3. Tarefas de produção: nenhum prompt alterado. As regras ficam no ESTADO.md, que as tarefas já leem acima das próprias instruções.
+
+**Observação:** yt_uploads tem 6 linhas paradas em "enviando" desde 22/12 16:49 (24, 25 v1, 26, 27, 28 e 29/12). São do envio interrompido já anotado no ESTADO. 25/12 (v2), 27/12 (zTdiuBUbitM) e 30/12 foram enviados. 24, 26, 28 e 29/12 aguardam o ok do dono.
+
+**Conferir em 29/12**
+- "Língua" e "Culpa" (22/12): parou para ver ≥ 30% e retenção relativa ≥ 0,45 no início?
+- Shorts de 25, 27 e 30/12 (feitos antes destes ajustes) e quanto rendem as aberturas fortes comparadas às calmas.
+- Compartilhamentos por 1.000 views nos Shorts com mais de 500 views (regra do WhatsApp).
+- CTR (yt_reach_daily) e conexão do TikTok.

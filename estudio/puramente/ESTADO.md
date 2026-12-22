@@ -26,25 +26,23 @@ Motivo: em 30 dias o livro teve 0 vendas e 0 tentativas de pagamento na Cakto (n
    Motivo: quem quer a continuação se inscreve; a série já é o formato que mais converte.
 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
 
-## AJUSTES DA SEMANA (16/12) — as tarefas seguem esta seção ACIMA das outras instruções
+## AJUSTES DA SEMANA (22/12) — as tarefas seguem esta seção ACIMA das outras instruções
 (Quem escreve esta seção é só a tarefa "Admin sênior — PuraMente", às terças. Outros relatórios: não substituir; anotar sugestões em ADMIN.md.)
-1. GANCHO (mantido): confronto curto sobre CONTROLE/DOMÍNIO, até 6 a 8 palavras, formato "Quem X, Y" ou "Você…" + verbo de domínio (controla, domina, prende, manda em você, decide por você). Proibido gancho de sentimento ou reclamação sem esse verbo.
-   Dado: o que separa vídeo grande de pequeno é quem PARA para ver (engaged_views ÷ views). Com 29–37%: 2.244, 1.583, 1.457 e 1.434 views. Com 12–16%: 325, 235 e 205. Gratidão (14/12, gancho longo "Você reclama do que alguém pede em oração"): só 227. Meta: ≥ 30%.
-2. CENAS (novo): use 8 ou 9 itens em "clipes" (o render divide o tempo por igual: 4 clipes = cena de 9 s; 8 ou 9 = ~4 s), para a 2ª cena entrar antes de 4 s, bem diferente da 1ª (outro lugar e outra luz). A 2ª frase tem até 8 palavras e mostra uma cena concreta do dia a dia; o nome do filósofo só depois dela.
-   Verificação: no <slug>.json de saída, duracao ÷ nº de clipes ≤ 4,5 s.
-   Dado: em 9 dos 10 vídeos medidos a maior queda foi entre 4,2 e 6,7 s (12% a 31% do público), fosse o vídeo de 13 ou de 40 s. É um teste: conferir se a queda diminui.
-3. ANTI-REPETIÇÃO (mantido): nunca repetir clipe de clipes_usados.txt; variar a abertura (nem sempre homem de costas ao pôr do sol), o filósofo e a estrutura da 1ª frase em relação ao Short anterior. Texto de 25 a 35 s; citação começa antes da metade.
-4. CHAMADA (novo): quando for a vez de compartilhar, fale em WhatsApp: "Manda no WhatsApp pra quem precisa ouvir isso" (cta: "MANDA NO WHATSAPP"). Nas 2 de cada 3 vezes sem inscrição, prefira compartilhar a pedir comentário. A chamada de inscrição a cada 3 continua igual.
-   Dado: 33 dos 40 compartilhamentos foram por WhatsApp; os vídeos de 09 e 10/12 somaram 21 dos 30 compartilhamentos da semana.
-5. UM SHORT POR DIA: se a data já tem Short da outra tarefa, a série "prisões invisíveis" programa para o próximo dia sem Short, às 19:00 (21/12 → 22/12; 24/12 → 25/12; 27/12 → 29/12). A tarefa seg/qui/sáb/dom não muda.
-   Dado: em 08/12 e 10/12 o 1º do dia fez 1.457 e 1.434; os seguintes, 235, 205 e 325 (os ganchos também eram mais fracos, então é indício, não prova).
+Situação: semana 14–19/12 = 1.423 views, 2 compartilhamentos e +8 inscritos, contra 7.343, 30 e +37 em 07–13/12. Os 4 Shorts de 17 a 20/12 ficaram entre 119 e 357 views. A exceção foi "Sua língua manda em você" (21/12), com 994 views em cerca de 11 h.
+1. GANCHO (mantido): confronto curto sobre CONTROLE/DOMÍNIO, de 4 a 7 palavras, com verbo de domínio (controla, domina, prende, manda em você, decide por você). Prefira um gatilho que a pessoa reconhece na hora: raiva, língua, irritação, ofensa, orgulho, vingança. Evite abstrações como pressa, parar ou passado.
+   Dado: "pressa" (119 views), "parar" (151) e "passado" (357) tinham verbo de domínio e mesmo assim ficaram abaixo de 21% de quem parou para ver (meta: 30%). "Língua" e "irrita" foram os que mais pararam gente.
+2. ABERTURA = IMAGEM FORTE + METÁFORA (novo, substitui a "2ª frase = cena do dia a dia"): o 1º clipe é uma imagem com movimento e contraste (raio, fogo, onda quebrando, corrente, porta batendo, vidro trincando, tempestade). A 2ª frase, de até 9 palavras, é uma metáfora que explica essa imagem (ex.: "Palavra dita na raiva é raio: não volta"). Proibido abrir com cena calma ou parada: homem de costas, banco diante do mar, silhueta ao entardecer.
+   Dado: as aberturas calmas (banco diante do mar, silhueta na grade) tiveram de 14% a 21% de quem parou para ver. A do raio, com a frase que o explica, fez 994 views em 11 h. Em "pressa", a 2ª frase do dia a dia ("Você come em pé…") não segurou ninguém: a retenção relativa caiu de 0,19 para 0,05.
+3. DURAÇÃO E CENAS (ajustado): texto de 25 a 30 s (antes 25–35), com 6 a 8 clipes. A 2ª cena entra antes de 4,5 s. Citação antes da metade e uma frase por cena.
+   Dado: os 3 de 34–36 s perderam metade do público em 15 s (retenção 0,28–0,48 na metade). "Quem não domina" (32 s) e "Quem te irrita" (29 s) mantinham 0,58–0,61. A regra de 8–9 clipes, sozinha, não melhorou: retenção relativa de 0,19 a 0,45, contra 0,50 dos vencedores de 4 clipes.
+4. ANTI-REPETIÇÃO (mantido): nunca repetir clipe de clipes_usados.txt e variar o filósofo e a estrutura da 1ª frase em relação ao Short anterior.
+5. CHAMADA (mantida, em observação): "Manda no WhatsApp pra quem precisa ouvir isso" quando não for a vez da inscrição. Os 4 Shorts de 17 a 20/12 tiveram 0 compartilhamentos, mas com menos de 400 views cada isso ainda não prova nada (a base é de 4 por 1.000). Reavaliar em 29/12.
+6. UM SHORT POR DIA e POSTAGEM pelo NOSSO APP (mantidos): YouTube pelo nosso app primeiro (estudio/COMO_FUNCIONA.md, seção 3A). O vidIQ é só reserva. Nunca enviar o mesmo vídeo pelos dois. Datas de 23 a 30/12 já estão ocupadas (ver "SHORTS DE AUTOCONTROLE 24–30/12" e o livro em 23/12): não criar Short novo nelas.
+7. TÍTULO: gancho + "#shorts #estoicismo" (mantido). A busca é ~3% das views e quase toda de termos sem relação ("henrique e juliano", "bts"). Só "estoicismo" (16 views) se repete.
 
-6. POSTAGEM: YouTube pelo NOSSO APP primeiro (estudio/COMO_FUNCIONA.md, seção 3A), mesmo que o prompt da tarefa diga vidIQ. O vidIQ é só reserva. Nunca enviar o mesmo vídeo pelos dois.
-
-PAUTAS (público: 62% tem de 35 a 64 anos, maioria homens; evitar gíria e tema adolescente). Ganchos sugeridos, conferir repetição antes:
-- "O passado ainda manda em você" · "Sua pressa decide por você" · "Quem não sabe parar, é levado" · "O que você não soltar vai mandar em 2027" (publicar entre 26 e 31/12) · "Quem insiste demais, se perde".
-- Concorrência: "quem te irrita te controla" virou vídeo de 1 h no Valor Estoico em 15/12; soltar pesos antes do fim do ano (27 mil views em 6 dias) e viver em paz sem depender dos outros (421 mil) estão crescendo. Usar a ideia, nunca copiar texto ou título.
-- Busca não é prioridade: ~3% das views, quase tudo termo sem relação. Manter #estoicismo no título.
+PAUTAS para 31/12 em diante (público: 62% tem de 35 a 64 anos, maioria homens; sem gíria nem tema adolescente). Conferir repetição antes:
+- "Quem te provoca, te controla" (provocação em reunião de família) · "Seu orgulho decide por você" · "Quem grita, já perdeu" · "Depois dos 50, quem te irrita ainda te controla?" · "A ofensa só entra se você abrir a porta" (abertura: porta batendo).
+- Concorrência (14 a 22/12): o Valor Estoico ganhou mais com faixa etária ("Después de los 60…", +20 mil), paz e afastamento ("Nada podrá quitarte la paz…", +9 mil), família no Natal (+10 mil em 4 dias) e "Quien te enfada te controla" (+5,7 mil). Isso confirma idade 50+ e o tema de raiva e controle. Usar a ideia, nunca copiar texto ou título.
 
 SÉRIE 18/12 = CELULAR, refeito: o Short de 15/12 NÃO foi ao ar (ficou em rascunho no vidIQ). Confira antes em yt_videos/vidIQ; se continuar fora do ar, faça um novo roteiro do mesmo tema com 8 a 9 clipes novos, até 33 s e gancho com verbo de domínio (ex.: "Seu celular manda em você"). NÃO publique o rascunho antigo 18f31d9d: ele repete 3 clipes e a 1ª cena dura 9 s. Se o dono já o tiver publicado, escolha outro tema.
 Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição) FEITA (sYUjH7_V4DE) · 22/12 = 3ª (COM inscrição) · depois recomeça.
@@ -52,6 +50,8 @@ Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição
 22/12 FEITO (3ª, COM inscrição): "Sua culpa ainda domina você | Prisões invisíveis #3" (ver tabela). Contador recomeça: próxima da série = 1ª (sem inscrição; WhatsApp). PRÓXIMO TEMA JÁ ANUNCIADO NO VÍDEO: MEDO ("Próxima prisão: o medo") — a próxima execução da série deve fazer MEDO e titular "Prisões invisíveis #4".
 
 ## Histórico de ajustes
+- 22/12: avaliação dos ajustes de 16/12. NÃO funcionou: a 2ª frase do dia a dia e 8–9 clipes (parou para ver 14–21%, retenção relativa 0,19–0,45). Trocados por abertura com imagem forte + metáfora e 6–8 clipes; texto encurtado para 25–30 s. Mantidos: gancho de domínio (com gatilho concreto), WhatsApp (sem dado suficiente), 1 por dia, nosso app. Avaliar em 29/12.
+- 16/12 (texto antigo resumido): gancho de domínio; 8–9 clipes com 2ª frase de cena do dia a dia; WhatsApp; 1 Short por dia; pautas "pressa/passado/parar" (as três ficaram abaixo de 360 views).
 - 16/12: mantidos gancho de domínio e anti-repetição; trocada a meta de % assistida (não prevê views: "ansiedade" teve 108% e só 205 views) por quem para para ver ≥ 30%; novos: 8–9 clipes, chamada por WhatsApp, 1 Short por dia. Avaliar em 22/12 (ver ADMIN.md).
 - 14/12: (1) gancho de controle/domínio em 2ª pessoa; (2) anti-repetição de clipes, abertura, filósofo e estrutura; (3) 25–35 s com meta ≥ 75% assistida. Avaliar em 21/12: views médias e compartilhamentos/1.000 dos Shorts de 17–20/12 vs. média ~1.700 / ~5 por mil dos vencedores.
 
