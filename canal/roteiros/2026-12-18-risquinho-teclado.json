@@ -1,6 +1,6 @@
 {
- "titulo": "Esse risquinho no F e no J NÃO é enfeite ⌨️ | Ep. 3",
- "pergunta": "Para que serve o risquinho no F e no J?",
+ "titulo": "Esse risquinho no teclado NÃO é enfeite ⌨️ | Ep. 3",
+ "pergunta": "Para que serve esse risquinho no teclado?",
  "descricao": "O relevo nas teclas F e J marca onde ficam os dedos indicadores. Com eles no lugar, os outros dedos caem sozinhos na fileira do meio e dá para digitar sem olhar. No teclado numérico, a tecla 5 costuma ter a mesma marca.\n\nFontes: Computer Hope e Mental Floss.\n\n#teclado #computador #curiosidades #porquê #shorts",
  "tags": [
   "teclado",
@@ -13,14 +13,14 @@
  ],
  "cenas": [
   {
-   "texto": "Passa o dedo no F e no J do teclado. Esse risquinho não é enfeite.",
-   "busca": "ASDFGHJKL keys keyboard",
-   "arquivo": "File:ASDFGHJKL keys on a MacBook Pro's keyboard.jpg"
+   "texto": "Esse risquinho no teclado não é enfeite. Ele está no F, no J e no cinco.",
+   "busca": "numpad 5 key raised bar",
+   "arquivo": "File:Numpad 5 key with raised bar.jpg"
   },
   {
    "texto": "Ele serve para achar o lugar certo sem olhar.",
-   "busca": "computer keyboard close up",
-   "arquivo": "File:Closeup of pc keyboard buttons. (49736318492).jpg"
+   "busca": "ASDFGHJKL keys keyboard",
+   "arquivo": "File:ASDFGHJKL keys on a MacBook Pro's keyboard.jpg"
   },
   {
    "texto": "Indicador esquerdo no F, direito no J. Os outros dedos caem sozinhos no lugar.",
@@ -28,9 +28,9 @@
    "arquivo": "File:Finger position on a keyboard.png"
   },
   {
-   "texto": "O cinco do teclado numérico também costuma ter.",
-   "busca": "numpad 5 key",
-   "arquivo": "File:Numpad 5 key with raised bar.jpg"
+   "texto": "No teclado numérico, o cinco guia o dedo do meio, pelo mesmo motivo.",
+   "busca": "numeric keypad",
+   "arquivo": "File:Numpad.JPG"
   },
   {
    "texto": "Você digita sem olhar? Sim ou não? Amanhã: as bolas laranjas no fio. Se inscreve!",
@@ -38,5 +38,5 @@
    "arquivo": "File:A hand is pressing keys on a laptop keyboard.jpg"
   }
  ],
- "status": "renderizado"
+ "status": "novo"
 }
