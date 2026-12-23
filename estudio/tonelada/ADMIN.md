@@ -21,3 +21,8 @@ Também: pedido de inscrição com motivo logo depois do clímax (métrica: insc
 Ações: (1) AJUSTES DA SEMANA (20/12) no ESTADO.md; (2) tabela de episódios: ep. 2 no ar. Prompt da produção já manda ler o ESTADO.md e seguir os AJUSTES: sem mudança. Títulos/descrições: sem mudança (sem número que justifique).
 Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor para público geral; vidIQ não usado para não gastar créditos.
 - 20/12 (noite): o jogo não tem medição (sem Web Analytics e sem eventos) e nenhuma view do canal veio de link externo até agora. Dono decidiu NÃO instalar medição por enquanto ("seguimos analisando com o tempo"). Não propor de novo toda semana; usar só o sinal indireto (views de link externo no YouTube).
+
+## 23/12/2026 (quarta) — checagem curta
+Operação: ep. 3 (S-b_0kLnuMY) programado para hoje 18:00 (yt_uploads "enviado"; yt_videos ainda "private" na leitura das 09:17, normal antes da hora). Ep. 4 (26/12) é produzido amanhã 24/12 14:23; produção rodou 21/12 sem falha e o prompt já manda ler o ESTADO.md e seguir os AJUSTES. Jogo no ar e idêntico ao index.html do main (sha256 48aa2d51…).
+Dados (até 20/12): ep. 2 no dia 1: 1.019 views, 48,5% continuaram assistindo (ep. 1 no dia 1: 46,7%), 60,6% média assistida (ep. 1: 58,2%), 1 inscrito. Total ep. 2: 1.317 views. Os dois episódios fazem ~1.000 views no 1º dia e quase param depois (ep. 2: 28 views no dia 2). Padrão consistente: o problema é o 1º segundo e a distribuição morre no dia 2.
+Ações: nenhuma (teste do flash do clímax começa a ser medido com o ep. 3; avaliar no domingo 27/12, ainda cedo, e com o ep. 4 na quarta 30/12).
