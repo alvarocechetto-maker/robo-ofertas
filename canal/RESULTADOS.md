@@ -9,17 +9,18 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,1% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.238 | 15 | 0 | 52,8% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,2% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.238 | 15 | 0 | 52,9% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
 | 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.216 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
-| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.172 | 13 | 1 | 45,8% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 402 | 2 | 0 | 46,3% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.237 | 17 | 0 | 43,3% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
-| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; não entrou no feed (4 views em 2 dias) |
-| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.061 | 10 | 0 | n/d | n/d | — | 5 cenas; 1º com foto em tela cheia; 1.061 views em ~1 dia |
-| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; tela cheia |
+| 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.170 | 13 | 1 | 46,0% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 401 | 2 | 0 | 46,9% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.239 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; não entrou no feed (4 views em 3 dias) |
+| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.066 | 10 | 0 | 48,1% | 2 | 1,9 | 5 cenas; 1º com foto em tela cheia; engajadas 42% |
+| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | n/d | n/d | n/d | n/d | n/d | — | 6 cenas; tela cheia; Windsor ainda sem dados (~1 dia) |
+| 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | — | — | — | — | — | — | Publicado hoje; 5 cenas; abre com o close da tecla 5 |
 
-Inscritos do canal (22/12, Windsor): 6 · views totais: 7.272 · 8 vídeos antes de hoje
+Inscritos do canal (23/12, soma por vídeo no Windsor): 8 · views totais: 7.269 · 9 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -124,3 +125,13 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Teste 5 x 6 cenas: hoje sai o micro-ondas (6 cenas, 33 s). Ainda sem retenção da setinha (5 cenas) para comparar.
 - Fila: o lápis abria com um lápis inteiro, sem os seis lados à vista. A 1ª troca ("hexagonal pencils") trouxe uma caneta de metal em fundo preto, pior. Na 2ª, a abertura passou a ser um close de pontas de lápis de cor apontados, com o contorno de seis lados bem visível ("Colored Pencil.JPG"). Renderizado e conferido.
 - Sem roteiros novos hoje: a fila tem 5 prontos (teclado, bolas no fio, piso tátil, bolsinho, lápis), acima da meta de 2, e a retenção dos vídeos de tela cheia ainda não chegou para orientar o próximo lote.
+
+## Aprendizados (atualizado 23/12)
+- Tela cheia, 1ª leitura (setinha, 21/12): views engajadas 42% (451 de 1.066), igual à média dos 6 primeiros com foto em faixa (~43%). Com 1 vídeo, a foto maior ainda não mostrou ganho no começo do vídeo. O micro-ondas (22/12) é o 2º dado; sai na próxima leitura.
+- Setinha fechou em 48,1% assistido e 2 inscritos (1,9 por mil views, o melhor desde o avião branco). Série "NÃO é enfeite" empata com os "Por que" em views (~1,1 mil) e vai um pouco melhor em inscritos.
+- Teste 5 x 6 cenas: 5 cenas = bueiro 43%, setinha 48%; 6 cenas = quadril 71%, pneu 46%, avião 47%. Sem o quadril os dois grupos ficam iguais (~46%). Continua o teste; o que mais pesa é a 2ª frase já explicar.
+- Cabo (Ep. 1): 4 views em 3 dias. Segue o pedido ao dono de olhar o vídeo 7jvyZIaO5ps no YouTube Studio.
+- Inscritos: 8 no total (+2). Fase 1 ainda: só o quadril passou de 70%.
+- Comentários: nenhum novo (o do pneu já foi respondido).
+- Abertura do teclado (regra de 20/12): o risquinho do F e do J aparecia minúsculo no 1º quadro. Troquei a cena 1 pelo close da tecla 5 do teclado numérico, onde o risquinho aparece grande, e a fala passou a ser "Esse risquinho no teclado não é enfeite. Ele está no F, no J e no cinco." A pergunta e o título viraram "esse risquinho no teclado". A cena 4 usa agora uma foto do teclado numérico inteiro.
+- Sem roteiros novos hoje: depois do teclado ficam 4 prontos (bolas no fio, piso tátil, bolsinho, lápis), acima da meta de 2.
