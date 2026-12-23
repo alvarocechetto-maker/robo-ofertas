@@ -99,3 +99,10 @@
 - Elevador (23/12) contra os Shorts normais: views e inscritos (tarefa própria confere em 27/12).
 - Inscritos por 1.000 views engajadas com o pedido de inscrição na fala (base 7,6).
 - 1º post do TikTok (26/12, olho da rena): views e seguidores; se a legenda pediu para seguir.
+
+## 23/12/2026 — teste de estilo anime (aprovado pelo dono, com a condição de não atrapalhar o canal)
+- Vídeo: "E se a Lua caísse na Terra?", 28,5 s, saida/2027-01-09-e-se-lua-caisse.mp4. Personagem original, não é o Zé Palito.
+- Data: 09/01/2027 18:00. Motivo: 26/12 já tinha Short (mamutes) e dois no mesmo dia derrubam as views; longe do buraco negro (05/01) e depois da comparação de vozes (08/01).
+- Hipótese: o visual anime segura mais gente que os Shorts normais. Métricas: % que continuaram assistindo e % média assistida. Prazo: 16/01/2027 (7 dias), contra os 10 Shorts anteriores na mesma idade.
+- Critério: ~20% acima da média = levar luz, ritmo e cortes para o Zé Palito e testar de novo. Abaixo disso = encerrar. Um vídeo só é pista, não prova.
+- O final promete "E se a Lua sumisse?" (pauta 6 dos AJUSTES de 22/12): produzir esse episódio, em anime ou com o Zé Palito.

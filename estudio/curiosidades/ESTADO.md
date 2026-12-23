@@ -94,12 +94,13 @@ Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não 
 |---|---|---|
 | 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
 | **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
+| **09/01/2027 18:00** | TESTE estilo anime: E se a Lua caísse. NESSE DIA NÃO PRODUZIR OUTRO SHORT | (link após o envio) |
 
 Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
 
 ### Fatos já publicados ou já programados (nunca repetir)
 Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo; champanhe e a máscara de ferro.
-E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro; preso no elevador.
+E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro; preso no elevador; Lua cair na Terra (estilo anime).
 Só no TikTok: ilusão de ótica do gato (programada no Metricool para 16/12 19:00, a pedido do dono; arquivo saida/2026-12-16-ilusao-gato_tiktok.mp4). NÃO postar no YouTube Curiosidades Curiosas durante o teste.
 TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.
 
