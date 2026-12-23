@@ -16,5 +16,23 @@
       "docs/duelos/camera-intelbras-im3c-black-20261221_story.jpg",
       "docs/duelos/camera-intelbras-im3c-black-20261221_feed.jpg"
     ]
+  },
+  {
+    "data": "2026-12-23",
+    "id": "mixer-philco-pmx1000-20261223",
+    "produto": "Mixer Philco Pro Maxx 2 em 1 500W PMX1000",
+    "shopee": 139.9,
+    "ml": 199.99,
+    "vencedor": "shopee",
+    "diferenca": 60.09,
+    "links": {
+      "shopee": "https://shopee.com.br/product/811034337/23897347611",
+      "ml": "https://www.mercadolivre.com.br/p/MLB28450514?pdp_filters=item_id:MLB4241659568",
+      "afiliado_vencedor": "https://afiliou.pro/produto/cwTNTWElq5"
+    },
+    "imagens": [
+      "docs/duelos/mixer-philco-pmx1000-20261223_story.jpg",
+      "docs/duelos/mixer-philco-pmx1000-20261223_feed.jpg"
+    ]
   }
 ]
