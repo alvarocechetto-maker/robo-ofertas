@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 95,
+  "proximo_codigo": 96,
   "ofertas": [
+    {
+      "id": "23899354882",
+      "nome": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
+      "preco": 16.49,
+      "preco_original": 31.71,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
+      "link": "https://s.shopee.com.br/2LaoRMTT52",
+      "vendas": 13335,
+      "nota": 4.9,
+      "loja": "PAPEL.PAPELARIA",
+      "tema": "percarbonato tira manchas",
+      "codigo": 95,
+      "data": "2026-12-23T01:13:50"
+    },
     {
       "id": "22398461149",
       "nome": "Fita Adesiva Dupla Face Super Forte Lavável Gel Auto Colante",
@@ -1474,5 +1489,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-21"
+  "ultimo_carrossel": "2026-12-22"
 }
