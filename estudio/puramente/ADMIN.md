@@ -78,3 +78,5 @@ Referência: "Quem não domina" e "Quem te irrita" tinham 36–37% de quem parou
 - Shorts de 25, 27 e 30/12 (feitos antes destes ajustes) e quanto rendem as aberturas fortes comparadas às calmas.
 - Compartilhamentos por 1.000 views nos Shorts com mais de 500 views (regra do WhatsApp).
 - CTR (yt_reach_daily) e conexão do TikTok.
+
+**22/12 ~19:40, depois do resumo:** o dono respondeu "Pode fazer". Enviados pelo nosso app, um por vez e todos com status "enviado": 24/12 yjY9g39-20U · 26/12 UODaoaF3Bn4 · 28/12 JswNGOXi5_s · 29/12 7KgkU-eQ0uA. A semana de 23 a 30/12 está completa. Próximo tema da série: orgulho (#6).
