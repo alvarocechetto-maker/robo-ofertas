@@ -3,9 +3,9 @@
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
 ## SHORTS DE AUTOCONTROLE 24–30/12 (feitos em 22/12 na conversa com o dono)
-Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no final. Roteiros, vídeos e capas em roteiros/ e saida/.
-- JÁ PROGRAMADOS no YouTube (não criar outro Short para estas datas): 25/12 19:00 MEDO, "Prisões invisíveis #4" (OesWLox8r_k; anuncia "o prazer fácil") · 27/12 18:00 vingança (zTdiuBUbitM) · 30/12 19:00 o que você não domina vai mandar em 2027 (P784bgLflbI).
-- PRONTOS, MAS AINDA NÃO ENVIADOS, aguardando o ok do dono: 24/12 19:00 sem-muro · 26/12 11:00 dinheiro-manda · 28/12 19:00 habito-controla · 29/12 19:00 prazer-prende ("Prisões invisíveis #5"). Não enviar estes arquivos sem esse ok.
+Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no final. Meta: engaged_views ÷ views > 30% (avaliar em ~04/01/2027).
+- OS 7 ESTÃO PROGRAMADOS no YouTube (ok do dono em 22/12). Não criar nem enviar outro Short para 24 a 30/12; IDs na tabela de temas. Próxima data livre: 31/12.
+- Se a tarefa cair numa dessas datas, fazer só o resto dela (comentário fixado etc.).
 - Rascunhos vazios (0 s) de um envio interrompido, NÃO são vídeos válidos: Z1bB1zW0Mbw, Fjap8koPeJ0, XwxfF2xOh1s, ntrduiKxbf4, fY8hynm-CyY.
 - yt-upload: enviar UM vídeo por vez e esperar "enviado"; vários juntos estouram a memória da função.
 
@@ -48,6 +48,7 @@ SÉRIE 18/12 = CELULAR, refeito: o Short de 15/12 NÃO foi ao ar (ficou em rascu
 Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição) FEITA (sYUjH7_V4DE) · 22/12 = 3ª (COM inscrição) · depois recomeça.
 18/12 FEITO: "Seu celular manda em você" (sYUjH7_V4DE). O rascunho 18f31d9d continua sem publicar e não deve ser publicado.
 22/12 FEITO (3ª, COM inscrição): "Sua culpa ainda domina você | Prisões invisíveis #3" (ver tabela). Contador recomeça: próxima da série = 1ª (sem inscrição; WhatsApp). PRÓXIMO TEMA JÁ ANUNCIADO NO VÍDEO: MEDO ("Próxima prisão: o medo") — a próxima execução da série deve fazer MEDO e titular "Prisões invisíveis #4".
+22/12, ATUALIZADO: #4 MEDO e #5 PRAZER FÁCIL já programados (25 e 29/12). Próxima da série: #6 ORGULHO, COM inscrição, a partir de 31/12 em dia livre.
 
 ## Histórico de ajustes
 - 22/12: avaliação dos ajustes de 16/12. NÃO funcionou: a 2ª frase do dia a dia e 8–9 clipes (parou para ver 14–21%, retenção relativa 0,19–0,45). Trocados por abertura com imagem forte + metáfora e 6–8 clipes; texto encurtado para 25–30 s. Mantidos: gancho de domínio (com gatilho concreto), WhatsApp (sem dado suficiente), 1 por dia, nosso app. Avaliar em 29/12.
@@ -73,6 +74,13 @@ Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO v
 | 2026-12-20 (18:00, domingo, nuvem) | Parar / descanso | Quem não sabe parar, é levado #shorts #estoicismo | Sêneca — é preciso dar descanso à mente; depois de repousar ela se levanta melhor e mais afiada (Sobre a tranquilidade da alma 17, paráfrase) · Pensador: Blaise Pascal — a infelicidade dos homens vem de não saber ficar em repouso num quarto (Pensamentos, Brunschvicg 139 / Lafuma 136, tradução livre) | Marcos 6:31 (ACF) | https://youtube.com/shorts/CabqzMg94wk (programado 20/12 18:00, enviado pelo nosso app; 33,8 s; 8 clipes Mixkit = 4,2 s cada; abertura e capa = homem de costas sentado no banco diante do mar; COM chamada INSCREVA-SE; Assista também RMBotb4ldZc; 1ª linha do livro na descrição) | não publicado: @puramenteee sem conexão (vidIQ só tem Paz Diária); arquivo pronto em saida/2026-12-20-parar-levado_tiktok.mp4 |
 | 2026-12-21 (19:00, segunda, nuvem) | Língua / falar na raiva | Sua língua manda em você #shorts #estoicismo | Epicteto — fique em silêncio na maior parte do tempo, ou diga só o necessário, em poucas palavras (Manual 33, paráfrase) · Pensador: Anton Tchékhov — a brevidade é irmã do talento (carta ao irmão Aleksandr, 11/04/1889, tradução livre) | Provérbios 21:23 (ACF) | https://youtube.com/shorts/hfdAsQ8LjHY (programado 21/12 19:00 -03:00, enviado pelo nosso app; 31,7 s; 8 clipes Mixkit = 4,0 s cada; abertura e capa = RAIO na tempestade (47948), provado na 2ª frase "Palavra dita na raiva é raio: não volta"; chamada MANDA NO WHATSAPP; Assista também RMBotb4ldZc; 1ª linha do livro na descrição) | não publicado: @puramenteee sem conexão (vidIQ só tem Paz Diária; Windsor sem tiktok_organic); arquivo pronto em saida/2026-12-21-lingua-manda_tiktok.mp4 |
 | 2026-12-22 (19:00, terça, série prisões invisíveis #3, nuvem) | Culpa | Sua culpa ainda domina você \| Prisões invisíveis #3 #shorts #estoicismo | Epicteto — culpar os outros é de quem não aprendeu; culpar a si mesmo, de quem começou; não culpar ninguém, de quem já aprendeu (Manual 5, paráfrase) | Romanos 8:1 (ACF) | https://youtube.com/shorts/7-aemGHK5FU (programado 22/12 19:00 -03:00, enviado pelo nosso app; 34,8 s; 9 clipes Mixkit = 3,9 s cada; abertura e capa = homem de cabeça baixa junto à janela (4701); COM chamada INSCREVA-SE + anúncio "Próxima prisão: o medo"; Assista também 6PHS3PR1334; 1ª linha do livro na descrição) | — (série só YouTube) |
+| 2026-12-24 (19:00) | Impulso / domínio próprio | Quem não se controla, é invadido #shorts #estoicismo | Epicteto, Manual 34 (paráfrase) | Provérbios 25:28 (ACF) | https://youtube.com/shorts/yjY9g39-20U (programado; chamada WhatsApp) | não enviado |
+| 2026-12-25 (19:00, série #4) | Medo | O medo decide por você \| Prisões invisíveis #4 #shorts #estoicismo | Epicteto, Diatribes 2.1 (paráfrase) | 2 Timóteo 1:7 (ACF) | https://youtube.com/shorts/OesWLox8r_k (programado; chamada WhatsApp; anuncia o prazer fácil) | não enviado |
+| 2026-12-26 (11:00) | Dinheiro | O dinheiro manda em você #shorts #estoicismo | Sêneca, Sobre a vida feliz 26 (paráfrase) | Provérbios 22:7 (ACF) | https://youtube.com/shorts/UODaoaF3Bn4 (programado; chamada INSCREVA-SE) | não enviado |
+| 2026-12-27 (18:00) | Vingança | Quem se vinga, continua preso #shorts #estoicismo | Marco Aurélio, Meditações 6.6 (paráfrase) | Romanos 12:21 (ACF) | https://youtube.com/shorts/zTdiuBUbitM (programado; chamada WhatsApp) | não enviado |
+| 2026-12-28 (19:00) | Hábito | Seu hábito controla você #shorts #estoicismo | Epicteto, Diatribes 2.18 (paráfrase) | Romanos 6:16 (ACF) | https://youtube.com/shorts/JswNGOXi5_s (programado; chamada WhatsApp) | não enviado |
+| 2026-12-29 (19:00, série #5) | Prazer fácil | O prazer fácil prende você \| Prisões invisíveis #5 #shorts #estoicismo | Musônio Rufo, fr. 51 (Aulo Gélio 16.1) (paráfrase) | Provérbios 21:17 (ACF) | https://youtube.com/shorts/7KgkU-eQ0uA (programado; chamada WhatsApp; anuncia o orgulho) | não enviado |
+| 2026-12-30 (19:00) | Exame do ano | O que você não domina vai mandar em 2027 #shorts #estoicismo | Sêneca, Sobre a ira 3.36 (Séxtio) (paráfrase) | Lamentações 3:40 (ACF) | https://youtube.com/shorts/P784bgLflbI (programado; chamada INSCREVA-SE) | não enviado |
 
 Temas já presentes no canal antes deste pipeline (evitar repetir): procrastinação/adiar ("O preço de adiar sua vida"), dizer não/limites, cruz que ninguém vê (Lucas 9:23), Salmos 23:1, Provérbios 4:23, disciplina (pasta Etapa10), solidão ("A solidão nem sempre é castigo", TikTok 14/11), vida simples, guardar o coração (outro post agendado no TikTok p/ 08/12 19:00, fora deste pipeline).
 
@@ -111,6 +119,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Contador: execução 1 = 10/12 19:00 (comparação), SEM chamada.
 - 12/12 não publicou (sem saldo). 2ª = dom 13/12 (Raiva, SEM chamada) — feita.
 - ATUAL (21/12): seg 21/12 = 1ª (sem; WhatsApp) FEITA · próximas: qui 24/12 = 2ª (sem; WhatsApp ou comentário) · sáb 26/12 = 3ª (COM inscrição) · dom 27/12 = 1ª (sem).
+- ATUALIZADO (22/12, vale sobre a linha acima): 24, 26, 27 e 28/12 FEITAS (28/12 = 2ª, sem) · próxima: qui 31/12 = 3ª (COM inscrição).
 - (antigo) Próximas: 3ª = seg 14/12 (COM chamada) · depois recomeça (qui 17/12 sem, sáb 19/12 sem, dom 20/12 COM...).
 - (antigo) 2ª = sáb 12/12 (sem chamada) · 3ª = dom 13/12 (COM chamada) · depois recomeça (seg 14/12 sem, qui 17/12 sem, sáb 19/12 com...).
 - Motivo do pedido (usuário, 10/12): sempre dizer que a inscrição/o follow incentiva o canal a postar mais conteúdo (ex.: "inscreva-se e siga o PuraMente: isso incentiva o canal a trazer mais reflexões como esta"; tela: "INSCREVA-SE" / "SIGA O PERFIL" + linha pequena "e incentive mais conteúdo").
@@ -118,6 +127,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 ## Chamada de inscrição — série prisões invisíveis (a cada 3)
 - Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
 - Contador (corrigido em 16/12, porque 15/12 não publicou): 2ª = 18/12 (sem) FEITA · 3ª = 22/12 (COM chamada) FEITA · próxima = 1ª (sem; WhatsApp), tema MEDO (anunciado), título com "Prisões invisíveis #4".
+- ATUALIZADO (22/12, vale sobre a linha acima): #4 MEDO (25/12, 1ª) e #5 PRAZER FÁCIL (29/12, 2ª) FEITAS · próxima = 3ª (COM inscrição), tema ORGULHO (anunciado), "Prisões invisíveis #6".
 
 ## Padrão do canal (análise de 11/12, aprovada pelo usuário: "faça o que for melhor")
 - Shorts do YouTube: SÓ cinematográfico (pessoa anônima de costas em cena real + gancho grande). Dados: cinematográficos 37–62% "continuaram assistindo" e +27 inscritos em 4 vídeos; páginas de texto 12–32% e +4 inscritos em 4 vídeos; preto e dourado no YouTube 15%. Preto e dourado fica só no TikTok.
