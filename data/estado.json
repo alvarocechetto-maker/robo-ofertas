@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 97,
+  "proximo_codigo": 98,
   "ofertas": [
+    {
+      "id": "58220064120",
+      "nome": "Pisca Pisca de Natal Cordão 100 Leds 10 m 8 Funçõe Fio Transparente/Verde 110V",
+      "preco": 12.5,
+      "preco_original": 29.07,
+      "desconto": 57,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mubdxr4qsbnm3e",
+      "link": "https://s.shopee.com.br/40j3VgExGs",
+      "vendas": 7842,
+      "nota": 4.8,
+      "loja": "ASINA CASA E DECORAÇAO",
+      "tema": "pisca pisca natal",
+      "codigo": 97,
+      "data": "2026-12-23T19:02:02"
+    },
     {
       "id": "22094238842",
       "nome": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
