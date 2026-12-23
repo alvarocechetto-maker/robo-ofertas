@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 96,
+  "proximo_codigo": 97,
   "ofertas": [
+    {
+      "id": "22094238842",
+      "nome": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
+      "preco": 25.9,
+      "preco_original": 39.85,
+      "desconto": 35,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
+      "link": "https://s.shopee.com.br/4fylu50lwm",
+      "vendas": 12724,
+      "nota": 4.8,
+      "loja": "Primacial",
+      "tema": "perfume",
+      "codigo": 96,
+      "data": "2026-12-23T13:08:16"
+    },
     {
       "id": "23899354882",
       "nome": "Percarbonato 100% Puro Tira Manchas Roupas Brancas e Coloridas",
