@@ -36,15 +36,11 @@
    "fala": "E ele acompanha a porta quando abre e fecha."
   },
   {
-   "fala": "Já passou de vinte e duas mil vendas.",
-   "legenda": "MAIS DE 22 MIL VENDIDOS"
-  },
-  {
-   "fala": "Tem de oitenta, noventa ou cem centímetros: meça a sua porta antes.",
+   "fala": "Meça a sua porta: tem de oitenta a cem centímetros.",
    "legenda": "80, 90 OU 100 CM"
   },
   {
-   "fala": "O link da oferta cinquenta e um está no perfil.",
+   "fala": "Link da oferta cinquenta e um no perfil.",
    "cta": true
   }
  ],
@@ -79,12 +75,11 @@
    "ini": 12.05,
    "fim": 14.95
   },
-  "foto:https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22",
   "foto:https://cf.shopee.com.br/file/br-11134207-7r98o-ma693p5yqv0h22"
  ],
  "tons": "claro",
  "voz": "edge:pt-BR-FranciscaNeural",
- "status": "renderizado",
+ "status": "novo",
  "aviso": "cenas ilustrativas feitas com IA",
  "sincronizar": true,
  "ritmo": "+10%",
