@@ -94,7 +94,7 @@ Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não 
 |---|---|---|
 | 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
 | **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
-| **09/01/2027 18:00** | TESTE estilo anime: E se a Lua caísse. NESSE DIA NÃO PRODUZIR OUTRO SHORT | (link após o envio) |
+| **09/01/2027 18:00** | TESTE estilo anime: E se a Lua caísse. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/_GOmLjj9Cew (nosso app) |
 
 Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
 
