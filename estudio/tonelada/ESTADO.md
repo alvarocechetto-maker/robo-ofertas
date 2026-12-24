@@ -54,6 +54,7 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.
 
 ## COMO PRODUZIR
+- Peças do ep. 4 em `cenas_ep4.js` (reaproveitáveis): boneco (boneco de neve com cara, bravo/susto/tonto/feliz, nariz de cenoura opcional), pinheiro, coelho (com cenoura), avalanche, monte de neve, montanha nevada, serra (estrada na neve com gelo e precipício opcionais), neveFrente, flocos, bolaNeve.
 - Peças do ep. 3 em `cenas_ep3.js` (reaproveitáveis): tornado(x,gy,k,T,m) com cara (bravo/susto/tonto/feliz), celeiro, fardo, ovelha, nuvem, campo/campoFrente (trigal), vento, palha, peso('40 t'), fromHero (posição da mão no mundo).
 - `base.js`: personagens e peças (sky, truck, hero, face, duck, shark, giant, sea, splash, boia, barco, boulder, lava, rain, cap, zoom, start, hearts). `cenas_ep2.js` é o modelo: uma função por cena, SC com os tempos e frame(t).
 - `somkit.py`: sons sintetizados; `som_ep2.py` é o modelo. Trilha sempre original.
@@ -66,10 +67,11 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 |---|---|---|---|---|---|
 | 1 | 16/12/2026 | Ele fez TUDO isso por um patinho?! 🦆 | https://youtube.com/shorts/i5USqK4qhzA | ponte, pedra, vulcão | 17 patinhos |
 | 2 | 19/12/2026 18:00 (no ar) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
-| 3 | 23/12/2026 18:00 (programado) | O TORNADO jogou um CELEIRO nele?! 🌪️ | https://youtube.com/shorts/S-b_0kLnuMY | fardo (2 t), cabo de guerra pelo caminhão (15 t), celeiro (40 t); abertura FLASH DO CLÍMAX | ovelhinha (o tornado achou que era nuvem) |
+| 3 | 23/12/2026 18:00 (no ar) | O TORNADO jogou um CELEIRO nele?! 🌪️ | https://youtube.com/shorts/S-b_0kLnuMY | fardo (2 t), cabo de guerra pelo caminhão (15 t), celeiro (40 t); abertura FLASH DO CLÍMAX | ovelhinha (o tornado achou que era nuvem) |
+| 4 | 26/12/2026 18:00 (programado) | Um BONECO DE NEVE gigante na estrada?! ⛄ | https://youtube.com/shorts/lH98_Z-b2oo | pinheiro (8 t), caminhão escorregando no gelo até o precipício (18 t), avalanche + boneco de neve erguido (50 t); abertura FLASH DO CLÍMAX | coelhinho (comeu a cenoura-nariz do boneco; devolve no fim) |
 
 ## FILA DE TEMAS
-4. Nevasca e avalanche (26/12)
 5. MUNDO GIGANTE: o quintal gigante (30/12)
 6. Cidade com um robô gigante (02/01)
-7. Deserto com areia movediça
+7. Deserto com areia movediça (06/01)
+8. Fundo do mar com um polvo gigante, caminhão no barco() (09/01)
