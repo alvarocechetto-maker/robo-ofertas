@@ -14,7 +14,8 @@
       "loja": "LUCKY BAZAR",
       "tema": "kit maquiagem",
       "codigo": 98,
-      "data": "2026-12-24T01:11:56"
+      "data": "2026-12-24T01:11:56",
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58220064120",
@@ -30,7 +31,7 @@
       "tema": "pisca pisca natal",
       "codigo": 97,
       "data": "2026-12-23T19:02:02",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22094238842",
@@ -46,7 +47,7 @@
       "tema": "perfume",
       "codigo": 96,
       "data": "2026-12-23T13:08:16",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23899354882",
@@ -62,7 +63,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 95,
       "data": "2026-12-23T01:13:50",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22398461149",
@@ -78,7 +79,7 @@
       "tema": "fita dupla face",
       "codigo": 94,
       "data": "2026-12-22T19:04:52",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23809869000",
@@ -94,7 +95,7 @@
       "tema": "cortina de luz led",
       "codigo": 93,
       "data": "2026-12-22T13:06:55",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "19199382343",
@@ -110,7 +111,7 @@
       "tema": "pisca pisca natal",
       "codigo": 92,
       "data": "2026-12-22T01:09:30",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "19199838517",
@@ -126,7 +127,7 @@
       "tema": "fita dupla face",
       "codigo": 91,
       "data": "2026-12-21T18:59:06",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58210632044",
@@ -142,7 +143,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 90,
       "data": "2026-12-21T13:10:31",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58216689260",
@@ -158,7 +159,7 @@
       "tema": "cerave",
       "codigo": 89,
       "data": "2026-12-21T01:37:41",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "49912454334",
@@ -174,7 +175,7 @@
       "tema": "ventilador",
       "codigo": 88,
       "data": "2026-12-20T18:57:05",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58205941719",
@@ -190,7 +191,7 @@
       "tema": "mini mop",
       "codigo": 87,
       "data": "2026-12-20T12:57:26",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "21198286873",
@@ -206,7 +207,7 @@
       "tema": "cortina de luz led",
       "codigo": 86,
       "data": "2026-12-20T01:03:36",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58207663151",
@@ -222,23 +223,23 @@
       "tema": "air fryer",
       "codigo": 85,
       "data": "2026-12-19T18:48:47",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58211424394",
       "nome": "Kit 3 Bolsas Necessaires Washbag Transparente À Prova d’água",
-      "preco": 23.98,
-      "preco_original": 49.96,
-      "desconto": 52,
+      "preco": 21.96,
+      "preco_original": 49.91,
+      "desconto": 56,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mruiirfj7dol14",
-      "link": "https://s.shopee.com.br/60U2Iej56b",
-      "vendas": 8659,
+      "link": "https://s.shopee.com.br/40j6uyBhfr",
+      "vendas": 8830,
       "nota": 4.9,
       "loja": "Cozinha em Casa",
       "tema": "kit maquiagem",
       "codigo": 84,
       "data": "2026-12-19T12:54:53",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "21798200941",
@@ -254,23 +255,23 @@
       "tema": "fone bluetooth",
       "codigo": 83,
       "data": "2026-12-19T01:04:51",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "19499664683",
       "nome": "Óleo Nutritivo 3 Em 1 Ox Nutre 120ml",
-      "preco": 27.99,
-      "preco_original": 41.78,
-      "desconto": 33,
+      "preco": 29.98,
+      "preco_original": 41.64,
+      "desconto": 28,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mvhtvo39eaypf8",
-      "link": "https://s.shopee.com.br/5VXqt03Uxk",
-      "vendas": 11640,
+      "link": "https://s.shopee.com.br/BWOLvUcz9",
+      "vendas": 11662,
       "nota": 4.9,
       "loja": "MUNDO DA LELE",
       "tema": "óleo capilar",
       "codigo": 82,
       "data": "2026-12-18T18:56:55",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58220901761",
@@ -302,7 +303,7 @@
       "tema": "ventilador",
       "codigo": 80,
       "data": "2026-12-18T01:05:54",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "21899049199",
@@ -318,7 +319,7 @@
       "tema": "fita dupla face",
       "codigo": 79,
       "data": "2026-12-17T18:54:56",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "17240531291",
@@ -334,7 +335,7 @@
       "tema": "jogo de lençol",
       "codigo": 78,
       "data": "2026-12-17T12:59:43",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "20699758504",
@@ -350,7 +351,7 @@
       "tema": "guarda chuva automático",
       "codigo": 77,
       "data": "2026-12-17T01:24:38",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23299372913",
@@ -366,7 +367,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 76,
       "data": "2026-12-16T22:53:59",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58264179277",
@@ -399,7 +400,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 74,
       "data": "2026-12-16T19:06:33",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22394412338",
@@ -415,7 +416,7 @@
       "tema": "fita dupla face",
       "codigo": 73,
       "data": "2026-12-16T17:01:43",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58219153968",
@@ -431,23 +432,23 @@
       "tema": "pisca pisca natal",
       "codigo": 72,
       "data": "2026-12-16T15:07:54",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58210338832",
       "nome": "Papel De Parede Adesivo Ripado Com Faixa Para Meia Parede Quarto Infantil Decoração Espátula",
-      "preco": 11.5,
-      "preco_original": 17.16,
+      "preco": 11.52,
+      "preco_original": 17.19,
       "desconto": 33,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mnzp0xhh0irk2d",
-      "link": "https://s.shopee.com.br/qlyXbkdXq",
-      "vendas": 8713,
+      "link": "https://s.shopee.com.br/7VIz5PT6oq",
+      "vendas": 8903,
       "nota": 4.8,
       "loja": "Seven-Decor",
       "tema": "papel de parede adesivo",
       "codigo": 71,
       "data": "2026-12-16T13:22:28",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "19472058506",
@@ -463,7 +464,7 @@
       "tema": "travesseiro",
       "codigo": 70,
       "data": "2026-12-16T01:32:17",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22392662498",
@@ -479,7 +480,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 69,
       "data": "2026-12-15T23:39:39",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23898692172",
@@ -495,7 +496,7 @@
       "tema": "ventilador",
       "codigo": 68,
       "data": "2026-12-15T21:32:57",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23398127241",
@@ -511,7 +512,7 @@
       "tema": "papel de parede adesivo",
       "codigo": 67,
       "data": "2026-12-15T19:51:46",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58209701577",
@@ -527,7 +528,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 66,
       "data": "2026-12-15T17:48:14",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23794938691",
@@ -543,23 +544,24 @@
       "tema": "mini mop",
       "codigo": 65,
       "data": "2026-12-15T15:56:32",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-23T22:11:00",
+      "fora": "sem_desconto"
     },
     {
       "id": "22599532878",
       "nome": "Fita Dupla Face 1/3/5/10 Metro Extra Forte Transparente NanoGel Silicone Adesiva Cola",
-      "preco": 10.0,
-      "preco_original": 23.26,
+      "preco": 10.5,
+      "preco_original": 24.42,
       "desconto": 57,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hm-mptku9rh6zv333",
-      "link": "https://s.shopee.com.br/4Vf9nrqP1X",
-      "vendas": 58071,
+      "link": "https://s.shopee.com.br/2qX9WqBLD9",
+      "vendas": 53376,
       "nota": 4.8,
       "loja": "M Flower",
       "tema": "fita dupla face",
       "codigo": 64,
       "data": "2026-12-15T14:08:35",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "25946709329",
@@ -575,7 +577,7 @@
       "tema": "óleo capilar",
       "codigo": 63,
       "data": "2026-12-15T02:04:03",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58268174348",
@@ -591,7 +593,7 @@
       "tema": "cortina de luz led",
       "codigo": 62,
       "data": "2026-12-14T23:41:59",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23592590684",
@@ -607,7 +609,7 @@
       "tema": "umidificador",
       "codigo": 61,
       "data": "2026-12-14T21:28:24",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22492675357",
@@ -623,23 +625,23 @@
       "tema": "guarda chuva automático",
       "codigo": 60,
       "data": "2026-12-14T19:48:22",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "27794250681",
       "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "preco": 16.9,
-      "preco_original": 33.14,
-      "desconto": 49,
+      "preco": 17.23,
+      "preco_original": 33.13,
+      "desconto": 48,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
-      "link": "https://s.shopee.com.br/9KkXpN2VRt",
-      "vendas": 24343,
+      "link": "https://s.shopee.com.br/4qIDuWGVzD",
+      "vendas": 24730,
       "nota": 4.8,
       "loja": "Nosso Lar Enxovais",
       "tema": "jogo de lençol",
       "codigo": 59,
       "data": "2026-12-14T17:55:00",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58219171745",
@@ -655,7 +657,7 @@
       "tema": "pisca pisca natal",
       "codigo": 58,
       "data": "2026-12-14T16:27:35",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58256810554",
@@ -671,7 +673,7 @@
       "tema": "suporte banheiro",
       "codigo": 57,
       "data": "2026-12-14T14:19:21",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58209705072",
@@ -687,7 +689,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 56,
       "data": "2026-12-14T02:09:54",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "20099498532",
@@ -708,18 +710,18 @@
     {
       "id": "58200253216",
       "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "preco": 30.9,
-      "preco_original": 90.88,
+      "preco": 30.99,
+      "preco_original": 91.15,
       "desconto": 66,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
-      "link": "https://s.shopee.com.br/20xvrDWvQB",
-      "vendas": 28679,
+      "link": "https://s.shopee.com.br/6q3IICMVpY",
+      "vendas": 29240,
       "nota": 4.5,
       "loja": "Debela Home",
       "tema": "travesseiro",
       "codigo": 54,
       "data": "2026-12-13T21:24:23",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58212716558",
@@ -735,7 +737,7 @@
       "tema": "óleo capilar",
       "codigo": 53,
       "data": "2026-12-13T19:37:20",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "16692338189",
@@ -751,7 +753,7 @@
       "tema": "jogo de lençol",
       "codigo": 52,
       "data": "2026-12-13T17:29:12",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23798560672",
@@ -767,7 +769,7 @@
       "tema": "veda porta",
       "codigo": 51,
       "data": "2026-12-13T15:32:22",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "48668048663",
@@ -783,7 +785,7 @@
       "tema": "ventilador",
       "codigo": 50,
       "data": "2026-12-13T13:51:16",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23025155762",
@@ -815,7 +817,7 @@
       "tema": "óleo capilar",
       "codigo": 48,
       "data": "2026-12-12T23:20:52",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23097665129",
@@ -831,23 +833,23 @@
       "tema": "cortina de luz led",
       "codigo": 47,
       "data": "2026-12-12T21:32:18",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "20999203046",
       "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-      "preco": 139.99,
-      "preco_original": 199.99,
-      "desconto": 30,
+      "preco": 129.98,
+      "preco_original": 199.97,
+      "desconto": 35,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
-      "link": "https://s.shopee.com.br/40j28W97cp",
-      "vendas": 15554,
+      "link": "https://s.shopee.com.br/1LiLk63W78",
+      "vendas": 14102,
       "nota": 4.9,
       "loja": "LOI BRASIL",
       "tema": "ventilador",
       "codigo": 46,
       "data": "2026-12-12T19:38:58",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22494391164",
@@ -863,23 +865,23 @@
       "tema": "percarbonato tira manchas",
       "codigo": 45,
       "data": "2026-12-12T17:28:21",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22893738408",
       "nome": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
-      "preco": 14.89,
-      "preco_original": 49.63,
+      "preco": 15.19,
+      "preco_original": 50.63,
       "desconto": 70,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
-      "link": "https://s.shopee.com.br/8Ks0TJGRcD",
-      "vendas": 60800,
+      "link": "https://s.shopee.com.br/9pgtrifTb3",
+      "vendas": 59674,
       "nota": 4.8,
       "loja": "Nosso Lar Enxovais",
       "tema": "jogo de lençol",
       "codigo": 44,
       "data": "2026-12-12T15:27:38",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "40331456554",
@@ -895,7 +897,7 @@
       "tema": "fone bluetooth",
       "codigo": 43,
       "data": "2026-12-12T13:46:37",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58268277624",
@@ -911,7 +913,7 @@
       "tema": "suporte banheiro",
       "codigo": 42,
       "data": "2026-12-12T02:03:07",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "20199206047",
@@ -927,7 +929,7 @@
       "tema": "air fryer",
       "codigo": 41,
       "data": "2026-12-11T23:28:37",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "23392681148",
@@ -943,7 +945,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 40,
       "data": "2026-12-11T21:51:16",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "58256439593",
@@ -959,7 +961,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 39,
       "data": "2026-12-11T20:13:10",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "41557489268",
@@ -975,7 +977,7 @@
       "tema": "óleo capilar",
       "codigo": 38,
       "data": "2026-12-11T18:42:23",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "22392646521",
@@ -1007,7 +1009,7 @@
       "tema": "luminária led",
       "codigo": 36,
       "data": "2026-12-11T13:49:10",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "50506030654",
@@ -1023,7 +1025,7 @@
       "tema": "jogo de ferramentas",
       "codigo": 35,
       "data": "2026-12-11T01:48:03",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "18298157728",
@@ -1039,7 +1041,7 @@
       "tema": "comedouro pet",
       "codigo": 34,
       "data": "2026-12-10T22:25:06",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "20399323829",
@@ -1055,7 +1057,7 @@
       "tema": "creatina",
       "codigo": 33,
       "data": "2026-12-10T19:36:12",
-      "conferido": "2026-12-23T22:11:00"
+      "conferido": "2026-12-24T04:26:02"
     },
     {
       "id": "26980788215",
