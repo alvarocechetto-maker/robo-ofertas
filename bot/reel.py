@@ -32,7 +32,8 @@ def _texto_central(d, y, texto, fonte, cor, alfa=1.0, fundo=FUNDO):
     d.text((W // 2, y), texto, font=fonte, fill=c, anchor="mm")
 
 
-def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int) -> Image.Image:
+def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int,
+            chamada: str = "instagram") -> Image.Image:
     s = i / FPS  # segundo atual
     img = Image.new("RGB", (W, H), FUNDO)
     d = ImageDraw.Draw(img)
@@ -97,14 +98,21 @@ def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int) -> 
         caixa_w, caixa_h = int(900 * pulso), int(200 * pulso)
         x0, y0 = (W - caixa_w) // 2, 1450
         d.rounded_rectangle((x0, y0, x0 + caixa_w, y0 + caixa_h), radius=60, fill=DOURADO)
-        d.text((W // 2, y0 + caixa_h // 2 - 22), "MANDE PROMO", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
-        d.text((W // 2, y0 + caixa_h // 2 + 55), "no direct e receba o link", font=_fonte(40, False), fill=FUNDO, anchor="mm")
-        _texto_central(d, 1740, f"OFERTA #{codigo}", _fonte(54), BRANCO, a_cta)
-        _texto_central(d, 1810, "Siga para ver novas ofertas todo dia", _fonte(36, False), CINZA, a_cta)
+        if chamada == "whatsapp":  # Facebook: chama para o grupo de WhatsApp (link na legenda)
+            d.text((W // 2, y0 + caixa_h // 2 - 22), "GRUPO GRÁTIS", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
+            d.text((W // 2, y0 + caixa_h // 2 + 55), "de ofertas no WhatsApp", font=_fonte(40, False), fill=FUNDO, anchor="mm")
+            _texto_central(d, 1740, "LINK NA LEGENDA", _fonte(54), BRANCO, a_cta)
+            _texto_central(d, 1810, f"Oferta #{codigo} · ofertas novas todo dia", _fonte(36, False), CINZA, a_cta)
+        else:
+            d.text((W // 2, y0 + caixa_h // 2 - 22), "MANDE PROMO", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
+            d.text((W // 2, y0 + caixa_h // 2 + 55), "no direct e receba o link", font=_fonte(40, False), fill=FUNDO, anchor="mm")
+            _texto_central(d, 1740, f"OFERTA #{codigo}", _fonte(54), BRANCO, a_cta)
+            _texto_central(d, 1810, "Siga para ver novas ofertas todo dia", _fonte(36, False), CINZA, a_cta)
     return img
 
 
-def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image):
+def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image,
+          chamada: str = "instagram"):
     destino.parent.mkdir(parents=True, exist_ok=True)
     trilha = Path(__file__).resolve().parent.parent / "assets" / f"trilha{codigo % 3 + 1}.wav"
     audio_in = ["-i", str(trilha)] if trilha.exists() else []
@@ -119,7 +127,7 @@ def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
         for i in range(TOTAL):
-            p.stdin.write(_quadro(oferta, codigo, loja, foto, i).tobytes())
+            p.stdin.write(_quadro(oferta, codigo, loja, foto, i, chamada).tobytes())
     finally:
         p.stdin.close()
         rc = p.wait()

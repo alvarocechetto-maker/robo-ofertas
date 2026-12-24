@@ -1,0 +1,49 @@
+name: Reels do Facebook (chamada para o grupo de WhatsApp)
+
+on:
+  schedule:
+    # 24/12/2026: 4 Reels por dia no Facebook. Gera às 9h40, 14h10, 17h40 e 21h40 (Brasília);
+    # a tarefa do Claude publica uns 25 min depois pelo Windsor.
+    - cron: "40 12 * * *"
+    - cron: "10 17 * * *"
+    - cron: "40 20 * * *"
+    - cron: "40 0 * * *"
+  workflow_dispatch:
+    inputs:
+      codigo:
+        description: "Número da oferta (vazio = a mais nova sem Reel)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: postar
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Instalar ffmpeg
+        timeout-minutes: 4
+        run: |
+          if command -v ffmpeg >/dev/null; then exit 0; fi
+          pip install -q imageio-ffmpeg
+          sudo ln -sf "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
+      - name: Gerar Reels
+        run: |
+          if [ -n "${{ inputs.codigo }}" ]; then python tools/reel_facebook.py "${{ inputs.codigo }}"; else python tools/reel_facebook.py --auto; fi
+      - name: Salvar
+        run: |
+          git config user.name "robo-ofertas"
+          git config user.email "robo@users.noreply.github.com"
+          git add docs/reels_fb
+          git diff --cached --quiet && exit 0
+          git commit -m "Reels do Facebook"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((i*7)); done; exit 1
