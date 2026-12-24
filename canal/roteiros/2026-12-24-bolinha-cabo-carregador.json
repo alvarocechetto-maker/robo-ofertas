@@ -1,0 +1,47 @@
+{
+ "titulo": "Essa bolinha no cabo do carregador NÃO é enfeite 🔌 | Ep. 6",
+ "pergunta": "Para que serve a bolinha no cabo?",
+ "descricao": "O cilindro em alguns cabos é um núcleo de ferrite. Um cabo pode funcionar como antena sem querer: espalha ruído elétrico do aparelho ou capta interferência de fora. A ferrite barra esse ruído de alta frequência e o transforma em um pouquinho de calor. Nem todo cabo precisa: às vezes o filtro já está dentro do aparelho.\n\n#tecnologia #curiosidades #eletrônica #porquê #shorts",
+ "tags": [
+  "ferrite",
+  "cabo com cilindro",
+  "carregador de notebook",
+  "interferência",
+  "eletrônica",
+  "por que",
+  "curiosidades"
+ ],
+ "cenas": [
+  {
+   "texto": "Essa bolinha no cabo não é enfeite. É um filtro que impede o cabo de virar antena.",
+   "busca": "ferrite bead on cable",
+   "arquivo": "File:Ferrite bead.jpg"
+  },
+  {
+   "texto": "Sem ela, o cabo espalha ruído elétrico do aparelho e capta interferência de fora.",
+   "busca": "laptop power adapter cable",
+   "arquivo": "File:Notebook-Computer-AC-Adapter.jpg"
+  },
+  {
+   "texto": "Esse ruído pode chiar no rádio e atrapalhar outros aparelhos por perto.",
+   "busca": "old radio receiver",
+   "arquivo": "File:Old Zenith Radio receiver 01.jpg"
+  },
+  {
+   "texto": "Dentro da bolinha tem um anel de ferrite, um material magnético.",
+   "busca": "ferrite core",
+   "arquivo": "File:Ferrite bead no shell.jpg"
+  },
+  {
+   "texto": "Ele segura o ruído e transforma a energia em um pouquinho de calor.",
+   "busca": "clamp-on ferrite beads",
+   "arquivo": "File:A collection of Snap-On - Clamp-on ferrite beads.jpg"
+  },
+  {
+   "texto": "O seu cabo tem? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
+   "busca": "usb cable ferrite",
+   "arquivo": "File:Cable end.JPG"
+  }
+ ],
+ "status": "novo"
+}
