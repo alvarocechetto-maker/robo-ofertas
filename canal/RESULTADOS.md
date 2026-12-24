@@ -21,7 +21,7 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 | 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | 1.050 | 8 | 0 | n/d | n/d | — | 5 cenas; abre com o close da tecla 5; 1.050 views no 1º dia; análise sai amanhã |
 | 24/12 | Por que tem bola laranja no fio de alta tensão? 🟠 (wTZNV5zYWUo) | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; abre com a bola laranja em close |
 
-Inscritos do canal (24/12): 7 no contador do canal, 8 ganhos somando os vídeos · views totais: ~10,2 mil · 10 vídeos antes de hoje
+Inscritos do canal (24/12): 7 no contador do canal, 8 ganhos somando os vídeos · views totais: 9.269 · 10 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
