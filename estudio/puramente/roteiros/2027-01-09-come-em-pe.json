@@ -23,7 +23,8 @@
    "pé",
    "correnteza",
    "leva",
-   "cansa"
+   "cansa",
+   "corre"
   ],
   "dourado": [
    "vida",
@@ -38,6 +39,9 @@
   },
   {
    "fala": "Pressa é correnteza: leva quem não finca o pé."
+  },
+  {
+   "fala": "Você corre o dia inteiro e não lembra de nada."
   },
   {
    "fala": "Sêneca: cada um apressa a própria vida e se cansa do presente.",
@@ -61,17 +65,17 @@
   "sub": "pra quem precisa ouvir isso"
  },
  "clipes": [
-  "busca:river rapids",
-  "busca:waterfall",
-  "busca:traffic night",
-  "busca:city timelapse",
-  "busca:clock",
-  "busca:calm lake",
-  "busca:forest",
-  "busca:sunset"
+  "mixkit:9956",
+  "mixkit:46384",
+  "mixkit:42039",
+  "mixkit:20201",
+  "mixkit:28893",
+  "mixkit:1704",
+  "mixkit:1218",
+  "mixkit:1191"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
  "ritmo": "+9%",
- "status": "renderizado",
+ "status": "novo",
  "refeito_de": "2026-12-17-pressa-decide"
 }

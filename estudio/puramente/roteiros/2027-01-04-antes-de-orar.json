@@ -63,17 +63,17 @@
   "sub": "pra quem precisa ouvir isso"
  },
  "clipes": [
-  "busca:phone screen",
-  "busca:lightning",
-  "busca:night city",
-  "busca:rain window",
-  "busca:sunrise",
-  "busca:forest path",
-  "busca:mountain lake",
-  "busca:clouds"
+  "mixkit:21262",
+  "mixkit:47947",
+  "mixkit:42048",
+  "mixkit:28085",
+  "mixkit:6850",
+  "mixkit:28827",
+  "mixkit:2796",
+  "mixkit:3983"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
  "ritmo": "+9%",
- "status": "renderizado",
+ "status": "novo",
  "refeito_de": "2026-12-18-celular-manda"
 }

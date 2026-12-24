@@ -65,17 +65,17 @@
   }
  },
  "clipes": [
-  "busca:thunderstorm",
-  "busca:heavy rain",
-  "busca:rain drops",
-  "busca:road",
-  "busca:sunrise clouds",
-  "busca:river flowing",
-  "busca:green field",
-  "busca:sun rays forest"
+  "mixkit:28082",
+  "mixkit:28083",
+  "mixkit:45263",
+  "mixkit:41537",
+  "mixkit:26532",
+  "mixkit:51599",
+  "mixkit:2120",
+  "mixkit:515"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
  "ritmo": "+9%",
- "status": "renderizado",
+ "status": "novo",
  "refeito_de": "2026-12-19-passado-prende"
 }
