@@ -49,6 +49,8 @@ Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição
 18/12 FEITO: "Seu celular manda em você" (sYUjH7_V4DE). O rascunho 18f31d9d continua sem publicar e não deve ser publicado.
 22/12 FEITO (3ª, COM inscrição): "Sua culpa ainda domina você | Prisões invisíveis #3" (ver tabela). Contador recomeça: próxima da série = 1ª (sem inscrição; WhatsApp). PRÓXIMO TEMA JÁ ANUNCIADO NO VÍDEO: MEDO ("Próxima prisão: o medo") — a próxima execução da série deve fazer MEDO e titular "Prisões invisíveis #4".
 22/12, ATUALIZADO: #4 MEDO e #5 PRAZER FÁCIL já programados (25 e 29/12). Próxima da série: #6 ORGULHO, COM inscrição, a partir de 31/12 em dia livre.
+24/12 (execução agendada 08:53): #6 ORGULHO programado para SEX 01/01/2027 19:00 (31/12 é quinta = Short previsto da outra tarefa). Próxima da série: #7 PREGUIÇA (sem inscrição; WhatsApp). No Short de 31/12 e 02/01 não usar "orgulho" nem "refém" no título.
+- Obs. 24/12: em yt_uploads a linha puramente/2026-12-27-vinga-preso está só "enviando" sem video_id (não há linha v2); o ESTADO diz zTdiuBUbitM programado — conferir se esse vídeo é válido (não é um dos rascunhos vazios).
 
 ## Histórico de ajustes
 - 22/12: avaliação dos ajustes de 16/12. NÃO funcionou: a 2ª frase do dia a dia e 8–9 clipes (parou para ver 14–21%, retenção relativa 0,19–0,45). Trocados por abertura com imagem forte + metáfora e 6–8 clipes; texto encurtado para 25–30 s. Mantidos: gancho de domínio (com gatilho concreto), WhatsApp (sem dado suficiente), 1 por dia, nosso app. Avaliar em 29/12.
@@ -81,6 +83,7 @@ Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO v
 | 2026-12-28 (19:00) | Hábito | Seu hábito controla você #shorts #estoicismo | Epicteto, Diatribes 2.18 (paráfrase) | Romanos 6:16 (ACF) | https://youtube.com/shorts/JswNGOXi5_s (programado; chamada WhatsApp) | não enviado |
 | 2026-12-29 (19:00, série #5) | Prazer fácil | O prazer fácil prende você \| Prisões invisíveis #5 #shorts #estoicismo | Musônio Rufo, fr. 51 (Aulo Gélio 16.1) (paráfrase) | Provérbios 21:17 (ACF) | https://youtube.com/shorts/7KgkU-eQ0uA (programado; chamada WhatsApp; anuncia o orgulho) | não enviado |
 | 2026-12-30 (19:00) | Exame do ano | O que você não domina vai mandar em 2027 #shorts #estoicismo | Sêneca, Sobre a ira 3.36 (Séxtio) (paráfrase) | Lamentações 3:40 (ACF) | https://youtube.com/shorts/P784bgLflbI (programado; chamada INSCREVA-SE) | não enviado |
+| 2027-01-01 (19:00, sexta, série #6, nuvem) | Orgulho | Seu orgulho faz você refém \| Prisões invisíveis #6 #shorts #estoicismo | Epicteto — é impossível começar a aprender o que se pensa que já sabe (Diatribes 2.17, paráfrase) | Provérbios 16:18 (ACF) | https://youtube.com/shorts/V54zV46C-uk (programado 01/01/2027 19:00 -03:00, nosso app; 32,3 s; 7 clipes Mixkit 16160, 28860, 402, 17536, 48749, 35897, 1081; abertura e capa = vidro caindo e trincando (16160), provado na 2ª frase "Orgulho é vidro: não dobra. Quebra."; COM chamada INSCREVA-SE + anúncio "Próxima prisão: a preguiça"; Assista também hfdAsQ8LjHY; 1ª linha do livro na descrição) | — (série só YouTube) |
 
 Temas já presentes no canal antes deste pipeline (evitar repetir): procrastinação/adiar ("O preço de adiar sua vida"), dizer não/limites, cruz que ninguém vê (Lucas 9:23), Salmos 23:1, Provérbios 4:23, disciplina (pasta Etapa10), solidão ("A solidão nem sempre é castigo", TikTok 14/11), vida simples, guardar o coração (outro post agendado no TikTok p/ 08/12 19:00, fora deste pipeline).
 
@@ -128,6 +131,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
 - Contador (corrigido em 16/12, porque 15/12 não publicou): 2ª = 18/12 (sem) FEITA · 3ª = 22/12 (COM chamada) FEITA · próxima = 1ª (sem; WhatsApp), tema MEDO (anunciado), título com "Prisões invisíveis #4".
 - ATUALIZADO (22/12, vale sobre a linha acima): #4 MEDO (25/12, 1ª) e #5 PRAZER FÁCIL (29/12, 2ª) FEITAS · próxima = 3ª (COM inscrição), tema ORGULHO (anunciado), "Prisões invisíveis #6".
+- ATUALIZADO (24/12): #6 ORGULHO (01/01/2027, 3ª, COM inscrição) FEITA (V54zV46C-uk). Contador recomeça: próxima = #7, 1ª (sem inscrição; WhatsApp), tema PREGUIÇA (anunciado no vídeo), "Prisões invisíveis #7", no próximo dia livre (02 e 03/01 são sáb/dom da outra tarefa; 04/01 seg também).
 
 ## Padrão do canal (análise de 11/12, aprovada pelo usuário: "faça o que for melhor")
 - Shorts do YouTube: SÓ cinematográfico (pessoa anônima de costas em cena real + gancho grande). Dados: cinematográficos 37–62% "continuaram assistindo" e +27 inscritos em 4 vídeos; páginas de texto 12–32% e +4 inscritos em 4 vídeos; preto e dourado no YouTube 15%. Preto e dourado fica só no TikTok.
