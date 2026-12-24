@@ -9,6 +9,15 @@ Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no 
 - Rascunhos vazios (0 s) de um envio interrompido, NÃO são vídeos válidos: Z1bB1zW0Mbw, Fjap8koPeJ0, XwxfF2xOh1s, ntrduiKxbf4, fY8hynm-CyY.
 - yt-upload: enviar UM vídeo por vez e esperar "enviado"; vários juntos estouram a memória da função.
 
+## PEDIDO DO DONO (24/12) — GANCHOS FRACOS: vale ACIMA de AJUSTES DA SEMANA no que for gancho
+O dono achou fracos os ganchos da fórmula "X manda/domina/decide por você" (ex.: "Sua culpa ainda domina você").
+1. A 1ª frase (falada, no 1º quadro e no título) é uma frase CONCRETA que a pessoa reconhece na própria vida, com tensão ou contradição, de 4 a 8 palavras. Ex.: "Ele já esqueceu. Você ainda não." · "Você reage. Depois se arrepende." · "Você não decide. Você repete." · "Deus perdoou. Você não."
+2. PROIBIDO abrir com a fórmula abstrata "<substantivo> manda em/domina/controla/decide por você". O verbo de domínio pode vir depois, na 2ª ou 3ª frase.
+3. Se o roteiro tiver uma frase mais forte que o gancho (como "Pede perdão a Deus, mas não se perdoa" no da culpa), ELA vira o gancho.
+4. Gancho grande: no roteiro use "gancho_tam": 118 (3 linhas curtas, 1 ou 2 palavras em vermelho).
+5. Variar a estrutura entre Shorts seguidos (não repetir "Você chama de X. É Y." nem "Você não X. Você Y." em dias seguidos).
+6. 24/12: os 8 Shorts programados de 24/12 a 01/01 foram refeitos com ganchos novos (ver tabela).
+
 ## PEDIDO DO DONO (18/12) — LIVRO "O IMPÉRIO DA MENTE" (vale para TODAS as tarefas do PuraMente, junto com as outras seções)
 Motivo: em 30 dias o livro teve 0 vendas e 0 tentativas de pagamento na Cakto (ninguém chega ao checkout); o PuraMente é o público certo para ele.
 1. TODO Short novo: a PRIMEIRA linha da descrição é exatamente
