@@ -72,7 +72,7 @@ TEMAS = {
                 "percarbonato tira manchas", "saco de lixo"],
     "Lavanderia": ["varal de chão", "varal de teto", "cesto de roupa", "prendedor de roupa",
                    "organizador lavanderia", "tábua de passar", "ferro de passar", "removedor de bolinhas",
-                   "saco para lavar roupa"],
+                   "saco para lavar roupa", "saco para lavar tênis"],
     "Banheiro": ["suporte de canto banheiro", "porta shampoo", "tapete banheiro", "toalha de banho",
                  "porta escova de dente", "dispenser sabonete", "porta papel higiênico", "cortina de box",
                  "kit banheiro", "chuveiro"],

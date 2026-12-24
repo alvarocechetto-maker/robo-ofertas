@@ -158,3 +158,17 @@
 - LEITURA FRANCA: o gargalo não é o buscador nem a quantidade de ofertas, é gente. 24 visitas e 2 cliques em ofertas por semana não geram comissão relevante (ordem de centavos a poucos reais). 76 cliques no link de entrada viraram +5 membros líquidos: a página do grupo converte mal ou quem chega sai com o volume de mensagens (6 saídas em 2 dias).
 - PRÓXIMO: medir saídas do 304721 nos próximos 2 dias com o ritmo de 10 min; se saídas ≥ entradas de novo, propor ao dono ritmo menor. Conferir se creatina/whey entraram no catálogo após o workflow das 17h40.
 - 21/12 (resposta do dono "Pode fazer"): aprovado PAUSAR o anúncio Meta e passar a verba para o destaque do AllGrupos. Não consegui pausar daqui: Adspirer sem cota até 11/01 (15/15 chamadas), Windsor Paid Media sem conta Meta ligada e sem navegador nesta rodada na nuvem. O anúncio foi criado como "turbinar" pelo app do Instagram -> o dono pausa no app (perfil > Ferramentas profissionais/Anúncios > anúncio > Pausar). Destaque do AllGrupos é pagamento: só o dono faz.
+
+## 24/12/2026 — revisão do gestor
+(comparação com a revisão de 21/12)
+- Buscador (Supabase, 7 dias = desde o início): 32 visitas (era 24; direto 7, story 7, teste 5, whatsapp 3, alerta 3, app 3, site 2, canal 1, threads 1), 16 buscas (era 14), 2 cliques em loja (ML), 0 instalações, 0 alertas criados, 1 pedido (o mesmo). Desde 21/12: só 8 visitas, 2 buscas, 1 clique. O buscador está praticamente parado.
+- Buscas: tênis 4, porta copos 3, creatina 2, organizador 2, lava tênis + saco lava tênis 2, e 1 cada: sofá, sandália, acendedor. Todas têm produtos no catálogo, menos acendedor (0).
+- /grupo/ (tipo 'grupo'): 91 acessos em 7 dias (83 desde 21/12; 78 "direto").
+- Grupo 304721 (Afiliou, 17–24/12): 28 membros (era 9), +33 entradas, −9 saídas; desde 21/12 +23 / −3 — saídas caíram com o limite de 60/dia. Ofertas: 67 em 21/12, 58 em 22/12, 57 em 23/12, 10 hoje até 10h20 + 48 na fila para hoje (dentro de 60). 2 falhas (preço da mensagem diferente do da loja: tênis Kappa, robô aspirador). Fila abastecida (53), não completei.
+- Link de entrada (conjunto 63): 153 cliques em 7 dias (era 76) → conversão ~22% em entrada no 304721.
+- Cliques em ofertas (todos os grupos, 8 dias): 3 cliques para 781 ofertas = 0,34 por 100 mensagens (todos no ML; Shopee 126 e Amazon 62 envios, 0 cliques).
+- Outros destinos (todos autorizados pelo dono): canal 885211 (1 seguidor, 204 envios), Fitness 910624 (2 membros, 228 envios), Beleza 346826 (3 membros, 56) e Casa 346827 (2 membros, 55) — reativados pelo dono em 22/12. Posts no 304721: boas-vindas 19h (856), boas-vindas seg/qui 9h e "Aviso grupo fitness 18h" (1/dia, aprovado em 21/12). Nenhum aviso avulso do buscador. 304720: nada.
+- Workflow buscador.yml: 6 últimas rodadas com sucesso. Catálogo: Shopee 6.805, ML 1.023, Amazon 495. Páginas creatina e whey-protein já existem (próximo passo de 21/12 cumprido).
+- MUDANÇA: TEMAS + "saco para lavar tênis" (Lavanderia); página /buscar/saco-para-lavar-tenis/ gerada (178 páginas). Scripts do index.html conferidos com node.
+- LEITURA FRANCA: o grupo geral é o único destino que cresce; os grupos de nicho, o fitness e o canal somam 8 pessoas e recebem mais de 540 envios por semana sem nenhum clique — gastam o número (risco de bloqueio) sem retorno. Comissão da semana: perto de zero (3 cliques).
+- PRÓXIMO: dono decide se pausa nicho/fitness/canal. Na próxima revisão, ver se o buscador ganha visitas (hoje vive só de story) e conferir cliques por 100 mensagens no 304721.
