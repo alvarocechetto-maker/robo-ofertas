@@ -1,6 +1,6 @@
 {
- "titulo": "Quem se vinga, continua preso #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nQuem se vinga, continua preso.\n\n\"A melhor maneira de se vingar é não se tornar igual a eles.\" — Marco Aurélio, Meditações 6.6 (paráfrase)\n\n\"Não te deixes vencer do mal, mas vence o mal com o bem.\" — Romanos 12:21 (Almeida Corrigida Fiel)\n\nPrática para hoje: deixe uma ofensa sem resposta.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Ele já esqueceu. Você ainda não #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nEle já esqueceu. Você ainda não.\n\n\"A melhor maneira de se vingar é não se tornar igual a eles.\" — Marco Aurélio, Meditações 6.6 (paráfrase)\n\n\"Não te deixes vencer do mal, mas vence o mal com o bem.\" — Romanos 12:21 (Almeida Corrigida Fiel)\n\nPrática para hoje: deixe uma ofensa sem resposta.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "vingança",
@@ -13,12 +13,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "QUEM SE VINGA,",
-  "CONTINUA",
-  "PRESO"
+  "ELE JÁ",
+  "ESQUECEU.",
+  "VOCÊ AINDA NÃO."
  ],
  "cores": {
   "vermelho": [
+   "esqueceu",
+   "não",
    "preso",
    "vingança",
    "fogo",
@@ -33,7 +35,7 @@
  },
  "frases": [
   {
-   "fala": "Quem se vinga, continua preso."
+   "fala": "Ele já esqueceu. Você ainda não."
   },
   {
    "fala": "Vingança é fogo: queima primeiro quem acende."
@@ -73,5 +75,6 @@
   "mixkit:2168"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo",
+ "gancho_tam": 118
 }

@@ -1,6 +1,6 @@
 {
- "titulo": "Quem não se controla, é invadido #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nQuem não se controla, é invadido.\n\n\"Diante da imagem de um prazer prometido, cuide para não ser arrastado por ela; deixe o assunto esperar e dê a si mesmo um tempo.\" — Epicteto, Manual (Enchiridion) 34 (paráfrase)\n\n\"Como a cidade derrubada, sem muro, assim é o homem que não pode conter o seu espírito.\" — Provérbios 25:28 (Almeida Corrigida Fiel)\n\nPrática para hoje: antes de ceder a um impulso, espere dez minutos.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Você reage. Depois se arrepende #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nVocê reage. Depois se arrepende.\n\n\"Diante da imagem de um prazer prometido, cuide para não ser arrastado por ela; deixe o assunto esperar e dê a si mesmo um tempo.\" — Epicteto, Manual (Enchiridion) 34 (paráfrase)\n\n\"Como a cidade derrubada, sem muro, assim é o homem que não pode conter o seu espírito.\" — Provérbios 25:28 (Almeida Corrigida Fiel)\n\nPrática para hoje: antes de ceder a um impulso, espere dez minutos.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "autocontrole",
@@ -13,12 +13,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "QUEM NÃO",
-  "SE CONTROLA,",
-  "É INVADIDO"
+  "VOCÊ REAGE.",
+  "DEPOIS SE",
+  "ARREPENDE."
  ],
  "cores": {
   "vermelho": [
+   "reage",
+   "arrepende",
    "invadido",
    "impulso",
    "provocação",
@@ -33,7 +35,7 @@
  },
  "frases": [
   {
-   "fala": "Quem não se controla, é invadido."
+   "fala": "Você reage. Depois se arrepende."
   },
   {
    "fala": "Casa sem muro: qualquer um entra."
@@ -73,5 +75,6 @@
   "mixkit:1086"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo",
+ "gancho_tam": 118
 }

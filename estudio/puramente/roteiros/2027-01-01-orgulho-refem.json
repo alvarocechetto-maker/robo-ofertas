@@ -1,6 +1,6 @@
 {
- "titulo": "Seu orgulho faz você refém | Prisões invisíveis #6 #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nSeu orgulho faz você refém.\n\n\"É impossível alguém começar a aprender aquilo que pensa que já sabe.\" — Epicteto, Diatribes 2.17 (paráfrase)\n\n\"A soberba precede a ruína, e a altivez do espírito precede a queda.\" — Provérbios 16:18 (Almeida Corrigida Fiel)\n\nPrática para hoje: diga a alguém duas palavras: eu errei.\n\nInscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. Próxima prisão invisível: a preguiça.\n\nAssista também: Sua língua manda em você https://youtu.be/hfdAsQ8LjHY\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Você nunca pede desculpa. Isso tem nome | Prisões invisíveis #6 #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nVocê nunca pede desculpa. Isso tem nome.\n\n\"É impossível alguém começar a aprender aquilo que pensa que já sabe.\" — Epicteto, Diatribes 2.17 (paráfrase)\n\n\"A soberba precede a ruína, e a altivez do espírito precede a queda.\" — Provérbios 16:18 (Almeida Corrigida Fiel)\n\nPrática para hoje: diga a alguém duas palavras: eu errei.\n\nInscreva-se no PuraMente: isso incentiva o canal a trazer mais conteúdo. Próxima prisão invisível: a preguiça.\n\nAssista também: Sua língua manda em você https://youtu.be/hfdAsQ8LjHY\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "orgulho",
@@ -14,12 +14,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "SEU ORGULHO",
-  "FAZ VOCÊ",
-  "REFÉM"
+  "VOCÊ NUNCA",
+  "PEDE DESCULPA.",
+  "ISSO TEM NOME."
  ],
  "cores": {
   "vermelho": [
+   "nunca",
+   "nome",
    "orgulho",
    "refém",
    "quebra",
@@ -34,13 +36,13 @@
  },
  "frases": [
   {
-   "fala": "Seu orgulho faz você refém."
+   "fala": "Você nunca pede desculpa. Isso tem nome."
   },
   {
    "fala": "Orgulho é vidro: não dobra. Quebra."
   },
   {
-   "fala": "Você não pede desculpa, e chama isso de força."
+   "fala": "E ainda chama isso de força."
   },
   {
    "fala": "Epicteto: ninguém aprende o que acha que já sabe.",
@@ -77,6 +79,7 @@
   "mixkit:1081"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
- "ritmo": "+10%"
+ "status": "pausa",
+ "ritmo": "+10%",
+ "gancho_tam": 118
 }

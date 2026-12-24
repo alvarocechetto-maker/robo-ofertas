@@ -1,6 +1,6 @@
 {
- "titulo": "O dinheiro manda em você #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nO dinheiro manda em você.\n\n\"Na casa do sábio, as riquezas são escravas; na do tolo, são senhoras.\" — Sêneca, Sobre a vida feliz 26 (paráfrase)\n\n\"O rico domina sobre os pobres e o que toma emprestado é servo do que empresta.\" — Provérbios 22:7 (Almeida Corrigida Fiel)\n\nPrática para hoje: antes de comprar, pergunte: eu preciso, ou só quero?\n\nInscreva-se: isso incentiva o canal a trazer mais reflexões como esta.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Você trabalha pra pagar o que nem usa #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nVocê trabalha pra pagar o que nem usa.\n\n\"Na casa do sábio, as riquezas são escravas; na do tolo, são senhoras.\" — Sêneca, Sobre a vida feliz 26 (paráfrase)\n\n\"O rico domina sobre os pobres e o que toma emprestado é servo do que empresta.\" — Provérbios 22:7 (Almeida Corrigida Fiel)\n\nPrática para hoje: antes de comprar, pergunte: eu preciso, ou só quero?\n\nInscreva-se: isso incentiva o canal a trazer mais reflexões como esta.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "dinheiro",
@@ -13,12 +13,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "O DINHEIRO",
-  "MANDA",
-  "EM VOCÊ"
+  "VOCÊ TRABALHA",
+  "PRA PAGAR O",
+  "QUE NEM USA"
  ],
  "cores": {
   "vermelho": [
+   "trabalha",
+   "pagar",
    "dinheiro",
    "manda",
    "parcela",
@@ -32,13 +34,13 @@
  },
  "frases": [
   {
-   "fala": "O dinheiro manda em você."
+   "fala": "Você trabalha pra pagar o que nem usa."
   },
   {
    "fala": "A compra passou. A parcela ficou."
   },
   {
-   "fala": "Você acorda cedo para pagar o que já nem usa."
+   "fala": "O dinheiro virou seu patrão."
   },
   {
    "fala": "Sêneca: a riqueza é escrava na casa do sábio, e senhora na casa do tolo.",
@@ -76,5 +78,6 @@
   "mixkit:15169"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "novo",
+ "gancho_tam": 118
 }

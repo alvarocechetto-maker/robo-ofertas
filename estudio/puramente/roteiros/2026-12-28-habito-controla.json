@@ -1,6 +1,6 @@
 {
- "titulo": "Seu hábito controla você #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nSeu hábito controla você.\n\n\"Todo hábito se mantém e cresce pelas ações correspondentes; se você não quer ser irritado, não alimente o hábito.\" — Epicteto, Diatribes 2.18 (paráfrase)\n\n\"...a quem vos apresentardes por servos para lhe obedecer, sois servos daquele a quem obedeceis...\" — Romanos 6:16 (Almeida Corrigida Fiel, trecho)\n\nPrática para hoje: escolha um só hábito e diga não, uma vez.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Você não decide. Você repete #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nVocê não decide. Você repete.\n\n\"Todo hábito se mantém e cresce pelas ações correspondentes; se você não quer ser irritado, não alimente o hábito.\" — Epicteto, Diatribes 2.18 (paráfrase)\n\n\"...a quem vos apresentardes por servos para lhe obedecer, sois servos daquele a quem obedeceis...\" — Romanos 6:16 (Almeida Corrigida Fiel, trecho)\n\nPrática para hoje: escolha um só hábito e diga não, uma vez.\n\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem não domina a si mesmo vira escravo https://youtu.be/6PHS3PR1334\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "hábitos",
@@ -13,12 +13,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "SEU HÁBITO",
-  "CONTROLA",
-  "VOCÊ"
+  "VOCÊ NÃO",
+  "DECIDE.",
+  "VOCÊ REPETE."
  ],
  "cores": {
   "vermelho": [
+   "decide",
+   "repete",
    "obedece",
    "controla",
    "cai",
@@ -32,7 +34,7 @@
  },
  "frases": [
   {
-   "fala": "Seu hábito controla você."
+   "fala": "Você não decide. Você repete."
   },
   {
    "fala": "Todo dia, na mesma hora, você obedece."
@@ -72,5 +74,6 @@
   "mixkit:4852"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "pausa",
+ "gancho_tam": 118
 }

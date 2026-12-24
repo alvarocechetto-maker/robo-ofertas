@@ -1,6 +1,6 @@
 {
- "titulo": "O medo decide por você | Prisões invisíveis #4 #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nO medo decide por você.\n\n\"Não é a dor nem a morte que é terrível, mas o medo da dor e da morte.\" — Epicteto, Diatribes 2.1 (paráfrase)\n\n\"Porque Deus não nos deu o espírito de temor, mas de fortaleza, e de amor, e de moderação.\" — 2 Timóteo 1:7 (Almeida Corrigida Fiel)\n\nPrática para hoje: dê um passo pequeno na direção que assusta.\n\nPróxima prisão: o prazer fácil. Manda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "O medo já disse não por você | Prisões invisíveis #4 #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nO medo já disse não por você.\n\n\"Não é a dor nem a morte que é terrível, mas o medo da dor e da morte.\" — Epicteto, Diatribes 2.1 (paráfrase)\n\n\"Porque Deus não nos deu o espírito de temor, mas de fortaleza, e de amor, e de moderação.\" — 2 Timóteo 1:7 (Almeida Corrigida Fiel)\n\nPrática para hoje: dê um passo pequeno na direção que assusta.\n\nPróxima prisão: o prazer fácil. Manda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "medo",
@@ -14,13 +14,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "O MEDO",
-  "DECIDE",
+  "O MEDO JÁ",
+  "DISSE NÃO",
   "POR VOCÊ"
  ],
  "cores": {
   "vermelho": [
    "medo",
+   "não",
    "trancada",
    "terrível",
    "temor"
@@ -34,7 +35,7 @@
  },
  "frases": [
   {
-   "fala": "O medo decide por você."
+   "fala": "O medo já disse não por você."
   },
   {
    "fala": "A porta nem sempre está trancada."
@@ -74,6 +75,7 @@
   "mixkit:1183"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
- "ritmo": "+9%"
+ "status": "novo",
+ "ritmo": "+9%",
+ "gancho_tam": 118
 }

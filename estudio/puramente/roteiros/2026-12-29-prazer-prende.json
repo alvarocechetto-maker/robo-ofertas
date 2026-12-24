@@ -1,6 +1,6 @@
 {
- "titulo": "O prazer fácil prende você | Prisões invisíveis #5 #shorts #estoicismo",
- "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nO prazer fácil prende você.\n\n\"Se você faz algo bom com esforço, o esforço passa e o bem fica; se faz algo vergonhoso com prazer, o prazer passa e a vergonha fica.\" — Musônio Rufo, mestre de Epicteto, fragmento 51, em Aulo Gélio, Noites Áticas 16.1 (paráfrase)\n\n\"O que ama os prazeres padecerá necessidade...\" — Provérbios 21:17 (Almeida Corrigida Fiel, trecho)\n\nPrática para hoje: faça primeiro o que é difícil.\n\nPróxima prisão: o orgulho. Manda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "titulo": "Você chama de descanso. É fuga | Prisões invisíveis #5 #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nVocê chama de descanso. É fuga.\n\n\"Se você faz algo bom com esforço, o esforço passa e o bem fica; se faz algo vergonhoso com prazer, o prazer passa e a vergonha fica.\" — Musônio Rufo, mestre de Epicteto, fragmento 51, em Aulo Gélio, Noites Áticas 16.1 (paráfrase)\n\n\"O que ama os prazeres padecerá necessidade...\" — Provérbios 21:17 (Almeida Corrigida Fiel, trecho)\n\nPrática para hoje: faça primeiro o que é difícil.\n\nPróxima prisão: o orgulho. Manda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Você vive preso e nem percebe https://youtu.be/CHHTZdzP5O0\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
  "tags": [
   "estoicismo",
   "prazer imediato",
@@ -14,12 +14,14 @@
  ],
  "marca": "PURAMENTE",
  "gancho": [
-  "O PRAZER FÁCIL",
-  "PRENDE",
-  "VOCÊ"
+  "VOCÊ CHAMA",
+  "DE DESCANSO.",
+  "É FUGA."
  ],
  "cores": {
   "vermelho": [
+   "fuga",
+   "descanso",
    "prazer",
    "prende",
    "vazio",
@@ -34,7 +36,7 @@
  },
  "frases": [
   {
-   "fala": "O prazer fácil prende você."
+   "fala": "Você chama de descanso. É fuga."
   },
   {
    "fala": "Prazer fácil é faísca: brilha e some."
@@ -74,5 +76,6 @@
   "mixkit:4366"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado"
+ "status": "pausa",
+ "gancho_tam": 118
 }

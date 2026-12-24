@@ -9,7 +9,7 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
   "titulo": "Quem te irrita, te controla #shorts #estoicismo",
   "descricao": "...", "tags": ["..."],
   "marca": "PURAMENTE",
-  "gancho": ["QUEM TE", "IRRITA,", "TE CONTROLA"],          # aparece já no 1º quadro
+  "gancho": ["QUEM TE", "IRRITA,", "TE CONTROLA"],          # aparece já no 1º quadro ("gancho_tam": 118 = letra grande)
   "capa": ["QUEM TE IRRITA", "[TE CONTROLA]"],               # opcional: capa à parte, quadro limpo + palavras enormes ("capa_t": segundo do quadro)
   "cores": {"vermelho": ["irrita"], "dourado": ["paz", "controla"]},
   "frases": [                                                  # narração, na ordem
@@ -475,7 +475,9 @@ class Legendas:
         if self.r.get("aviso"):
             small(d, self.r["aviso"], 192, WHITE, 26)
         if t < self.hook_end:
-            draw_lines(d, self.gancho, 760, font(78, b"Black"), self.cor, 20, b"Black")
+            tam = self.r.get("gancho_tam", 78)  # gancho_tam: letra do gancho (ex.: 118 = gancho grande no 1º quadro)
+            y0 = 760 if tam == 78 else 900 - len(self.gancho) * (tam + 20) / 2
+            draw_lines(d, self.gancho, y0, font(tam, b"Black"), self.cor, 20, b"Black")
             return img
         for a, b, txt in self.rotulos:
             if a <= t < b:
