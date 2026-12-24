@@ -143,7 +143,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
 - Contador (corrigido em 16/12, porque 15/12 não publicou): 2ª = 18/12 (sem) FEITA · 3ª = 22/12 (COM chamada) FEITA · próxima = 1ª (sem; WhatsApp), tema MEDO (anunciado), título com "Prisões invisíveis #4".
 - ATUALIZADO (22/12, vale sobre a linha acima): #4 MEDO (25/12, 1ª) e #5 PRAZER FÁCIL (29/12, 2ª) FEITAS · próxima = 3ª (COM inscrição), tema ORGULHO (anunciado), "Prisões invisíveis #6".
-- ATUALIZADO (24/12): #6 ORGULHO (01/01/2027, 3ª, COM inscrição) FEITA (V54zV46C-uk). Contador recomeça: próxima = #7, 1ª (sem inscrição; WhatsApp), tema PREGUIÇA (anunciado no vídeo), "Prisões invisíveis #7", no próximo dia livre (02 e 03/01 são sáb/dom da outra tarefa; 04/01 seg também).
+- ATUALIZADO (24/12): #6 ORGULHO (01/01/2027, 3ª, COM inscrição) FEITA (Xsp8D8O4vRI; o V54zV46C-uk foi substituído). Contador recomeça: próxima = #7, 1ª (sem inscrição; WhatsApp), tema PREGUIÇA (anunciado no vídeo), "Prisões invisíveis #7", no próximo dia livre (02 e 03/01 são sáb/dom da outra tarefa; 04/01 seg também).
 
 ## Padrão do canal (análise de 11/12, aprovada pelo usuário: "faça o que for melhor")
 - Shorts do YouTube: SÓ cinematográfico (pessoa anônima de costas em cena real + gancho grande). Dados: cinematográficos 37–62% "continuaram assistindo" e +27 inscritos em 4 vídeos; páginas de texto 12–32% e +4 inscritos em 4 vídeos; preto e dourado no YouTube 15%. Preto e dourado fica só no TikTok.
