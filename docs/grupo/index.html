@@ -9,7 +9,7 @@
 <meta property="og:description" content="Grupo grátis de ofertas no WhatsApp: os melhores achados e cupons do dia.">
 <meta property="og:image" content="https://ofertas.achadosdogarimpo.com.br/img/story-buscador-ig.jpg">
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="2; url=https://afiliou.pro/g/achadosdogarimpo">
+<meta http-equiv="refresh" content="3; url=https://afiliou.pro/p/achadosdogarimpo?redirect=1&amp;utm_source=sem_js">
 <style>
 body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#128c4a;color:#fff;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:16px}
 a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight:800;padding:14px 24px;border-radius:30px;text-decoration:none}
@@ -18,20 +18,28 @@ a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight
 <body>
 <div>
 <p>Abrindo o grupo de ofertas no WhatsApp…</p>
-<a href="https://afiliou.pro/g/achadosdogarimpo">Entrar no grupo</a>
+<a id="ir" href="https://afiliou.pro/p/achadosdogarimpo?redirect=1&amp;utm_source=botao">Entrar no grupo</a>
 </div>
 <script>
-// conta de onde veio a pessoa (anúncio, instagram, threads...) e abre o grupo
+// conta de onde veio a pessoa (anúncio, instagram, threads...) e abre o grupo.
+// 25/12/2026: passa pela página 116 do Afiliou (link que entra sozinho), que liga a origem (utm_source) à entrada no grupo.
+// Para voltar ao caminho antigo: var G="https://afiliou.pro/g/achadosdogarimpo" e location.replace(G).
 (function(){
-  var G="https://afiliou.pro/g/achadosdogarimpo";
+  var G="https://afiliou.pro/p/achadosdogarimpo",u=new URLSearchParams(location.search),f="direto";
   try{
-    var u=new URLSearchParams(location.search);
-    var f=u.get("fonte")||u.get("utm_source")||(u.get("fbclid")?"meta":"")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"direto");
+    f=u.get("fonte")||u.get("utm_source")||(u.get("fbclid")?"meta":"")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"direto");
+  }catch(e){}
+  f=String(f).slice(0,40);
+  var d=new URLSearchParams({redirect:"1",utm_source:f});
+  ["utm_medium","utm_campaign","utm_content","utm_term","utm_id","fbclid","gclid","ttclid","campaign_id","adset_id","ad_id"].forEach(function(k){if(u.get(k))d.set(k,u.get(k))});
+  var L=G+"?"+d.toString();
+  document.getElementById("ir").href=L;
+  try{
     fetch("https://pprdajddyxsvywgfayjj.supabase.co/rest/v1/achados_eventos",{method:"POST",keepalive:true,
       headers:{apikey:"sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX",Authorization:"Bearer sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX","Content-Type":"application/json",Prefer:"return=minimal"},
-      body:JSON.stringify({tipo:"grupo",fonte:String(f).slice(0,40),termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):null})});
+      body:JSON.stringify({tipo:"grupo",fonte:f,termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):null})});
   }catch(e){}
-  setTimeout(function(){location.replace(G)},350);
+  setTimeout(function(){location.replace(L)},350);
 })();
 </script>
 </body>

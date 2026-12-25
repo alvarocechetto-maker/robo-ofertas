@@ -311,7 +311,7 @@ DEPARTAMENTOS = {
     "Casa e Cozinha": "🍳",
     "Beleza e Perfumes": "💄",
 }
-WHATSAPP = "https://ofertas.achadosdogarimpo.com.br/grupo/"
+WHATSAPP = "https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=guias"
 
 
 def gerar_indice(guias: list[dict], base: str) -> str:

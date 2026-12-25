@@ -184,3 +184,8 @@
 - bot/nomes.py: nome curto do produto (sem cortar com reticências) e números por extenso.
 - estudio/render_short.py: no canal achados a legenda ficou maior, abaixo do produto, com destaque na palavra falada, e o gancho foi para o alto. Os outros canais não mudam. Desligar em um roteiro: "legenda_estilo": "antiga".
 - Medir em 7 dias: alcance e tempo assistido dos Reels novos x antigos, e entradas no grupo 304721.
+
+## ORIGEM DAS ENTRADAS NO GRUPO (25/12/2026, aprovado pelo dono)
+- O endereço divulgado continua https://ofertas.achadosdogarimpo.com.br/grupo/ . Por dentro, docs/grupo/index.html passa pela página 116 do Afiliou (afiliou.pro/p/achadosdogarimpo, campanha 42) levando a origem em utm_source, para o Afiliou ligar cada entrada à origem. Nunca divulgar o link do Afiliou.
+- Todo link do grupo leva a origem no final: ?fonte=facebook (Reels da Página), grupos_facebook, threads, convite (mensagem encaminhada do WhatsApp), comentario, canal, links, buscador, guias, suplementos, anuncio (pago, com &utm_campaign=nome).
+- Ler: Afiliou read_pages account_conversions, groupBy utm_source (entradas, estimativa pelo horário) e Supabase achados_eventos tipo='grupo' (aberturas). Entradas de antes de 25/12 não têm origem.

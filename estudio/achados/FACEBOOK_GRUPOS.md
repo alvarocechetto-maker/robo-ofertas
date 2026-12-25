@@ -17,7 +17,7 @@ Postar SEMPRE como a página, nunca pelo perfil pessoal do dono. No máximo 1 po
 | Laguna Negócios | 5,6 mil | ler regras |
 | BAZAR ONLINE LAGUNA E REGIÃO... | 5,9 mil | ler regras |
 
-Post modelo (com imagem das ofertas; atualizado 25/12/2026: grupo de ofertas gerais, link próprio, sem faixa de preço): "Achados de hoje com preço conferido 🛒 3 opções: ... Preços vistos hoje, podem mudar. Quem quiser receber ofertas assim todo dia, tem grupo grátis no WhatsApp: https://ofertas.achadosdogarimpo.com.br/grupo/ (contém links de afiliado)". Nunca usar link com "afiliou". Nunca inventar experiência pessoal ou depoimento.
+Post modelo (com imagem das ofertas; atualizado 25/12/2026: grupo de ofertas gerais, link próprio, sem faixa de preço): "Achados de hoje com preço conferido 🛒 3 opções: ... Preços vistos hoje, podem mudar. Quem quiser receber ofertas assim todo dia, tem grupo grátis no WhatsApp: https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=grupos_facebook (contém links de afiliado)". Nunca usar link com "afiliou". Nunca inventar experiência pessoal ou depoimento.
 
 ## Grupos nacionais (entrou em 19/12/2026, 00h)
 Achadinhos da Shopee (público já procura ofertas; ler regras: muitos aceitam link de afiliado):
