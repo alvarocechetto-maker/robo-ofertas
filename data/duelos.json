@@ -34,5 +34,23 @@
       "docs/duelos/mixer-philco-pmx1000-20261223_story.jpg",
       "docs/duelos/mixer-philco-pmx1000-20261223_feed.jpg"
     ]
+  },
+  {
+    "data": "2026-12-25",
+    "id": "aparador-philips-oneblade-qp2724-20261225",
+    "produto": "Aparador Philips OneBlade QP2724/10",
+    "shopee": 168.9,
+    "ml": 197.69,
+    "vencedor": "shopee",
+    "diferenca": 28.79,
+    "links": {
+      "shopee": "https://shopee.com.br/product/1541325700/22194956841",
+      "ml": "https://www.mercadolivre.com.br/p/MLB23914711?pdp_filters=item_id:MLB7144977074",
+      "afiliado_vencedor": "https://afiliou.pro/produto/28mns4XyFY"
+    },
+    "imagens": [
+      "docs/duelos/aparador-philips-oneblade-qp2724-20261225_story.jpg",
+      "docs/duelos/aparador-philips-oneblade-qp2724-20261225_feed.jpg"
+    ]
   }
 ]
