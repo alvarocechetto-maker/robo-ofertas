@@ -2,10 +2,10 @@ name: Reels do Facebook (chamada para o grupo de WhatsApp)
 
 on:
   schedule:
-    # 24/12/2026: 4 Reels por dia no Facebook. Gera às 9h40, 14h10, 17h40 e 21h40 (Brasília);
+    # 24/12/2026: 4 Reels por dia no Facebook. Gera às 9h40, 13h40, 17h40 e 21h40 (Brasília);
     # a tarefa do Claude publica uns 25 min depois pelo Windsor.
     - cron: "40 12 * * *"
-    - cron: "10 17 * * *"
+    - cron: "40 16 * * *"
     - cron: "40 20 * * *"
     - cron: "40 0 * * *"
   workflow_dispatch:
