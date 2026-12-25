@@ -9,6 +9,16 @@ Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no 
 - Rascunhos vazios (0 s) de um envio interrompido, NÃO são vídeos válidos: Z1bB1zW0Mbw, Fjap8koPeJ0, XwxfF2xOh1s, ntrduiKxbf4, fY8hynm-CyY.
 - yt-upload: enviar UM vídeo por vez e esperar "enviado"; vários juntos estouram a memória da função.
 
+## PEDIDO DO DONO (25/12) — PEDIR INSCRIÇÃO EM TODOS OS VÍDEOS (vale ACIMA de AJUSTES DA SEMANA e dos contadores "a cada 3")
+Pedido: "Começar a solicitar inscrição no canal em todos os perfis".
+1. TODO Short novo (tarefa seg/qui/sáb/dom e série "Prisões invisíveis"), no YouTube e no TikTok, termina pedindo inscrição. Os contadores "a cada 3" estão SUSPENSOS.
+2. Fala final (uma só chamada, variando as palavras): pedido de inscrição + motivo. Ex.: "Inscreva-se no PuraMente: isso incentiva o canal a trazer mais reflexões como esta." · "Se inscreve: tem reflexão nova quase todo dia." Na série: "Próxima prisão: <tema>. Se inscreve pra não perder."
+3. Tela final: cta {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo"}.
+4. Não pedir também comentário ou compartilhamento na fala (um único pedido no final). O "Manda no WhatsApp pra quem precisa ouvir isso" fica só como linha da descrição, depois da linha "🔔 Inscreva-se no PuraMente: isso incentiva o canal a trazer mais reflexões como esta."
+5. Vídeo longo: o fechamento (P6) já pede inscrição; manter.
+6. Os 14 Shorts já programados de 24/12 a 10/01 ficam como estão (3 já pedem inscrição: 26/12, 30/12 e um de janeiro). A regra vale a partir do próximo Short produzido.
+7. Medir em 18/01/2027: inscritos por 1.000 views engajadas dos Shorts com inscrição em todos x a média de 24/12–10/01.
+
 ## PEDIDO DO DONO (24/12) — GANCHOS FRACOS: vale ACIMA de AJUSTES DA SEMANA no que for gancho
 O dono achou fracos os ganchos da fórmula "X manda/domina/decide por você" (ex.: "Sua culpa ainda domina você").
 1. A 1ª frase (falada, no 1º quadro e no título) é uma frase CONCRETA que a pessoa reconhece na própria vida, com tensão ou contradição, de 4 a 8 palavras. Ex.: "Ele já esqueceu. Você ainda não." · "Você reage. Depois se arrepende." · "Você não decide. Você repete." · "Deus perdoou. Você não."
@@ -53,7 +63,7 @@ Situação: semana 14–19/12 = 1.423 views, 2 compartilhamentos e +8 inscritos,
 3. DURAÇÃO E CENAS (ajustado): texto de 25 a 30 s (antes 25–35), com 6 a 8 clipes. A 2ª cena entra antes de 4,5 s. Citação antes da metade e uma frase por cena.
    Dado: os 3 de 34–36 s perderam metade do público em 15 s (retenção 0,28–0,48 na metade). "Quem não domina" (32 s) e "Quem te irrita" (29 s) mantinham 0,58–0,61. A regra de 8–9 clipes, sozinha, não melhorou: retenção relativa de 0,19 a 0,45, contra 0,50 dos vencedores de 4 clipes.
 4. ANTI-REPETIÇÃO (mantido): nunca repetir clipe de clipes_usados.txt e variar o filósofo e a estrutura da 1ª frase em relação ao Short anterior.
-5. CHAMADA (mantida, em observação): "Manda no WhatsApp pra quem precisa ouvir isso" quando não for a vez da inscrição. Os 4 Shorts de 17 a 20/12 tiveram 0 compartilhamentos, mas com menos de 400 views cada isso ainda não prova nada (a base é de 4 por 1.000). Reavaliar em 29/12.
+5. CHAMADA: SUBSTITUÍDA pelo pedido do dono de 25/12 (inscrição em todo Short; ver seção no topo). WhatsApp só na descrição.
 6. UM SHORT POR DIA e POSTAGEM pelo NOSSO APP (mantidos): YouTube pelo nosso app primeiro (estudio/COMO_FUNCIONA.md, seção 3A). O vidIQ é só reserva. Nunca enviar o mesmo vídeo pelos dois. Datas de 23 a 30/12 já estão ocupadas (ver "SHORTS DE AUTOCONTROLE 24–30/12" e o livro em 23/12): não criar Short novo nelas.
 7. TÍTULO: gancho + "#shorts #estoicismo" (mantido). A busca é ~3% das views e quase toda de termos sem relação ("henrique e juliano", "bts"). Só "estoicismo" (16 views) se repete.
 
@@ -142,6 +152,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Roteiro "Ouça mais, fale menos": criada versão "Roteiro - Ouca mais fale menos (com inscricao).txt" com o Bloco 8 (07:39) trocado por chamada de inscrição + sininho + like + comentário + compartilhar, e o fechamento usando "inscreva-se" no lugar de "siga a página". Nova arte "inscreva_curta_comente_compartilhe.png" (1920x1080 transparente, terço inferior). O mp4 do vídeo longo (SEM_NARRACAO) não está na pasta; a montagem final continua no CapCut.
 
 ## Chamada de inscrição (a cada 3) — pedido do usuário em 10/12
+- SUSPENSO em 25/12 pelo dono: agora TODO Short pede inscrição (ver "PEDIDO DO DONO (25/12)" no topo). O contador abaixo fica só como histórico.
 - Regra: em 1 de cada 3 execuções desta tarefa, os dois vídeos terminam pedindo inscrição (YouTube "INSCREVA-SE") / follow (TikTok "SIGA O PERFIL"); nas outras 2, só a chamada para comentar.
 - Contador: execução 1 = 10/12 19:00 (comparação), SEM chamada.
 - 12/12 não publicou (sem saldo). 2ª = dom 13/12 (Raiva, SEM chamada) — feita.
@@ -152,6 +163,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 - Motivo do pedido (usuário, 10/12): sempre dizer que a inscrição/o follow incentiva o canal a postar mais conteúdo (ex.: "inscreva-se e siga o PuraMente: isso incentiva o canal a trazer mais reflexões como esta"; tela: "INSCREVA-SE" / "SIGA O PERFIL" + linha pequena "e incentive mais conteúdo").
 
 ## Chamada de inscrição — série prisões invisíveis (a cada 3)
+- SUSPENSO em 25/12 pelo dono: agora TODO Short pede inscrição (ver "PEDIDO DO DONO (25/12)" no topo). O contador abaixo fica só como histórico.
 - Tarefa separada (só YouTube, a cada 3 dias, 19:00). Mesmo motivo acima.
 - Contador (corrigido em 16/12, porque 15/12 não publicou): 2ª = 18/12 (sem) FEITA · 3ª = 22/12 (COM chamada) FEITA · próxima = 1ª (sem; WhatsApp), tema MEDO (anunciado), título com "Prisões invisíveis #4".
 - ATUALIZADO (22/12, vale sobre a linha acima): #4 MEDO (25/12, 1ª) e #5 PRAZER FÁCIL (29/12, 2ª) FEITAS · próxima = 3ª (COM inscrição), tema ORGULHO (anunciado), "Prisões invisíveis #6".

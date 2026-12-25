@@ -80,3 +80,5 @@ Referência: "Quem não domina" e "Quem te irrita" tinham 36–37% de quem parou
 - CTR (yt_reach_daily) e conexão do TikTok.
 
 **22/12 ~19:40, depois do resumo:** o dono respondeu "Pode fazer". Enviados pelo nosso app, um por vez e todos com status "enviado": 24/12 yjY9g39-20U · 26/12 UODaoaF3Bn4 · 28/12 JswNGOXi5_s · 29/12 7KgkU-eQ0uA. A semana de 23 a 30/12 está completa. Próximo tema da série: orgulho (#6).
+
+**25/12, pedido do dono: "Começar a solicitar inscrição no canal em todos os perfis".** Regra nova no topo do ESTADO.md: todo Short novo, no YouTube e no TikTok, termina pedindo inscrição (fala + INSCREVA-SE/SIGA O PERFIL); os contadores "a cada 3" ficaram suspensos; o WhatsApp passou só para a descrição. Os prompts das tarefas de Shorts seg/qui/sáb/dom (trig_017BQpFXGFkgsLeEV3PWyPpG) e da série (trig_016ts7u9mTJ946EfHXxKL7Xr) foram ajustados só no trecho da chamada. A tarefa de posts da aba Posts não foi alterada: ela precisa do computador do dono, e os posts chegam a quem já é inscrito. Os 14 Shorts já programados até 10/01 não mudam. Medir em 18/01/2027.
