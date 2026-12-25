@@ -80,7 +80,7 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 ### Shorts feitos na nuvem
 | Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
 |---|---|---|---|---|---|---|
-| 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | não. Usar em sáb 26/12 |
+| 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | ENVIADO: programado no Metricool em 25/12 para sáb 26/12 19:00 (post 485535627; legenda convida a seguir) |
 | 30/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
 | 31/12 18:00 (programado) | Champanhe: máscara de ferro (como é feito) | Pra fazer champanhe, usavam máscara de ferro | 32 s | https://daily.jstor.org/terroir-terror-the-1911-champagne-riots | https://youtube.com/shorts/pxJV1tTdtiw (nosso app) | NÃO USAR (bebida alcoólica) |
 | 01/01/2027 18:00 (programado) | Onda de melaço (era 24/12; NESSE DIA NÃO PRODUZIR OUTRO SHORT) | Uma onda gigante de melaço destruiu parte de uma cidade | - | - | https://youtube.com/shorts/vnFqwlTTGaE | NÃO USAR (sem arquivo na nuvem) |
