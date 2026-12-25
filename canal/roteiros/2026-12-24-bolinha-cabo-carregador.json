@@ -14,8 +14,8 @@
  "cenas": [
   {
    "texto": "Essa bolinha no cabo não é enfeite. É um filtro que impede o cabo de virar antena.",
-   "busca": "ferrite bead on cable",
-   "arquivo": "File:Ferrite bead.jpg"
+   "busca": "usb cable ferrite",
+   "arquivo": "File:Cable end.JPG"
   },
   {
    "texto": "Sem ela, o cabo espalha ruído elétrico do aparelho e capta interferência de fora.",
@@ -39,8 +39,8 @@
   },
   {
    "texto": "O seu cabo tem? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
-   "busca": "usb cable ferrite",
-   "arquivo": "File:Cable end.JPG"
+   "busca": "ferrite bead on cable",
+   "arquivo": "File:Ferrite bead.jpg"
   }
  ],
  "status": "novo"
