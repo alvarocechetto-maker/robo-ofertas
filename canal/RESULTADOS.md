@@ -13,15 +13,16 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 | 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.238 | 15 | 0 | 52,9% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
 | 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.216 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
 | 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.172 | 13 | 2 | 45,9% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 402 | 2 | 0 | 46,7% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.238 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
-| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | 6 cenas; layout antigo; não entrou no feed (4 views em 3 dias) |
-| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.187 | 10 | 0 | 47,9% | 2 | 1,7 | 5 cenas; 1º com foto em tela cheia; engajadas 43% |
-| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | 828 | 7 | 0 | 39,3% | 0 | 0 | 6 cenas; tela cheia; engajadas **32%**, a pior do canal |
-| 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | 1.050 | 8 | 0 | n/d | n/d | — | 5 cenas; abre com o close da tecla 5; 1.050 views no 1º dia; análise sai amanhã |
-| 24/12 | Por que tem bola laranja no fio de alta tensão? 🟠 (wTZNV5zYWUo) | 35 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; abre com a bola laranja em close |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 403 | 2 | 0 | 46,7% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.237 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | Não distribuído (0 views do feed); refeito como Ep. 6, na fila |
+| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.199 | 10 | 0 | 48,1% | 2 | 1,7 | 5 cenas; 1º com foto em tela cheia; engajadas 43% |
+| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | 853 | 7 | 0 | 38,5% | 0 | 0 | 6 cenas; tela cheia; engajadas 34%, a pior do canal |
+| 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | 1.218 | 10 | 0 | **54,8%** | 1 | 0,8 | 5 cenas; tela cheia; abre com o close da tecla 5; engajadas **52%** |
+| 24/12 | Por que tem bola laranja no fio de alta tensão? 🟠 (wTZNV5zYWUo) | 35 s | 1.235 | **20** | 0 | n/d | n/d | — | 6 cenas; abre com a bola em close; 1.235 views e 1,6% de curtidas no 1º dia, o melhor 1º dia do canal |
+| 25/12 | Essas bolinhas no piso amarelo NÃO são enfeite 🦯 \| Ep. 4 (riRph3OouNw) | 29 s | — | — | — | — | — | — | Publicado hoje; 5 cenas; abre com o close das bolinhas |
 
-Inscritos do canal (24/12): 7 no contador do canal, 8 ganhos somando os vídeos · views totais: 9.269 · 10 vídeos antes de hoje
+Inscritos do canal (25/12): 8 no contador · views totais: 10.710 · 11 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -149,3 +150,13 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Cabo (Ep. 1) resolvido sem o dono: o Windsor mostra o vídeo público, sem restrição, vertical, mas com **0 views do feed de Shorts** (os outros têm mais de 90% das views de lá). O YouTube não o distribuiu. O original fica no ar; o tema foi refeito como "Essa bolinha no cabo do carregador NÃO é enfeite 🔌 | Ep. 6" (2026-12-24-bolinha-cabo-carregador), com 2ª frase que já explica, abertura nova em close (bolinha no cabo USB), tela cheia, 31 s. Renderizado e conferido; entra no fim da fila (depois do lápis).
 - Regra nova (dono, 24/12): autonomia total, sem pedir nada ao dono. Vídeo com menos de 50 views e 0 views do feed em 48 h é refeito uma vez como roteiro novo.
 - Fila depois de hoje: piso tátil, bolsinho, lápis, bolinha no cabo (4).
+
+## Aprendizados (atualizado 25/12)
+- Tela cheia, 3ª leitura: o teclado (23/12) teve 52% de views engajadas (496 de 953) e 54,8% assistido, a 2ª melhor retenção do canal depois do quadril. Média dos 3 de tela cheia: setinha 43%, micro-ondas 34%, teclado 52% = ~43%, igual aos 6 primeiros com foto em faixa (~43%). A tela cheia não mudou a média; o que mudou o teclado foi a abertura com o detalhe em close (tecla 5) e a 2ª frase que já explica.
+- Teste 5 x 6 cenas: 5 cenas = bueiro 43%, setinha 48%, teclado 55% (média 49%); 6 cenas = quadril 71%, pneu 46%, avião 47%, micro-ondas 39% (média 51%, ou 44% sem o quadril). Os 5 cenas vão ganhando nos três mais recentes; mais um dado (piso tátil, hoje, 5 cenas) e a fila decide. Até lá, segue alternando.
+- Bola laranja no fio (24/12): 1.235 views e 20 curtidas (1,6%) no 1º dia, o melhor 1º dia do canal em curtidas. Abriu com o detalhe grande, como o teclado.
+- Série "NÃO é enfeite": setinha 1.199, teclado 1.218 views; empata com os "Por que" em views e tem retenção melhor nos dois últimos.
+- Inscritos: 8 no contador (+1). ~0,7 por mil views. Fase 1 ainda.
+- Comentários: nenhum novo; o do pneu já foi respondido.
+- Abertura do piso tátil (regra de 20/12): o 1º quadro mostrava o piso amarelo de longe, com as bolinhas pequenas. Troquei as fotos das cenas 1 e 3: abre agora com o close das bolinhas (Taylor Street, San Jose) e a cena 3 usa o piso inteiro na esquina. Renderizado de novo e conferido antes de publicar.
+- Sem roteiros novos hoje: depois do piso ficam 3 prontos (bolsinho, lápis, bolinha no cabo), acima da meta de 2.
