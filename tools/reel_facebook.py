@@ -60,6 +60,8 @@ def main():
         o["desconto"] = a.desconto
     destino = PASTA / f"{a.codigo}.mp4"
     reel.gerar(o, a.codigo, "Achados do Garimpo", destino, imagem.baixar_foto(o["imagem"]), chamada="whatsapp")
+    reel.gerar(o, a.codigo, '', PASTA / 't_story.mp4', imagem.baixar_foto(o['imagem']), chamada='story')
+    reel.story_foto(o, a.codigo, PASTA / 't_story.jpg', imagem.baixar_foto(o['imagem']))
     antigos = sorted(PASTA.glob("*.mp4"), key=lambda f: f.stat().st_mtime)[:-20]
     for f in antigos:
         f.unlink()
