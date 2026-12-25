@@ -51,6 +51,7 @@ select net.http_post(
 4. Consultar agenda ou trocar capa de vídeo já enviado: mesma chamada para `functions/v1/yt-ajuste` com body
    `{"channel_id": "<ID>", "consultar": ["<video_id>"]}` (devolve privacidade e publishAt) ou
    `{"channel_id": "<ID>", "capas": [{"id": "<video_id>", "url": "<jpg público até 2 MB>"}]}`. Resposta em net._http_response.
+   SEMPRE reaplique a capa assim ~5 min depois de cada envio de Short: a capa mandada no envio às vezes não pega e a grade do canal mostra um quadro qualquer (visto em 25/12/2026).
 5. Dar permissão a um canal (só o dono): https://pprdajddyxsvywgfayjj.supabase.co/functions/v1/yt-oauth?publicar=1
 
 ### 3B. Reserva: vidIQ

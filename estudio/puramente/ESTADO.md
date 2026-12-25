@@ -13,6 +13,7 @@ Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no 
 Modelo aprovado por ele: "Você reage. Depois se arrepende." (uED0TFDvWBY).
 1. Gancho e capa: 3 linhas curtas, frase concreta com virada (ação → consequência), letra enorme (gancho_tam 118 ou mais), BRANCO com 2 palavras-chave em VERMELHO. Sem dourado no gancho (dourado só na marca PURAMENTE). Cena do próprio vídeo, escurecida. Sem versículo nem autor na capa.
 2. 25/12: capas dos 27 vídeos públicos anteriores refeitas nesse estilo. Textos em estudio/puramente/capas/ganchos.json, gerador em capas/gerar.py; as capas de antes estão em capas/<id>_atual.jpg (vídeos até 14/12, 17/12 longo e 23/12) e saida/*_capa.jpg (17 a 22/12). Os Shorts programados até 10/01 já estavam no estilo. Títulos não mudaram.
+4. FALHA ACHADA: a capa mandada junto com o envio (thumbnail_url) nem sempre pega no Short. "Você reage" aparecia na grade do canal com um quadro qualquer ("ESPERE UM POUCO"). Em 25/12 as capas dela e dos 13 programados (25/12 a 10/01) foram reaplicadas pelo yt-ajuste (todas ok). OBRIGATÓRIO em todo Short novo: 5 min depois do envio, reaplicar a capa com yt-ajuste "capas" (ver COMO_FUNCIONA 3A).
 3. Medir em 08/01/2027: views desses 27 vídeos nos 14 dias depois x 14 dias antes (só 25/12 em diante). Capa pesa pouco em Short: ~95% das views vêm do feed, que mostra o 1º quadro do vídeo e não a capa.
 
 ## PEDIDO DO DONO (25/12) — PEDIR INSCRIÇÃO EM TODOS OS VÍDEOS (vale ACIMA de AJUSTES DA SEMANA e dos contadores "a cada 3")
