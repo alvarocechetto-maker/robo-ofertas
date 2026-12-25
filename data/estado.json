@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 101,
+  "proximo_codigo": 102,
   "ofertas": [
+    {
+      "id": "58251018431",
+      "nome": "Palmilha Ortopédica Anatômica em Gel Anti Impacto e Absorção Para Esporão E Dores do Pé",
+      "preco": 11.99,
+      "preco_original": 26.07,
+      "desconto": 54,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mikhqdkx8mbl25",
+      "link": "https://s.shopee.com.br/8Ks7SY6VE9",
+      "vendas": 7043,
+      "nota": 4.9,
+      "loja": "MARCOZERO ",
+      "tema": "palmilha ortopédica",
+      "codigo": 101,
+      "data": "2026-12-25T01:13:30"
+    },
     {
       "id": "58256456097",
       "nome": "Percarbonato De Sódio 100% Puro Tira Manchas Dificeis Roupas Brancas e Coloridas AlvejaPro Oficial",
@@ -1573,5 +1588,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-23"
+  "ultimo_carrossel": "2026-12-24"
 }
