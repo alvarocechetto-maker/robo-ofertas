@@ -80,10 +80,19 @@ def tem_instagram() -> bool:
 
 def enviar_midia(url: str, nome: str) -> str:
     """Buffer baixa o arquivo da URL pública e devolve o id do asset."""
-    r = requests.post(UPLOAD_URL, headers=_h(),
-                      json={"url": url, "metadata": {"name": nome, "organizationId": organizacao()}}, timeout=120)
-    if r.status_code not in (200, 201, 202):
-        raise ErroBuffer(f"Upload recusado ({r.status_code}): {r.text[:200]}")
+    # 25/12/2026: o Buffer às vezes não alcança o arquivo recém-publicado (502 "could not fetch"). Nada foi criado nesse
+    # caso, então é seguro tentar de novo; nas últimas tentativas usa o mesmo arquivo direto do GitHub.
+    site = "https://ofertas.achadosdogarimpo.com.br/"
+    direto = url.replace(site, "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/docs/")
+    for n, (u, espera) in enumerate(((url, 30), (url, 45), (direto, 30), (direto, 0))):
+        r = requests.post(UPLOAD_URL, headers=_h(),
+                          json={"url": u, "metadata": {"name": nome, "organizationId": organizacao()}}, timeout=120)
+        if r.status_code in (200, 201, 202):
+            break
+        if r.status_code < 500 or not espera:
+            raise ErroBuffer(f"Upload recusado ({r.status_code}): {r.text[:200]}")
+        print(f"Buffer não baixou {nome} (tentativa {n + 1}, {r.status_code}); tentando de novo em {espera} s")
+        time.sleep(espera)
     j = r.json()
     asset = j.get("asset") or j
     if not asset.get("id"):
