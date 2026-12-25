@@ -280,3 +280,76 @@ def tapar_furo(c,k,t,d):
             rr(c,x-170,980,340,280,26,BR,ESC,9);rr(c,x-185,950,370,56,20,CZ2,ESC,7);txt(c,a,x,1105,58,ESC,"c");txt(c,b,x,1170,58,ESC,"c");(certo if ok else errado)(c,x+140,1250,66,ease(t,.3+ok*.5,.6+ok*.5))
     elif k=="fim":
         w();[brilho(c,x,y,52,t) for x,y in((350,700),(700,640),(790,900),(300,980))];certo(c,540,830,120);c.save();c.translate(540,1130);c.rotate(.1*sin(t*4));circ(c,-110,0,62,None,AM,30);linha(c,[(-45,0),(150,0)],AM,30);linha(c,[(90,0),(90,50)],AM,26);linha(c,[(145,0),(145,60)],AM,26);c.restore()
+# ------------------------------------------------ MOFO (30/12)
+import random as _rd
+_R=_rd.Random(7);_MF=[]
+for _i in range(260):
+    _cx,_cy=_R.choice([(250,600),(820,580),(560,640),(300,980),(760,1010)])
+    _MF.append((_cx+_R.gauss(0,120),_cy+_R.gauss(0,95),_R.uniform(8,30),_R.random()))
+_MF=[m for m in _MF if 140<m[0]<940 and 530<m[1]<1290]
+def _sujo(x,lim): return x>130+840*lim
+def _mofo(c,limpo=0,fade=0,mol=1.0,sp=None):
+    rr(c,110,500,860,820,10,PAR,ESC,8)
+    for x,y,r,q in _MF:
+        if not _sujo(x,limpo): continue
+        a=(.55+.4*q)*(1-fade)*mol
+        if a<=0.02: continue
+        circ(c,x,y,r*1.9,(.35,.38,.25,a*.12))
+        circ(c,x,y,r*.75*(1-.3*fade),(.06+.08*q,.08+.06*q,.06,a*.85))
+        circ(c,x+r*.5,y-r*.3,r*.35,(.02,.03,.02,a*.7))
+    if 0<limpo<1:
+        x=130+840*limpo;[brilho(c,x-60-i*90,620+i*170,30,i) for i in range(4)]
+def _esponja(c,x,y,a=0):
+    c.save();c.translate(x,y);c.rotate(a);rr(c,-120,-70,240,140,26,AM,ESC,7);rr(c,-120,30,240,40,12,VD,ESC,6);c.restore()
+def _spray(c,x,y,s=1,jato=0,t=0):
+    c.save();c.translate(x,y);c.scale(s,s)
+    rr(c,-80,0,160,300,40,AZ,ESC,7);rr(c,-40,-60,80,70,10,BR,ESC,6);poli(c,[(-40,-60),(-40,-110),(-150,-110),(-150,-80),(-40,-70)],BR,ESC,6)
+    linha(c,[(30,-50),(70,20)],CZ3,14);rr(c,-60,110,120,120,14,BR);txt(c,"MIX",0,190,44,ESC,"c")
+    if jato: [circ(c,-170-((t*500+i*37)%300),-95+((i*53)%90)-45,6+i%3*3,(*AZ,.8)) for i in range(16)]
+    c.restore()
+def _frasco(c,x,y,a,b,k,tk=ESC):
+    rr(c,x-110,y,220,330,30,k,ESC,8);rr(c,x-45,y-60,90,70,10,CZ2,ESC,6);rr(c,x-95,y+90,190,150,16,BR);txt(c,a,x,y+155,36,tk,"c");txt(c,b,x,y+205,36,tk,"c")
+def _luva(c,x,y,s=1):
+    c.save();c.translate(x,y);c.scale(s,s);k=hx("7E57C2")
+    for i,dx in enumerate((-60,-20,20,60)): rr(c,dx-18,-150+abs(i-1.5)*14,36,140,18,k,ESC,5)
+    c.save();c.translate(-80,-30);c.rotate(-.7);rr(c,-18,-80,36,110,18,k,ESC,5);c.restore()
+    rr(c,-82,-40,164,170,40,k,ESC,6);rr(c,-70,120,140,80,14,hx("5E35B1"),ESC,5);c.restore()
+def _janela(c,x,y,ab=0,t=0):
+    rr(c,x,y,300,380,12,BR,ESC,8);rr(c,x+16,y+16,268,348,6,hx("BDE7F7"))
+    circ(c,x+220,y+90,40,AM);rr(c,x+16+130*ab,y+16,138,348,6,(1,1,1,.55),ESC,5)
+    if ab>.5: [linha(c,[(x+310+((t*220+i*60)%180),y+90+i*70),(x+380+((t*220+i*60)%180),y+90+i*70)],BR,8) for i in range(4)]
+def tirar_mofo(c,k,t,d):
+    if k=="abre":
+        p=ease(t,.5,d*.85);_mofo(c,p);_esponja(c,130+840*p,800+120*sin(t*7),.2*sin(t*5))
+    elif k=="1":
+        _mofo(c);_janela(c,150,560,ease(t,.2,d*.5),t)
+        a=ease(t,d*.35,d*.6);b=ease(t,d*.55,d*.8)
+        if a>0: _luva(c,700,880,.9*a)
+        if b>0:
+            c.save();c.translate(700,1150);c.scale(b,b);rr(c,-110,-60,220,120,50,hx("E3F2FD"),AZ2,7);linha(c,[(-110,-20),(-160,-50)],BR,8);linha(c,[(110,-20),(160,-50)],BR,8);c.restore()
+            pill(c,"LUVAS E MÁSCARA",540,1300,AM,ESC,40)
+    elif k=="2":
+        rr(c,110,500,860,820,10,(1,1,1,.12))
+        _frasco(c,280,620,"ÁGUA","SANITÁRIA",BR);_frasco(c,800,620,"ÁGUA","",AZ)
+        p=ease(t,.3,d*.7);_spray(c,540,900+40*(1-p),.8)
+        seta(c,330,1000,440,1060);seta(c,750,1000,640,1060)
+        if t>d*.45: pill(c,"VEJA O RÓTULO",540,1290,VM,BR,40)
+    elif k=="3":
+        _mofo(c,0,0,1);_spray(c,880,800,.75,1,t);relogio(c,280,1150,120,min(1,t/(d*.85)))
+        pill(c,"10 MIN",280,1330,AM,ESC,40)
+    elif k=="4":
+        p=ease(t,.1,d*.8);_mofo(c,p);x=130+840*p;_esponja(c,x,760+180*sin(t*6),.25*sin(t*5))
+        if p>.55: rr(c,x-480,1100,220,150,20,hx("90CAF9"),ESC,6);txt(c,"PANO",x-370,1190,40,ESC,"c")
+    elif k=="!":
+        _frasco(c,250,640,"ÁGUA","SANITÁRIA",BR);_frasco(c,830,640,"VINAGRE","",hx("FFF59D"))
+        txt(c,"+",540,860,200,BR,"c");errado(c,540,1180,110,ease(t,.3,.7))
+        for i in range(6):
+            q=((t*.6+i/6)%1);circ(c,540+(i-2.5)*80+30*sin(t*2+i),560-q*200,40+30*q,(.75,.9,.45,.5*(1-q)))
+    elif k=="5":
+        _mofo(c,1);_janela(c,150,560,1,t)
+        [brilho(c,x,y,46,t) for x,y in((620,650),(820,760),(560,960))]
+        if t>d*.45:
+            linha(c,[(900,520),(950,520)],AZ2,10);[gota(c,920,640+((t*200+i*90)%400),16,AZ2) for i in range(3)]
+            pill(c,"VOLTOU? ACHE A UMIDADE",540,1300,VM,BR,36)
+    elif k=="fim":
+        _mofo(c,1);[brilho(c,x,y,52,t) for x,y in((350,700),(700,640),(790,900),(300,980))];certo(c,540,830,120)
