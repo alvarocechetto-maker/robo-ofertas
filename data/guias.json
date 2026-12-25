@@ -9,21 +9,9 @@
         "desconto": 16,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mudi8zi45c034a",
         "link": "https://s.shopee.com.br/AKdAe3r6QX",
-        "vendas": 16752,
+        "vendas": 16587,
         "nota": 4.9,
         "loja": "Britânia Oficial"
-      },
-      {
-        "id": "57205646686",
-        "nome": "Fritadeira Air Fryer Itatiaia 3,5 Litros 127V Sem Óleo",
-        "preco": 179.87,
-        "preco_original": 227.68,
-        "desconto": 21,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk41p3nwui9tca",
-        "link": "https://s.shopee.com.br/60UBU8Ff0o",
-        "vendas": 4131,
-        "nota": 4.9,
-        "loja": "BESTBYBRASILGOLD"
       },
       {
         "id": "23892742244",
@@ -33,7 +21,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mm0ux58zbojq7e",
         "link": "https://s.shopee.com.br/50beIIsjVQ",
-        "vendas": 3459,
+        "vendas": 3433,
         "nota": 4.9,
         "loja": "Gaabor oficial"
       },
@@ -45,7 +33,7 @@
         "desconto": 4,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mtppp6k5924kea",
         "link": "https://s.shopee.com.br/1LiLvYXQUE",
-        "vendas": 3009,
+        "vendas": 2954,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -57,7 +45,7 @@
         "desconto": 1,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82598-msvuazmvauioc6",
         "link": "https://s.shopee.com.br/4LLxV4M0OW",
-        "vendas": 2723,
+        "vendas": 2686,
         "nota": 4.9,
         "loja": "Le biscuit®"
       },
@@ -69,12 +57,24 @@
         "desconto": 28,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-muhuerdbaneo71",
         "link": "https://s.shopee.com.br/2BHSv5UFnT",
-        "vendas": 2367,
+        "vendas": 2296,
         "nota": 4.9,
         "loja": "Shop.EV"
+      },
+      {
+        "id": "22498704676",
+        "nome": "Fritadeira Air Fryer Facilita Fry 3,5 Litros Preta Elgin",
+        "preco": 212.19,
+        "preco_original": 298.86,
+        "desconto": 29,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mv6cn3o8rlz6cf",
+        "link": "https://s.shopee.com.br/907n3e4Ew7",
+        "vendas": 2198,
+        "nota": 4.9,
+        "loja": "POLEX FULL"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "escova-secadora": {
     "produtos": [
@@ -86,33 +86,21 @@
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-msbapxbqpouead",
         "link": "https://s.shopee.com.br/3VmqVYgN7f",
-        "vendas": 2600,
+        "vendas": 2548,
         "nota": 4.9,
         "loja": "GOKOCO Offical Shop.BR"
       },
       {
-        "id": "58269340387",
-        "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
-        "preco": 249.99,
-        "preco_original": 301.19,
-        "desconto": 17,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
-        "link": "https://s.shopee.com.br/5Av4Uca1k5",
-        "vendas": 1751,
+        "id": "22436702255",
+        "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Com 3 Em1 Hair Styler  marisa APENAS 110V",
+        "preco": 52.99,
+        "preco_original": 294.39,
+        "desconto": 82,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo6363agfa195",
+        "link": "https://s.shopee.com.br/3BA06whdnV",
+        "vendas": 1791,
         "nota": 4.8,
-        "loja": "vipcasa"
-      },
-      {
-        "id": "58272521882",
-        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1  110v e 220v",
-        "preco": 78.99,
-        "preco_original": 141.05,
-        "desconto": 44,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
-        "link": "https://s.shopee.com.br/70MifzxqVB",
-        "vendas": 1863,
-        "nota": 4.7,
-        "loja": "LINZA Store"
+        "loja": "Marisa.store"
       },
       {
         "id": "18299260537",
@@ -122,9 +110,33 @@
         "desconto": 73,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6i-lv0qqd9yygwye3",
         "link": "https://s.shopee.com.br/7KzZ4bwZpD",
-        "vendas": 1829,
+        "vendas": 1912,
         "nota": 4.7,
         "loja": "ADS-store"
+      },
+      {
+        "id": "58272521882",
+        "nome": "Escova Rotativa Elétrica Secador de cabelo Professinal 2 em 1  110v e 220v",
+        "preco": 78.99,
+        "preco_original": 141.05,
+        "desconto": 44,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mv9d4ccio7wlb6",
+        "link": "https://s.shopee.com.br/70MifzxqVB",
+        "vendas": 1874,
+        "nota": 4.7,
+        "loja": "LINZA Store"
+      },
+      {
+        "id": "58269340387",
+        "nome": "Escova Secadora 5 Em 1 Conjunto De Secador De Cabelo Multifuncional",
+        "preco": 249.99,
+        "preco_original": 301.19,
+        "desconto": 17,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mtqchrdsa135b9",
+        "link": "https://s.shopee.com.br/LpoqXy1Gh",
+        "vendas": 1679,
+        "nota": 4.8,
+        "loja": "vipcasa"
       },
       {
         "id": "22191598761",
@@ -133,25 +145,13 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mw0i2l39szk176",
-        "link": "https://s.shopee.com.br/115VWxptCO",
-        "vendas": 1461,
+        "link": "https://s.shopee.com.br/8VBWZYSvhX",
+        "vendas": 1514,
         "nota": 4.9,
         "loja": "Britânia Oficial"
-      },
-      {
-        "id": "54052981427",
-        "nome": "Escova Secadora Alisador Elétrica Quente Cabelo Hair 110V/220V+Volts Alisadora Profissional de Cabel",
-        "preco": 92.99,
-        "preco_original": 175.45,
-        "desconto": 47,
-        "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mi5knbmaa4naf4",
-        "link": "https://s.shopee.com.br/LpojjsQYC",
-        "vendas": 1219,
-        "nota": 4.8,
-        "loja": "Denyu.br"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "jogo-de-panelas": {
     "produtos": [
@@ -163,7 +163,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258e-mtqpu1u5nzetb5",
         "link": "https://s.shopee.com.br/4B2XIoCYjQ",
-        "vendas": 7630,
+        "vendas": 7602,
         "nota": 5.0,
         "loja": "Magalu"
       },
@@ -175,7 +175,7 @@
         "desconto": 32,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mwrh395j0rup38",
         "link": "https://s.shopee.com.br/6VQS4btvyR",
-        "vendas": 8436,
+        "vendas": 8324,
         "nota": 4.7,
         "loja": "ARARAS ONLINE"
       },
@@ -187,33 +187,9 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2jlk7lv3phyf7",
         "link": "https://s.shopee.com.br/3g6GhtESkJ",
-        "vendas": 3397,
+        "vendas": 3368,
         "nota": 4.8,
         "loja": "Cozillar - Panelas Frigideiras"
-      },
-      {
-        "id": "25745811858",
-        "nome": "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro",
-        "preco": 319.9,
-        "preco_original": 515.97,
-        "desconto": 38,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
-        "link": "https://s.shopee.com.br/4LLxV7BvOV",
-        "vendas": 2147,
-        "nota": 4.9,
-        "loja": "Na Web Group De Marcas"
-      },
-      {
-        "id": "47550807236",
-        "nome": "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg  Pfoa Free Vanila Premium",
-        "preco": 352.9,
-        "preco_original": 653.52,
-        "desconto": 46,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
-        "link": "https://s.shopee.com.br/5Av4Ue8khi",
-        "vendas": 2141,
-        "nota": 4.9,
-        "loja": "ATOZ DISTRIBUIDORA"
       },
       {
         "id": "44230742944",
@@ -223,12 +199,36 @@
         "desconto": 41,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82592-murykx9evf2f60",
         "link": "https://s.shopee.com.br/qm5KgPFUy",
-        "vendas": 2896,
+        "vendas": 3031,
         "nota": 4.5,
         "loja": "Global Alumínios"
+      },
+      {
+        "id": "47550807236",
+        "nome": "Jogo De Panelas Induçao Antiaderente Cerâmica 10 Peças Ppg  Pfoa Free Vanila Premium",
+        "preco": 352.9,
+        "preco_original": 653.52,
+        "desconto": 46,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-821f4-mgn7gut3553e33",
+        "link": "https://s.shopee.com.br/5Av4Ue8khi",
+        "vendas": 2120,
+        "nota": 4.9,
+        "loja": "ATOZ DISTRIBUIDORA"
+      },
+      {
+        "id": "25745811858",
+        "nome": "Jogo de Panelas Legacy Antiaderente Revestimento Cerâmico 5 Peças Tampa de Vidro",
+        "preco": 319.9,
+        "preco_original": 515.97,
+        "desconto": 38,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf2p13dpzuvbd9",
+        "link": "https://s.shopee.com.br/4LLxV7BvOV",
+        "vendas": 2107,
+        "nota": 4.9,
+        "loja": "Na Web Group De Marcas"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "perfume-arabe": {
     "produtos": [
@@ -239,8 +239,8 @@
         "preco_original": 141.05,
         "desconto": 44,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mrc9jlbohzwk96",
-        "link": "https://s.shopee.com.br/9KkdSKRgVW",
-        "vendas": 1154,
+        "link": "https://s.shopee.com.br/8Ks6MlWoXJ",
+        "vendas": 1163,
         "nota": 4.9,
         "loja": "Caufê Beauty"
       },
@@ -252,7 +252,7 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ah-mwrjseeellvtab",
         "link": "https://s.shopee.com.br/2BHSvAsdCl",
-        "vendas": 551,
+        "vendas": 559,
         "nota": 4.8,
         "loja": "SLX 123"
       },
@@ -264,7 +264,7 @@
         "desconto": 67,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259n-mwrjshjczf9h6c",
         "link": "https://s.shopee.com.br/1W1m7vvVPI",
-        "vendas": 504,
+        "vendas": 513,
         "nota": 4.7,
         "loja": "SLX loja"
       },
@@ -275,7 +275,7 @@
         "preco_original": 244.26,
         "desconto": 39,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ma5yywimmow1b5",
-        "link": "https://s.shopee.com.br/7fcPTGY1sy",
+        "link": "https://s.shopee.com.br/3g6GoBoZzy",
         "vendas": 447,
         "nota": 4.8,
         "loja": "A.star"
@@ -288,7 +288,7 @@
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mpj2dr1bery8b8",
         "link": "https://s.shopee.com.br/4qIE64iTnX",
-        "vendas": 356,
+        "vendas": 383,
         "nota": 4.8,
         "loja": "SW02SHOP"
       },
@@ -300,27 +300,15 @@
         "desconto": 71,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-mwfo929kzifj24",
         "link": "https://s.shopee.com.br/50beIMiBJD",
-        "vendas": 286,
+        "vendas": 270,
         "nota": 4.8,
         "loja": "Aura Dourada Beauty"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "potes-hermeticos": {
     "produtos": [
-      {
-        "id": "22998524934",
-        "nome": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 12 Unidades",
-        "preco": 109.9,
-        "preco_original": null,
-        "desconto": 0,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
-        "link": "https://s.shopee.com.br/3qPguFPx8r",
-        "vendas": 6839,
-        "nota": 5.0,
-        "loja": "Electrolux"
-      },
       {
         "id": "58267485793",
         "nome": "Kit Potes Mantimentos Vidro Herméticos Com Tampa Bambu Alta Resistência Epsilon Transparente",
@@ -329,9 +317,21 @@
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mso4uf7pu0p11c",
         "link": "https://s.shopee.com.br/3g6GhwQaTo",
-        "vendas": 7786,
+        "vendas": 7668,
         "nota": 4.8,
         "loja": "Invention Hunters"
+      },
+      {
+        "id": "22998524934",
+        "nome": "Potes Herméticos Electrolux de Plástico Cinza Retangular com 12 Unidades",
+        "preco": 109.9,
+        "preco_original": null,
+        "desconto": 0,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauf-ma39wll0a7ipe4",
+        "link": "https://s.shopee.com.br/3qPguFPx8r",
+        "vendas": 6257,
+        "nota": 5.0,
+        "loja": "Electrolux"
       },
       {
         "id": "49108107903",
@@ -341,7 +341,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mmje77j1jpc068",
         "link": "https://s.shopee.com.br/3BA071SUUn",
-        "vendas": 5463,
+        "vendas": 5369,
         "nota": 4.9,
         "loja": "EM CASA ENCONTRA"
       },
@@ -353,7 +353,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mll8f3buh347a6",
         "link": "https://s.shopee.com.br/3VmqVdRDop",
-        "vendas": 5089,
+        "vendas": 4992,
         "nota": 4.9,
         "loja": "GL MIX Utilidades Oficial"
       },
@@ -365,24 +365,24 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
         "link": "https://s.shopee.com.br/3LTQJKRr9m",
-        "vendas": 6721,
+        "vendas": 6669,
         "nota": 4.5,
         "loja": "SELLNEEDS"
       },
       {
-        "id": "58211657106",
-        "nome": "POTE HERMÉTICO HAUSHOP KIT 12 POTES PARA ALIMENTOS SEGURO TRANSPARENTE",
-        "preco": 119.99,
-        "preco_original": 149.99,
-        "desconto": 20,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820mg-muw3p3y9064j80",
-        "link": "https://s.shopee.com.br/9V43ef4NeQ",
-        "vendas": 4221,
+        "id": "41401579365",
+        "nome": "Kit 3 Potes De Vidro Hermético P, M e G Refratário",
+        "preco": 41.99,
+        "preco_original": 51.84,
+        "desconto": 19,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mu3yqb7qw9vn2e",
+        "link": "https://s.shopee.com.br/7fcPTIBMMj",
+        "vendas": 4151,
         "nota": 4.9,
-        "loja": "HAUSHOP"
+        "loja": "SELLNEEDS"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "amigo-secreto-ate-30": {
     "produtos": [
@@ -393,8 +393,8 @@
         "preco_original": 26.03,
         "desconto": 62,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
-        "link": "https://s.shopee.com.br/1qecVw0r5h",
-        "vendas": 8762,
+        "link": "https://s.shopee.com.br/4fyntULBPx",
+        "vendas": 8787,
         "nota": 4.9,
         "loja": "P&H  Oficial"
       },
@@ -405,10 +405,22 @@
         "preco_original": 59.19,
         "desconto": 63,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rcd1-lrs4fclyezce23",
-        "link": "https://s.shopee.com.br/5VXusf4pYK",
-        "vendas": 6448,
+        "link": "https://s.shopee.com.br/5frLp9rDVw",
+        "vendas": 6508,
         "nota": 4.9,
         "loja": "Abcshop.br"
+      },
+      {
+        "id": "22698825515",
+        "nome": "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E Touch 3 cores com Controle Remoto",
+        "preco": 23.58,
+        "preco_original": 43.67,
+        "desconto": 46,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdlg5cgr2iflae",
+        "link": "https://s.shopee.com.br/7VIzNP591Y",
+        "vendas": 6217,
+        "nota": 4.9,
+        "loja": "MOBY LUX"
       },
       {
         "id": "58268303881",
@@ -418,31 +430,19 @@
         "desconto": 49,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mt893i7isjk3e2",
         "link": "https://s.shopee.com.br/gSf7n5ISY",
-        "vendas": 6207,
+        "vendas": 6129,
         "nota": 4.9,
         "loja": "Ding Tudo"
       },
       {
-        "id": "22698825515",
-        "nome": "Luminária De Led Sobrepor Bastão Recarregável Sem Fio Com Suporte Magnético E Touch 3 cores com Controle Remoto",
-        "preco": 23.58,
-        "preco_original": 43.67,
-        "desconto": 46,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdlg5cgr2iflae",
-        "link": "https://s.shopee.com.br/6L71sC1erT",
-        "vendas": 6142,
-        "nota": 4.9,
-        "loja": "MOBY LUX"
-      },
-      {
         "id": "22099191110",
         "nome": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-        "preco": 27.98,
-        "preco_original": 116.58,
+        "preco": 27.99,
+        "preco_original": 116.62,
         "desconto": 76,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
-        "link": "https://s.shopee.com.br/70MifNHaTB",
-        "vendas": 5351,
+        "link": "https://s.shopee.com.br/gSf880nhV",
+        "vendas": 5315,
         "nota": 5.0,
         "loja": "Watersy Store"
       },
@@ -453,8 +453,8 @@
         "preco_original": 65.66,
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
-        "link": "https://s.shopee.com.br/Lpoj7gy0I",
-        "vendas": 4332,
+        "link": "https://s.shopee.com.br/70Miflcgr5",
+        "vendas": 4444,
         "nota": 5.0,
         "loja": "Watersy Oficial"
       },
@@ -464,9 +464,9 @@
         "preco": 28.9,
         "preco_original": 30.1,
         "desconto": 4,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820lr-mvoscrx0pjpd91",
-        "link": "https://s.shopee.com.br/BWOWs7CTX",
-        "vendas": 5616,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-mx42pmwefjtkbb",
+        "link": "https://s.shopee.com.br/2VuJJFV5BM",
+        "vendas": 5667,
         "nota": 4.6,
         "loja": "Atacadão Revendas II"
       },
@@ -478,21 +478,9 @@
         "desconto": 45,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b9-msuv9j38rl6t71",
         "link": "https://s.shopee.com.br/6q3IT6zkqS",
-        "vendas": 4342,
+        "vendas": 4325,
         "nota": 4.8,
         "loja": "NEW WORD MAGAZINE"
-      },
-      {
-        "id": "21999578406",
-        "nome": "4 lED À Prova D'água Para Jardim Muro e Varanda Luminária Solar De Parede Promoção",
-        "preco": 22.59,
-        "preco_original": 52.53,
-        "desconto": 57,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mwjnmfxv6yof6c",
-        "link": "https://s.shopee.com.br/3BA06NDiHf",
-        "vendas": 5093,
-        "nota": 4.6,
-        "loja": "IDEAL LIFE.br"
       },
       {
         "id": "21799492435",
@@ -502,12 +490,24 @@
         "desconto": 33,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0t0j7cpbtsw0a",
         "link": "https://s.shopee.com.br/7KzZ41xqpV",
-        "vendas": 3949,
+        "vendas": 3893,
         "nota": 4.9,
         "loja": "TEX COMERCIO VIRTUAL"
+      },
+      {
+        "id": "21999578406",
+        "nome": "4 lED À Prova D'água Para Jardim Muro e Varanda Luminária Solar De Parede Promoção",
+        "preco": 22.59,
+        "preco_original": 52.53,
+        "desconto": 57,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ao-mwjnmfxv6yof6c",
+        "link": "https://s.shopee.com.br/3BA06NDiHf",
+        "vendas": 4820,
+        "nota": 4.6,
+        "loja": "IDEAL LIFE.br"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "casa-pequena-kitnet": {
     "produtos": [
@@ -519,7 +519,7 @@
         "desconto": 73,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
         "link": "https://s.shopee.com.br/50beHlsj7B",
-        "vendas": 21273,
+        "vendas": 21036,
         "nota": 4.7,
         "loja": "Papala Home Store"
       },
@@ -531,7 +531,7 @@
         "desconto": 13,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meufdn0r0hkx9a",
         "link": "https://s.shopee.com.br/1BOvikxN11",
-        "vendas": 20621,
+        "vendas": 20945,
         "nota": 4.7,
         "loja": "Richineze Mega Variedades"
       },
@@ -543,7 +543,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-ms4e8xuwkhza09",
         "link": "https://s.shopee.com.br/9pgu2gQNQd",
-        "vendas": 8763,
+        "vendas": 8503,
         "nota": 4.7,
         "loja": "yaya.br"
       },
@@ -554,8 +554,8 @@
         "preco_original": 49.97,
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-muc1k6a5xu6870",
-        "link": "https://s.shopee.com.br/4VfNgqud88",
-        "vendas": 8423,
+        "link": "https://s.shopee.com.br/50beI6Juk3",
+        "vendas": 8141,
         "nota": 4.7,
         "loja": "CASA NOVA BR "
       },
@@ -566,8 +566,8 @@
         "preco_original": 18.75,
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwn-lyrcrrtqos2w39",
-        "link": "https://s.shopee.com.br/BWOWv1B2r",
-        "vendas": 5312,
+        "link": "https://s.shopee.com.br/7pvpmQgAqm",
+        "vendas": 5327,
         "nota": 4.8,
         "loja": "Abcshop.br"
       },
@@ -579,7 +579,7 @@
         "desconto": 28,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ai-mrkaxnyz3kzqa6",
         "link": "https://s.shopee.com.br/4fyntBk2v2",
-        "vendas": 5005,
+        "vendas": 5053,
         "nota": 4.8,
         "loja": "Rice Home"
       },
@@ -590,10 +590,22 @@
         "preco_original": 40.4,
         "desconto": 53,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdg6izi3yztda6",
-        "link": "https://s.shopee.com.br/7pvpeyhwMy",
-        "vendas": 5223,
+        "link": "https://s.shopee.com.br/6L72H05DRe",
+        "vendas": 5179,
         "nota": 4.7,
         "loja": "Easy Life Brasil"
+      },
+      {
+        "id": "58251720053",
+        "nome": "5/10/20 PÇS Gancho de Parede Adesivo Multiuso Para Pendurar Quadros Utensílios De Cozinha Banheiros Parafuso",
+        "preco": 10.0,
+        "preco_original": 12.05,
+        "desconto": 17,
+        "imagem": "https://cf.shopee.com.br/file/br-11134201-820l6-mx11lovqpczl33",
+        "link": "https://s.shopee.com.br/30qZuaJ1JR",
+        "vendas": 4520,
+        "nota": 4.8,
+        "loja": "Home digital"
       },
       {
         "id": "23999434092",
@@ -603,21 +615,9 @@
         "desconto": 31,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-820m6-mnlrnpgzlpmuc2",
         "link": "https://s.shopee.com.br/gSf7pzH1s",
-        "vendas": 5004,
+        "vendas": 4829,
         "nota": 4.7,
         "loja": "Luck Variedades"
-      },
-      {
-        "id": "58251720053",
-        "nome": "5/10/20 PÇS Gancho de Parede Adesivo Multiuso Para Pendurar Quadros Utensílios De Cozinha Banheiros Parafuso",
-        "preco": 10.0,
-        "preco_original": 12.05,
-        "desconto": 17,
-        "imagem": "https://cf.shopee.com.br/file/br-11134201-820l6-mx11lovqpczl33",
-        "link": "https://s.shopee.com.br/1CyKc1oNo",
-        "vendas": 4485,
-        "nota": 4.8,
-        "loja": "Home digital"
       },
       {
         "id": "50857426130",
@@ -626,13 +626,13 @@
         "preco_original": 21.86,
         "desconto": 9,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mv7tq5miayo744",
-        "link": "https://s.shopee.com.br/7VIzGMjD2w",
-        "vendas": 4769,
+        "link": "https://s.shopee.com.br/6VQSTJ4a6h",
+        "vendas": 4647,
         "nota": 4.7,
         "loja": "GCS Componentes "
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "enxoval-casa-nova": {
     "produtos": [
@@ -644,7 +644,7 @@
         "desconto": 70,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
         "link": "https://s.shopee.com.br/9pgtrifTb3",
-        "vendas": 59674,
+        "vendas": 57649,
         "nota": 4.8,
         "loja": "Nosso Lar Enxovais"
       },
@@ -656,7 +656,7 @@
         "desconto": 48,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
         "link": "https://s.shopee.com.br/2VuJJDEm0C",
-        "vendas": 24730,
+        "vendas": 24868,
         "nota": 4.8,
         "loja": "Nosso Lar Enxovais"
       },
@@ -667,8 +667,8 @@
         "preco_original": 29.74,
         "desconto": 57,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn2-lmxhsa24dgyr30",
-        "link": "https://s.shopee.com.br/3BA06RCEeO",
-        "vendas": 18286,
+        "link": "https://s.shopee.com.br/50beOQoLIA",
+        "vendas": 18432,
         "nota": 4.8,
         "loja": "Casa_Completa_Enxovais"
       },
@@ -680,7 +680,7 @@
         "desconto": 90,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m82atd2bm5f53a",
         "link": "https://s.shopee.com.br/1W1m7NIa1y",
-        "vendas": 16706,
+        "vendas": 16740,
         "nota": 4.8,
         "loja": "Nosso Lar Enxovais"
       },
@@ -691,8 +691,8 @@
         "preco_original": 34.69,
         "desconto": 15,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m9-mtb3g1rx9p1cf5",
-        "link": "https://s.shopee.com.br/4LLxUa7nHl",
-        "vendas": 12039,
+        "link": "https://s.shopee.com.br/60UBaO86hG",
+        "vendas": 11969,
         "nota": 4.9,
         "loja": "Woops Decor"
       },
@@ -704,7 +704,7 @@
         "desconto": 12,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lf-mutdymfnjqiq85",
         "link": "https://s.shopee.com.br/7VIzGPUw8M",
-        "vendas": 11940,
+        "vendas": 11958,
         "nota": 4.9,
         "loja": "Atacado do Lenço Umedecido"
       },
@@ -715,8 +715,8 @@
         "preco_original": 59.42,
         "desconto": 48,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mmjspccz4npcc3",
-        "link": "https://s.shopee.com.br/5VXusj3Lv8",
-        "vendas": 10354,
+        "link": "https://s.shopee.com.br/6q3IZv4w0d",
+        "vendas": 10710,
         "nota": 4.9,
         "loja": "Casa_Completa_Enxovais"
       },
@@ -728,7 +728,7 @@
         "desconto": 71,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8owujawf6ohd6",
         "link": "https://s.shopee.com.br/20y2iKWzCJ",
-        "vendas": 10212,
+        "vendas": 10390,
         "nota": 4.8,
         "loja": "Alfa Soluções Plásticas"
       },
@@ -739,8 +739,8 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5n-m6prf8yc7moi8e",
-        "link": "https://s.shopee.com.br/9ARDFTOakm",
-        "vendas": 9195,
+        "link": "https://s.shopee.com.br/4VfNoIsrbz",
+        "vendas": 9334,
         "nota": 4.9,
         "loja": "Lojas Amo."
       },
@@ -752,12 +752,12 @@
         "desconto": 20,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-msg0j04pcm4k9b",
         "link": "https://s.shopee.com.br/A00KF0uY3O",
-        "vendas": 8173,
+        "vendas": 8174,
         "nota": 5.0,
         "loja": "MUNDO DA LELE"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "kit-primeiro-apartamento": {
     "produtos": [
@@ -768,10 +768,22 @@
         "preco_original": 24.02,
         "desconto": 53,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mu8rl42h6dq8ee",
-        "link": "https://s.shopee.com.br/AAJkRP0h0c",
-        "vendas": 17113,
+        "link": "https://s.shopee.com.br/3g6GoYJDpg",
+        "vendas": 16845,
         "nota": 4.9,
         "loja": "evolutecommerce"
+      },
+      {
+        "id": "23698853317",
+        "nome": "Lixeira Automática 12 Litros Com Sensor Infravermelho Tampa Para Cozinha Banheiro Escritório Quarto",
+        "preco": 56.99,
+        "preco_original": 118.73,
+        "desconto": 52,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-mccb5id6es7v2d",
+        "link": "https://s.shopee.com.br/A00KF61KLb",
+        "vendas": 11781,
+        "nota": 4.9,
+        "loja": "TOP&CASA"
       },
       {
         "id": "22698677025",
@@ -781,21 +793,9 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhg7txeyy7erfb",
         "link": "https://s.shopee.com.br/1BOviqvHzS",
-        "vendas": 12094,
+        "vendas": 11672,
         "nota": 4.9,
         "loja": "CASA DALONSO"
-      },
-      {
-        "id": "23698853317",
-        "nome": "Lixeira Automática 12 Litros Com Sensor Infravermelho Tampa Para Cozinha Banheiro Escritório Quarto",
-        "preco": 55.97,
-        "preco_original": 119.09,
-        "desconto": 53,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdwa-mccb5id6es7v2d",
-        "link": "https://s.shopee.com.br/A00KF61KLb",
-        "vendas": 11890,
-        "nota": 4.9,
-        "loja": "TOP&CASA"
       },
       {
         "id": "21071530577",
@@ -805,21 +805,9 @@
         "desconto": 57,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7augbm6ixf693",
         "link": "https://s.shopee.com.br/gSf7vxC0L",
-        "vendas": 7122,
+        "vendas": 6992,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
-      },
-      {
-        "id": "21997150349",
-        "nome": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
-        "preco": 12.49,
-        "preco_original": 69.39,
-        "desconto": 82,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
-        "link": "https://s.shopee.com.br/3LTQImWecm",
-        "vendas": 8382,
-        "nota": 4.6,
-        "loja": "MVO COMÉRCIO DE VARIEDADES"
       },
       {
         "id": "22392870690",
@@ -828,10 +816,22 @@
         "preco_original": 79.99,
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mm1touuww0sm60",
-        "link": "https://s.shopee.com.br/4B2XIJTTw1",
-        "vendas": 6505,
+        "link": "https://s.shopee.com.br/1CyL4URP9",
+        "vendas": 6711,
         "nota": 4.9,
         "loja": "Amoritta Kids"
+      },
+      {
+        "id": "21997150349",
+        "nome": "Kit 6 Forma de Silicone para Fritadeira Air Fryer com Alça Antiaderente Cozinha",
+        "preco": 12.49,
+        "preco_original": 69.39,
+        "desconto": 82,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
+        "link": "https://s.shopee.com.br/6VQS53Dkzt",
+        "vendas": 8312,
+        "nota": 4.6,
+        "loja": "MVO COMÉRCIO DE VARIEDADES"
       },
       {
         "id": "23098743173",
@@ -841,7 +841,7 @@
         "desconto": 42,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcjkoeu65udd4c",
         "link": "https://s.shopee.com.br/9V43eB3EMY",
-        "vendas": 6005,
+        "vendas": 5992,
         "nota": 4.9,
         "loja": "CONTINENTALSHOP"
       },
@@ -853,7 +853,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
         "link": "https://s.shopee.com.br/9pgu2mOIPC",
-        "vendas": 7459,
+        "vendas": 7625,
         "nota": 4.6,
         "loja": "impório_ecommerce"
       },
@@ -865,7 +865,7 @@
         "desconto": 65,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mw1r1pk66hhff2",
         "link": "https://s.shopee.com.br/6fjsGxaLpp",
-        "vendas": 5662,
+        "vendas": 5958,
         "nota": 4.8,
         "loja": "Golden House Util"
       },
@@ -876,13 +876,13 @@
         "preco_original": 30.63,
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82588-mumfwoeg0paia0",
-        "link": "https://s.shopee.com.br/5Av4U9PfuJ",
+        "link": "https://s.shopee.com.br/7Ag8z3H8Zq",
         "vendas": 4821,
         "nota": 4.9,
         "loja": "Dong Sheng Presente LTDA"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "lavanderia-pequena": {
     "produtos": [
@@ -894,7 +894,7 @@
         "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhg7txeyy7erfb",
         "link": "https://s.shopee.com.br/1BOviqvHzS",
-        "vendas": 12094,
+        "vendas": 11672,
         "nota": 4.9,
         "loja": "CASA DALONSO"
       },
@@ -905,8 +905,8 @@
         "preco_original": 27.98,
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-muyst4850bnk97",
-        "link": "https://s.shopee.com.br/2VuJJKFrdf",
-        "vendas": 7782,
+        "link": "https://s.shopee.com.br/1CyKucwt7",
+        "vendas": 7828,
         "nota": 4.9,
         "loja": "MAX MO (Atacado & Varejo)"
       },
@@ -918,7 +918,7 @@
         "desconto": 29,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mnbwfdgmwtmq73",
         "link": "https://s.shopee.com.br/BWOX41wNi",
-        "vendas": 7724,
+        "vendas": 7701,
         "nota": 4.9,
         "loja": "Marca Texto e Papel Fotográfico"
       },
@@ -930,7 +930,7 @@
         "desconto": 57,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7augbm6ixf693",
         "link": "https://s.shopee.com.br/gSf7vxC0L",
-        "vendas": 7122,
+        "vendas": 6992,
         "nota": 4.9,
         "loja": "Na Web Group De Marcas"
       },
@@ -942,7 +942,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhqehu6my0aq50",
         "link": "https://s.shopee.com.br/9pgu2mOIPC",
-        "vendas": 7459,
+        "vendas": 7625,
         "nota": 4.6,
         "loja": "impório_ecommerce"
       },
@@ -954,7 +954,7 @@
         "desconto": 65,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mw1r1pk66hhff2",
         "link": "https://s.shopee.com.br/6fjsGxaLpp",
-        "vendas": 5662,
+        "vendas": 5958,
         "nota": 4.8,
         "loja": "Golden House Util"
       },
@@ -966,21 +966,9 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mutc72syje2q04",
         "link": "https://s.shopee.com.br/5Av4UFiuFF",
-        "vendas": 5231,
+        "vendas": 5255,
         "nota": 4.9,
         "loja": "B&I Store"
-      },
-      {
-        "id": "19599212641",
-        "nome": "Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular",
-        "preco": 57.99,
-        "preco_original": 99.98,
-        "desconto": 42,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16",
-        "link": "https://s.shopee.com.br/LpojLO72I",
-        "vendas": 4734,
-        "nota": 4.9,
-        "loja": "ROMALIZ"
       },
       {
         "id": "58221259807",
@@ -990,9 +978,21 @@
         "desconto": 23,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mvorj1fxqgozc7",
         "link": "https://s.shopee.com.br/6VQS4hdpXN",
-        "vendas": 4678,
+        "vendas": 4753,
         "nota": 4.9,
         "loja": "FIORENÇA COMÉRCIO DIGITAL"
+      },
+      {
+        "id": "19599212641",
+        "nome": "Cesto De Roupa Suja Bambu 72L Dobravel Organizador Forrado Banheiro 60cm Grande Cesto Retangular",
+        "preco": 57.99,
+        "preco_original": 99.98,
+        "desconto": 42,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lsf2ra3r2fwt16",
+        "link": "https://s.shopee.com.br/2gDjVsn6yd",
+        "vendas": 4663,
+        "nota": 4.9,
+        "loja": "ROMALIZ"
       },
       {
         "id": "23397600706",
@@ -1001,13 +1001,13 @@
         "preco_original": 21.45,
         "desconto": 45,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mabeeeswsx4mc1",
-        "link": "https://s.shopee.com.br/1CyKjPNiC",
-        "vendas": 4358,
+        "link": "https://s.shopee.com.br/W9Evpb2sE",
+        "vendas": 4254,
         "nota": 4.9,
         "loja": "ES Official Shop"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "limpeza-faxina-facil": {
     "produtos": [
@@ -1019,7 +1019,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b",
         "link": "https://s.shopee.com.br/AUwaq5AwIR",
-        "vendas": 22396,
+        "vendas": 22208,
         "nota": 4.8,
         "loja": "Vencedora "
       },
@@ -1031,19 +1031,19 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lo-mlgnr3nc8551fc",
         "link": "https://s.shopee.com.br/AKdAdmBZdO",
-        "vendas": 8490,
+        "vendas": 8344,
         "nota": 4.9,
         "loja": "CASA UTILIDADES E VARIEDADES"
       },
       {
         "id": "58205941719",
         "nome": "Rodinho de Pia Mini Mop Mágico Retrátil Dobrável + Refil de Borracha para Cozinha",
-        "preco": 13.89,
-        "preco_original": 26.71,
+        "preco": 14.89,
+        "preco_original": 28.63,
         "desconto": 48,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mum7tvi17ym9c7",
-        "link": "https://s.shopee.com.br/1qecW9Hfhk",
-        "vendas": 8207,
+        "link": "https://s.shopee.com.br/5LEUnOefSU",
+        "vendas": 8117,
         "nota": 4.8,
         "loja": "LeFer - Casa prática"
       },
@@ -1055,7 +1055,7 @@
         "desconto": 65,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mqrtbpr5o83lc0",
         "link": "https://s.shopee.com.br/LpojNsRk8",
-        "vendas": 6698,
+        "vendas": 6546,
         "nota": 4.9,
         "loja": "ESC BOUTIQUES"
       },
@@ -1067,19 +1067,19 @@
         "desconto": 81,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-md3m2jqkl7up3a",
         "link": "https://s.shopee.com.br/20y2iSH2Ml",
-        "vendas": 7189,
+        "vendas": 7194,
         "nota": 4.6,
         "loja": "ROWELY"
       },
       {
         "id": "23493930815",
         "nome": "Escova De Limpeza 9 Em 1  Elétrica Giratória Com Cabo Alongador",
-        "preco": 68.9,
-        "preco_original": 181.32,
+        "preco": 68.5,
+        "preco_original": 180.26,
         "desconto": 62,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m90cbndngwsi41",
         "link": "https://s.shopee.com.br/2BHSuklT1T",
-        "vendas": 4707,
+        "vendas": 4599,
         "nota": 4.8,
         "loja": "KOBAC SHOP"
       },
@@ -1091,7 +1091,7 @@
         "desconto": 48,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdnnrqywdoepf5",
         "link": "https://s.shopee.com.br/1CyKltiQ6",
-        "vendas": 4106,
+        "vendas": 4107,
         "nota": 4.9,
         "loja": "lucky chegou"
       },
@@ -1103,19 +1103,19 @@
         "desconto": 65,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-meilb6hubf9c41",
         "link": "https://s.shopee.com.br/1BOviupH3N",
-        "vendas": 4181,
+        "vendas": 4095,
         "nota": 4.8,
         "loja": "ANXIN TECH LTDA"
       },
       {
         "id": "47813015691",
         "nome": "Kit Escova Sanitária Descartável com Detergente Líquido,Acompanha 36 refis de esponja descartáveis",
-        "preco": 59.96,
-        "preco_original": 99.93,
-        "desconto": 40,
+        "preco": 58.9,
+        "preco_original": 99.83,
+        "desconto": 41,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mqcxe0w8ffgi61",
         "link": "https://s.shopee.com.br/LpojOndvW",
-        "vendas": 3628,
+        "vendas": 3590,
         "nota": 4.9,
         "loja": "RGJ Company"
       },
@@ -1127,12 +1127,12 @@
         "desconto": 43,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mt85os87ghky62",
         "link": "https://s.shopee.com.br/1BOvivkTEl",
-        "vendas": 3690,
+        "vendas": 3710,
         "nota": 4.8,
         "loja": "BipeShopSP"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "lista-cha-de-casa-nova": {
     "produtos": [
@@ -1144,7 +1144,7 @@
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mr201woae6thda",
         "link": "https://s.shopee.com.br/70MifgEize",
-        "vendas": 20374,
+        "vendas": 21762,
         "nota": 4.9,
         "loja": "SELLNEEDS"
       },
@@ -1156,7 +1156,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-motrp9z4imtc22",
         "link": "https://s.shopee.com.br/6q3ITNFMKb",
-        "vendas": 7528,
+        "vendas": 7614,
         "nota": 4.9,
         "loja": "Carinho Na Barriga"
       },
@@ -1167,8 +1167,8 @@
         "preco_original": 69.39,
         "desconto": 82,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
-        "link": "https://s.shopee.com.br/3LTQImWecm",
-        "vendas": 8382,
+        "link": "https://s.shopee.com.br/6VQS53Dkzt",
+        "vendas": 8312,
         "nota": 4.6,
         "loja": "MVO COMÉRCIO DE VARIEDADES"
       },
@@ -1179,8 +1179,8 @@
         "preco_original": 49.12,
         "desconto": 41,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-821dj-mgo4h9nc19u40a",
-        "link": "https://s.shopee.com.br/1qecWBYOUA",
-        "vendas": 5236,
+        "link": "https://s.shopee.com.br/4LLyFRZNer",
+        "vendas": 5355,
         "nota": 4.9,
         "loja": "DUSKS STORE"
       },
@@ -1192,7 +1192,7 @@
         "desconto": 51,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mudw8wp8b6yqe8",
         "link": "https://s.shopee.com.br/8fUweVelgZ",
-        "vendas": 4920,
+        "vendas": 4926,
         "nota": 4.9,
         "loja": "RD ECOM"
       },
@@ -1203,8 +1203,8 @@
         "preco_original": 49.97,
         "desconto": 68,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbe0wjodvb0vc8",
-        "link": "https://s.shopee.com.br/907n3M76w6",
-        "vendas": 5205,
+        "link": "https://s.shopee.com.br/1W1mERdZM0",
+        "vendas": 5236,
         "nota": 4.8,
         "loja": "estrela237"
       },
@@ -1215,8 +1215,8 @@
         "preco_original": 99.87,
         "desconto": 25,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mr7bu143p9mqe3",
-        "link": "https://s.shopee.com.br/9KkdRmNxPv",
-        "vendas": 5133,
+        "link": "https://s.shopee.com.br/5Av4aCNr0R",
+        "vendas": 5117,
         "nota": 4.8,
         "loja": "MG Enxovais"
       },
@@ -1228,7 +1228,7 @@
         "desconto": 64,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-822zh-mi8us36e795425",
         "link": "https://s.shopee.com.br/7Ag8rzE5eh",
-        "vendas": 4445,
+        "vendas": 4593,
         "nota": 4.9,
         "loja": "Pratitudo Essencial"
       },
@@ -1239,8 +1239,8 @@
         "preco_original": 27.02,
         "desconto": 52,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li0lgxzr26322f",
-        "link": "https://s.shopee.com.br/gSf7sgo2W",
-        "vendas": 5018,
+        "link": "https://s.shopee.com.br/40j7D52Viw",
+        "vendas": 5080,
         "nota": 4.7,
         "loja": "RIven Bazar"
       },
@@ -1251,13 +1251,13 @@
         "preco_original": 42.81,
         "desconto": 58,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lvlybqtrv142bf",
-        "link": "https://s.shopee.com.br/2BHSunX7o8",
-        "vendas": 4199,
+        "link": "https://s.shopee.com.br/2gDkGNfj2R",
+        "vendas": 4314,
         "nota": 4.9,
         "loja": "LINKSONLINE"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "material-escolar-barato": {
     "produtos": [
@@ -1269,7 +1269,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-mtqvm090kpvl60",
         "link": "https://s.shopee.com.br/1CyKq4xG0",
-        "vendas": 4394,
+        "vendas": 4422,
         "nota": 4.9,
         "loja": "SPLORO Papelaria"
       },
@@ -1280,8 +1280,8 @@
         "preco_original": 89.98,
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mljzudnhshdw7f",
-        "link": "https://s.shopee.com.br/60UBTtQBhx",
-        "vendas": 4566,
+        "link": "https://s.shopee.com.br/3LTR3Xes6P",
+        "vendas": 4599,
         "nota": 4.8,
         "loja": "RON CHANG"
       },
@@ -1293,7 +1293,7 @@
         "desconto": 59,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mp9o2vy2esxy19",
         "link": "https://s.shopee.com.br/AUwaq9ZinV",
-        "vendas": 4036,
+        "vendas": 4018,
         "nota": 4.9,
         "loja": "LBL TECNOLOGIA LTDA"
       },
@@ -1304,8 +1304,8 @@
         "preco_original": 18.32,
         "desconto": 40,
         "imagem": "https://cf.shopee.com.br/file/br-11134224-81z1k-mha3yp6fnf9g72",
-        "link": "https://s.shopee.com.br/60UBTuCaIR",
-        "vendas": 3447,
+        "link": "https://s.shopee.com.br/2LatELn2HN",
+        "vendas": 3494,
         "nota": 4.9,
         "loja": "PAPEL.PAPELARIA"
       },
@@ -1317,7 +1317,7 @@
         "desconto": 22,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259f-mrby5e3hbnd1ea",
         "link": "https://s.shopee.com.br/1gLCJv7LiS",
-        "vendas": 3085,
+        "vendas": 3099,
         "nota": 4.9,
         "loja": "LBL TECNOLOGIA LTDA"
       },
@@ -1329,7 +1329,7 @@
         "desconto": 66,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxr-lzh0wnohajl659",
         "link": "https://s.shopee.com.br/6AnbgBH1KR",
-        "vendas": 2247,
+        "vendas": 2289,
         "nota": 4.9,
         "loja": "PAPEL.PAPELARIA"
       },
@@ -1340,8 +1340,8 @@
         "preco_original": 98.34,
         "desconto": 39,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfea12iap14w0d",
-        "link": "https://s.shopee.com.br/6VQS4oOHh4",
-        "vendas": 1944,
+        "link": "https://s.shopee.com.br/4B2Y34bhPc",
+        "vendas": 1921,
         "nota": 4.9,
         "loja": "Isic Fast"
       },
@@ -1353,36 +1353,36 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauk-ma32urs8chia2e",
         "link": "https://s.shopee.com.br/6L71sUpaF5",
-        "vendas": 1885,
+        "vendas": 1938,
         "nota": 4.8,
         "loja": "AS UTILIDADES"
       },
       {
-        "id": "19497496630",
-        "nome": "Kit Marcadores Multiuso 60 Cores Ponta Dupla Fine Brush Estojo Escolar Desenho Lettering Arquitetura Arte Profissional",
-        "preco": 23.99,
-        "preco_original": 199.92,
-        "desconto": 88,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbl5-lnx1q0vb81yt83",
-        "link": "https://s.shopee.com.br/7fcPSwkVXD",
-        "vendas": 1870,
-        "nota": 4.8,
-        "loja": "ANJ.GG store"
-      },
-      {
         "id": "23294414253",
         "nome": "Estojo 72 Pens Escolar Box Nylon Com Alça Feminino/Masculino Organizador Com Divisórias Zíper Infantil/adulto",
-        "preco": 29.99,
+        "preco": 26.99,
         "preco_original": 49.98,
-        "desconto": 40,
+        "desconto": 46,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-metgxehmcveo05",
         "link": "https://s.shopee.com.br/3LTQIz10Kk",
-        "vendas": 1733,
+        "vendas": 1776,
         "nota": 4.9,
         "loja": "Lullaby Store"
+      },
+      {
+        "id": "22994532492",
+        "nome": "Kit Marca Texto (6 Neon + 6 pastel) Caneta Marca Textos Masterprint",
+        "preco": 6.9,
+        "preco_original": 15.0,
+        "desconto": 54,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvj3n07afi88f",
+        "link": "https://s.shopee.com.br/2VuJQemOwO",
+        "vendas": 1694,
+        "nota": 4.9,
+        "loja": "Marca Texto e Papel Fotográfico"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "morar-sozinho": {
     "produtos": [
@@ -1393,8 +1393,8 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bd-muw5iewyqdca83",
-        "link": "https://s.shopee.com.br/8AYg3tv8JV",
-        "vendas": 24437,
+        "link": "https://s.shopee.com.br/907n3bwB89",
+        "vendas": 24125,
         "nota": 4.9,
         "loja": "Britânia Oficial"
       },
@@ -1406,7 +1406,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
         "link": "https://s.shopee.com.br/1CyKu3L3J",
-        "vendas": 10943,
+        "vendas": 11139,
         "nota": 5.0,
         "loja": "Romantic.Crown.07"
       },
@@ -1418,7 +1418,7 @@
         "desconto": 42,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
         "link": "https://s.shopee.com.br/4LLxUSsXes",
-        "vendas": 12314,
+        "vendas": 12148,
         "nota": 4.7,
         "loja": "XIXI-STORE3"
       },
@@ -1430,21 +1430,9 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mqxqqzgzl5vqe3",
         "link": "https://s.shopee.com.br/6L71s9K7oz",
-        "vendas": 9914,
+        "vendas": 9924,
         "nota": 4.9,
         "loja": "KONBANWA"
-      },
-      {
-        "id": "22893111141",
-        "nome": "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100L",
-        "preco": 16.99,
-        "preco_original": 39.51,
-        "desconto": 57,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzk5o3hhfa4e",
-        "link": "https://s.shopee.com.br/5Av4UPJHP4",
-        "vendas": 11312,
-        "nota": 4.7,
-        "loja": "UNIT ECOMMERCE"
       },
       {
         "id": "58217626503",
@@ -1454,9 +1442,21 @@
         "desconto": 92,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b6-msrflnne6qys46",
         "link": "https://s.shopee.com.br/9fNTqeFkBC",
-        "vendas": 11017,
+        "vendas": 11449,
         "nota": 4.7,
         "loja": "Multi Living"
+      },
+      {
+        "id": "22893111141",
+        "nome": "Caixa De Armazenamento De Grande Capacidade Para Colchas E Roupas Domésticas 100L",
+        "preco": 16.99,
+        "preco_original": 39.51,
+        "desconto": 57,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwzzk5o3hhfa4e",
+        "link": "https://s.shopee.com.br/5Av4UPJHP4",
+        "vendas": 11391,
+        "nota": 4.7,
+        "loja": "UNIT ECOMMERCE"
       },
       {
         "id": "23592798319",
@@ -1466,7 +1466,7 @@
         "desconto": 57,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-ms990bs5pmo485",
         "link": "https://s.shopee.com.br/BWOXDcJY8",
-        "vendas": 9377,
+        "vendas": 9468,
         "nota": 4.9,
         "loja": "OnShopComercio"
       },
@@ -1478,7 +1478,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
         "link": "https://s.shopee.com.br/LpojW24NP",
-        "vendas": 8369,
+        "vendas": 8360,
         "nota": 5.0,
         "loja": "Romantic.Crown.07"
       },
@@ -1490,24 +1490,24 @@
         "desconto": 62,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258x-msf4mu1o9q1124",
         "link": "https://s.shopee.com.br/4fyntULBPx",
-        "vendas": 8762,
+        "vendas": 8787,
         "nota": 4.9,
         "loja": "P&H  Oficial"
       },
       {
-        "id": "14777575386",
-        "nome": "Cortina Blackout PVC Voil Xadrez 1,40 × 1,70 / 2,00 X 1,40",
-        "preco": 48.99,
-        "preco_original": 55.04,
-        "desconto": 11,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m6-mr0mrwyriy2u8c",
-        "link": "https://s.shopee.com.br/3LTQJ3Cj1q",
-        "vendas": 9016,
+        "id": "20997368385",
+        "nome": "Cortina Janela Blackout PVC 1,10 X 1,30 - Folha Unica - 1 lado - 1 Metro - Somente 1 Lado",
+        "preco": 23.8,
+        "preco_original": 39.67,
+        "desconto": 40,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98s-llgvn94wb8k602",
+        "link": "https://s.shopee.com.br/50beI76NeG",
+        "vendas": 9058,
         "nota": 4.8,
-        "loja": "novolarenxovais"
+        "loja": "necasa"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "organizador-de-geladeira": {
     "produtos": [
@@ -1519,7 +1519,7 @@
         "desconto": 6,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-ml6ctmoc7ojo37",
         "link": "https://s.shopee.com.br/4qIE5StMSA",
-        "vendas": 9684,
+        "vendas": 9495,
         "nota": 4.6,
         "loja": "Vip  Todo Dia"
       },
@@ -1531,7 +1531,7 @@
         "desconto": 72,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq1kgvrfpvdba",
         "link": "https://s.shopee.com.br/8fUwerA1LC",
-        "vendas": 5729,
+        "vendas": 5632,
         "nota": 4.8,
         "loja": "3 PAO"
       },
@@ -1543,7 +1543,7 @@
         "desconto": 30,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-mwzvncgttjb588",
         "link": "https://s.shopee.com.br/9fNTqh6DJQ",
-        "vendas": 5874,
+        "vendas": 5673,
         "nota": 4.7,
         "loja": "URSOKRON"
       },
@@ -1554,22 +1554,10 @@
         "preco_original": null,
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdn5xvzwk2c10f",
-        "link": "https://s.shopee.com.br/5qAlHeKo5p",
-        "vendas": 4196,
+        "link": "https://s.shopee.com.br/70MjR5xVq9",
+        "vendas": 4242,
         "nota": 5.0,
         "loja": "Hugo Utilidades"
-      },
-      {
-        "id": "56956388310",
-        "nome": "Porta Ovos Geladeira 20 a 30 Ovos Dispenser Rolante 4 Andares Organizador de Ovos Branco Plástico",
-        "preco": 16.98,
-        "preco_original": 73.83,
-        "desconto": 77,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
-        "link": "https://s.shopee.com.br/8poMrA9O0F",
-        "vendas": 5037,
-        "nota": 4.7,
-        "loja": "A T E N A S"
       },
       {
         "id": "58272015665",
@@ -1578,10 +1566,22 @@
         "preco_original": 49.92,
         "desconto": 74,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-muz21ul8purled",
-        "link": "https://s.shopee.com.br/6fjsHBHdP8",
-        "vendas": 4554,
+        "link": "https://s.shopee.com.br/3VmqVNFwuV",
+        "vendas": 4608,
         "nota": 4.8,
         "loja": "AURA-MIX"
+      },
+      {
+        "id": "56956388310",
+        "nome": "Porta Ovos Geladeira 20 a 30 Ovos Dispenser Rolante 4 Andares Organizador de Ovos Branco Plástico",
+        "preco": 13.96,
+        "preco_original": 60.7,
+        "desconto": 77,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
+        "link": "https://s.shopee.com.br/8poMrA9O0F",
+        "vendas": 4546,
+        "nota": 4.7,
+        "loja": "A T E N A S"
       },
       {
         "id": "58265083673",
@@ -1590,8 +1590,8 @@
         "preco_original": 75.87,
         "desconto": 54,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ap-mr6baq9qnkzrc6",
-        "link": "https://s.shopee.com.br/AUwaqE32cf",
-        "vendas": 3759,
+        "link": "https://s.shopee.com.br/7Ag8sNDGNg",
+        "vendas": 3707,
         "nota": 4.9,
         "loja": "Victoria.vida"
       },
@@ -1603,12 +1603,12 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mthvqmojdseb47",
         "link": "https://s.shopee.com.br/5frL5LLRQm",
-        "vendas": 4125,
+        "vendas": 4017,
         "nota": 4.7,
         "loja": "Casa_Orla"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "organizadores-casa": {
     "produtos": [
@@ -1620,7 +1620,7 @@
         "desconto": 73,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvb2gx4p34791",
         "link": "https://s.shopee.com.br/50beHlsj7B",
-        "vendas": 21273,
+        "vendas": 21036,
         "nota": 4.7,
         "loja": "Papala Home Store"
       },
@@ -1632,7 +1632,7 @@
         "desconto": 57,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-ms990bs5pmo485",
         "link": "https://s.shopee.com.br/BWOXDcJY8",
-        "vendas": 9377,
+        "vendas": 9468,
         "nota": 4.9,
         "loja": "OnShopComercio"
       },
@@ -1644,7 +1644,7 @@
         "desconto": 64,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mlqmel3hubrb47",
         "link": "https://s.shopee.com.br/4B2X7ISGQJ",
-        "vendas": 8725,
+        "vendas": 8647,
         "nota": 4.7,
         "loja": "bo.store"
       },
@@ -1656,7 +1656,7 @@
         "desconto": 60,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-muc1k6a5xu6870",
         "link": "https://s.shopee.com.br/50beI6Juk3",
-        "vendas": 8423,
+        "vendas": 8141,
         "nota": 4.7,
         "loja": "CASA NOVA BR "
       },
@@ -1668,7 +1668,7 @@
         "desconto": 49,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mt893i7isjk3e2",
         "link": "https://s.shopee.com.br/gSf7n5ISY",
-        "vendas": 6207,
+        "vendas": 6129,
         "nota": 4.9,
         "loja": "Ding Tudo"
       },
@@ -1680,21 +1680,9 @@
         "desconto": 72,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdq1kgvrfpvdba",
         "link": "https://s.shopee.com.br/8fUwerA1LC",
-        "vendas": 5729,
+        "vendas": 5632,
         "nota": 4.8,
         "loja": "3 PAO"
-      },
-      {
-        "id": "23694145234",
-        "nome": "Suporte De Shampoo Organizador Metal Prateleiras De Banheiro Cozinha NA PAREDE",
-        "preco": 16.88,
-        "preco_original": 30.14,
-        "desconto": 44,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mawskugsfvjqc2",
-        "link": "https://s.shopee.com.br/2qX9iBmTde",
-        "vendas": 5608,
-        "nota": 4.8,
-        "loja": "Topbuy store"
       },
       {
         "id": "20299321793",
@@ -1703,13 +1691,25 @@
         "preco_original": 35.11,
         "desconto": 55,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mrxudl0bhlvoe7",
-        "link": "https://s.shopee.com.br/7KzZ4SVLVY",
-        "vendas": 5593,
+        "link": "https://s.shopee.com.br/5qAlg577SV",
+        "vendas": 5583,
         "nota": 4.8,
         "loja": "ES Official Shop"
+      },
+      {
+        "id": "23694145234",
+        "nome": "Suporte De Shampoo Organizador Metal Prateleiras De Banheiro Cozinha NA PAREDE",
+        "preco": 16.88,
+        "preco_original": 30.14,
+        "desconto": 44,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rauu-mawskugsfvjqc2",
+        "link": "https://s.shopee.com.br/5VXvHT8O8P",
+        "vendas": 5546,
+        "nota": 4.8,
+        "loja": "Topbuy store"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "presente-cha-de-panela": {
     "produtos": [
@@ -1721,7 +1721,7 @@
         "desconto": 47,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mqm9j39k58ub8d",
         "link": "https://s.shopee.com.br/2BHSuzJPOb",
-        "vendas": 11683,
+        "vendas": 11787,
         "nota": 4.7,
         "loja": "NZ.SHOP"
       },
@@ -1732,8 +1732,8 @@
         "preco_original": 69.39,
         "desconto": 82,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk35l9kuakg158",
-        "link": "https://s.shopee.com.br/50beIAvpL7",
-        "vendas": 8382,
+        "link": "https://s.shopee.com.br/6VQS53Dkzt",
+        "vendas": 8312,
         "nota": 4.6,
         "loja": "MVO COMÉRCIO DE VARIEDADES"
       },
@@ -1745,7 +1745,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-mvr81kw3csuaf2",
         "link": "https://s.shopee.com.br/5Av4UTvC08",
-        "vendas": 5266,
+        "vendas": 5179,
         "nota": 4.9,
         "loja": "ZSZ_Official Store"
       },
@@ -1756,8 +1756,8 @@
         "preco_original": 27.02,
         "desconto": 52,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-7qukw-li0lgxzr26322f",
-        "link": "https://s.shopee.com.br/2qX9iC44ju",
-        "vendas": 5018,
+        "link": "https://s.shopee.com.br/40j7D52Viw",
+        "vendas": 5080,
         "nota": 4.7,
         "loja": "RIven Bazar"
       },
@@ -1769,9 +1769,21 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwuw0t8nrkm803",
         "link": "https://s.shopee.com.br/2VuJJbI8ih",
-        "vendas": 4122,
+        "vendas": 3992,
         "nota": 4.7,
         "loja": "Tevina.br"
+      },
+      {
+        "id": "58213459364",
+        "nome": "Tábua De Corte Aço Inoxidável Antibacteriana Antimofo À Prova De Mofo Cozinha Carnes Frutas",
+        "preco": 21.89,
+        "preco_original": 39.8,
+        "desconto": 45,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mq3zio8a6goye1",
+        "link": "https://s.shopee.com.br/2Lat7IIm3e",
+        "vendas": 3840,
+        "nota": 4.7,
+        "loja": "lucky chegou"
       },
       {
         "id": "23898166194",
@@ -1781,7 +1793,7 @@
         "desconto": 0,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zv1-mmkidsz5afwob9",
         "link": "https://s.shopee.com.br/6fjsHGbXo1",
-        "vendas": 3439,
+        "vendas": 3491,
         "nota": 4.8,
         "loja": "outletimperdivel"
       },
@@ -1792,22 +1804,10 @@
         "preco_original": 99.97,
         "desconto": 66,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-m1egwx31u1x61f",
-        "link": "https://s.shopee.com.br/3BA06o2o3w",
-        "vendas": 3582,
+        "link": "https://s.shopee.com.br/4LLxbh1F2y",
+        "vendas": 3567,
         "nota": 4.7,
         "loja": "Isabela Top"
-      },
-      {
-        "id": "58213459364",
-        "nome": "Tábua De Corte Aço Inoxidável Antibacteriana Antimofo À Prova De Mofo Cozinha Carnes Frutas",
-        "preco": 21.89,
-        "preco_original": 39.8,
-        "desconto": 45,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mq3zio8a6goye1",
-        "link": "https://s.shopee.com.br/2Lat7IIm3e",
-        "vendas": 3524,
-        "nota": 4.7,
-        "loja": "lucky chegou"
       },
       {
         "id": "23493179837",
@@ -1817,7 +1817,7 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mvr81k6uhypz04",
         "link": "https://s.shopee.com.br/2BHSuy6c5q",
-        "vendas": 2997,
+        "vendas": 2903,
         "nota": 4.9,
         "loja": "ZSZ_brasil"
       },
@@ -1828,13 +1828,13 @@
         "preco_original": 60.68,
         "desconto": 72,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mvwtn2w6taf8fc",
-        "link": "https://s.shopee.com.br/30qZuV3ROv",
-        "vendas": 2705,
+        "link": "https://s.shopee.com.br/4VfNo00bi1",
+        "vendas": 2745,
         "nota": 4.9,
         "loja": "BEST MO"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "presentes-natal-ate-50": {
     "produtos": [
@@ -1846,7 +1846,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mtgcw2meqoeac6",
         "link": "https://s.shopee.com.br/1CyKu3L3J",
-        "vendas": 10943,
+        "vendas": 11139,
         "nota": 5.0,
         "loja": "Romantic.Crown.07"
       },
@@ -1858,7 +1858,7 @@
         "desconto": 42,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfgr-m9srcfiqmq8s1a",
         "link": "https://s.shopee.com.br/4LLxUSsXes",
-        "vendas": 12314,
+        "vendas": 12148,
         "nota": 4.7,
         "loja": "XIXI-STORE3"
       },
@@ -1870,7 +1870,7 @@
         "desconto": 50,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lw-mrsfn2n1nkec7c",
         "link": "https://s.shopee.com.br/LpojW24NP",
-        "vendas": 8369,
+        "vendas": 8360,
         "nota": 5.0,
         "loja": "Romantic.Crown.07"
       },
@@ -1882,33 +1882,21 @@
         "desconto": 33,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-mwsp0mqkn0ue1c",
         "link": "https://s.shopee.com.br/9pgu38bXsY",
-        "vendas": 6836,
+        "vendas": 6945,
         "nota": 4.9,
         "loja": "Cinderella Decor"
       },
       {
         "id": "22099191110",
         "nome": "Garrafa Térmica WATERSY 500ml - 48h Frio! Perfeita para Academia, Futebol e Dia a Dia⚽🏋️",
-        "preco": 27.98,
-        "preco_original": 116.58,
+        "preco": 27.99,
+        "preco_original": 116.62,
         "desconto": 76,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-msl12l6zbq4k5a",
         "link": "https://s.shopee.com.br/gSf880nhV",
-        "vendas": 5351,
+        "vendas": 5315,
         "nota": 5.0,
         "loja": "Watersy Store"
-      },
-      {
-        "id": "52858085838",
-        "nome": "Garrafa Térmica Cabo Madeira Para Café 1l",
-        "preco": 44.99,
-        "preco_original": 80.34,
-        "desconto": 44,
-        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
-        "link": "https://s.shopee.com.br/BWOXD2hiK",
-        "vendas": 5008,
-        "nota": 4.8,
-        "loja": "SELLNEEDS"
       },
       {
         "id": "58251693883",
@@ -1918,19 +1906,31 @@
         "desconto": 56,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mvbay00lsiyq90",
         "link": "https://s.shopee.com.br/70Miflcgr5",
-        "vendas": 4332,
+        "vendas": 4444,
         "nota": 5.0,
         "loja": "Watersy Oficial"
+      },
+      {
+        "id": "52858085838",
+        "nome": "Garrafa Térmica Cabo Madeira Para Café 1l",
+        "preco": 44.99,
+        "preco_original": 80.34,
+        "desconto": 44,
+        "imagem": "https://cf.shopee.com.br/file/br-11134207-820ma-mvd7eu0ozvuo27",
+        "link": "https://s.shopee.com.br/BWOXD2hiK",
+        "vendas": 4935,
+        "nota": 4.8,
+        "loja": "SELLNEEDS"
       },
       {
         "id": "58255822645",
         "nome": "Garrafa Térmica Alça Academia Inox 350ml/600ml/800ml/1000ml",
         "preco": 37.99,
-        "preco_original": 48.71,
-        "desconto": 22,
+        "preco_original": 53.51,
+        "desconto": 29,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820mf-mp9r35av9wjq14",
         "link": "https://s.shopee.com.br/qm5KR0AMW",
-        "vendas": 3204,
+        "vendas": 3071,
         "nota": 4.9,
         "loja": "Domu Lar"
       },
@@ -1942,7 +1942,7 @@
         "desconto": 43,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mnodsxcz1reo16",
         "link": "https://s.shopee.com.br/7VIzGgamqC",
-        "vendas": 3202,
+        "vendas": 3200,
         "nota": 4.8,
         "loja": "UNIT ECOMMERCE"
       },
@@ -1953,25 +1953,25 @@
         "preco_original": 29.85,
         "desconto": 38,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ravr-ma1alm0fi8pu71",
-        "link": "https://s.shopee.com.br/9fNTqfSXRr",
-        "vendas": 2864,
+        "link": "https://s.shopee.com.br/6q3IZYsANA",
+        "vendas": 2855,
         "nota": 4.8,
         "loja": "Aquariusshop"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   },
   "utensilios-cozinha-baratos": {
     "produtos": [
       {
         "id": "22594205202",
         "nome": "Fatiador Profissional Multifuncional De Aço Inoxidável 16 Em 1 Para Vegetais/Frutas/Legumes",
-        "preco": 29.99,
-        "preco_original": 78.92,
-        "desconto": 62,
+        "preco": 32.99,
+        "preco_original": 78.55,
+        "desconto": 58,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhjfa9ir0mbq21",
         "link": "https://s.shopee.com.br/5VXutCV66D",
-        "vendas": 5300,
+        "vendas": 5269,
         "nota": 4.8,
         "loja": "VIVALAR SHOP"
       },
@@ -1983,7 +1983,7 @@
         "desconto": 17,
         "imagem": "https://cf.shopee.com.br/file/br-11134201-820l6-mx11lovqpczl33",
         "link": "https://s.shopee.com.br/30qZuaJ1JR",
-        "vendas": 4485,
+        "vendas": 4520,
         "nota": 4.8,
         "loja": "Home digital"
       },
@@ -1995,7 +1995,7 @@
         "desconto": 51,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-81zvu-mmvetjba5xq9cb",
         "link": "https://s.shopee.com.br/8poMrIwoT8",
-        "vendas": 3379,
+        "vendas": 3231,
         "nota": 4.9,
         "loja": "BORASHOP1"
       },
@@ -2006,22 +2006,10 @@
         "preco_original": 99.97,
         "desconto": 66,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdx1-m1egwx31u1x61f",
-        "link": "https://s.shopee.com.br/3BA06o2o3w",
-        "vendas": 3582,
+        "link": "https://s.shopee.com.br/4LLxbh1F2y",
+        "vendas": 3567,
         "nota": 4.7,
         "loja": "Isabela Top"
-      },
-      {
-        "id": "58208116267",
-        "nome": "Cortador De Legumes 16 Em 1 Manual Ralador Fatiador Multifuncional Cozinha",
-        "preco": 31.99,
-        "preco_original": 39.99,
-        "desconto": 20,
-        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-mrbxxng60emf80",
-        "link": "https://s.shopee.com.br/70MifxPO3e",
-        "vendas": 2797,
-        "nota": 4.9,
-        "loja": "LBL TECNOLOGIA LTDA"
       },
       {
         "id": "22094689187",
@@ -2030,10 +2018,22 @@
         "preco_original": 89.69,
         "desconto": 61,
         "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqenullkow37c",
-        "link": "https://s.shopee.com.br/6AnbgQSYkP",
-        "vendas": 2960,
+        "link": "https://s.shopee.com.br/1gLCQLn6OS",
+        "vendas": 3027,
         "nota": 4.8,
         "loja": "MANGO-SHOP"
+      },
+      {
+        "id": "58208116267",
+        "nome": "Cortador De Legumes 16 Em 1 Manual Ralador Fatiador Multifuncional Cozinha",
+        "preco": 31.99,
+        "preco_original": 39.99,
+        "desconto": 20,
+        "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-mrbxxng60emf80",
+        "link": "https://s.shopee.com.br/4fynzepawI",
+        "vendas": 2754,
+        "nota": 4.9,
+        "loja": "LBL TECNOLOGIA LTDA"
       },
       {
         "id": "22732034846",
@@ -2042,8 +2042,8 @@
         "preco_original": 60.68,
         "desconto": 72,
         "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a5-mvwtn2w6taf8fc",
-        "link": "https://s.shopee.com.br/30qZuV3ROv",
-        "vendas": 2705,
+        "link": "https://s.shopee.com.br/4VfNo00bi1",
+        "vendas": 2745,
         "nota": 4.9,
         "loja": "BEST MO"
       },
@@ -2054,12 +2054,12 @@
         "preco_original": 33.17,
         "desconto": 40,
         "imagem": "https://cf.shopee.com.br/file/2148a492309aaef6bcacf4f7158d642a",
-        "link": "https://s.shopee.com.br/5frL5VUSlG",
-        "vendas": 2843,
+        "link": "https://s.shopee.com.br/W9F2CrXl7",
+        "vendas": 2833,
         "nota": 4.8,
         "loja": "Distribuidora KITOP"
       }
     ],
-    "atualizado": "2026-12-24"
+    "atualizado": "2026-12-25"
   }
 }
