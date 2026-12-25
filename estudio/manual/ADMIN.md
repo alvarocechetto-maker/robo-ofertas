@@ -97,3 +97,22 @@ Para o dono colar (o administrador não comenta):
 **Atenção:** o Short do Registrato (26/12, tarefa própria de 21/12, ligada ao computador) não existe no canal; a vaga de 26/12 foi usada pelo nº 4 às 19:00.
 **Para o dono colar (o administrador não comenta):** comentário fixado nos nº 4 e 5: "Qual truque do celular você quer no próximo vídeo? Responde aqui 👇". Verificar o canal por telefone (youtube.com/verify) libera as capas.
 **Conferir em 25/12 (sexta):** backup do WhatsApp (24/12) contra o vírus em 24 h; busca no vírus e no ar depois das descrições; produzir 29/12 e 30/12 (1 faça você mesmo abrindo no estrago + 1 celular por termo de busca).
+
+## Rodada 25/12/2026 (sexta, noite) — administrador na nuvem
+**Números (nosso app; totais e tráfego 25/12 09:17, por dia até 22/12):** 10 públicos, ~6.000 views. Canal: 981 views em 20/12, 733 em 21/12, 207 em 22/12 (os faça você mesmo morrem no 2º dia). Inscritos até 22/12: +8 / -2. Compartilhamentos: 3.
+- MELHOR: vírus wgvTEXZZjUk: 1.517 views, 106% assistida, 601 views da BUSCA (48%), views por dia subindo depois da descrição de 22/12 (25 → 77 → 112).
+- Ar qYrkj8RuKAA 1.270 (busca 70 → 102); pia vVGCNxH1eLU 1.215; vaso 636; broca 628; geladeira EJyLnRi4nmQ 383 em ~21 h; backup do WhatsApp eM19VpiZkyA 92 em ~14 h (abaixo do vírus: 634 em 11 h).
+- PIOR: "O banco NUNCA liga" MZwxVQ6D1Ik: 62 views, 43% assistida, 0 inscritos. Junto com o "Oi mãe" (64): golpe solto não pega.
+- Ajustes anteriores: descrições com termo de busca (22/12) FUNCIONARAM → mantidas e viraram regra. Estilo celular mantido. Faça você mesmo como 2 em 10 mantido.
+
+**Concorrência:** vidIQ com 4 créditos (busca custa 5; renova 17/01): sem medição de concorrentes nesta rodada. Busca na web: "DNS privado tira anúncio" circula em portais com título de curiosidade ("função oculta remove anúncios"); a AdGuard confirma que anúncio do YouTube não sai por DNS (o vídeo diz isso).
+
+**AÇÕES (5):**
+1. Fórmula: AJUSTES DA SEMANA (25/12) e placar em estudio/manual/ESTADO.md. Motivo: busca do vírus 395 → 601 em 3 dias; golpes com 63 views médias.
+2. Pia vVGCNxH1eLU (6 dias no ar), via Windsor: título mantido. Descrição antes: abria com "Antes de chamar o encanador...", sem grupo, sem termo de busca; tags vazias. Depois: abre com "Pia entupida, o que fazer?" (termo real, 5 buscas), "passo a passo para desentupir a pia", linha do grupo; 8 tags ("pia entupida o que fazer", "como desentupir pia"...). Medir busca da pia em 29/12 (hoje 24).
+3. Produção: "Como tirar anúncios do celular: o bloqueio escondido do Android" (série nº 6, estilo celular, fundo laranja escuro, 28,7 s, -16 LUFS). Capa/1º quadro = tela tomada de anúncios; prova ("muitos anúncios somem") aos 4 s. Fontes: adguard-dns.io/en/public-dns.html (dns.adguard-dns.com, caminho no Android), techbone.net (Samsung: Conexões > Mais configurações de conexão > DNS privado), adguard.com (YouTube não sai por DNS). Avisos: não bloqueia tudo, serviço de terceiros, Wi-Fi com erro → Automático.
+4. Produção: "Como tirar mofo da parede (sem misturar produtos)" (faça você mesmo, 31,6 s, -15,1 LUFS). Abre na parede manchada sendo limpa (resultado no 1º quadro), sem cena de "por quê". Fonte: Folha Vitória citando CDC/EPA (diluição pelo rótulo, ventilar, luvas, PFF2, nunca misturar com vinagre/amoníaco/álcool). Desenhos novos em manual/cenas.py (tirar_mofo). Fontes Poppins ExtraBold/SemiBold instaladas do google/fonts (faltavam na máquina).
+5. Envio pelo app: nº 6 em 29/12 19:00 (pgV6itZ544w) e mofo em 30/12 12:00 (_inzVGBtvJY). Capa recusada de novo (403, canal sem verificação por telefone); o 1º quadro de cada um já é a cena da capa.
+
+**Para o dono:** verificar o canal por telefone (youtube.com/verify) libera as capas. Comentário fixado no nº 6: "Funcionou no seu celular? Qual marca? Responde aqui 👇".
+**Conferir em 29/12 (terça):** backup do WhatsApp em 48 h (< 300 = hipótese cai); geladeira e furo; nº 4 (26/12) e teste do pedido de inscrição (27/12); busca na pia; produzir 31/12 e 01/01 (celular por termo de busca; candidato: "celular perdido", conferir nomes do Localizador).

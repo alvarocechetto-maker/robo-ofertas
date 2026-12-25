@@ -18,7 +18,19 @@ Fonte: estudio/REGRAS_GERAIS.md v3 (prioridade nº 1: inscritos). Vale para todo
 7. **80/20:** 8 em 10 repetem este padrão; 2 em 10 testam UMA coisa.
 TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra sem pedido (nº 1 e nº 2). Métrica: inscritos por 1.000 views engajadas, na mesma idade (48 h e 7 dias). Vencendo, vira padrão; perdendo, sai.
 
-## AJUSTES DA SEMANA (22/12)
+## AJUSTES DA SEMANA (25/12)
+Valem acima dos ajustes de 22/12 e 18/12, para vídeos NOVOS. Base: nosso app (tráfego e totais até 25/12 09:17; por dia até 22/12).
+
+1. **Descrição com termo de busca FUNCIONOU: vira regra fixa.** Vírus (wgvTEXZZjUk): busca 395 → 601 views em 3 dias depois da descrição nova de 22/12; views por dia 25 → 77 → 112 (subindo no 6º dia, quando os faça você mesmo já estão em 4 a 16 por dia). Ar-condicionado: busca 70 → 102.
+   → Todo envio sai com: 1ª frase da descrição = termo exato que a pessoa digita; 7 a 9 tags de busca; marcas citadas quando couber. Feito também na pia (vVGCNxH1eLU, 25/12).
+2. **Golpe solto não funciona neste canal: 2 vídeos, 64 e 62 views, 43% a 65% assistida, 0 inscritos.** "Banco nunca liga" (MZwxVQ6D1Ik) teve a pior % do canal (43%).
+   → Golpe só dentro de tutorial de celular (passo a passo na tela), nunca como aviso solto. Fica fora da fila até ter ângulo de busca.
+3. **Faça você mesmo segue como os 2 em 10, abrindo no estrago e com o resultado no 1º quadro.** Broca 628 e vaso 636 (63% e 56%) morrem no 2º dia (16 e 9 views); busca só 10 e 21. Geladeira: 383 em ~21 h.
+   Teste da vez: mofo (30/12) abre na parede manchada sendo limpa, sem a cena de "por quê".
+4. **Série celular nasce dos termos de busca do vírus.** "como tirar virus do celular" 112, "como tirar anuncios do celular" 19, "...realme" 6, "como colocar adblock no celular" 3 → nº 6 (29/12): bloqueio de anúncios pelo DNS privado.
+5. **Backup do WhatsApp (teste de 18/12): 92 views em ~14 h, contra 634 do vírus em 11 h.** Ainda sem dado por dia; julgar em 29/12. Se ficar abaixo de 300 em 48 h, a hipótese "todo tema de celular repete o vírus" cai: o que puxou o vírus foi a BUSCA (problema urgente que a pessoa digita), não o estilo sozinho. Pauta de celular só com termo de busca forte.
+
+## AJUSTES DA SEMANA (22/12) — mantidos, exceto onde os de 25/12 mudam
 Valem acima dos ajustes de 18/12, para vídeos NOVOS. Base: nosso app (dados até 19/12 por dia; totais e tráfego até 22/12 09:17).
 
 1. **Estilo celular confirmado pela retenção (era o que faltava em 18/12).** Vírus (wgvTEXZZjUk): 95% assistida, e 73% das pessoas ainda estão lá no último segundo.
@@ -99,21 +111,22 @@ Volume de busca do vidIQ não foi conferido (saldo de créditos zerado; renova e
 - Wt11Oue5xZ4: "Como escanear documento no iPhone (grátis, sem app) #shorts #iphone"
 - vVGCNxH1eLU (sai 19/12): "Como desentupir a pia pelo sifão, sem encanador #shorts #dicasdecasa"
 
-## Placar por tema (acumulado até 22/12) — DADOS AINDA INSUFICIENTES (nenhum tema com 8 vídeos; canal com 9 dias)
-Só vídeos públicos com dado. Fonte: nosso app (yt_videos 22/12 09:17; % assistida e inscritos por dia até 19/12).
-| Tema | Vídeos | Views médias | % assistida | Compart./1.000 views | Inscritos/vídeo |
-|---|---|---|---|---|---|
-| 1 iPhone/iOS | 1 | 41 (8 dias) | 119% | 0 | 0 |
-| 2 Golpes | 1 (+ "banco nunca liga" saiu 22/12) | 53 (7 dias) | 66% | 0 | 0 |
-| 3 Serviços e governo pelo celular | 0 | — | — | — | — |
-| 4 Casa, dinheiro e consumo | 1 | 127 (6 dias) | 57% | 0 | 0 |
-| 5 Faça você mesmo | 4 (ar, pia, vaso, broca) | 930 (1 a 4 dias) | 56% a 66% (2 com dado) | 0,4 | 0,75 |
-| 6 Celular/Android | 1 | 1.144 (5 dias) | 95% | 1,7 | 3 |
-| 7 Outros | 0 | — | — | — | — |
+## Placar por tema (acumulado até 25/12) — DADOS AINDA INSUFICIENTES (nenhum tema com 8 vídeos; canal com 12 dias)
+Só vídeos públicos com dado. Fonte: nosso app (totais e tráfego 25/12 09:17; % assistida, compartilhamentos e inscritos por dia até 22/12).
+| Tema | Vídeos | Views médias | % assistida | Busca (% das views) | Compart. | Inscritos |
+|---|---|---|---|---|---|---|
+| 1 iPhone/iOS | 1 | 41 (11 dias) | 161% | 56% | 0 | 0 |
+| 2 Golpes | 2 | 63 | 43% a 65% | 9% | 0 | 0 |
+| 3 Serviços e governo pelo celular | 0 | — | — | — | — | — |
+| 4 Casa, dinheiro e consumo | 2 (air fryer, geladeira 23/12) | 255 | 65% (1 com dado) | 27% air fryer | 0 | 0 |
+| 5 Faça você mesmo | 4 (ar, pia, vaso, broca) | 937 | 56% a 67% | 2% a 8% | 1 | 5 |
+| 6 Celular/Android | 2 (vírus; backup 24/12 sem dado) | 1.517 (vírus) | 106% | 48% (vírus) | 2 | 3 |
+| 7 Outros | 0 | — | — | — | — | — |
 
-Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (iPhone pausado; Celular/Android e Faça você mesmo à frente).
+Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (iPhone pausado).
 
 ## Histórico de ajustes
+- 25/12: descrição com termos de busca confirmada (busca do vírus 395 → 601; ar 70 → 102) e vira regra. Golpe solto sai da fila (63 views médias, 43% a 65%). Nº 6 (DNS privado) nasce dos termos de busca; mofo testa o faça você mesmo com resultado no 1º quadro.
 - 22/12: retenção confirma o estilo celular (73% até o fim x 21-26%). Busca vira fonte de pauta. Faça você mesmo volta como os 2 em 10, abrindo no estrago. Descrições do vírus e do ar com termos de busca.
 - 18/12: estilo celular em tela cheia vira padrão (634 views em 11 h contra 122 em 42 h do estilo antigo). Mistura de temas suspensa. Teste: backup do WhatsApp 24/12.
 - 16/12 (tarde): estilo "celular em tela cheia" criado para temas de celular. Resultado em 18/12: venceu em views (falta % assistida).

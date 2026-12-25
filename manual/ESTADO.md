@@ -17,12 +17,16 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 | 22/12 19:00 | Banco nunca liga | programado (MZwxVQ6D1Ik) |
 | 23/12 12:00 | Geladeira, teste da folha | programado (enviado 15/12) |
 | 24/12 19:00 | Backup do WhatsApp (2026-12-24-backup-whatsapp, estilo celular, fundo verde) | programado em 18/12 pelo app, ID eM19VpiZkyA (capa recusada: canal sem verificação por telefone) |
-| 25/12 12:00 | Tapar furo na parede | programado (enviado 15/12) |
+| 25/12 12:00 | Tapar furo na parede | publicado (XdztdWvDGxI) |
 | 26/12 19:00 | Anúncio toda hora pelo Chrome (2026-12-26-anuncio-site), série nº 4 | programado em 22/12 pelo app, ID YacLA0nV5V0 (capa recusada). O Registrato (tarefa própria, 21/12) NÃO subiu: não existe no canal em 22/12 |
 | 27/12 19:00 | Circule para Pesquisar (2026-12-27-circule-pesquisar), série Android sem mistério nº 3, TESTE do pedido de inscrição | programado em 18/12, ID qribSmnQTag (capa recusada) |
 | 28/12 19:00 | Menu escondido: escala de animação (2026-12-28-menu-escondido), série nº 5 | programado em 22/12 pelo app, ID NqFu_872tf0 (capa recusada) |
 
-Fila acaba em 28/12. Produzir 29/12 em diante na rodada de sexta (25/12).
+| 29/12 19:00 | Como tirar anúncios do celular: DNS privado (2026-12-29-bloquear-anuncios), série nº 6 | programado em 25/12 pelo app, ID pgV6itZ544w (capa recusada) |
+| 30/12 12:00 | Como tirar mofo da parede (2026-12-30-tirar-mofo), faça você mesmo abrindo no estrago | programado em 25/12 pelo app, ID _inzVGBtvJY (capa recusada) |
+
+Fila acaba em 30/12. Produzir 31/12 e 01/01 na rodada de terça (29/12).
+Fontes Poppins ExtraBold/SemiBold não vêm na máquina da nuvem: baixar de raw.githubusercontent.com/google/fonts/main/ofl/poppins/ para ~/.fonts antes do render.py.
 
 Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado às 15:48; os 6 entraram.
 
