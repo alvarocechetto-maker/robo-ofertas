@@ -40,7 +40,7 @@
    "fala": "E colocar os frascos no lugar."
   },
   {
-   "fala": "Respeite o peso e o tempo de espera do anúncio.",
+   "fala": "Respeite o peso indicado no anúncio.",
    "legenda": "RESPEITE O PESO INDICADO"
   },
   {
@@ -88,7 +88,7 @@
  ],
  "tons": "claro",
  "voz": "edge:pt-BR-FranciscaNeural",
- "status": "renderizado",
+ "status": "novo",
  "aviso": "cenas ilustrativas feitas com IA",
  "sincronizar": true,
  "ritmo": "+10%",
