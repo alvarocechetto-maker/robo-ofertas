@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 103,
+  "proximo_codigo": 104,
   "ofertas": [
+    {
+      "id": "23498780349",
+      "nome": "Ventilador 100w de Teto Silencioso Potente LED 3 Cores Bulbo 12w Controle Bivolt 6 Pás BF BQ NW 3 Velocidades Dimerizado",
+      "preco": 42.83,
+      "preco_original": 125.97,
+      "desconto": 66,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mw8orq16a5fn5c",
+      "link": "https://s.shopee.com.br/7VIzN29y1z",
+      "vendas": 9555,
+      "nota": 4.8,
+      "loja": "ETP ILUMINA",
+      "tema": "ventilador",
+      "codigo": 103,
+      "data": "2026-12-25T18:56:29"
+    },
     {
       "id": "53108597653",
       "nome": "Suporte para Lâmina de Barbear Parede com Fita 3M Organizador Banheiro Barbeador Masculino Feminino",
