@@ -30,7 +30,8 @@
 | 17/12 12:10 | Percarbonato Calisul | #76 | 24,9 s | TikTok 6b23d02c894c5f9a36ac749d, IG 6b23d02dabd4cc9b03099891 | parcial ~21 h: 0 / 2. Lido 21/12 (~4 dias): 1 / 3 (IG média 1,6 s) | 0 (Afiliou 17-18/12, todos os links) |
 | 18/12 12:10 | Fita dupla face nanogel | #79 | 25,6 s | TikTok 6b252bc9860507697de8549b, IG 6b252bca3eb12fc3b6f1fbde | lido 21/12 (~3 dias, sem leitura de 48 h): 91 / 7 (TikTok média 2,4 s; IG 7,4 s) | Afiliou 17-21/12: 2 cliques no total (ambos 20/12), nenhum atribuível ao vídeo |
 | 21/12 12:10 | Rodinho de pia mini mop LeFer | #87 | 25,5 s | TikTok 6b2921d4fecddc73fe9eb7f5, IG 6b2921d44241eed151a124d2, Facebook Reel 1716591149843722 | lido 23/12 (~37-40 h): 122 / 3 (TikTok média 2,6 s; IG 7,7 s) | 0 (Afiliou 21-23/12, todos os links) |
-| 23/12 12:10 | Veda porta rolinho duplo ajustável | #51 | 24,2 s | TikTok 6b2bc4efeabbcce40bd3c36b, IG 6b2bc4efcdc497646c7cc71b, Facebook Reel 1150600371153668 | | |
+| 23/12 12:10 | Veda porta rolinho duplo ajustável | #51 | 24,2 s | TikTok 6b2bc4efeabbcce40bd3c36b, IG 6b2bc4efcdc497646c7cc71b, Facebook Reel 1150600371153668 | lido 25/12 (~42 h): 76 / 20 (TikTok média 2,2 s; IG 9,6 s, alcance 20) | 0 atribuível (Afiliou 23-25/12: 1 clique, tênis Vans ML) |
+| 25/12 12:10 | Suporte de banheiro adesivo sem furo | #57 | 26,1 s | TikTok 6b2e67b29150bd720a3e56a1, IG 6b2e67b373b72b98a4ac9a18, Facebook Reel 1923692978630705 | | |
 
 ## BASE DE COMPARAÇÃO (08 a 15/12, 100 posts automáticos lidos no Buffer)
 - Vídeos antigos (foto parada): mediana 0 e máximo 2 views, no TikTok (24) e no Instagram (23). Melhor post: carrossel, 11 views.
@@ -55,6 +56,9 @@
 - 23/12 MUDANÇA NA FÓRMULA (uma só): o PREÇO vem logo na 2ª frase (~4 s, "a partir de R$ X"), não perto do fim. Hipótese: em perfil de oferta o preço baixo é o que segura. Medir a média assistida contra 2,6 s.
 - 23/12 PRONÚNCIA: transcrição (vidIQ, 1 crédito) do #51 ouviu "na Shop." de novo (som xóp(i)); "Xópi" mantido. "veda" saiu "vé da", ok. 1º render deu 28,7 s; cortei a frase das vendas e ficou 24,2 s. Chamada: 23/12 LINK NO PERFIL; o próximo também LINK NO PERFIL, depois GRUPO. Buffer: 2 de 10 agendados após este.
 - 23/12 Facebook: usei o link afiliou.pro do ajuste de 19/12, mas a decisão de 19/12 20h40 manda /grupo/ em todas as redes: próximas legendas do Facebook usam https://ofertas.achadosdogarimpo.com.br/grupo/ .
+- 25/12 (rodada do vídeo): 24/12 ficou sem vídeo de produto em uso. Medição do #51 (preço na 2ª frase): TikTok 76 views, média 2,2 s (2,6 s no #87) = não melhorou; IG 20 views, média 9,6 s (melhor IG até agora). Cliques Afiliou 23-25/12: 1 (tênis ML, não é do vídeo). Grupo 304721: 30 membros (base 3; 21 em 23/12). Com 4 vídeos, sem conclusão forte.
+- 25/12 MUDANÇA NA FÓRMULA (uma só): gancho deixa de ser pergunta e vira AFIRMAÇÃO curta do benefício, a mesma na tela e na 1ª fala ("SEM FURAR O AZULEJO" / "Prateleira no box, sem furar o azulejo."), sobre a cena de prova. Preço segue na 2ª frase. Medir média assistida no TikTok contra 2,2 s.
+- 25/12 PRONÚNCIA: transcrição (vidIQ, 1 crédito dos 20 diários) do #57 ouviu "na Shop." (som xóp(i)); "Xópi" mantido. 1º render deu 26,7 s; frase de cuidado encurtada e ficou 26,1 s. Chamada: 25/12 LINK NO PERFIL; o próximo é GRUPO GRÁTIS NO PERFIL. Buffer: 4 de 10 (2 agendados + 2 rascunhos da fita #79) após este. Facebook com link /grupo/.
 ## 19/12 16h30 — Amazon + ritmo do grupo
 - Amazon Associados criada: tag achadosdog00a-20 (salva no Afiliou via API, o botão do painel travava). Falta o dono preencher dados fiscais/recebimento na Central. Regra: 1º pedido em até 180 dias.
 - Buscador: produtos_amz.json (97 itens) + selo Amazon; tarefa trig_0119… agora atualiza ML e Amazon (5h07/15h07).
