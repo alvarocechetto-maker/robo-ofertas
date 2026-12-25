@@ -14,7 +14,8 @@
       "loja": "Modas Bella",
       "tema": "suporte banheiro",
       "codigo": 102,
-      "data": "2026-12-25T13:00:17"
+      "data": "2026-12-25T13:00:17",
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58251018431",
@@ -30,7 +31,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 101,
       "data": "2026-12-25T01:13:30",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58256456097",
@@ -46,7 +47,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 100,
       "data": "2026-12-24T18:57:54",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22092998564",
@@ -62,7 +63,7 @@
       "tema": "creatina",
       "codigo": 99,
       "data": "2026-12-24T13:08:53",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58254975674",
@@ -78,7 +79,7 @@
       "tema": "kit maquiagem",
       "codigo": 98,
       "data": "2026-12-24T01:11:56",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58220064120",
@@ -94,7 +95,7 @@
       "tema": "pisca pisca natal",
       "codigo": 97,
       "data": "2026-12-23T19:02:02",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22094238842",
@@ -110,7 +111,7 @@
       "tema": "perfume",
       "codigo": 96,
       "data": "2026-12-23T13:08:16",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23899354882",
@@ -126,7 +127,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 95,
       "data": "2026-12-23T01:13:50",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22398461149",
@@ -142,7 +143,7 @@
       "tema": "fita dupla face",
       "codigo": 94,
       "data": "2026-12-22T19:04:52",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23809869000",
@@ -158,7 +159,7 @@
       "tema": "cortina de luz led",
       "codigo": 93,
       "data": "2026-12-22T13:06:55",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "19199382343",
@@ -191,7 +192,7 @@
       "tema": "fita dupla face",
       "codigo": 91,
       "data": "2026-12-21T18:59:06",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58210632044",
@@ -207,7 +208,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 90,
       "data": "2026-12-21T13:10:31",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58216689260",
@@ -223,7 +224,7 @@
       "tema": "cerave",
       "codigo": 89,
       "data": "2026-12-21T01:37:41",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "49912454334",
@@ -239,7 +240,7 @@
       "tema": "ventilador",
       "codigo": 88,
       "data": "2026-12-20T18:57:05",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58205941719",
@@ -255,7 +256,7 @@
       "tema": "mini mop",
       "codigo": 87,
       "data": "2026-12-20T12:57:26",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "21198286873",
@@ -271,7 +272,7 @@
       "tema": "cortina de luz led",
       "codigo": 86,
       "data": "2026-12-20T01:03:36",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58207663151",
@@ -287,7 +288,7 @@
       "tema": "air fryer",
       "codigo": 85,
       "data": "2026-12-19T18:48:47",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58211424394",
@@ -303,7 +304,7 @@
       "tema": "kit maquiagem",
       "codigo": 84,
       "data": "2026-12-19T12:54:53",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "21798200941",
@@ -319,7 +320,7 @@
       "tema": "fone bluetooth",
       "codigo": 83,
       "data": "2026-12-19T01:04:51",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "19499664683",
@@ -335,7 +336,7 @@
       "tema": "óleo capilar",
       "codigo": 82,
       "data": "2026-12-18T18:56:55",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58220901761",
@@ -367,7 +368,7 @@
       "tema": "ventilador",
       "codigo": 80,
       "data": "2026-12-18T01:05:54",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "21899049199",
@@ -383,7 +384,7 @@
       "tema": "fita dupla face",
       "codigo": 79,
       "data": "2026-12-17T18:54:56",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "17240531291",
@@ -399,7 +400,7 @@
       "tema": "jogo de lençol",
       "codigo": 78,
       "data": "2026-12-17T12:59:43",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "20699758504",
@@ -415,7 +416,7 @@
       "tema": "guarda chuva automático",
       "codigo": 77,
       "data": "2026-12-17T01:24:38",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23299372913",
@@ -431,7 +432,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 76,
       "data": "2026-12-16T22:53:59",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58264179277",
@@ -464,7 +465,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 74,
       "data": "2026-12-16T19:06:33",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22394412338",
@@ -480,7 +481,7 @@
       "tema": "fita dupla face",
       "codigo": 73,
       "data": "2026-12-16T17:01:43",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58219153968",
@@ -496,7 +497,7 @@
       "tema": "pisca pisca natal",
       "codigo": 72,
       "data": "2026-12-16T15:07:54",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58210338832",
@@ -512,7 +513,7 @@
       "tema": "papel de parede adesivo",
       "codigo": 71,
       "data": "2026-12-16T13:22:28",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "19472058506",
@@ -528,7 +529,7 @@
       "tema": "travesseiro",
       "codigo": 70,
       "data": "2026-12-16T01:32:17",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22392662498",
@@ -544,7 +545,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 69,
       "data": "2026-12-15T23:39:39",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23898692172",
@@ -560,7 +561,7 @@
       "tema": "ventilador",
       "codigo": 68,
       "data": "2026-12-15T21:32:57",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23398127241",
@@ -576,7 +577,7 @@
       "tema": "papel de parede adesivo",
       "codigo": 67,
       "data": "2026-12-15T19:51:46",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58209701577",
@@ -592,7 +593,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 66,
       "data": "2026-12-15T17:48:14",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23794938691",
@@ -625,7 +626,7 @@
       "tema": "fita dupla face",
       "codigo": 64,
       "data": "2026-12-15T14:08:35",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "25946709329",
@@ -641,7 +642,7 @@
       "tema": "óleo capilar",
       "codigo": 63,
       "data": "2026-12-15T02:04:03",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58268174348",
@@ -657,7 +658,7 @@
       "tema": "cortina de luz led",
       "codigo": 62,
       "data": "2026-12-14T23:41:59",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23592590684",
@@ -673,7 +674,7 @@
       "tema": "umidificador",
       "codigo": 61,
       "data": "2026-12-14T21:28:24",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22492675357",
@@ -689,7 +690,7 @@
       "tema": "guarda chuva automático",
       "codigo": 60,
       "data": "2026-12-14T19:48:22",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "27794250681",
@@ -705,7 +706,7 @@
       "tema": "jogo de lençol",
       "codigo": 59,
       "data": "2026-12-14T17:55:00",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58219171745",
@@ -721,7 +722,7 @@
       "tema": "pisca pisca natal",
       "codigo": 58,
       "data": "2026-12-14T16:27:35",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58256810554",
@@ -737,7 +738,7 @@
       "tema": "suporte banheiro",
       "codigo": 57,
       "data": "2026-12-14T14:19:21",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58209705072",
@@ -753,7 +754,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 56,
       "data": "2026-12-14T02:09:54",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "20099498532",
@@ -785,7 +786,7 @@
       "tema": "travesseiro",
       "codigo": 54,
       "data": "2026-12-13T21:24:23",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58212716558",
@@ -801,7 +802,7 @@
       "tema": "óleo capilar",
       "codigo": 53,
       "data": "2026-12-13T19:37:20",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "16692338189",
@@ -817,7 +818,7 @@
       "tema": "jogo de lençol",
       "codigo": 52,
       "data": "2026-12-13T17:29:12",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23798560672",
@@ -833,7 +834,7 @@
       "tema": "veda porta",
       "codigo": 51,
       "data": "2026-12-13T15:32:22",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "48668048663",
@@ -849,7 +850,7 @@
       "tema": "ventilador",
       "codigo": 50,
       "data": "2026-12-13T13:51:16",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23025155762",
@@ -881,7 +882,7 @@
       "tema": "óleo capilar",
       "codigo": 48,
       "data": "2026-12-12T23:20:52",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23097665129",
@@ -897,13 +898,13 @@
       "tema": "cortina de luz led",
       "codigo": 47,
       "data": "2026-12-12T21:32:18",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "20999203046",
       "nome": "Ventilador Mondial 30cm Vsp 30 B 60hz Loi",
-      "preco": 139.98,
-      "preco_original": 199.97,
+      "preco": 139.99,
+      "preco_original": 199.99,
       "desconto": 30,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820lg-mralqrfevhfp9f",
       "link": "https://s.shopee.com.br/1LiLk63W78",
@@ -913,7 +914,7 @@
       "tema": "ventilador",
       "codigo": 46,
       "data": "2026-12-12T19:38:58",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22494391164",
@@ -929,7 +930,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 45,
       "data": "2026-12-12T17:28:21",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22893738408",
@@ -945,7 +946,7 @@
       "tema": "jogo de lençol",
       "codigo": 44,
       "data": "2026-12-12T15:27:38",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "40331456554",
@@ -961,7 +962,7 @@
       "tema": "fone bluetooth",
       "codigo": 43,
       "data": "2026-12-12T13:46:37",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58268277624",
@@ -977,7 +978,7 @@
       "tema": "suporte banheiro",
       "codigo": 42,
       "data": "2026-12-12T02:03:07",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "20199206047",
@@ -993,7 +994,7 @@
       "tema": "air fryer",
       "codigo": 41,
       "data": "2026-12-11T23:28:37",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "23392681148",
@@ -1009,7 +1010,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 40,
       "data": "2026-12-11T21:51:16",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "58256439593",
@@ -1025,7 +1026,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 39,
       "data": "2026-12-11T20:13:10",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "41557489268",
@@ -1041,7 +1042,7 @@
       "tema": "óleo capilar",
       "codigo": 38,
       "data": "2026-12-11T18:42:23",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "22392646521",
@@ -1090,7 +1091,7 @@
       "tema": "jogo de ferramentas",
       "codigo": 35,
       "data": "2026-12-11T01:48:03",
-      "conferido": "2026-12-25T10:17:37"
+      "conferido": "2026-12-25T16:12:30"
     },
     {
       "id": "18298157728",
