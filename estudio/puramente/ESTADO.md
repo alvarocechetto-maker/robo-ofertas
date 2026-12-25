@@ -9,6 +9,12 @@ Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no 
 - Rascunhos vazios (0 s) de um envio interrompido, NÃO são vídeos válidos: Z1bB1zW0Mbw, Fjap8koPeJ0, XwxfF2xOh1s, ntrduiKxbf4, fY8hynm-CyY.
 - yt-upload: enviar UM vídeo por vez e esperar "enviado"; vários juntos estouram a memória da função.
 
+## PEDIDO DO DONO (25/12, 18h) — ESTILO FIXO DE GANCHO E CAPA (vale ACIMA de AJUSTES DA SEMANA)
+Modelo aprovado por ele: "Você reage. Depois se arrepende." (uED0TFDvWBY).
+1. Gancho e capa: 3 linhas curtas, frase concreta com virada (ação → consequência), letra enorme (gancho_tam 118 ou mais), BRANCO com 2 palavras-chave em VERMELHO. Sem dourado no gancho (dourado só na marca PURAMENTE). Cena do próprio vídeo, escurecida. Sem versículo nem autor na capa.
+2. 25/12: capas dos 27 vídeos públicos anteriores refeitas nesse estilo. Textos em estudio/puramente/capas/ganchos.json, gerador em capas/gerar.py; as capas de antes estão em capas/<id>_atual.jpg (vídeos até 14/12, 17/12 longo e 23/12) e saida/*_capa.jpg (17 a 22/12). Os Shorts programados até 10/01 já estavam no estilo. Títulos não mudaram.
+3. Medir em 08/01/2027: views desses 27 vídeos nos 14 dias depois x 14 dias antes (só 25/12 em diante). Capa pesa pouco em Short: ~95% das views vêm do feed, que mostra o 1º quadro do vídeo e não a capa.
+
 ## PEDIDO DO DONO (25/12) — PEDIR INSCRIÇÃO EM TODOS OS VÍDEOS (vale ACIMA de AJUSTES DA SEMANA e dos contadores "a cada 3")
 Pedido: "Começar a solicitar inscrição no canal em todos os perfis".
 1. TODO Short novo (tarefa seg/qui/sáb/dom e série "Prisões invisíveis"), no YouTube e no TikTok, termina pedindo inscrição. Os contadores "a cada 3" estão SUSPENSOS.

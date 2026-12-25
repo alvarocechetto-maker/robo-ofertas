@@ -1,0 +1,471 @@
+[
+ {
+  "id": "lL1XRJs_ozA",
+  "gancho": [
+   "EU *ADIAVA*",
+   "ATÉ ARRUMAR",
+   "A *CAMA.*"
+  ],
+  "fundo": "preto"
+ },
+ {
+  "id": "7-aemGHK5FU",
+  "gancho": [
+   "PEDE PERDÃO.",
+   "MAS NÃO SE",
+   "*PERDOA.*"
+  ],
+  "fundo": "clip_mixkit_4701_atual.jpg",
+  "cx": 0.75
+ },
+ {
+  "id": "hfdAsQ8LjHY",
+  "gancho": [
+   "VOCÊ *FALOU.*",
+   "AGORA NÃO",
+   "*VOLTA.*"
+  ],
+  "fundo": "clip_mixkit_47948_atual.jpg",
+  "cx": 0.5,
+  "luz": 1.5
+ },
+ {
+  "id": "CabqzMg94wk",
+  "gancho": [
+   "DESCANSA,",
+   "MAS A CABEÇA",
+   "*TRABALHA.*"
+  ],
+  "fundo": "clip_mixkit_25896_atual.jpg",
+  "cx": 0.52
+ },
+ {
+  "id": "RVDATgz2Z_k",
+  "gancho": [
+   "JÁ *PASSOU.*",
+   "MENOS",
+   "EM *VOCÊ.*"
+  ],
+  "fundo": "clip_mixkit_35426_atual.jpg",
+  "cx": 0.38,
+  "luz": 0.95
+ },
+ {
+  "id": "sYUjH7_V4DE",
+  "gancho": [
+   "*ACORDOU.*",
+   "JÁ PEGOU",
+   "O *CELULAR.*"
+  ],
+  "fundo": "celular_atual.jpg",
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.38,
+    0.56
+   ]
+  ],
+  "luz": 0.95
+ },
+ {
+  "id": "_WcWflrtWA0",
+  "gancho": [
+   "VIVEU O *DIA.*",
+   "E NEM",
+   "*LEMBRA.*"
+  ],
+  "fundo": "clip_pexels_7033607_atual.jpg",
+  "cx": 0.55
+ },
+ {
+  "id": "SysmOfRr2VQ",
+  "gancho": [
+   "VOCÊ *RECLAMA.*",
+   "ALGUÉM *ORA*",
+   "POR ISSO."
+  ],
+  "fundo": "clip_pexels_16600667_atual.jpg",
+  "luz": 0.8,
+  "cx": 0.8,
+  "corte": [
+   0.3,
+   0.18,
+   1,
+   0.88
+  ],
+  "y": 0.38
+ },
+ {
+  "id": "RMBotb4ldZc",
+  "gancho": [
+   "QUEM TE",
+   "*IRRITA,*",
+   "TE *CONTROLA.*"
+  ],
+  "fundo": "clip_pexels_28557546_atual.jpg",
+  "luz": 0.85
+ },
+ {
+  "id": "TRqUI1euvU0",
+  "gancho": [
+   "VOCÊ *COMPARA.*",
+   "DEPOIS",
+   "*SOFRE.*"
+  ],
+  "fundo": "clip_pexels_20488159_atual.jpg"
+ },
+ {
+  "id": "CHHTZdzP5O0",
+  "gancho": [
+   "VOCÊ VIVE",
+   "*PRESO.*",
+   "E NEM *PERCEBE.*"
+  ],
+  "fundo": "CHHTZdzP5O0_atual.jpg",
+  "limpar": [
+   [
+    0.06,
+    0.11
+   ],
+   [
+    0.44,
+    0.56
+   ]
+  ],
+  "luz": 0.8
+ },
+ {
+  "id": "6PHS3PR1334",
+  "gancho": [
+   "QUEM NÃO SE",
+   "*DOMINA*",
+   "VIRA *ESCRAVO.*"
+  ],
+  "fundo": "6PHS3PR1334_atual.jpg",
+  "limpar": [
+   [
+    0.06,
+    0.11
+   ],
+   [
+    0.46,
+    0.54
+   ],
+   [
+    0.63,
+    0.67
+   ]
+  ],
+  "luz": 0.9
+ },
+ {
+  "id": "TzqsLyyGZzQ",
+  "gancho": [
+   "SUA *ANSIEDADE*",
+   "*MENTE*",
+   "PRA VOCÊ."
+  ],
+  "fundo": "preto"
+ },
+ {
+  "id": "TTbd1VgAwlk",
+  "gancho": [
+   "O QUE VOCÊ",
+   "*DEIXA*",
+   "*ENTRAR?*"
+  ],
+  "fundo": "preto"
+ },
+ {
+  "id": "KT52Gqx_Otk",
+  "gancho": [
+   "VOCÊ QUER",
+   "*TUDO.*",
+   "*PRECISA?*"
+  ],
+  "fundo": "preto"
+ },
+ {
+  "id": "cqgxlad9V0I",
+  "gancho": [
+   "NINGUÉM *VÊ.*",
+   "MAS VOCÊ",
+   "*CARREGA.*"
+  ],
+  "fundo": "cqgxlad9V0I_atual.jpg",
+  "limpar": [
+   [
+    0.26,
+    0.4
+   ]
+  ],
+  "luz": 0.9
+ },
+ {
+  "id": "HSe0qpqMnEg",
+  "gancho": [
+   "DISSE *SIM.*",
+   "QUERIA",
+   "DIZER *NÃO.*"
+  ],
+  "fundo": "HSe0qpqMnEg_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.48
+   ]
+  ],
+  "luz": 1.5
+ },
+ {
+  "id": "d_rtg7OYICk",
+  "gancho": [
+   "VOCÊ *ADIA.*",
+   "A VIDA",
+   "NÃO *ESPERA.*"
+  ],
+  "fundo": "d_rtg7OYICk_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.48
+   ]
+  ],
+  "luz": 1.05,
+  "y": 0.35
+ },
+ {
+  "id": "cGakoRQoP34",
+  "gancho": [
+   "O *AMANHÃ*",
+   "ROUBA SUA",
+   "*PAZ* HOJE."
+  ],
+  "fundo": "cGakoRQoP34_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.48
+   ]
+  ],
+  "luz": 1.5
+ },
+ {
+  "id": "T42bEwJK_YY",
+  "gancho": [
+   "ELES *FORAM.*",
+   "SEU *VALOR*",
+   "FICOU."
+  ],
+  "fundo": "T42bEwJK_YY_atual.jpg",
+  "limpar": [
+   [
+    0.17,
+    0.27
+   ]
+  ],
+  "luz": 0.7,
+  "y": 0.27
+ },
+ {
+  "id": "iWpIZnfH8sU",
+  "gancho": [
+   "POR FORA,",
+   "*CALMA.*",
+   "E POR *DENTRO?*"
+  ],
+  "fundo": "iWpIZnfH8sU_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.48
+   ]
+  ],
+  "luz": 1.4,
+  "y": 0.36
+ },
+ {
+  "id": "PdfcNAIIxhM",
+  "gancho": [
+   "A VIDA É",
+   "*SIMPLES.*",
+   "VOCÊ *COMPLICA.*"
+  ],
+  "fundo": "PdfcNAIIxhM_atual.jpg",
+  "limpar": [
+   [
+    0.44,
+    0.5
+   ],
+   [
+    0.72,
+    0.77
+   ]
+  ],
+  "luz": 0.62,
+  "y": 0.7
+ },
+ {
+  "id": "0nDs7oHgauI",
+  "gancho": [
+   "*DÓI* AGORA.",
+   "MAS NÃO É",
+   "O *FIM.*"
+  ],
+  "fundo": "0nDs7oHgauI_atual.jpg",
+  "limpar": [
+   [
+    0.62,
+    0.73
+   ]
+  ],
+  "corte": [
+   0,
+   0.08,
+   1,
+   0.98
+  ],
+  "luz": 0.75,
+  "y": 0.62
+ },
+ {
+  "id": "NpNOC6TWXVk",
+  "gancho": [
+   "VOCÊ ANDA",
+   "COM QUEM",
+   "TE *AFUNDA?*"
+  ],
+  "fundo": "NpNOC6TWXVk_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.52
+   ]
+  ],
+  "luz": 1.2
+ },
+ {
+  "id": "LrOCGPsonGY",
+  "gancho": [
+   "SEU CORPO É",
+   "*TEMPLO.*",
+   "VOCÊ *CUIDA?*"
+  ],
+  "fundo": "LrOCGPsonGY_atual.jpg",
+  "corte": [
+   0,
+   0.1,
+   0.44,
+   0.545
+  ],
+  "luz": 0.8,
+  "borrar": 2
+ },
+ {
+  "id": "KAUSIeiKVmM",
+  "gancho": [
+   "O TEMPO *PASSA.*",
+   "VOCÊ AINDA",
+   "*ADIA.*"
+  ],
+  "fundo": "KAUSIeiKVmM_atual.jpg",
+  "corte": [
+   0.342,
+   0,
+   0.658,
+   1
+  ],
+  "limpar": [
+   [
+    0.05,
+    0.12
+   ],
+   [
+    0.33,
+    0.48
+   ]
+  ],
+  "luz": 1.3
+ },
+ {
+  "id": "fW2JCZMf5RU",
+  "gancho": [
+   "VOCÊ VIRA",
+   "*QUEM* *ANDA*",
+   "COM VOCÊ."
+  ],
+  "fundo": "fW2JCZMf5RU_atual.jpg",
+  "formato": "16:9",
+  "limpar": [
+   [
+    0.27,
+    0.47,
+    0.56
+   ],
+   [
+    0.52,
+    0.76,
+    0.697
+   ],
+   [
+    0.89,
+    0.95,
+    0.3
+   ]
+  ],
+  "luz": 1
+ }
+]
