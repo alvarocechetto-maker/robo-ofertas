@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 102,
+  "proximo_codigo": 103,
   "ofertas": [
+    {
+      "id": "53108597653",
+      "nome": "Suporte para Lâmina de Barbear Parede com Fita 3M Organizador Banheiro Barbeador Masculino Feminino",
+      "preco": 7.99,
+      "preco_original": 19.97,
+      "desconto": 60,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820le-mmwl722oawox34",
+      "link": "https://s.shopee.com.br/50bftFIDlv",
+      "vendas": 9560,
+      "nota": 4.9,
+      "loja": "Modas Bella",
+      "tema": "suporte banheiro",
+      "codigo": 102,
+      "data": "2026-12-25T13:00:17"
+    },
     {
       "id": "58251018431",
       "nome": "Palmilha Ortopédica Anatômica em Gel Anti Impacto e Absorção Para Esporão E Dores do Pé",
