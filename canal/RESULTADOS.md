@@ -146,3 +146,6 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Comentários: o pneu mostra 2 comentários, mas o Windsor só lista 1 de primeiro nível (já respondido); o 2º é a resposta do canal. Nada novo para responder.
 - Hoje saiu "bola laranja no fio" (6 cenas, 35 s); 1º quadro conferido, com a bola grande. Anuncia o piso tátil, que é o próximo.
 - Fila depois de hoje: piso tátil, bolsinho, lápis (3, acima da meta de 2). Sem roteiros novos hoje; o próximo lote sai quando a fila cair para 2, já com a retenção do teclado.
+- Cabo (Ep. 1) resolvido sem o dono: o Windsor mostra o vídeo público, sem restrição, vertical, mas com **0 views do feed de Shorts** (os outros têm mais de 90% das views de lá). O YouTube não o distribuiu. O original fica no ar; o tema foi refeito como "Essa bolinha no cabo do carregador NÃO é enfeite 🔌 | Ep. 6" (2026-12-24-bolinha-cabo-carregador), com 2ª frase que já explica, abertura nova em close (bolinha no cabo USB), tela cheia, 31 s. Renderizado e conferido; entra no fim da fila (depois do lápis).
+- Regra nova (dono, 24/12): autonomia total, sem pedir nada ao dono. Vídeo com menos de 50 views e 0 views do feed em 48 h é refeito uma vez como roteiro novo.
+- Fila depois de hoje: piso tátil, bolsinho, lápis, bolinha no cabo (4).
