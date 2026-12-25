@@ -1,141 +1,569 @@
-"""Gera um Reels 1080x1920 (9 s) da oferta: gancho -> produto -> preço -> chamada PROMO.
+"""Reels e stories do Achados do Garimpo, 1080x1920, com narração, legenda palavra por palavra e trilha.
 
-Desenha cada quadro com Pillow e entrega ao ffmpeg por pipe (H.264, sem áudio),
-formato aceito pela API de Reels do Instagram.
+25/12/2026: refeito a pedido do dono ("mais profissionais, com legendas"). Antes era foto parada em fundo preto, sem voz.
+Cenas: gancho -> produto -> prova (nota e vendas) -> preço -> chamada. Tudo o que é dito vem dos dados da oferta:
+nada de depoimento, promessa ou preço inventado.
+
+  gerar(...)       vídeo (chamada: "instagram" = PROMO no direct | "whatsapp" = grupo grátis | "story" = responda PROMO)
+  capa(...)        capa JPEG do Reels
+  story_foto(...)  story em imagem (usado quando o vídeo falhar)
+
+Teste local: python bot/reel.py CODIGO foto.jpg saida.mp4 [chamada]
 """
+import asyncio
+import math
+import re
 import subprocess
+import sys
+import tempfile
+import wave
+from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
-from imagem import (BRANCO, CINZA, DOURADO, FUNDO, VERMELHO, _fonte, _quebrar, _reais)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from nomes import extenso, nome_curto, reais_falado, teto, vendidos  # noqa: E402
 
-W, H = 1080, 1920
-FPS = 20
-DURACAO = 9.0
-TOTAL = int(FPS * DURACAO)
+RAIZ = Path(__file__).resolve().parent.parent
+W, H, FPS = 1080, 1920, 30
+VERDE1, VERDE2, ESCURO = (16, 92, 86), (4, 34, 36), (6, 40, 42)
+AMARELO, BRANCO, CINZA = (247, 197, 30), (255, 255, 255), (186, 205, 204)
+VERMELHO, ZAP = (222, 48, 48), (37, 211, 102)
+VOZ = "pt-BR-FranciscaNeural"   # a mesma dos vídeos de produto em uso
+# área livre dos botões do Instagram/TikTok/Facebook: nada importante acima de 215 nem abaixo de 1530
+Y_MARCA, Y_TITULO, Y_CARTAO, LADO = 205, 285, 535, 800
+Y_LEGENDA, Y_AVISO = 1450, 1560
 
 
-def _suave(t: float) -> float:
-    """Aceleração/desaceleração suave (0..1)."""
+# ------------------------------------------------------------------ utilidades
+@lru_cache(maxsize=None)
+def fonte(tam, peso="ExtraBold"):
+    f = ImageFont.truetype(str(RAIZ / "fonts" / "Montserrat.ttf"), int(tam))
+    f.set_variation_by_name(peso)
+    return f
+
+
+def reais(v):
+    return "R$ " + f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def suave(t):
     t = max(0.0, min(1.0, t))
     return t * t * (3 - 2 * t)
 
 
-def _rampa(seg: float, ini: float, dur: float) -> float:
-    return _suave((seg - ini) / dur)
+def mola(t):
+    """0 -> passa um pouco de 1 -> 1 (entrada com "pulo")."""
+    if t <= 0:
+        return 0.0
+    if t >= 1:
+        return 1.0
+    return 1 + 2.4 * (t - 1) ** 3 + 1.4 * (t - 1) ** 2
 
 
-def _texto_central(d, y, texto, fonte, cor, alfa=1.0, fundo=FUNDO):
-    """Texto centrado; 'alfa' simula fade misturando a cor com o fundo."""
-    c = tuple(int(fundo[i] + (cor[i] - fundo[i]) * alfa) for i in range(3))
-    d.text((W // 2, y), texto, font=fonte, fill=c, anchor="mm")
+def caber(txt, tam, larg, peso="Black"):
+    while fonte(tam, peso).getlength(txt) > larg and tam > 20:
+        tam -= 2
+    return fonte(tam, peso)
 
 
-def _quadro(oferta: dict, codigo: int, loja: str, foto: Image.Image, i: int,
-            chamada: str = "instagram") -> Image.Image:
-    s = i / FPS  # segundo atual
-    img = Image.new("RGB", (W, H), FUNDO)
-    d = ImageDraw.Draw(img)
+def quebrar(txt, tam, larg, peso="Black", linhas=2):
+    """Divide em até N linhas equilibradas, diminuindo a letra se preciso. Nunca corta com reticências."""
+    ps = txt.split()
+    while True:
+        f = fonte(tam, peso)
+        if f.getlength(txt) <= larg:
+            return [txt], f
+        if linhas >= 2 and len(ps) > 1:
+            i = min(range(1, len(ps)), key=lambda k: max(f.getlength(" ".join(ps[:k])), f.getlength(" ".join(ps[k:]))))
+            a, b = " ".join(ps[:i]), " ".join(ps[i:])
+            if max(f.getlength(a), f.getlength(b)) <= larg:
+                return [a, b], f
+        tam -= 2
+        if tam < 24:
+            return [txt], f
 
-    # faixa dourada que respira no topo
-    d.rectangle((0, 0, W, 14), fill=DOURADO)
 
-    # --- gancho (0 a 2,2 s) + marca sempre visível
-    _texto_central(d, 130, loja.upper(), _fonte(46), DOURADO)
-    gancho = _rampa(s, 0.1, 0.5) * (1 - _rampa(s, 2.2, 0.4))
-    if gancho > 0.02:
-        _texto_central(d, 260, "ACHADO DO DIA", _fonte(88), BRANCO, gancho)
-        _texto_central(d, 360, f"{oferta['desconto']}% DE DESCONTO", _fonte(60), DOURADO, gancho)
+@lru_cache(maxsize=None)
+def mascara(w, h, r):
+    m = Image.new("L", (w * 2, h * 2), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w * 2 - 1, h * 2 - 1), r * 2, fill=255)
+    return m.resize((w, h), Image.LANCZOS)
 
-    # --- cartão do produto: entra com zoom, depois respira lentamente
-    entrada = _rampa(s, 0.0, 0.8)
-    escala = 0.78 + 0.22 * entrada + 0.04 * (s / DURACAO)
-    lado = int(860 * escala)
-    cartao = Image.new("RGB", (860, 860), BRANCO)
-    ajustada = ImageOps.contain(foto, (820, 820))
-    cartao.paste(ajustada, ((860 - ajustada.width) // 2, (860 - ajustada.height) // 2))
-    cartao = cartao.resize((lado, lado), Image.LANCZOS)
-    y_topo = 470 - (0 if s > 2.2 else int((1 - _rampa(s, 0.0, 0.8)) * -40))
-    img.paste(cartao, ((W - lado) // 2, y_topo))
 
-    # selo de desconto "pula" em 1,2 s
-    if s >= 1.2 and oferta["desconto"]:
-        k = _rampa(s, 1.2, 0.35)
-        sobe = 1.15 - 0.15 * _suave((s - 1.55) / 0.3) if s < 1.85 else 1.0
-        r = int(130 * k * sobe)
-        cx, cy = (W + lado) // 2 - 70, y_topo + 50
-        if r > 4:
-            d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=VERMELHO)
-            if r > 90:
-                d.text((cx, cy - 12), f"-{oferta['desconto']}%", font=_fonte(int(r * 0.52)), fill=BRANCO, anchor="mm")
-                d.text((cx, cy + int(r * 0.42)), "OFF", font=_fonte(int(r * 0.3)), fill=BRANCO, anchor="mm")
+def placa(w, h, r, cor):
+    im = Image.new("RGBA", (w, h), cor + (255,))
+    im.putalpha(mascara(w, h, r))
+    return im
 
-    # --- nome do produto (a partir de 2,4 s)
-    a_nome = _rampa(s, 2.4, 0.5)
-    if a_nome > 0.02:
-        f = _fonte(46, False)
-        for n, linha in enumerate(_quebrar(d, oferta["nome"], f, 940)):
-            _texto_central(d, 1405 + n * 58, linha, f, BRANCO, a_nome)
 
-    # --- preço (a partir de 3,6 s): "de" riscado + preço grande que cresce
-    a_preco = _rampa(s, 3.6, 0.6)
-    if a_preco > 0.02:
-        if oferta.get("preco_original"):
-            de = f"de {_reais(oferta['preco_original'])}"
-            f = _fonte(44, False)
-            _texto_central(d, 1545, de, f, CINZA, a_preco)
-            w = d.textlength(de, font=f)
-            d.line((W / 2 - w / 2, 1545, W / 2 + w / 2, 1545), fill=CINZA, width=4)
-        tam = int(120 * (0.8 + 0.2 * a_preco))
-        _texto_central(d, 1650, _reais(oferta["preco"]), _fonte(tam), DOURADO, a_preco)
+def com_sombra(im, borr=26, dy=16, forca=120):
+    b = borr * 2
+    base = Image.new("RGBA", (im.width + 2 * b, im.height + 2 * b), (0, 0, 0, 0))
+    som = Image.new("L", base.size, 0)
+    som.paste(im.getchannel("A").point(lambda v: v * forca // 255), (b, b + dy))
+    base.putalpha(som.filter(ImageFilter.GaussianBlur(borr)))
+    base.alpha_composite(im, (b, b))
+    return base
 
-    # --- chamada final (a partir de 6 s): cobre a parte de baixo
-    a_cta = _rampa(s, 6.0, 0.5)
-    if a_cta > 0.02:
-        d.rectangle((0, 1380, W, H), fill=FUNDO)
-        pulso = 1.0 + 0.04 * (1 if int(s * 3) % 2 == 0 else 0)
-        caixa_w, caixa_h = int(900 * pulso), int(200 * pulso)
-        x0, y0 = (W - caixa_w) // 2, 1450
-        d.rounded_rectangle((x0, y0, x0 + caixa_w, y0 + caixa_h), radius=60, fill=DOURADO)
-        if chamada == "whatsapp":  # Facebook: chama para o grupo de WhatsApp (link na legenda)
-            d.text((W // 2, y0 + caixa_h // 2 - 22), "GRUPO GRÁTIS", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
-            d.text((W // 2, y0 + caixa_h // 2 + 55), "de ofertas no WhatsApp", font=_fonte(40, False), fill=FUNDO, anchor="mm")
-            _texto_central(d, 1740, "LINK NA LEGENDA", _fonte(54), BRANCO, a_cta)
-            _texto_central(d, 1810, f"Oferta #{codigo} · ofertas novas todo dia", _fonte(36, False), CINZA, a_cta)
+
+def por(img, camada, cx, cy, esc=1.0, alfa=1.0, dy=0):
+    """Cola a camada RGBA centrada em (cx, cy), com escala e transparência."""
+    if alfa <= 0.01 or esc <= 0.02:
+        return
+    if abs(esc - 1) > 0.002:
+        camada = camada.resize((max(1, int(camada.width * esc)), max(1, int(camada.height * esc))), Image.BILINEAR)
+    m = camada.getchannel("A")
+    if alfa < 0.99:
+        m = m.point(lambda v: int(v * alfa))
+    img.paste(camada, (int(cx - camada.width / 2), int(cy - camada.height / 2 + dy)), m)
+
+
+def texto(linhas, f, cor=BRANCO, esp=1.12):
+    """Camada com linhas centradas. Cada linha é texto ou lista de (texto, cor)."""
+    linhas = [[(ln, cor)] if isinstance(ln, str) else ln for ln in linhas]
+    larg = [sum(f.getlength(t) for t, _ in ln) for ln in linhas]
+    alt = int(f.size * esp)
+    im = Image.new("RGBA", (int(max(larg)) + 40, alt * len(linhas) + 24), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for n, ln in enumerate(linhas):
+        x = (im.width - larg[n]) / 2
+        for t, c in ln:
+            d.text((x, n * alt + alt / 2 + 12), t, font=f, fill=c + (255,), anchor="lm")
+            x += f.getlength(t)
+    return im
+
+
+def pilula(txt, f, fundo=AMARELO, cor=ESCURO, px=42, py=20):
+    w, h = int(f.getlength(txt)) + 2 * px, int(f.size * 1.1) + 2 * py
+    im = placa(w, h, h // 2, fundo)
+    ImageDraw.Draw(im).text((w / 2, h / 2), txt, font=f, fill=cor, anchor="mm")
+    return im
+
+
+# ------------------------------------------------------------------ peças fixas
+def marca():
+    """Sacola AG + nome."""
+    f = fonte(40, "Black")
+    a, b = "ACHADOS ", "DO GARIMPO"
+    im = Image.new("RGBA", (int(f.getlength(a + b)) + 92, 84), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.arc((17, 2, 51, 40), 180, 360, fill=AMARELO, width=6)
+    d.rounded_rectangle((4, 21, 64, 78), 12, fill=AMARELO)
+    d.text((34, 50), "AG", font=fonte(28, "Black"), fill=ESCURO, anchor="mm")
+    d.text((82, 50), a, font=f, fill=BRANCO, anchor="lm")
+    d.text((82 + f.getlength(a), 50), b, font=f, fill=AMARELO, anchor="lm")
+    return im
+
+
+def fundo(foto):
+    """Foto do produto desfocada e tingida de verde (maior que a tela, para deslizar devagar)."""
+    w, h = W + 80, H + 120
+    b = ImageOps.fit(foto, (w // 8, h // 8)).filter(ImageFilter.GaussianBlur(9)).resize((w, h), Image.BICUBIC)
+    g = Image.linear_gradient("L").resize((w, h))
+    verde = Image.composite(Image.new("RGB", (w, h), VERDE2), Image.new("RGB", (w, h), VERDE1), g)
+    im = Image.blend(ImageChops.multiply(b, Image.new("RGB", (w, h), (150, 190, 185))), verde, 0.80)
+    luz = Image.new("L", (w // 8, h // 8), 0)
+    ImageDraw.Draw(luz).ellipse((10, 50, w // 8 - 10, 175), fill=70)
+    luz = luz.filter(ImageFilter.GaussianBlur(22)).resize((w, h), Image.BICUBIC)
+    im.paste(Image.new("RGB", (w, h), (60, 165, 150)), (0, 0), luz)
+    return im
+
+
+def _dentro(foto, lado):
+    """Foto inteira num quadrado; se não for quadrada, as sobras usam a cor da borda."""
+    if abs(foto.width / foto.height - 1) < 0.12:
+        return ImageOps.fit(foto, (lado, lado), Image.LANCZOS)
+    p = foto.resize((1, 1), Image.BOX, box=(0, 0, max(2, foto.width // 30), max(2, foto.height // 30))).getpixel((0, 0))
+    q = Image.new("RGB", (lado, lado), p)
+    a = ImageOps.contain(foto, (lado, lado), Image.LANCZOS)
+    q.paste(a, ((lado - a.width) // 2, (lado - a.height) // 2))
+    return q
+
+
+def estrela(tam, cor=AMARELO):
+    im = Image.new("RGBA", (tam * 3, tam * 3), (0, 0, 0, 0))
+    c, R = tam * 1.5, tam * 1.45
+    pts = [(c + (R if i % 2 == 0 else R * 0.45) * math.sin(i * math.pi / 5),
+            c * 1.05 - (R if i % 2 == 0 else R * 0.45) * math.cos(i * math.pi / 5)) for i in range(10)]
+    ImageDraw.Draw(im).polygon(pts, fill=cor + (255,))
+    return im.resize((tam, tam), Image.LANCZOS)
+
+
+# ------------------------------------------------------------------ roteiro
+def roteiro(o, codigo, chamada):
+    """Lista de cenas. "partes" = [(o que aparece na legenda, o que a voz diz)]."""
+    nome = nome_curto(o["nome"], o.get("tema") or "")
+    lim, des = teto(o["preco"]), int(o.get("desconto") or 0)
+    vend_txt, vend_voz = vendidos(int(o.get("vendas") or 0))
+    ganchos = [([("POR MENOS DE", BRANCO)], f"R$ {lim}", f"Por menos de {extenso(lim)} reais.")]
+    if des >= 30:
+        ganchos.append(([("ACHADO COM", BRANCO)], f"{des}% OFF", f"Achado com {extenso(des)} por cento de desconto."))
+    if (o.get("vendas") or 0) >= 5000:
+        ganchos.append(([("MAIS DE", BRANCO)], f"{vend_txt[1:].upper()} VENDIDOS", f"{vend_voz.capitalize()} vendidos."))
+    g = ganchos[codigo % len(ganchos)]
+    cenas = [{"id": "gancho", "cima": g[0][0][0], "baixo": g[1], "partes": [("", g[2])]},
+             {"id": "nome", "partes": [(p, p) for p in nome.split()]}]
+    prova = []
+    if o.get("nota"):
+        n = f"{o['nota']:.1f}"
+        u, c = n.split(".")
+        prova += [("Nota", "Nota"), (n.replace(".", ","), f"{extenso(int(u))} vírgula {extenso(int(c))}" if c != "0" else extenso(int(u)))]
+    if vend_txt and not (g[1].endswith("VENDIDOS")):
+        prova += ([("e", "e")] if prova else []) + [("mais de", "mais de"), (vend_txt[1:], vend_voz.replace("mais de ", "")),
+                                                    ("vendidos", "vendidos")]
+    if prova:
+        cenas.append({"id": "prova", "partes": prova + [("na", "na"), ("Shopee", "Shopee")]})
+    preco = []
+    if o.get("preco_original") and o["preco_original"] > o["preco"]:
+        preco += [("De", "De"), (reais(o["preco_original"]), reais_falado(o["preco_original"]))]
+    preco += [("por" if preco else "Por", "por"), (reais(o["preco"]), reais_falado(o["preco"]))]
+    cenas.append({"id": "preco", "partes": preco})
+    fim = {"whatsapp": "Entre no grupo grátis do WhatsApp. O link está na legenda.",
+           "story": "Responda este story com PROMO e receba o link.",
+           }.get(chamada, "Mande PROMO no direct e receba o link.")
+    cenas.append({"id": "fim", "partes": [(p, p) for p in fim.split()]})
+    return nome, cenas
+
+
+PRONUNCIA = {"Shopee": "Xópi", "WhatsApp": "Uótsap", "PROMO": "promo", "LED": "lédi", "Body": "Bódi", "Splash": "Spléch"}
+
+
+async def _edge(txt, mp3):
+    import edge_tts
+    pal = []
+    com = edge_tts.Communicate(txt, VOZ, rate="+12%", boundary="WordBoundary")
+    with open(mp3, "wb") as f:
+        async for ch in com.stream():
+            if ch["type"] == "audio":
+                f.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7))
+    return pal
+
+
+def _dur(wav):
+    with wave.open(str(wav)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def narrar(cenas, tmp):
+    """Gera a voz de cada cena e marca ini/fim de cada parte. Sem internet para a voz: segue só com legenda e trilha."""
+    t, vozes = 0.10, []
+    for n, c in enumerate(cenas):
+        falas = [PRONUNCIA.get(v, v) if re.fullmatch(r"\w+", v) else re.sub(r"\w+", lambda m: PRONUNCIA.get(m[0], m[0]), v)
+                 for _, v in c["partes"]]
+        txt, pal, d = " ".join(falas), [], 0
+        if vozes is not None:
+            for _ in range(3):
+                try:
+                    pal = asyncio.run(asyncio.wait_for(_edge(txt if txt[-1] in ".!?" else txt + ".", tmp / f"{n}.mp3"), 40))
+                    if pal:
+                        break
+                except Exception as e:  # noqa
+                    print(f"voz falhou ({type(e).__name__}); tentando de novo")
+            if pal:
+                wav = tmp / f"{n}.wav"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(tmp / f"{n}.mp3"), "-ar", "44100", "-ac", "1",
+                                str(wav)], check=True)
+                d = min(_dur(wav), pal[-1][1] + 0.12)
+                vozes.append((wav, t))
+            else:
+                print("AVISO: sem voz; o vídeo sai com legenda e trilha.")
+                vozes = None
+        if not pal:
+            d = max(1.1, len(txt) / 15.5)
+        conta = [len(f.split()) for f in falas]
+        pos, tempos = 0, []
+        for f, k in zip(falas, conta):
+            if pal and len(pal) == sum(conta):
+                tempos.append((pal[pos][0], pal[pos + k - 1][1]))
+                pos += k
+            else:  # reparte pelo tamanho
+                tot, i0 = sum(len(x) + 1 for x in falas), pos
+                pos += len(f) + 1
+                tempos.append((d * i0 / tot, d * pos / tot))
+        c["ini"] = t - 0.10 if n else 0.0
+        c["tempos"] = [(t + a, t + b) for a, b in tempos]
+        minimo = {"gancho": 1.5, "nome": 1.3, "prova": 1.8, "preco": 2.3, "fim": 3.2}[c["id"]]
+        t += max(d + (0.55 if c["id"] == "preco" else 0.16), minimo)
+    total = round(t + 0.7, 2)
+    for a, b in zip(cenas, cenas[1:] + [{"ini": total}]):
+        a["fim"] = b["ini"]
+    return total, vozes or []
+
+
+# ------------------------------------------------------------------ vídeo
+class Video:
+    def __init__(self, o, codigo, foto, chamada, cenas, nome, total):
+        self.o, self.cenas, self.total, self.chamada = o, {c["id"]: c for c in cenas}, total, chamada
+        self.fundo, self.marca = fundo(foto), marca()
+        self.foto = _dentro(foto, 1200)
+        self.moldura = com_sombra(placa(LADO + 20, LADO + 20, 56, BRANCO), 30, 20, 150)
+        g = self.cenas["gancho"]
+        self.g1 = texto([g["cima"]], fonte(66, "ExtraBold"))
+        self.g2 = pilula(g["baixo"], caber(g["baixo"], 126, 820), px=46, py=14)
+        ls, f = quebrar(nome, 74, 900)
+        self.nome = texto(ls, f)
+        self._prova()
+        self._preco()
+        self._fim(codigo, nome)
+        hoje = datetime.now(timezone.utc) - timedelta(hours=3)
+        self.aviso = texto([f"Preço visto em {hoje:%d/%m}, pode mudar · link de afiliado"], fonte(26, "SemiBold"), CINZA)
+        self.legendas = self._legendas(cenas)
+
+    def _prova(self):
+        o = self.o
+        self.estrelas = [estrela(84) for _ in range(5)]
+        v = vendidos(int(o.get("vendas") or 0))[0]
+        partes = ([(f"{o['nota']:.1f}".replace(".", ","), AMARELO)] if o.get("nota") else [])
+        if v:
+            partes += ([("  ·  ", CINZA)] if partes else []) + [(f"{v} vendidos", BRANCO)]
+        self.prova = texto([partes], fonte(58, "Black")) if partes else None
+
+    def _preco(self):
+        o = self.o
+        self.de = None
+        if o.get("preco_original") and o["preco_original"] > o["preco"]:
+            t = f"de {reais(o['preco_original'])}"
+            self.de = texto([t], fonte(54, "Bold"), CINZA)
+        self.por = pilula(reais(o["preco"]), caber(reais(o["preco"]), 128, 800), px=48, py=12)
+        self.selo = None
+        if o.get("desconto"):
+            s = Image.new("RGBA", (460, 460), (0, 0, 0, 0))
+            d = ImageDraw.Draw(s)
+            d.polygon([(230 + (226 if i % 2 else 200) * math.cos(i * math.pi / 18), 230 + (226 if i % 2 else 200) * math.sin(i * math.pi / 18))
+                       for i in range(36)], fill=VERMELHO)
+            d.text((230, 205), f"-{o['desconto']}%", font=fonte(122, "Black"), fill=BRANCO, anchor="mm")
+            d.text((230, 300), "OFF", font=fonte(72, "Black"), fill=BRANCO, anchor="mm")
+            self.selo = com_sombra(s.resize((230, 230), Image.LANCZOS).rotate(8, Image.BICUBIC), 12, 8, 110)
+
+    def _balao(self, linhas, cor, corf, larg, foto=None):
+        """Balão de conversa. linhas = [(texto, fonte, cor)]."""
+        x = 190 if foto else 34
+        h = max(sum(int(f.size * 1.32) for _, f, _ in linhas) + 48, 180 if foto else 0)
+        w = larg or int(max(f.getlength(t) for t, f, _ in linhas)) + x + 34
+        im = placa(w, h, 38, cor)
+        if foto:
+            im.paste(foto.resize((136, 136), Image.LANCZOS), (28, (h - 136) // 2), mascara(136, 136, 24))
+        d, y = ImageDraw.Draw(im), (h - sum(int(f.size * 1.32) for _, f, _ in linhas)) / 2
+        for t, f, c in linhas:
+            d.text((x, y + f.size * 0.66), t, font=f, fill=c or corf, anchor="lm")
+            y += int(f.size * 1.32)
+        return com_sombra(im, 18, 10, 110)
+
+    def _fim(self, codigo, nome):
+        o, ch = self.o, self.chamada
+        f_n = caber(nome, 40, 600, "Bold")
+        oferta = [(nome, f_n, ESCURO), (reais(o["preco"]) + (f"  ({o['desconto']}% OFF)" if o.get("desconto") else ""),
+                                       fonte(44, "Black"), (12, 120, 70))]
+        if ch == "whatsapp":
+            ti = [[("GRUPO ", BRANCO), ("GRÁTIS", ZAP)], [("DE OFERTAS", BRANCO)]]
+            self.fim_itens = [
+                (0.35, 540, 660, self._balao([("Achados do Garimpo", fonte(34, "Bold"), (12, 120, 70))] + oferta, BRANCO, ESCURO, 860, self.foto)),
+                (1.0, 540, 890, self._balao([("Ofertas novas todo dia,", fonte(46, "ExtraBold"), None),
+                                             ("direto no seu WhatsApp", fonte(46, "ExtraBold"), None)], (217, 253, 211), ESCURO, 860)),
+                (1.6, 540, 1125, com_sombra(pilula("LINK NA LEGENDA", fonte(66, "Black"), ZAP, ESCURO, 60, 30), 18, 10, 120))]
         else:
-            d.text((W // 2, y0 + caixa_h // 2 - 22), "MANDE PROMO", font=_fonte(int(84 * pulso)), fill=FUNDO, anchor="mm")
-            d.text((W // 2, y0 + caixa_h // 2 + 55), "no direct e receba o link", font=_fonte(40, False), fill=FUNDO, anchor="mm")
-            _texto_central(d, 1740, f"OFERTA #{codigo}", _fonte(54), BRANCO, a_cta)
-            _texto_central(d, 1810, "Siga para ver novas ofertas todo dia", _fonte(36, False), CINZA, a_cta)
-    return img
+            ti = [[("RESPONDA COM", BRANCO)] if ch == "story" else [("MANDE NO DIRECT", BRANCO)]]
+            promo = self._balao([("PROMO", fonte(84, "Black"), None)], AMARELO, ESCURO, 0)
+            self.fim_itens = [
+                (0.3, 1010 - promo.width / 2 + 40, 640, promo),
+                (1.1, 540, 880, self._balao(oferta + [("Aqui está o seu link", fonte(38, "Bold"), (70, 95, 95))], BRANCO, ESCURO, 900, self.foto)),
+                (1.8, 540, 1130, com_sombra(pilula(f"OFERTA #{codigo}", fonte(54, "Black"), ZAP, ESCURO, 52, 26), 18, 10, 120))]
+        self.fim_t = texto(ti, fonte(84, "Black"))
+
+    def _legendas(self, cenas):
+        """Blocos de até 3 palavras (26 letras); a palavra falada fica em destaque."""
+        out = []
+        for c in cenas:
+            if c["id"] == "gancho":  # o próprio gancho já é o texto da fala
+                continue
+            bl, cur = [], []
+            for (txt, _), (a, b) in zip(c["partes"], c["tempos"]):
+                if not txt:
+                    continue
+                if cur and (len(cur) >= 3 or len(" ".join(x[0] for x in cur)) + len(txt) > 20):
+                    bl.append(cur)
+                    cur = []
+                cur.append((txt.strip(".").upper(), a, b))
+                if txt[-1] == ".":
+                    bl.append(cur)
+                    cur = []
+            if cur:
+                bl.append(cur)
+            if len(bl) > 1 and len(bl[-1]) == 1 and len(bl[-2]) == 3:  # não deixa palavra sozinha no fim
+                bl[-1].insert(0, bl[-2].pop())
+            for n, b in enumerate(bl):
+                out.append({"ini": b[0][1] - 0.05, "fim": bl[n + 1][0][1] - 0.05 if n + 1 < len(bl) else c["fim"], "pal": b, "im": {}})
+        return out
+
+    def _bloco(self, b, k):
+        if k not in b["im"]:
+            esp = 40
+            f = fonte(76, "Black")
+            while sum(f.getlength(p[0]) for p in b["pal"]) + esp * (len(b["pal"]) - 1) > 900:
+                f = fonte(f.size - 2, "Black")
+            larg = [f.getlength(p[0]) for p in b["pal"]]
+            im = Image.new("RGBA", (int(sum(larg) + esp * (len(larg) - 1)) + 80, 150), (0, 0, 0, 0))
+            d, x = ImageDraw.Draw(im), 40
+            for n, (p, l) in enumerate(zip(b["pal"], larg)):
+                if n == k:
+                    d.rounded_rectangle((x - 16, 75 - f.size * 0.62, x + l + 16, 75 + f.size * 0.62), 20, fill=AMARELO)
+                    d.text((x, 75), p[0], font=f, fill=ESCURO, anchor="lm")
+                else:
+                    d.text((x, 75), p[0], font=f, fill=BRANCO, anchor="lm", stroke_width=7, stroke_fill=(3, 26, 28))
+                x += l + esp
+            b["im"][k] = im
+        return b["im"][k]
+
+    def cartao(self, img, t, cena, alfa, esc=1.0):
+        """Foto em destaque; cada cena mostra um enquadramento diferente, com aproximação lenta."""
+        c = self.cenas[cena]
+        p = (t - c["ini"]) / max(0.1, c["fim"] - c["ini"])
+        z, fx, fy = {"gancho": (1.0, .5, .5), "nome": (1.30, .5, .42), "prova": (1.42, .5, .68), "preco": (1.0, .5, .5)}[cena]
+        z += 0.10 * p
+        lado = 1200 / z
+        x, y = (1200 - lado) * fx, (1200 - lado) * fy
+        q = self.foto.resize((LADO, LADO), Image.BILINEAR, box=(x, y, x + lado, y + lado))
+        cy = Y_CARTAO + LADO / 2 + 10
+        por(img, self.moldura, W / 2, cy, esc, alfa)
+        q = Image.merge("RGBA", (*q.split(), mascara(LADO, LADO, 48)))
+        por(img, q, W / 2, cy, esc, alfa)
+
+    def quadro(self, t):
+        p = t / self.total
+        x, y = int(80 * p), int(120 * (1 - p))
+        img = self.fundo.crop((x, y, x + W, y + H))
+        por(img, self.marca, W / 2, Y_MARCA)
+        ids = [i for i in ("gancho", "nome", "prova", "preco", "fim") if i in self.cenas]
+        atual = [i for i in ids if self.cenas[i]["ini"] <= t][-1]
+        s = t - self.cenas[atual]["ini"]
+        ty = Y_TITULO + 110
+        if atual == "gancho":
+            # o primeiro quadro já nasce com tudo na tela (é a miniatura e o que segura o dedo)
+            self.cartao(img, t, atual, 1, 0.94 + 0.06 * suave(s / 0.35))
+            por(img, self.g1, W / 2, Y_TITULO + 32)
+            por(img, self.g2, W / 2, Y_TITULO + 150, 0.88 + 0.12 * mola((s + 0.12) / 0.4))
+        elif atual != "fim":
+            self.cartao(img, t, atual, 1, 1 + 0.05 * (1 - suave(s / 0.22)))
+            if atual == "nome":
+                por(img, self.nome, W / 2, ty, 1, suave(s / 0.2), 30 * (1 - suave(s / 0.25)))
+            elif atual == "prova":
+                if self.o.get("nota"):
+                    for n, e in enumerate(self.estrelas):
+                        por(img, e, W / 2 + (n - 2) * 96, ty - 50, mola((s - n * 0.08) / 0.3))
+                if self.prova:
+                    por(img, self.prova, W / 2, ty + 48, 1, suave((s - 0.3) / 0.25))
+            elif atual == "preco":
+                if self.de:
+                    por(img, self.de, W / 2, ty - 78, 1, suave(s / 0.2))
+                    r = suave((s - 0.45) / 0.3)
+                    if r > 0:
+                        l = (self.de.width - 30) * r
+                        x0 = W / 2 - (self.de.width - 30) / 2
+                        ImageDraw.Draw(img).line((x0, ty - 74, x0 + l, ty - 84), fill=VERMELHO, width=8)
+                ini = self.cenas["preco"]["tempos"][-1][0] - self.cenas["preco"]["ini"] - 0.15
+                por(img, self.por, W / 2, ty + 42, mola((s - ini) / 0.4))
+            if self.selo and atual in ("preco",):
+                por(img, self.selo, W / 2 + LADO / 2 - 50, Y_CARTAO + 70, mola((s - 0.3) / 0.4))
+        else:
+            por(img, self.fim_t, W / 2, Y_TITULO + 110, 1, suave(s / 0.2), 30 * (1 - suave(s / 0.25)))
+            for ini, cx, cy, im in self.fim_itens:
+                k = (s - ini) / 0.35
+                pulso = 1 + 0.025 * math.sin((s - ini) * 5) if im is self.fim_itens[-1][3] and k > 1 else 1
+                por(img, im, cx, cy, mola(k) * pulso, suave(k * 2))
+        for b in self.legendas:
+            if b["ini"] <= t < b["fim"]:
+                k = max([n for n, q in enumerate(b["pal"]) if q[1] - 0.04 <= t], default=0)
+                por(img, self._bloco(b, k), W / 2, Y_LEGENDA, 0.9 + 0.1 * suave((t - b["ini"]) / 0.12))
+        por(img, self.aviso, W / 2, Y_AVISO)
+        return img
 
 
-def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image,
-          chamada: str = "instagram"):
+def _montar(oferta, codigo, foto, chamada, tmp=None):
+    nome, cenas = roteiro(oferta, codigo, chamada)
+    if tmp:
+        total, vozes = narrar(cenas, tmp)
+    else:  # imagem parada: tempos fictícios
+        t, vozes = 0.0, []
+        for c in cenas:
+            c["ini"], c["fim"], c["tempos"] = t, t + 3, [(t, t + 3)] * len(c["partes"])
+            t += 3
+        total = t
+    return Video(oferta, codigo, foto.convert("RGB"), chamada, cenas, nome, total), vozes
+
+
+def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image, chamada: str = "instagram"):
+    destino = Path(destino)
     destino.parent.mkdir(parents=True, exist_ok=True)
-    trilha = Path(__file__).resolve().parent.parent / "assets" / f"trilha{codigo % 3 + 1}.wav"
-    audio_in = ["-i", str(trilha)] if trilha.exists() else []
-    audio_out = (["-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "128k", "-shortest"]
-                 if audio_in else ["-an"])
-    cmd = [
-        "ffmpeg", "-y", "-loglevel", "error",
-        "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-        *audio_in, *audio_out, "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
-        "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(destino),
-    ]
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    try:
-        for i in range(TOTAL):
-            p.stdin.write(_quadro(oferta, codigo, loja, foto, i, chamada).tobytes())
-    finally:
-        p.stdin.close()
-        rc = p.wait()
-    if rc != 0:
-        raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+    with tempfile.TemporaryDirectory() as td:
+        v, vozes = _montar(oferta, codigo, foto, chamada, Path(td))
+        trilha = RAIZ / "assets" / f"base{codigo % 3 + 1}.mp3"
+        ent, flt = ["-stream_loop", "-1", "-i", str(trilha)], ""
+        for n, (wav, ini) in enumerate(vozes):
+            ent += ["-i", str(wav)]
+            flt += f"[{n + 2}:a]adelay={int(ini * 1000)}[v{n}];"
+        fim = f"afade=t=out:st={v.total - 0.6:.2f}:d=0.6,atrim=0:{v.total:.2f}"
+        if vozes:
+            flt += "".join(f"[v{n}]" for n in range(len(vozes)))
+            flt += (f"amix=inputs={len(vozes)}:normalize=0,apad,atrim=0:{v.total:.2f},asplit=2[voz][chave];"
+                    f"[1:a]volume=0.42,{fim}[m];[m][chave]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=260[mb];"
+                    "[voz][mb]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+        else:
+            flt = f"[1:a]{fim},loudnorm=I=-16:TP=-1.5[a]"
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+               "-i", "-", *ent, "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
+               "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{v.total:.2f}",
+               "-movflags", "+faststart", str(destino)]
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        try:
+            for i in range(int(v.total * FPS)):
+                p.stdin.write(v.quadro(i / FPS).tobytes())
+        finally:
+            p.stdin.close()
+            rc = p.wait()
+        if rc != 0:
+            raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+    return v.total
 
 
 def capa(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image):
-    """Capa do Reels (JPEG): quadro em que o gancho, o selo e o produto aparecem juntos."""
+    """Capa do Reels (JPEG): o gancho com o produto."""
     destino.parent.mkdir(parents=True, exist_ok=True)
-    _quadro(oferta, codigo, loja, foto, int(1.9 * FPS)).save(destino, quality=88)
+    v, _ = _montar(oferta, codigo, foto, "instagram")
+    v.quadro(1.0).save(destino, quality=90)
+
+
+def story_foto(oferta: dict, codigo: int, destino: Path, foto: Image.Image):
+    """Story em imagem: nome, foto, preço e a chamada para responder PROMO."""
+    v, _ = _montar(oferta, codigo, foto, "story")
+    img = v.fundo.crop((40, 60, 40 + W, 60 + H))
+    por(img, v.marca, W / 2, 205)
+    por(img, v.nome, W / 2, 365)
+    por(img, v.moldura, W / 2, 835, 0.86)
+    q = v.foto.resize((LADO, LADO), Image.LANCZOS)
+    por(img, Image.merge("RGBA", (*q.split(), mascara(LADO, LADO, 48))), W / 2, 835, 0.86)
+    if v.selo:
+        por(img, v.selo, W / 2 + 310, 535)
+    if v.de:
+        por(img, v.de, W / 2, 1238)
+        x0 = W / 2 - (v.de.width - 30) / 2
+        ImageDraw.Draw(img).line((x0, 1242, x0 + v.de.width - 30, 1232), fill=VERMELHO, width=7)
+    por(img, v.por, W / 2, 1350)
+    por(img, texto([[("RESPONDA ", BRANCO), ("PROMO", ZAP)], [("e receba o link no direct", BRANCO)]], fonte(56, "Black")), W / 2, 1515)
+    por(img, v.aviso, W / 2, 1615)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    img.save(destino, "JPEG", quality=92)
+
+
+if __name__ == "__main__":
+    import json
+    cod = int(sys.argv[1])
+    of = next(x for x in json.loads((RAIZ / "data" / "estado.json").read_text(encoding="utf-8"))["ofertas"] if x["codigo"] == cod)
+    ft = Image.open(sys.argv[2]).convert("RGB")
+    ch = sys.argv[4] if len(sys.argv) > 4 else "instagram"
+    print(gerar(of, cod, "", Path(sys.argv[3]), ft, ch), "s")
+    story_foto(of, cod, Path(sys.argv[3]).with_suffix(".jpg"), ft)

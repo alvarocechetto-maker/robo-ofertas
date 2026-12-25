@@ -432,6 +432,8 @@ class Legendas:
         self.red = {norm(x) for x in cores.get("vermelho", [])}
         self.gold = {norm(x) for x in cores.get("dourado", [])}
         self.marca = r.get("marca", "")
+        # 25/12/2026, Achados: legenda maior, abaixo do produto, com a palavra falada em destaque; gancho no alto
+        self.novo = r.get("legenda_estilo") == "destaque"
         self.gancho = [l.split() for l in r["gancho"]]
         self.dur = dur
         frases = r["frases"]
@@ -468,6 +470,35 @@ class Legendas:
         n = norm(palavra)
         return RED if n in self.red else GOLD if n in self.gold else WHITE
 
+    def destaque(self, d, c, toks, t, cmap):
+        """Bloco de legenda com caixa amarela na palavra que está sendo dita."""
+        fixo = c[0].get("fixo")
+        f = font(84, b"Black")
+        while not fixo and max(tw(d, w, f) for w in toks) > 820:
+            f = font(f.size - 4, b"Black")
+        ativo = -1 if fixo else max([n for n, w in enumerate(c) if w["start"] - 0.05 <= t], default=0)
+        lines, n = wrap(toks, f, d, 840), 0
+        y = 1330 - len(lines) * (f.size + 30) / 2
+        for ln in lines:
+            esp = 34
+            x = (W - sum(d.textlength(w, font=f) for w in ln) - esp * (len(ln) - 1)) / 2
+            if fixo:  # frase fixa (ex.: preço): uma caixa só por linha
+                m = y + f.size / 2
+                d.rounded_rectangle((x - 24, m - f.size * 0.6, W - x + 24, m + f.size * 0.6), 20, fill=(247, 197, 30))
+            for w in ln:
+                l, m = d.textlength(w, font=f), y + f.size / 2
+                if fixo:
+                    d.text((x, m), w, font=f, fill=(6, 40, 42), anchor="lm")
+                elif n == ativo:
+                    d.rounded_rectangle((x - 17, m - f.size * 0.6, x + l + 17, m + f.size * 0.6), 20, fill=(247, 197, 30))
+                    d.text((x, m), w, font=f, fill=(6, 40, 42), anchor="lm")
+                else:
+                    d.text((x + 3, m + 5), w, font=f, fill=(0, 0, 0, 150), anchor="lm", stroke_width=6, stroke_fill=(0, 0, 0, 150))
+                    d.text((x, m), w, font=f, fill=cmap(w), anchor="lm", stroke_width=6, stroke_fill=(0, 0, 0))
+                x += l + esp
+                n += 1
+            y += f.size + 30
+
     def desenhar(self, img, t, cta):
         d = ImageDraw.Draw(img, "RGBA")
         if self.marca:
@@ -477,6 +508,8 @@ class Legendas:
         if t < self.hook_end:
             tam = self.r.get("gancho_tam", 78)  # gancho_tam: letra do gancho (ex.: 118 = gancho grande no 1º quadro)
             y0 = 760 if tam == 78 else 900 - len(self.gancho) * (tam + 20) / 2
+            if self.novo:
+                tam, y0 = max(tam, 112), 290
             draw_lines(d, self.gancho, y0, font(tam, b"Black"), self.cor, 20, b"Black")
             return img
         for a, b, txt in self.rotulos:
@@ -502,6 +535,9 @@ class Legendas:
                 cm = {w["text"].upper().strip(",;"): self.cor(w["text"]) for w in c}
                 cmap = lambda w: cm.get(w, WHITE)  # noqa
             age = t - c[0]["cs"]
+            if self.novo:
+                self.destaque(d, c, toks, t, cmap)
+                return img
             sz = int(72 * (0.88 + 0.12 * min(1, age / 0.12)))
             f = font(sz)
             lines = wrap(toks, f, d)
@@ -531,6 +567,8 @@ def renderizar(arq):
     arq = Path(arq)
     r = json.loads(arq.read_text(encoding="utf-8"))
     canal = arq.parent.parent
+    if canal.name == "achados":
+        r.setdefault("legenda_estilo", "destaque")
     slug = arq.stem
     tmp = canal / "_tmp" / slug
     tmp.mkdir(parents=True, exist_ok=True)

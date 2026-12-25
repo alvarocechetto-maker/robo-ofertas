@@ -18,6 +18,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import divulgar  # noqa: E402
 import imagem  # noqa: E402
+import reel  # noqa: E402
 import pagina  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -255,11 +256,17 @@ def preparar(buscar, fotos=None):
         o["data"] = datetime.now().isoformat(timespec="seconds")
         foto = fotos(o) if fotos else None
         imagem.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "img" / f"{o['codigo']}.jpg", foto)
-        imagem.gerar_story(DOCS / "img" / f"{o['codigo']}.jpg", o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", cfg["pagina_links"])
+        foto = foto or imagem.baixar_foto(o["imagem"])
+        reel.story_foto(o, o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", foto)
+        com_story = False
+        try:  # 25/12/2026: story em vídeo, com voz e legenda; a imagem acima fica de reserva
+            reel.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "stories" / "ofertas" / f"{o['codigo']}.mp4", foto, chamada="story")
+            com_story = True
+        except Exception as e:
+            print(f"AVISO: story em vídeo não gerado: {e}")
         com_reel = False
         if deve_reel(cfg):
             try:
-                import reel
                 reel.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.mp4",
                            foto or imagem.baixar_foto(o["imagem"]))
                 reel.capa(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.jpg",
@@ -268,7 +275,7 @@ def preparar(buscar, fotos=None):
             except Exception as e:  # o Reels nunca derruba o post do feed
                 print(f"AVISO: Reels não gerado: {e}")
         estado["ofertas"].insert(0, o)
-        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg), "reel": com_reel,
+        pend.append({"codigo": o["codigo"], "legenda": legenda(o, cfg), "reel": com_reel, "story_video": com_story,
                      "legenda_tiktok": legenda_tiktok(o, cfg)})
         print(f"Preparado #{o['codigo']}: {o['nome']} ({o['desconto']}% OFF)")
 
@@ -283,6 +290,8 @@ def preparar(buscar, fotos=None):
     for arq in reels[:-10]:
         arq.unlink()
         arq.with_suffix(".jpg").unlink(missing_ok=True)
+    for arq in sorted((DOCS / "stories" / "ofertas").glob("*.mp4"), key=lambda f: int(f.stem))[:-6]:
+        arq.unlink()
     estado["ofertas"] = estado["ofertas"][:500]
     if deve_carrossel(cfg, estado):
         try:
@@ -316,9 +325,19 @@ def publicar_instagram_buffer(pend, base):
             esperar_url(url)
             print(f"IG post #{item['codigo']} (Buffer): {buffer.publicar_instagram([url], item['legenda'])}")
             try:
+                if item.get("story_video"):
+                    try:
+                        svid = f"{base}/stories/ofertas/{item['codigo']}.mp4"
+                        esperar_url(svid)
+                        print(f"IG story em vídeo #{item['codigo']} (Buffer): {buffer.publicar_instagram([svid], '', 'story', video=True)}")
+                        raise StopIteration
+                    except (buffer.ErroBuffer, RuntimeError) as e:  # recusado: usa a imagem
+                        print(f"AVISO: story em vídeo recusado ({e}); vai a imagem")
                 surl = f"{base}/img/{item['codigo']}_story.jpg"
                 esperar_url(surl)
                 print(f"IG story #{item['codigo']} (Buffer): {buffer.publicar_instagram([surl], '', 'story')}")
+            except StopIteration:
+                pass
             except Exception as e:
                 print(f"AVISO: story não enviado: {e}")
             if item.get("reel"):
@@ -510,8 +529,9 @@ def atualizar_pagina():
         o["conferido"] = agora.isoformat(timespec="seconds")
         if mudou or not arte.exists():
             try:
-                imagem.gerar(o, o["codigo"], cfg["nome_loja"], arte)
-                imagem.gerar_story(arte, o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", cfg["pagina_links"])
+                foto = imagem.baixar_foto(o["imagem"])
+                imagem.gerar(o, o["codigo"], cfg["nome_loja"], arte, foto)
+                reel.story_foto(o, o["codigo"], DOCS / "img" / f"{o['codigo']}_story.jpg", foto)
             except Exception as e:
                 print(f"AVISO #{o['codigo']}: arte não refeita ({e})")
                 if not arte.exists():
