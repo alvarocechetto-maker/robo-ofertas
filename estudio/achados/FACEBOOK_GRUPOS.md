@@ -1,5 +1,7 @@
 # Grupos de Facebook (região de Imbituba/Laguna/Tubarão) — a página "Achados do Garimpo" (id 61597079840882) entrou em 18/12/2026
 
+> 25/12/2026 — SUSPENSO: o dono não quer depender do PC ligado, e post em grupo do Facebook só sai pelo navegador logado (a API de grupos foi desligada pela Meta em 2024; login em navegador na nuvem arrisca a conta, que já foi restringida em 11/12). Não postar em grupos até o dono pedir de novo. A divulgação segue só pela nuvem: 4 Reels/dia na Página, Threads, Duelo do dia, alerta de preço e buscador.
+
 Postar SEMPRE como a página, nunca pelo perfil pessoal do dono. No máximo 1 post por semana por grupo, respeitando as regras fixadas (ler antes do 1º post; pular se proibir links, revenda ou divulgação; usar o "dia da divulgação" se houver).
 
 | Grupo | Membros | Observação |
