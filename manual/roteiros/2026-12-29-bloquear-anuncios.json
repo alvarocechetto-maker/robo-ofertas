@@ -1,0 +1,65 @@
+{
+ "quando": "2026-12-29T19:00",
+ "titulo": "Como tirar anúncios do celular: o bloqueio escondido do Android #shorts",
+ "voz": "pt-BR-AntonioNeural",
+ "obs": "Estilo celular. Série Android sem mistério nº 6. Capa: tela cheia de anúncios + DNS privado. Nasceu de 'como tirar anuncios do celular' (19), 'realme' (6), 'como colocar adblock no celular' (3) no vírus.",
+ "cenas": [
+  [
+   "0",
+   "",
+   "Anúncio no celular todo? O Android tem um bloqueio escondido!"
+  ],
+  [
+   "1",
+   "",
+   "Olha a diferença: muitos anúncios somem, nos apps e nos sites."
+  ],
+  [
+   "2",
+   "",
+   "Vá em Configurações, e procure: DNS privado."
+  ],
+  [
+   "3",
+   "",
+   "No Samsung, fica em Conexões, e Mais configurações de conexão."
+  ],
+  [
+   "4",
+   "",
+   "Toque em Nome do host do provedor, e digite este endereço."
+  ],
+  [
+   "5",
+   "",
+   "Toque em Salvar. Pronto!"
+  ],
+  [
+   "6",
+   "",
+   "Siga o canal: todo dia um truque do celular."
+  ],
+  [
+   "7",
+   "",
+   "Não bloqueia tudo, nem no YouTube. Deu erro num Wi-Fi? Volte para Automático."
+  ],
+  [
+   "8",
+   "",
+   "Manda pra quem não aguenta mais anúncio:"
+  ]
+ ],
+ "desc": "Como tirar anúncios do celular sem instalar nada: o Android (9 ou mais novo) tem o DNS privado, que bloqueia muitos anúncios em apps e sites. Serve para Samsung, Motorola, Xiaomi, Realme e outros.\n\n1. Configurações e procure \"DNS privado\" (no Samsung: Conexões, Mais configurações de conexão, DNS privado; em outros: Rede e internet, DNS privado ou particular)\n2. Escolha \"Nome do host do provedor\"\n3. Digite: dns.adguard-dns.com\n4. Toque em Salvar\n\nImportante: não bloqueia todos os anúncios (os do YouTube continuam). É um serviço gratuito de terceiros (AdGuard DNS), que passa a resolver os endereços que o celular acessa. Se algum Wi-Fi (hotel, aeroporto) ou app der erro, volte o DNS privado para Automático. Anúncio que aparece fora de qualquer app pode ser vírus ou site: veja os nº 1 e nº 4 da série.\nOs nomes podem mudar um pouco conforme a marca. As telas do vídeo são ilustrações.\n\nSérie Android sem mistério, nº 6. Todo dia um truque do celular: siga o canal.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #android #celular",
+ "tags": [
+  "como tirar anúncios do celular",
+  "como tirar anuncio do celular",
+  "bloquear anúncios android",
+  "dns privado",
+  "adblock no celular",
+  "anúncio toda hora celular",
+  "como tirar propaganda do celular",
+  "samsung",
+  "android"
+ ]
+}
