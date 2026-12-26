@@ -3,7 +3,7 @@
 falado(texto) devolve o texto como a voz deve ler: medidas por extenso, siglas soletradas e palavras estrangeiras na
 grafia que a voz lê certo. A legenda continua sempre com a grafia original. Palavra saindo errada: acrescente em PALAVRAS.
 
-"Shopee" no FIM da frase perde o "i" e soa "shop": nos roteiros, deixe a palavra no meio ("Na Shopee sai por dez reais").
+A voz engole a última sílaba fraca ("Xópi" soa "shop", "story" soa "show"): por isso a sílaba vai separada ("Xó pi").
 """
 import re
 
@@ -11,8 +11,8 @@ from nomes import extenso
 
 # em minúsculas; vale para qualquer combinação de maiúsculas
 PALAVRAS = {
-    "shopee": "Xópi", "whatsapp": "Uótsap", "promo": "promo",
-    "led": "lédi", "leds": "lédis", "body": "Bódi", "splash": "Spléch", "mop": "mópi", "airfryer": "air fryer",
+    "shopee": "Xó pi", "story": "istó ri", "stories": "istó ris", "whatsapp": "Uótsap", "promo": "promo",
+    "led": "lédi", "leds": "lédis", "body": "Bódi", "splash": "Spléch", "mop": "mó pi", "colcha": "côl cha", "colchas": "côl chas", "airfryer": "air fryer",
     "necessaire": "necessér", "necessaires": "necessér",
     # siglas
     "tws": "tê dábliu ésse", "usb": "u ésse bê", "rgb": "érre gê bê", "pvc": "pê vê cê", "pva": "pê vê á", "pu": "pê u",

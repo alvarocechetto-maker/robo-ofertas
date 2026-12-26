@@ -85,7 +85,7 @@ async def _edge(texto, mp3, voz, ritmo="+3%"):
                 f.write(ch["data"])
             elif ch["type"] == "WordBoundary":
                 pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
-    if ditas != original:  # a legenda volta para a grafia original ("Xópi" -> "Shopee", "trinta centímetros" -> "30cm")
+    if ditas != original:  # a legenda volta para a grafia original ("Xó pi" -> "Shopee", "trinta centímetros" -> "30cm")
         conta = [len(d.split()) for d in ditas]
         if len(pal) == sum(conta):
             pos, junto = 0, []

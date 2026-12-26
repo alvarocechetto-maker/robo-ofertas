@@ -216,7 +216,6 @@ def roteiro(o, codigo, chamada):
         prova += ([("e", "e")] if prova else []) + [("mais de", "mais de"), (vend_txt[1:], vend_voz.replace("mais de ", "")),
                                                     ("vendidos", "vendidos")]
     if prova:
-        # "Shopee" no começo e sem pausa depois: no fim da frase a voz engole o "i" e soa "shop"
         verbo = "tem" if o.get("nota") else "são"
         cenas.append({"id": "prova", "partes": [("Na", "Na"), ("Shopee", "Shopee"), (verbo, verbo)] + prova})
     preco = []
