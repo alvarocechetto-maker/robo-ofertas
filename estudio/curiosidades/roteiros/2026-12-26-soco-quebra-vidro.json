@@ -1,0 +1,30 @@
+{
+ "modelo": "escolha",
+ "status": "novo",
+ "titulo": "Qual destes dá um soco que quebra vidro: polvo, caranguejo ou camarão? 🥊 #shorts #curiosidades",
+ "descricao": "Polvo, caranguejo ou camarão-mantis: qual você escolheu? 👀\n\nÉ o camarão-mantis (tamarutaca)! O golpe das patas em forma de martelo chega a 23 metros por segundo (cerca de 83 km/h) debaixo d'água. O movimento é tão rápido que forma bolhas de cavitação, que estouram e ajudam a quebrar conchas. Em aquários, há casos de camarões-mantis que quebraram o vidro. 🥊\n\nFontes:\nUniversidade da Califórnia em Berkeley, 2004: https://newsarchive.berkeley.edu/news/media/releases/2004/04/21_shrimp.shtml\nPatek, Korff e Caldwell, Nature, 2004: https://doi.org/10.1038/428819a\n\nTodo dia às 18h tem uma curiosidade nova. Inscreva-se!\n\nImagens ilustrativas.\n\n#shorts #curiosidades #animais #camarao #quiz",
+ "legenda_tiktok": "Um destes dá um soco que quebra vidro 🥊 Polvo, caranguejo ou camarão? Segue o perfil pra mais fatos assim. #curiosidades #animais #quiz #fatos",
+ "tags": ["curiosidades", "camarão-mantis", "tamarutaca", "animais", "quiz", "polvo", "caranguejo", "soco mais rápido", "fatos curiosos", "mar"],
+ "marca": "CURIOSIDADES CURIOSAS",
+ "voz": "edge:pt-BR-AntonioNeural",
+ "ritmo": "+9%",
+ "contagem": 5,
+ "capa": ["QUAL DELES DÁ UM SOCO", "[QUE QUEBRA VIDRO?]"],
+ "certa": 2,
+ "opcoes": [
+  {"nome": "POLVO", "fonte": "pexels:34139293", "ini": 0.5, "foco": [0.55, 0.4]},
+  {"nome": "CARANGUEJO", "fonte": "mixkit:7428", "ini": 2, "foco": [0.35, 0.45], "zoom": 1.3},
+  {"nome": "CAMARÃO-MANTIS", "fonte": "pexels:34724251", "ini": 0, "foco": [0.5, 0.45]}
+ ],
+ "frases": [
+  {"fala": "Um deles dá um soco que quebra vidro.", "cena": "cards", "titulo": ["DÁ UM SOCO QUE", "[QUEBRA VIDRO]"]},
+  {"fala": "Um, dois ou três? Você tem cinco segundos.", "cena": "cards", "titulo": ["ESCOLHA:", "[1, 2 OU 3?]"], "depois": 2.4},
+  {"fala": "Dica: ele é o mais colorido.", "cena": "cards", "titulo": ["DICA:", "[O MAIS COLORIDO]"], "depois": 1.6},
+  {"fala": "É o camarão-mantis!", "cena": "revela", "titulo": ["É O", "[CAMARÃO-MANTIS!]"], "depois": 0.35},
+  {"fala": "O soco sai a oitenta e três quilômetros por hora, debaixo d'água.", "cena": "fato", "titulo": ["SOCO DEBAIXO", "[D'ÁGUA]"], "grande": "83 KM/H", "fonte": "pexels:34724251", "ini": 3, "foco": [0.5, 0.5]},
+  {"fala": "A água forma bolhas que estouram e ajudam a quebrar conchas.", "cena": "fato", "titulo": ["AS BOLHAS", "[ESTOURAM]"], "clarao": "estouram", "fonte": "pexels:35266543", "ini": 1, "foco": [0.5, 0.5]},
+  {"fala": "Por isso, em aquários, ele já quebrou até o vidro.", "cena": "fato", "titulo": ["JÁ QUEBROU", "[O VIDRO]"], "fonte": "pexels:8856782", "ini": 0, "foco": [0.5, 0.6]},
+  {"fala": "Todo dia às 18h tem um fato desses. Se inscreve.", "cena": "cta", "titulo": ["TODO DIA ÀS 18H", "[UM FATO DESSES]"], "fonte": "pexels:34385404", "ini": 3, "foco": [0.45, 0.5]}
+ ],
+ "cta": {"youtube": "SE INSCREVE", "tiktok": "SEGUE", "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}}
+}
