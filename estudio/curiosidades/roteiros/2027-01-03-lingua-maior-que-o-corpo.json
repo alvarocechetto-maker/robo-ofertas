@@ -1,0 +1,9 @@
+{
+ "modelo": "escolha",
+ "status": "candidatos",
+ "candidatos": {
+  "camaleao": ["busca:chameleon", "busca:lizard"],
+  "tamandua": ["busca:anteater"],
+  "girafa": ["busca:giraffe"]
+ }
+}
