@@ -1,0 +1,560 @@
+#!/usr/bin/env python3
+"""Vídeo horizontal (TV) "Escolha seu..." do canal Quiz Geleia: 3 cartas por rodada, sem resposta certa.
+
+Roteiro em estudio/quiz-geleia/roteiros/<slug>.json com "modelo": "quiz-escolha" e "status": "novo".
+Quem chama é o render_short.py (GitHub Actions). Para conferir o visual sem rede:
+  QUIZ_SEM_VOZ=1 python estudio/quiz_escolha.py <roteiro.json> [saida_dir]
+
+Tudo aqui é próprio: música e efeitos sintetizados, cartas em quiz-geleia/cartas/, mascote em quiz-geleia/marca/.
+Campos do roteiro:
+  titulo, descricao, tags, voz, ritmo, tom
+  abertura {fala, titulo, cartas:[arquivo x3]}, final {fala, titulo, sub}
+  rodadas [{titulo:["ESCOLHA SEU","BELICHE"], fala, cartas:[[arquivo, nome, fala?] x3], tempo, reacao?}]
+"""
+import asyncio
+import json
+import math
+import os
+import subprocess
+import sys
+import wave
+from concurrent.futures import ProcessPoolExecutor
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+AQUI = Path(__file__).resolve().parent
+CANAL = AQUI / "quiz-geleia"
+L, A, FPS, SR = 1920, 1080, 30, 44100
+CARTA = (470, 700)
+XS, YC = (195, 725, 1255), 205
+BARRA = (195, 968, 1725, 1032)
+ROXO = (58, 20, 110)
+CORES = [(255, 92, 138), (32, 164, 243), (124, 77, 255), (255, 149, 0), (0, 184, 148), (240, 72, 72), (0, 150, 199)]
+NUM_CORES = [(255, 71, 126), (20, 184, 120), (255, 145, 0)]
+
+
+def sh(*a):
+    subprocess.run([str(x) for x in a], check=True)
+
+
+# ------------------------------------------------------------------ desenho
+@lru_cache(None)
+def fonte(tam):
+    return ImageFont.truetype(str(CANAL / "fonte" / "LilitaOne-Regular.ttf"), tam)
+
+
+def letreiro(linhas, larg, tam=128):
+    """Uma linha com pedaços coloridos [(texto, cor)], letras gordas levemente tortas."""
+    while True:
+        f = fonte(tam)
+        w = sum(f.getlength(t) for t, _ in linhas) + (len(linhas) - 1) * tam * .28
+        if w <= larg - 40 or tam < 50:
+            break
+        tam -= 4
+    img = Image.new("RGBA", (int(w) + 80, int(tam * 1.7)), (0, 0, 0, 0))
+    esp = max(6, tam // 9)
+    x, k, pos = 40.0, 0, []
+    for t, cor in linhas:
+        for ch in t:
+            pos.append((ch, cor, x, (-1) ** k * tam * .025))
+            x += f.getlength(ch)
+            k += ch != " "
+        x += tam * .28
+    d = ImageDraw.Draw(img)
+    base = tam * .25
+    for ch, _, x, dy in pos:
+        d.text((x, base + dy + tam * .07), ch, font=f, fill=ROXO, stroke_width=esp, stroke_fill=ROXO)
+    for ch, _, x, dy in pos:
+        d.text((x, base + dy), ch, font=f, fill=ROXO, stroke_width=esp, stroke_fill=ROXO)
+    for ch, cor, x, dy in pos:
+        d.text((x, base + dy), ch, font=f, fill=cor)
+    return img
+
+
+@lru_cache(None)
+def mascote(n, h):
+    im = Image.open(CANAL / "marca" / f"geleia-{n}.png").convert("RGBA")
+    return im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+
+
+def fundo(cor):
+    """Cor lisa com raios suaves e bolinhas."""
+    img = Image.new("RGB", (L, A), cor)
+    d = ImageDraw.Draw(img)
+    claro = tuple(min(255, int(c + (255 - c) * .13)) for c in cor)
+    for k in range(0, 360, 24):
+        a0, a1 = math.radians(k), math.radians(k + 12)
+        d.polygon([(L / 2, 560), (L / 2 + 1500 * math.cos(a0), 560 + 1500 * math.sin(a0)),
+                   (L / 2 + 1500 * math.cos(a1), 560 + 1500 * math.sin(a1))], fill=claro)
+    img = img.filter(ImageFilter.GaussianBlur(2))
+    d = ImageDraw.Draw(img)
+    mais = tuple(min(255, int(c + (255 - c) * .28)) for c in cor)
+    for i, (x, y, r) in enumerate([(80, 330, 26), (110, 620, 16), (60, 880, 34), (1850, 420, 18), (1810, 690, 30),
+                                   (1868, 930, 20), (690, 940, 10), (1220, 190, 10)]):
+        d.ellipse((x - r, y - r, x + r, y + r), fill=mais)
+    return img
+
+
+@lru_cache(None)
+def _mascara(w, h, r):
+    m = Image.new("L", (w * 2, h * 2), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w * 2 - 1, h * 2 - 1), r * 2, fill=255)
+    return m.resize((w, h), Image.LANCZOS)
+
+
+def bola(n, cor, tam):
+    S = 2
+    im = Image.new("RGBA", (tam * S, tam * S), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    t = tam * S
+    d.ellipse((0, 0, t - 1, t - 1), fill=ROXO)
+    d.ellipse((6 * S, 4 * S, t - 6 * S, t - 10 * S), fill=(255, 255, 255))
+    d.ellipse((14 * S, 12 * S, t - 14 * S, t - 18 * S), fill=cor)
+    d.text((t / 2, t / 2 - 3 * S), str(n), font=fonte(int(t * (.56 if len(str(n)) < 2 else .46))), fill="white",
+           anchor="mm", stroke_width=3 * S, stroke_fill=ROXO)
+    return im.resize((tam, tam), Image.LANCZOS)
+
+
+PAD = 46  # folga em volta da carta para sombra e número
+
+
+def carta(arq, nome, n):
+    w, h = CARTA
+    im = Image.new("RGBA", (w + 2 * PAD, h + 2 * PAD), (0, 0, 0, 0))
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((PAD, PAD + 12, PAD + w, PAD + h + 12), 48, fill=120)
+    im.paste((20, 0, 50, 255), (0, 0), m.resize((im.width // 4, im.height // 4)).filter(ImageFilter.GaussianBlur(3)).resize(im.size))
+    im.paste((255, 255, 255, 255), (PAD, PAD), _mascara(w, h, 48))
+    b = 12
+    foto = Image.open(CANAL / "cartas" / f"{arq}.jpg").convert("RGB").resize((w - 2 * b, h - 2 * b), Image.LANCZOS)
+    im.paste(foto, (PAD + b, PAD + b), _mascara(w - 2 * b, h - 2 * b, 38))
+    if nome:
+        cor = NUM_CORES[n - 1]
+        tam = 58
+        while fonte(tam).getlength(nome) > w - 110:
+            tam -= 2
+        lw = int(fonte(tam).getlength(nome)) + 64
+        x0, y0 = PAD + (w - lw) // 2, PAD + h - 92
+        faixa = Image.new("RGBA", (lw * 2, 80 * 2), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(faixa)
+        dd.rounded_rectangle((0, 0, lw * 2 - 1, 159), 80, fill=ROXO)
+        dd.rounded_rectangle((8, 8, lw * 2 - 9, 147), 72, fill=cor)
+        dd.text((lw, 78), nome, font=fonte(tam * 2), fill="white", anchor="mm")
+        faixa = faixa.resize((lw, 80), Image.LANCZOS)
+        im.alpha_composite(faixa, (x0, y0))
+    if n:
+        im.alpha_composite(bola(n, NUM_CORES[n - 1], 128), (4, 4))
+    return im
+
+
+def elastico(t):
+    """0 -> 1 com um pulinho no fim."""
+    if t <= 0:
+        return 0.0
+    if t >= 1:
+        return 1.0
+    return 1 - math.cos(t * math.pi * 2.2) * (1 - t) ** 2.2
+
+
+def colar(q, im, cx, cy, esc=1.0, sx=None):
+    if esc <= .02:
+        return
+    if esc != 1.0 or sx:
+        im = im.resize((max(1, round(im.width * esc * (sx or 1))), max(1, round(im.height * esc / (sx or 1)))), Image.BILINEAR)
+    q.paste(im, (round(cx - im.width / 2), round(cy - im.height / 2)), im)
+
+
+def trilho(vazio):
+    x0, y0, x1, y1 = BARRA
+    w, h = x1 - x0, y1 - y0
+    im = Image.new("RGB", (w * 2, h * 2), (92, 44, 160) if vazio else (255, 196, 0))
+    d = ImageDraw.Draw(im)
+    for k in range(-2, w * 2 // 60 + 2):
+        d.polygon([(k * 60, h * 2), (k * 60 + 30, h * 2), (k * 60 + 30 + h, 0), (k * 60 + h, 0)],
+                  fill=(108, 58, 180) if vazio else (255, 160, 0))
+    return im.resize((w, h), Image.LANCZOS)
+
+
+def confete(q, t, sem):
+    r = np.random.default_rng(sem)
+    d = ImageDraw.Draw(q)
+    for k in range(70):
+        x = r.uniform(0, L) + math.sin(t * 5 + k) * 20
+        y = -60 + r.uniform(-250, 60) + t * r.uniform(650, 1150)
+        s = r.uniform(9, 18)
+        a = t * r.uniform(3, 9) + k
+        c = [(255, 221, 51), (255, 92, 138), (90, 220, 255), (140, 255, 160), (255, 255, 255)][k % 5]
+        pts = [(x + s * math.cos(a + j * math.pi / 2) * (1 if j % 2 else .6), y + s * math.sin(a + j * math.pi / 2)) for j in range(4)]
+        d.polygon(pts, fill=c)
+
+
+def transicao(q, ant, t, dur=.45):
+    """A cena nova entra em círculo por cima da cor anterior."""
+    if t >= dur or ant is None:
+        return q
+    r = (t / dur) ** 1.4 * 1150
+    m = Image.new("L", (L // 2, A // 2), 0)
+    ImageDraw.Draw(m).ellipse((L / 4 - r / 2, A / 4 - r / 2, L / 4 + r / 2, A / 4 + r / 2), fill=255)
+    return Image.composite(q, Image.new("RGB", (L, A), ant), m.resize((L, A)))
+
+
+class Rodada:
+    def __init__(self, r, n, t):
+        self.t, self.n = t, n
+        self.cor = CORES[(n - 1) % len(CORES)]
+        self.ant = CORES[(n - 2) % len(CORES)] if n > 1 else (255, 200, 0)
+        self.base = fundo(self.cor)
+        self.base.paste(m := mascote(2, 124), (1735, 22), m)
+        selo = letreiro([("QUIZ GELEIA", "white")], 400, 34)
+        self.base.paste(selo, (1803 - selo.width // 2, 146), selo)
+        self.tit = letreiro([(r["titulo"][0], "white"), (r["titulo"][1], (255, 225, 40))], 1500)
+        self.num = bola(n, self.cor, 150)
+        self.cartas = [carta(c[0], c[1], i + 1) for i, c in enumerate(r["cartas"])]
+        self.cheio, self.vazio = trilho(False), trilho(True)
+        self.masc = mascote(1, 118)
+
+    def quadro(self, t):
+        q, T = self.base.copy(), self.t
+        colar(q, self.num, 100, 102, elastico(t / .5))
+        colar(q, self.tit, 960, 104, elastico((t - .1) / .5))
+        fim = t - T["fim"]
+        for i, c in enumerate(self.cartas):
+            e = elastico((t - T["cartas"][i]) / .45)
+            fala = (t - T["cartas"][i]) / max(.5, T["dcartas"][i])
+            dy = math.sin(t * 2.2 + i * 1.3) * 5
+            if .45 < t - T["cartas"][i] and fala < 1:
+                e = 1.0
+            if 0 < fim < .6:
+                dy -= abs(math.sin(fim / .6 * math.pi)) * 34
+            colar(q, c, XS[i] + CARTA[0] / 2, YC + CARTA[1] / 2 + dy, e)
+        x0, y0, x1, y1 = BARRA
+        w, h = x1 - x0, y1 - y0
+        ap = elastico((t - T["barra"] + .5) / .5)
+        if ap > .05:
+            d = ImageDraw.Draw(q)
+            p = min(1, max(0, (t - T["barra"]) / T["tempo"]))
+            d.rounded_rectangle((x0 - 12, y0 - 10, x1 + 12, y1 + 16), 44, fill=ROXO)
+            d.rounded_rectangle((x0 - 8, y0 - 8, x1 + 8, y1 + 8), 40, fill="white")
+            f = self.vazio.copy()
+            corte = int(w * p)
+            if corte:
+                f.paste(self.cheio.crop((0, 0, corte, h)), (0, 0))
+            q.paste(f, (x0, y0), _mascara(w, h, h // 2))
+            passo = t * 9 if 0 < p < 1 else 0
+            pulo = abs(math.sin(passo)) * 16
+            sx = 1 + .07 * math.cos(passo * 2) if 0 < p < 1 else 1.0
+            colar(q, self.masc, x0 + 20 + (w - 40) * p, y1 - 50 - pulo, 1.0, sx)
+            falta = T["barra"] + T["tempo"] - t
+            if 0 < falta <= 3:
+                k = math.ceil(falta)
+                colar(q, contagem(k), 1838, 985, 1 + .35 * max(0, falta - k + 1 - .7) / .3)
+        if fim > 0:
+            confete(q, fim, self.n)
+        return transicao(q, self.ant, t)
+
+
+@lru_cache(None)
+def contagem(k):
+    return bola(k, (240, 60, 60), 128)
+
+
+class Abertura:
+    def __init__(self, r, t):
+        self.t = t
+        self.base = fundo((255, 176, 0))
+        self.tit = letreiro([(r["titulo"], "white")], 1840, 170)
+        self.cartas = [carta(c, "", i + 1) for i, c in enumerate(r["cartas"])]
+        self.m = mascote(2, 330)
+        self.marca = letreiro([("QUIZ", "white"), ("GELEIA", (255, 120, 180))], 800, 100)
+
+    def quadro(self, t):  # o 1º quadro já sai completo: ele vira a miniatura enquanto não houver capa própria
+        q = self.base.copy()
+        for i, c in enumerate(self.cartas):
+            colar(q, c, (330, 960, 1590)[i], 590 + math.sin(t * 2.6 + i * 1.3) * 9, .98 if i != 1 else 1.0)
+        colar(q, self.tit, 960, 110, 1 + .02 * math.sin(t * 5))
+        s = 1 + .035 * math.sin(t * 9)
+        colar(q, self.m, 640, 905 - abs(math.sin(t * 4.5)) * 18, 1.0, s)
+        colar(q, self.marca, 1170, 985)
+        return q
+
+
+class Final:
+    def __init__(self, r, t, cor_ant):
+        self.t, self.ant = t, cor_ant
+        self.base = fundo((124, 77, 255))
+        self.tit = letreiro([(r["titulo"], (255, 225, 40))], 1700, 150)
+        self.sub = letreiro([(r["sub"], "white")], 1600, 84)
+        self.m = mascote(1, 560)
+
+    def quadro(self, t):
+        q = self.base.copy()
+        colar(q, self.tit, 960, 130, elastico((t - .1) / .5))
+        colar(q, self.m, 960, 545 - abs(math.sin(t * 4)) * 26, elastico((t - .2) / .5), 1 + .03 * math.sin(t * 8))
+        colar(q, self.sub, 960, 950, elastico((t - .6) / .5))
+        confete(q, t * .8, 99)
+        return transicao(q, self.ant, t)
+
+
+# ------------------------------------------------------------------ som (tudo sintetizado aqui)
+def nota(n):
+    return 440 * 2 ** ((n - 69) / 12)
+
+
+def _t(d):
+    return np.arange(int(SR * d)) / SR
+
+
+def _env(n, a, r):
+    e = np.ones(n)
+    na, nr = max(1, int(a * SR)), min(n, int(r * SR))
+    e[:na] = np.linspace(0, 1, na)
+    e[-nr:] *= np.linspace(1, 0, nr)
+    return e
+
+
+def marimba(n, d=.5):
+    t, f = _t(d), nota(n)
+    return (np.sin(2 * np.pi * f * t) + .35 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 22)) * np.exp(-t * 7) * _env(len(t), .003, .05)
+
+
+def corda(n, d=.7):
+    """Ukulele simples: soma de harmônicos que apagam em ritmos diferentes."""
+    t, f = _t(d), nota(n)
+    return sum(np.sin(2 * np.pi * f * k * t) / k ** 1.3 * np.exp(-t * (4 + 2.2 * k)) for k in range(1, 7)) * _env(len(t), .002, .05)
+
+
+def baixo(n, d=.45):
+    t, f = _t(d), nota(n)
+    return (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 4) * _env(len(t), .005, .08)
+
+
+def chiado(d, corte, rng):
+    x = rng.standard_normal(int(SR * d))
+    return np.diff(x, prepend=0) if corte else np.convolve(x, np.ones(12) / 12, "same")
+
+
+def varre(f0, f1, d):
+    t = _t(d)
+    return np.sin(2 * np.pi * np.cumsum(f0 * (f1 / f0) ** (t / d)) / SR)
+
+
+def soma(dst, x, seg, vol=1.0):
+    i = int(seg * SR)
+    if i < 0 or i >= len(dst):
+        return
+    x = x[:len(dst) - i]
+    dst[i:i + len(x)] += x * vol
+
+
+def musica(dur, sem):
+    """Trilha alegre: 4 acordes, melodia sorteada de uma escala que não erra, muda de tom a cada 16 compassos."""
+    rng = np.random.default_rng(sem)
+    bpm = 118
+    b = 60 / bpm
+    out = np.zeros(int(SR * (dur + 2)))
+    prog = [[(0, 4, 7), (-3, 0, 4), (5, 9, 12), (7, 11, 14)], [(0, 4, 7), (5, 9, 12), (-3, 0, 4), (7, 11, 14)]]
+    penta = [0, 2, 4, 7, 9, 12, 14, 16]
+    frase = None
+    for comp in range(int(dur / (4 * b)) + 1):
+        bloco = comp // 16
+        tom = 60 + [0, 2, -3, 5][bloco % 4]
+        ac = prog[bloco % 2][comp % 4]
+        t0 = comp * 4 * b
+        soma(out, baixo(tom - 24 + ac[0]), t0, .5)
+        soma(out, baixo(tom - 24 + ac[0] + (7 if comp % 2 else 0)), t0 + 2 * b, .45)
+        for k in (.5, 1.5, 2, 2.5, 3.5):
+            for j, n in enumerate(ac):
+                soma(out, corda(tom + n), t0 + k * b + j * .012, .085)
+        if comp % 8 == 0 or frase is None:
+            idx, frase = 3, []
+            for c in range(4):
+                for k in ([0, 1, 1.5, 2, 3] if c % 2 == 0 else [0, .5, 1, 2, 2.5]):
+                    idx = int(np.clip(idx + rng.integers(-2, 3), 0, 7))
+                    frase.append((c, k, penta[idx]))
+        if comp % 16 >= 4 or bloco == 0:
+            for c, k, n in frase:
+                if c == comp % 4:
+                    soma(out, marimba(tom + 12 + n), t0 + k * b, .16)
+        for k in range(8):
+            soma(out, chiado(.04, True, rng) * np.exp(-_t(.04) * 90), t0 + k * b / 2, .03 if k % 2 else .018)
+        for k in (1, 3):
+            soma(out, chiado(.09, False, rng) * np.exp(-_t(.09) * 45), t0 + k * b, .22)
+        soma(out, varre(130, 48, .16) * np.exp(-_t(.16) * 16), t0, .45)
+        soma(out, varre(130, 48, .16) * np.exp(-_t(.16) * 16), t0 + 2 * b, .4)
+    return out[:int(SR * dur)]
+
+
+def efeito(nome):
+    rng = np.random.default_rng(5)
+    if nome == "pop":
+        return varre(320, 980, .11) * _env(int(SR * .11), .004, .06) * .5
+    if nome == "vum":
+        x = chiado(.5, False, rng)
+        return x * np.sin(np.linspace(0, np.pi, len(x))) ** 2 * .5
+    if nome == "tique":
+        return np.sin(2 * np.pi * 1250 * _t(.05)) * np.exp(-_t(.05) * 60) * .28
+    if nome == "tique3":
+        return np.sin(2 * np.pi * 1700 * _t(.12)) * np.exp(-_t(.12) * 26) * .42
+    out = np.zeros(int(SR * 1.3))  # "tcharam"
+    for k, n in enumerate((72, 76, 79, 84, 88)):
+        soma(out, marimba(n, .8), k * .07, .3)
+    return out
+
+
+# ------------------------------------------------------------------ voz
+sys.path.insert(0, str(AQUI.parent / "bot"))
+from pronuncia import falado  # noqa: E402
+
+
+async def _fala(texto, mp3, r):
+    import edge_tts
+    dito = " ".join(falado(w) for w in texto.split())
+    await edge_tts.Communicate(dito, r.get("voz", "pt-BR-FranciscaNeural"), rate=r.get("ritmo", "+6%"),
+                               pitch=r.get("tom", "+18Hz")).save(str(mp3))
+
+
+def falar(texto, tmp, r):
+    """Voz em numpy, já sem o silêncio das pontas."""
+    if os.environ.get("QUIZ_SEM_VOZ"):
+        d = .25 + len(texto) * .062
+        return np.sin(2 * np.pi * 220 * _t(d)) * .02
+    nome = "%08x" % (sum((i + 1) * ord(c) for i, c in enumerate(texto)) & 0xffffffff)
+    mp3, wav = tmp / f"v{nome}.mp3", tmp / f"v{nome}.wav"
+    for k in range(6):
+        try:
+            asyncio.run(_fala(texto, mp3, r))
+            if mp3.stat().st_size > 1000:
+                break
+        except Exception as e:  # noqa
+            print("tts falhou, de novo:", e)
+            import time
+            time.sleep(2 * (k + 1))
+    else:
+        raise RuntimeError(f"edge-tts não respondeu: {texto}")
+    sh("ffmpeg", "-loglevel", "error", "-y", "-i", mp3, "-ar", SR, "-ac", 1, wav)
+    with wave.open(str(wav)) as w:
+        x = np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768
+    forte = np.flatnonzero(np.abs(x) > .012)
+    x = x[max(0, forte[0] - 800):forte[-1] + 2500]
+    return x * (.75 / max(.1, np.abs(x).max()))
+
+
+# ------------------------------------------------------------------ montagem
+def cena(args):
+    tipo, dados, n, t, dur, arq = args
+    c = Abertura(dados, t) if tipo == "abertura" else Final(dados, t, CORES[(n - 1) % len(CORES)]) if tipo == "final" else Rodada(dados, n, t)
+    p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{L}x{A}",
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "25", "-pix_fmt", "yuv420p",
+                          "-g", "60", "-threads", "1", str(arq)], stdin=subprocess.PIPE)
+    for k in range(round(dur * FPS)):
+        p.stdin.write(c.quadro(k / FPS).tobytes())
+    p.stdin.close()
+    if p.wait():
+        raise RuntimeError(f"ffmpeg falhou em {arq}")
+    return str(arq)
+
+
+def planejar(r, tmp):
+    """Fala tudo, calcula os tempos e monta voz + efeitos. Devolve (cenas, voz, efeitos, marcas)."""
+    q = lambda s: math.ceil(s * FPS) / FPS  # noqa: E731
+    cenas, vozes, efs, marcas, t0 = [], [], [], [], 0.0
+    v = falar(r["abertura"]["fala"], tmp, r)
+    vozes.append((.25, v))
+    dur = q(.25 + len(v) / SR + .4)
+    cenas.append(["abertura", r["abertura"], 0, {}, dur])
+    t0 += dur
+    for n, rd in enumerate(r["rodadas"], 1):
+        T = {"cartas": [], "dcartas": [], "tempo": rd.get("tempo", 6)}
+        efs.append((t0, "vum"))
+        v = falar(rd["fala"], tmp, r)
+        vozes.append((t0 + .3, v))
+        t = .3 + len(v) / SR + .15
+        for i, c in enumerate(rd["cartas"]):
+            v = falar(c[2] if len(c) > 2 else f"{('Um', 'Dois', 'Três')[i]}: {c[1].lower()}!", tmp, r)
+            T["cartas"].append(t)
+            T["dcartas"].append(len(v) / SR)
+            efs.append((t0 + t, "pop"))
+            vozes.append((t0 + t + .08, v))
+            t += max(1.0, len(v) / SR + .28)
+        T["barra"] = t + .1
+        for k in range(int(T["tempo"] * 2)):
+            falta = T["tempo"] - k / 2
+            if falta > 3:
+                efs.append((t0 + T["barra"] + k / 2, "tique"))
+            elif falta == int(falta):
+                efs.append((t0 + T["barra"] + k / 2, "tique3"))
+        T["fim"] = T["barra"] + T["tempo"]
+        efs.append((t0 + T["fim"], "tcharam"))
+        dur = T["fim"] + 1.25
+        if rd.get("reacao"):
+            v = falar(rd["reacao"], tmp, r)
+            vozes.append((t0 + T["fim"] + .3, v))
+            dur = max(dur, T["fim"] + .3 + len(v) / SR + .4)
+        dur = q(dur)
+        marcas.append((t0, " ".join(rd["titulo"])))
+        cenas.append(["rodada", rd, n, T, dur])
+        t0 += dur
+    v = falar(r["final"]["fala"], tmp, r)
+    vozes.append((t0 + .4, v))
+    efs.append((t0, "tcharam"))
+    dur = q(max(8, len(v) / SR + 3))
+    cenas.append(["final", r["final"], len(r["rodadas"]), {}, dur])
+    return cenas, vozes, efs, marcas, t0 + dur
+
+
+def renderizar(arq, saida=None):
+    arq = Path(arq)
+    r = json.loads(arq.read_text(encoding="utf-8"))
+    slug = arq.stem
+    saida = Path(saida) if saida else CANAL / "saida"
+    tmp = saida / "_tmp"
+    tmp.mkdir(parents=True, exist_ok=True)
+    cenas, vozes, efs, marcas, dur = planejar(r, tmp)
+    print(slug, "duração", round(dur, 1), "s", len(cenas), "cenas", flush=True)
+
+    n = int(SR * dur)
+    voz, ef = np.zeros(n), np.zeros(n)
+    for t, x in vozes:
+        soma(voz, x, t)
+    sons = {k: efeito(k) for k in ("pop", "vum", "tique", "tique3", "tcharam")}
+    for t, k in efs:
+        soma(ef, sons[k], t)
+    # a música abaixa quando alguém fala
+    passo = SR // 50
+    nivel = np.array([np.abs(voz[i:i + passo]).max() > .02 for i in range(0, n, passo)], float)
+    nivel = np.convolve(nivel, np.ones(15) / 15, "same")
+    ganho = np.interp(np.arange(n), np.arange(len(nivel)) * passo, 1 - .6 * np.clip(nivel * 1.6, 0, 1))
+    mix = voz + ef * .55 + musica(dur, sum(map(ord, slug)))[:n] * .42 * ganho
+    fim = int(SR * 1.2)
+    mix[-fim:] *= np.linspace(1, 0, fim)
+    mix *= .9 / np.abs(mix).max()
+    with wave.open(str(tmp / "som.wav"), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
+
+    with ProcessPoolExecutor(os.cpu_count()) as ex:
+        feitos = list(ex.map(cena, [(*c, tmp / f"c{i:03d}.mp4") for i, c in enumerate(cenas)]))
+    (tmp / "lista.txt").write_text("".join(f"file '{Path(f).resolve()}'\n" for f in feitos))
+    final = saida / f"{slug}.mp4"
+    sh("ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", 0, "-i", tmp / "lista.txt", "-i", tmp / "som.wav",
+       "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "128k",
+       "-ar", 44100, "-ac", 2, "-movflags", "+faststart", "-shortest", final)
+    Abertura(r["abertura"], {}).quadro(0).resize((1280, 720), Image.LANCZOS).save(saida / f"{slug}_capa.jpg", quality=90)
+    mm = lambda s: f"{int(s) // 60}:{int(s) % 60:02d}"  # noqa: E731
+    meta = {"titulo": r["titulo"], "descricao": r.get("descricao", ""), "tags": r.get("tags", []), "duracao": round(dur, 2),
+            "capitulos": [f"0:00 Começo"] + [f"{mm(t)} {x.capitalize()}" for t, x in marcas]}
+    (saida / f"{slug}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    subprocess.run(["rm", "-rf", str(tmp)])
+    if saida == CANAL / "saida":
+        r["status"] = "renderizado"
+        arq.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
+    return final
+
+
+if __name__ == "__main__":
+    renderizar(*sys.argv[1:3])

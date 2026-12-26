@@ -1,0 +1,485 @@
+{
+ "modelo": "quiz-escolha",
+ "status": "novo",
+ "titulo": "ESCOLHA SEU BELICHE, SUA PIZZA, SEU ROBÔ! Qual você prefere: 1, 2 ou 3?",
+ "descricao": "São 20 rodadas e só pode escolher UM de cada! Qual beliche você quer? Qual pizza? E qual bichinho mágico?\n\nOlhe os três cartões, escolha 1, 2 ou 3 antes do tempo acabar e brinque com a família inteira na sala. Não tem resposta certa: vale o que você mais gostar!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV.",
+ "tags": [
+  "quiz infantil",
+  "escolha 1 2 ou 3",
+  "escolha seu",
+  "qual você prefere",
+  "o que você prefere",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "jogo de escolher",
+  "escolha seu beliche",
+  "escolha sua pizza",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": "QUAL VOCÊ ESCOLHE?",
+  "fala": "Oi! Eu sou a Geleia! São vinte rodadas, e você só pode escolher um de cada. Vamos brincar?",
+  "cartas": [
+   "bicho-1",
+   "bicho-2",
+   "bicho-3"
+  ]
+ },
+ "rodadas": [
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BELICHE"
+   ],
+   "fala": "Escolha seu beliche!",
+   "cartas": [
+    [
+     "beliche-1",
+     "MORANGO"
+    ],
+    [
+     "beliche-2",
+     "BALEIA"
+    ],
+    [
+     "beliche-3",
+     "FOGUETE"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Eu dormiria no foguete!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PIZZA"
+   ],
+   "fala": "Escolha sua pizza!",
+   "cartas": [
+    [
+     "pizza-1",
+     "URSINHO"
+    ],
+    [
+     "pizza-2",
+     "DOCINHOS"
+    ],
+    [
+     "pizza-3",
+     "FRUTAS"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "TÊNIS"
+   ],
+   "fala": "Escolha seu tênis!",
+   "cartas": [
+    [
+     "tenis-1",
+     "DINOSSAURO"
+    ],
+    [
+     "tenis-2",
+     "RAIO"
+    ],
+    [
+     "tenis-3",
+     "COELHINHO"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "BANHEIRA"
+   ],
+   "fala": "Escolha sua banheira!",
+   "cartas": [
+    [
+     "banheira-1",
+     "PATINHO"
+    ],
+    [
+     "banheira-2",
+     "DINOSSAURO"
+    ],
+    [
+     "banheira-3",
+     "BOLINHO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Quanta espuma!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CARRO"
+   ],
+   "fala": "Escolha seu carro!",
+   "cartas": [
+    [
+     "carro-1",
+     "LARANJA"
+    ],
+    [
+     "carro-2",
+     "JACARÉ"
+    ],
+    [
+     "carro-3",
+     "BORBOLETA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "SORVETE"
+   ],
+   "fala": "Escolha seu sorvete!",
+   "cartas": [
+    [
+     "sorvete-1",
+     "URSINHO"
+    ],
+    [
+     "sorvete-2",
+     "ARCO-ÍRIS"
+    ],
+    [
+     "sorvete-3",
+     "GATINHO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Hum, que delícia!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "MOCHILA"
+   ],
+   "fala": "Escolha sua mochila!",
+   "cartas": [
+    [
+     "mochila-1",
+     "RAPOSA"
+    ],
+    [
+     "mochila-2",
+     "URSINHO"
+    ],
+    [
+     "mochila-3",
+     "ARCO-ÍRIS"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA NA ÁRVORE"
+   ],
+   "fala": "Escolha sua casa na árvore!",
+   "cartas": [
+    [
+     "casa-1",
+     "COGUMELO"
+    ],
+    [
+     "casa-2",
+     "NAVIO"
+    ],
+    [
+     "casa-3",
+     "SORVETE"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA"
+   ],
+   "fala": "Escolha sua piscina!",
+   "cartas": [
+    [
+     "piscina-1",
+     "MELANCIA"
+    ],
+    [
+     "piscina-2",
+     "POLVO"
+    ],
+    [
+     "piscina-3",
+     "ROSQUINHA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "ROBÔ"
+   ],
+   "fala": "Escolha seu robô!",
+   "cartas": [
+    [
+     "robo-1",
+     "COZINHEIRO"
+    ],
+    [
+     "robo-2",
+     "CACHORRINHO"
+    ],
+    [
+     "robo-3",
+     "DANÇARINO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Já foram dez! Você está indo muito bem!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "LANCHEIRA"
+   ],
+   "fala": "Agora mais rápido! Escolha sua lancheira!",
+   "cartas": [
+    [
+     "lancheira-1",
+     "SAPINHO"
+    ],
+    [
+     "lancheira-2",
+     "TIGRE"
+    ],
+    [
+     "lancheira-3",
+     "PORQUINHO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BARCO"
+   ],
+   "fala": "Escolha seu barco!",
+   "cartas": [
+    [
+     "barco-1",
+     "BANANA"
+    ],
+    [
+     "barco-2",
+     "DRAGÃO"
+    ],
+    [
+     "barco-3",
+     "CISNE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "POLTRONA"
+   ],
+   "fala": "Escolha sua poltrona!",
+   "cartas": [
+    [
+     "poltrona-1",
+     "URSINHO"
+    ],
+    [
+     "poltrona-2",
+     "CACTO"
+    ],
+    [
+     "poltrona-3",
+     "ROSQUINHA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Cuidado com os espinhos!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CHAPÉU"
+   ],
+   "fala": "Escolha seu chapéu!",
+   "cartas": [
+    [
+     "chapeu-1",
+     "MAGO"
+    ],
+    [
+     "chapeu-2",
+     "FESTA"
+    ],
+    [
+     "chapeu-3",
+     "PINTINHO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BOLO"
+   ],
+   "fala": "Escolha seu bolo!",
+   "cartas": [
+    [
+     "bolo-1",
+     "CHOCOLATE"
+    ],
+    [
+     "bolo-2",
+     "FUNDO DO MAR"
+    ],
+    [
+     "bolo-3",
+     "CASTELO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "GUARDA-CHUVA"
+   ],
+   "fala": "Escolha seu guarda-chuva!",
+   "cartas": [
+    [
+     "guardachuva-1",
+     "SAPINHO"
+    ],
+    [
+     "guardachuva-2",
+     "MELANCIA"
+    ],
+    [
+     "guardachuva-3",
+     "ÁGUA-VIVA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "ESCORREGADOR"
+   ],
+   "fala": "Escolha seu escorregador!",
+   "cartas": [
+    [
+     "escorregador-1",
+     "ELEFANTE"
+    ],
+    [
+     "escorregador-2",
+     "ARCO-ÍRIS"
+    ],
+    [
+     "escorregador-3",
+     "VULCÃO"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Uau, que coragem!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "TREM"
+   ],
+   "fala": "Escolha seu trem!",
+   "cartas": [
+    [
+     "trem-1",
+     "DOCES"
+    ],
+    [
+     "trem-2",
+     "GELO"
+    ],
+    [
+     "trem-3",
+     "FLORESTA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "NAVE"
+   ],
+   "fala": "Escolha sua nave espacial!",
+   "cartas": [
+    [
+     "nave-1",
+     "CENOURA"
+    ],
+    [
+     "nave-2",
+     "HAMBÚRGUER"
+    ],
+    [
+     "nave-3",
+     "GATINHO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BICHINHO"
+   ],
+   "fala": "Última rodada! Escolha seu bichinho mágico!",
+   "cartas": [
+    [
+     "bicho-1",
+     "DRAGÃO"
+    ],
+    [
+     "bicho-2",
+     "GATO COM ASAS"
+    ],
+    [
+     "bicho-3",
+     "UNICÓRNIO"
+    ]
+   ],
+   "tempo": 7,
+   "reacao": "Eu queria os três!"
+  }
+ ],
+ "final": {
+  "titulo": "VOCÊ CONSEGUIU!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Você conseguiu! Qual rodada foi a mais difícil de escolher? Peça para um adulto inscrever você no Quiz Geleia, e volte para brincar de novo. Tchau!"
+ }
+}
