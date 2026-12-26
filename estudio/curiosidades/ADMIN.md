@@ -113,3 +113,9 @@
 - ATENÇÃO na leitura: saiu no mesmo dia do Short dos mamutes (18:00). Dias com dois Shorts costumam render menos; comparar com isso em mente.
 - Hipótese: a escolha com tempo correndo segura mais no começo. Métricas: % que continuaram assistindo (meta 55%; base 31–47%), % média assistida e inscritos por 1.000 views engajadas. Conferir com 48 h e 7 dias (02/01/2027).
 - Critério: 55% ou mais = 1 por semana na vaga do dia, com as pautas do tubarão que brilha, camarão-pistola, peixe-bruxa e cobra que rola. Abaixo de 47% = encerrar. Entre os dois = repetir uma vez, sozinho no dia.
+
+## 26/12/2026 — segundo teste do formato "escolha 1, 2 ou 3" (pedido do dono pelo projeto Refine)
+- Vídeo: "Qual tem a língua maior que o corpo: girafa, tamanduá ou camaleão?" (PSlA32AifCI), 28,4 s, 03/01/2027 18:00, sozinho no dia. Roteiro 2027-01-03-lingua-maior-que-o-corpo.json.
+- Mudou em relação ao do sapo: 1º quadro e capa em forma de pergunta ("QUAL..."), pedido "Comenta: um, dois ou três?" antes da resposta e clipe de camaleão de verdade na resposta. Mudam várias coisas e o tema junto: serve como repetição do formato, não prova qual mudança funcionou.
+- Medir: comentários (o do sapo tinha 0 com 5 h), % que continuaram assistindo e inscritos por 1.000 views engajadas, com 48 h (05/01) e 7 dias (10/01), na mesma idade do sapo.
+- estudio/escolha.py: cenas novas regua, contador e mola; gelo, meses e volta deixaram de ser obrigatórias.
