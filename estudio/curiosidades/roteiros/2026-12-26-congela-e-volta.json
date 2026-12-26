@@ -1,21 +1,154 @@
 {
  "modelo": "escolha",
- "status": "escolhendo",
- "candidatos": {
-  "sapo": [
-   "busca:frog",
-   "busca:toad"
-  ],
-  "urso": [
-   "busca:polar bear"
-  ],
-  "pinguim": [
-   "busca:penguin"
-  ],
-  "gelo": [
-   "busca:ice",
-   "busca:frozen",
-   "busca:frost"
-  ]
+ "status": "novo",
+ "titulo": "Qual destes congela e volta à vida: urso, sapo ou pinguim? 🧊 #shorts #curiosidades",
+ "descricao": "Urso-polar, sapo ou pinguim: qual você escolheu? 👀\n\nÉ o sapo! A rã-da-floresta (Rana sylvatica), da América do Norte, passa o inverno congelada: sem respirar e sem batimentos. No Alasca, isso pode durar cerca de 7 meses. A glicose protege as células por dentro, e o gelo se forma do lado de fora delas. Quando descongela, o coração volta primeiro, depois o cérebro e por último as pernas. 🐸\n\nFontes:\nServiço Nacional de Parques dos EUA (NPS): https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm\nLarson e outros, Journal of Experimental Biology, 2014: https://doi.org/10.1242/jeb.101931\n\nTodo dia às 18h tem uma curiosidade nova. Inscreva-se!\n\nImagens ilustrativas.\n\n#shorts #curiosidades #animais #sapo #quiz",
+ "legenda_tiktok": "Um destes congela e volta à vida 🧊 Urso, sapo ou pinguim? Segue o perfil pra mais fatos assim. #curiosidades #animais #quiz #fatos",
+ "tags": [
+  "curiosidades",
+  "sapo",
+  "sapo congelado",
+  "animais",
+  "quiz",
+  "urso polar",
+  "pinguim",
+  "você sabia",
+  "fatos curiosos",
+  "natureza"
+ ],
+ "marca": "CURIOSIDADES CURIOSAS",
+ "voz": "edge:pt-BR-AntonioNeural",
+ "ritmo": "+9%",
+ "capa": [
+  "QUAL DELES",
+  "[CONGELA]",
+  "E VOLTA À VIDA?"
+ ],
+ "certa": 1,
+ "opcoes": [
+  {
+   "nome": "URSO-POLAR",
+   "fonte": "mixkit:7310",
+   "ini": 6.3,
+   "foco": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "nome": "SAPO",
+   "fonte": "mixkit:1463",
+   "ini": 0,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "zoom": 1.35
+  },
+  {
+   "nome": "PINGUIM",
+   "fonte": "mixkit:48904",
+   "ini": 0.5,
+   "foco": [
+    0.3,
+    0.06
+   ]
+  }
+ ],
+ "frases": [
+  {
+   "fala": "Um deles congela e volta à vida.",
+   "cena": "cards",
+   "titulo": [
+    "CONGELA E",
+    "[VOLTA À VIDA]"
+   ]
+  },
+  {
+   "fala": "Um, dois ou três?",
+   "cena": "cards",
+   "titulo": [
+    "ESCOLHA:",
+    "[1, 2 OU 3?]"
+   ],
+   "depois": 0.45
+  },
+  {
+   "fala": "Dica: o coração dele para de bater.",
+   "cena": "cards",
+   "titulo": [
+    "O CORAÇÃO",
+    "[PARA DE BATER]"
+   ],
+   "depois": 0.85
+  },
+  {
+   "fala": "É o sapo!",
+   "cena": "revela",
+   "titulo": [
+    "É O",
+    "[SAPO!]"
+   ],
+   "depois": 0.35
+  },
+  {
+   "fala": "No inverno, o coração dele para, e o corpo fica duro como pedra.",
+   "cena": "gelo",
+   "titulo": [
+    "DURO",
+    "[COMO PEDRA]"
+   ],
+   "depois": 0.45,
+   "fonte": "mixkit:1468",
+   "ini": 4
+  },
+  {
+   "fala": "E fica assim por até sete meses.",
+   "cena": "meses",
+   "titulo": [
+    "CONGELADO",
+    "[POR ATÉ]"
+   ]
+  },
+  {
+   "fala": "O truque é açúcar: ele protege as células, e o gelo fica do lado de fora.",
+   "cena": "celula",
+   "titulo": [
+    "O TRUQUE",
+    "[É AÇÚCAR]"
+   ]
+  },
+  {
+   "fala": "Quando esquenta, o coração volta a bater. Depois, as pernas.",
+   "cena": "volta",
+   "titulo": [
+    "O CORAÇÃO",
+    "[VOLTA]"
+   ],
+   "fonte": "mixkit:1468",
+   "ini": 0
+  },
+  {
+   "fala": "Todo dia tem um fato desses. Se inscreve.",
+   "cena": "cta",
+   "titulo": [
+    "TODO DIA",
+    "[UM FATO DESSES]"
+   ],
+   "fonte": "mixkit:1463",
+   "ini": 10,
+   "foco": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "cta": {
+  "youtube": "SE INSCREVE",
+  "tiktok": "SEGUE",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
  }
 }
