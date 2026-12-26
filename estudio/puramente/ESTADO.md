@@ -98,6 +98,7 @@ Contador da série corrigido (15/12 não publicou): 18/12 = 2ª (sem inscrição
 24/12 (execução agendada 08:53): #6 ORGULHO programado para SEX 01/01/2027 19:00 (31/12 é quinta = Short previsto da outra tarefa). Próxima da série: #7 PREGUIÇA (sem inscrição; WhatsApp). No Short de 31/12 e 02/01 não usar "orgulho" nem "refém" no título.
 - Obs. 24/12: em yt_uploads a linha puramente/2026-12-27-vinga-preso está só "enviando" sem video_id (não há linha v2); o ESTADO diz zTdiuBUbitM programado — conferir se esse vídeo é válido (não é um dos rascunhos vazios).
 - 24/12 (execução agendada 09:23, qui): data ocupada, NENHUM Short novo criado. Conferido no YouTube (yt-ajuste consultar + yt_videos): yjY9g39-20U = private, publishAt 24/12 19:00 -03:00, 35 s; zTdiuBUbitM = private, publishAt 27/12 18:00 -03:00, 31 s → VÁLIDO (resolvida a obs. acima). Contador da chamada sem mudança.
+- 26/12 (execução agendada 09:23, sáb): data ocupada, NENHUM Short novo criado. Conferido no YouTube (yt-ajuste consultar): oVK30JsdmPU = private, publishAt 26/12 11:00 -03:00 (ok); c9m9FZ5cqKw = private, publishAt 27/12 18:00 -03:00 (ok). TikTok não verificado (sem Short novo).
 
 ## Histórico de ajustes
 - 22/12: avaliação dos ajustes de 16/12. NÃO funcionou: a 2ª frase do dia a dia e 8–9 clipes (parou para ver 14–21%, retenção relativa 0,19–0,45). Trocados por abertura com imagem forte + metáfora e 6–8 clipes; texto encurtado para 25–30 s. Mantidos: gancho de domínio (com gatilho concreto), WhatsApp (sem dado suficiente), 1 por dia, nosso app. Avaliar em 29/12.
