@@ -12,7 +12,6 @@ Teste local: python bot/reel.py CODIGO foto.jpg saida.mp4 [chamada]
 """
 import asyncio
 import math
-import re
 import subprocess
 import sys
 import tempfile
@@ -25,6 +24,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from nomes import extenso, nome_curto, reais_falado, teto, vendidos  # noqa: E402
+from pronuncia import falado  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 W, H, FPS = 1080, 1920, 30
@@ -32,6 +32,7 @@ VERDE1, VERDE2, ESCURO = (16, 92, 86), (4, 34, 36), (6, 40, 42)
 AMARELO, BRANCO, CINZA = (247, 197, 30), (255, 255, 255), (186, 205, 204)
 VERMELHO, ZAP = (222, 48, 48), (37, 211, 102)
 VOZ = "pt-BR-FranciscaNeural"   # a mesma dos vídeos de produto em uso
+RITMO = "+3%"   # 26/12/2026: era +12%, rápido demais: a voz engolia o fim das palavras
 # área livre dos botões do Instagram/TikTok/Facebook: nada importante acima de 215 nem abaixo de 1530
 Y_MARCA, Y_TITULO, Y_CARTAO, LADO = 205, 285, 535, 800
 Y_LEGENDA, Y_AVISO = 1450, 1560
@@ -210,12 +211,14 @@ def roteiro(o, codigo, chamada):
     if o.get("nota"):
         n = f"{o['nota']:.1f}"
         u, c = n.split(".")
-        prova += [("Nota", "Nota"), (n.replace(".", ","), f"{extenso(int(u))} vírgula {extenso(int(c))}" if c != "0" else extenso(int(u)))]
+        prova += [("nota", "nota"), (n.replace(".", ","), f"{extenso(int(u))} vírgula {extenso(int(c))}" if c != "0" else extenso(int(u)))]
     if vend_txt and not (g[1].endswith("VENDIDOS")):
         prova += ([("e", "e")] if prova else []) + [("mais de", "mais de"), (vend_txt[1:], vend_voz.replace("mais de ", "")),
                                                     ("vendidos", "vendidos")]
     if prova:
-        cenas.append({"id": "prova", "partes": prova + [("na", "na"), ("Shopee", "Shopee")]})
+        # "Shopee" no começo e sem pausa depois: no fim da frase a voz engole o "i" e soa "shop"
+        verbo = "tem" if o.get("nota") else "são"
+        cenas.append({"id": "prova", "partes": [("Na", "Na"), ("Shopee", "Shopee"), (verbo, verbo)] + prova})
     preco = []
     if o.get("preco_original") and o["preco_original"] > o["preco"]:
         preco += [("De", "De"), (reais(o["preco_original"]), reais_falado(o["preco_original"]))]
@@ -228,13 +231,10 @@ def roteiro(o, codigo, chamada):
     return nome, cenas
 
 
-PRONUNCIA = {"Shopee": "Xópi", "WhatsApp": "Uótsap", "PROMO": "promo", "LED": "lédi", "Body": "Bódi", "Splash": "Spléch"}
-
-
 async def _edge(txt, mp3):
     import edge_tts
     pal = []
-    com = edge_tts.Communicate(txt, VOZ, rate="+12%", boundary="WordBoundary")
+    com = edge_tts.Communicate(txt, VOZ, rate=RITMO, boundary="WordBoundary")
     with open(mp3, "wb") as f:
         async for ch in com.stream():
             if ch["type"] == "audio":
@@ -253,8 +253,7 @@ def narrar(cenas, tmp):
     """Gera a voz de cada cena e marca ini/fim de cada parte. Sem internet para a voz: segue só com legenda e trilha."""
     t, vozes = 0.10, []
     for n, c in enumerate(cenas):
-        falas = [PRONUNCIA.get(v, v) if re.fullmatch(r"\w+", v) else re.sub(r"\w+", lambda m: PRONUNCIA.get(m[0], m[0]), v)
-                 for _, v in c["partes"]]
+        falas = [falado(v) for _, v in c["partes"]]
         txt, pal, d = " ".join(falas), [], 0
         if vozes is not None:
             for _ in range(3):

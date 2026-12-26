@@ -67,20 +67,16 @@ def duracao(arq):
 
 
 # ------------------------------------------------------------------ voz
-PRONUNCIA = {"Shopee": "Xópi", "shopee": "xópi", "SHOPEE": "Xópi"}
-
-
-def _pronuncia(texto):
-    """Troca marcas estrangeiras pela grafia que a voz lê certo (a legenda continua com a grafia original)."""
-    for chave, valor in PRONUNCIA.items():
-        texto = re.sub(rf"\b{chave}\b", valor, texto)
-    return texto
+# dicionário e regras em bot/pronuncia.py (o mesmo dos Reels automáticos); a legenda continua com a grafia original
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "bot"))
+from pronuncia import falado  # noqa: E402
 
 
 async def _edge(texto, mp3, voz, ritmo="+3%"):
     import edge_tts
-    volta = {b: a for a, b in PRONUNCIA.items()}
-    texto = _pronuncia(texto)
+    original = texto.split()
+    ditas = [falado(w) for w in original]
+    texto = " ".join(ditas)
     com = edge_tts.Communicate(texto, voz, rate=ritmo, pitch="-6Hz", boundary="WordBoundary")
     pal = []
     with open(mp3, "wb") as f:
@@ -88,7 +84,17 @@ async def _edge(texto, mp3, voz, ritmo="+3%"):
             if ch["type"] == "audio":
                 f.write(ch["data"])
             elif ch["type"] == "WordBoundary":
-                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, volta.get(ch["text"], ch["text"])))
+                pal.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+    if ditas != original:  # a legenda volta para a grafia original ("Xópi" -> "Shopee", "trinta centímetros" -> "30cm")
+        conta = [len(d.split()) for d in ditas]
+        if len(pal) == sum(conta):
+            pos, junto = 0, []
+            for w, k in zip(original, conta):
+                junto.append((pal[pos][0], pal[pos + k - 1][1], w.strip(".,:;!?")))
+                pos += k
+            return junto
+        volta = {falado(w.strip(".,:;!?")): w.strip(".,:;!?") for w in original}
+        pal = [(a, b, volta.get(t, t)) for a, b, t in pal]
     return pal
 
 

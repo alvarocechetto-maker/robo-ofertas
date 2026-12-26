@@ -21,7 +21,7 @@
 
 ## PRODUÇÃO
 1. Foto do anúncio -> Canva upload-asset-from-url -> create-video (guia "generic", motor h3max, 9:16, 15 s, 4 cenas de uso, só mãos, sem fala, sem texto, um único produto).
-2. Roteiro em estudio/achados/roteiros/, modelo 2026-12-17-percarbonato-uso.json ("sincronizar": true, 1 cena por frase, "aviso" de IA, voz Francisca, ritmo +10%). O link do Canva vence em cerca de 1 h: renderizar logo.
+2. Roteiro em estudio/achados/roteiros/, modelo 2026-12-17-percarbonato-uso.json ("sincronizar": true, 1 cena por frase, "aviso" de IA, voz Francisca, "ritmo": "+3%" desde 26/12/2026, mesmo que o modelo traga +10%). O link do Canva vence em cerca de 1 h: renderizar logo. PRONÚNCIA: nunca termine frase com "Shopee" (a voz engole o "i" e sai "shop"): deixe no meio, ex.: "Na Shopee sai a partir de dez reais". Se passar de 26 s, corte texto, não acelere a voz.
 3. Push -> workflow Estudio -> conferir quadros -> Buffer.
 
 ## VÍDEOS
@@ -194,3 +194,9 @@
 ## POST DIÁRIO NA PÁGINA DO FACEBOOK (25/12/2026, aprovado pelo dono)
 - Substitui os posts em grupos do Facebook. Todo dia às 20h17, na nuvem: 3 ofertas com foto e o link do grupo (?fonte=facebook_post). Começa em 26/12. Registro em data/facebook_posts.json.
 - Regra do dono: divulgação automática não pode depender do computador ligado.
+
+## 26/12/2026 — Pronúncia da narração (pedido do dono)
+- Transcrição dos Reels #100, #102, #103 e #104: "Shopee" saiu "shop" nas 4 vezes e "colcha" saiu "coxa".
+- As notas antigas que aceitavam "na Shop" como certo estão superadas: não aceitar mais.
+- bot/pronuncia.py é o dicionário único (Reels, stories e vídeos de produto em uso): siglas soletradas, medidas por extenso, palavras estrangeiras. Palavra errada nova: acrescentar em PALAVRAS. A legenda não muda.
+- bot/reel.py: voz de +12% para +3% e "Na Shopee tem nota..." no começo da frase.

@@ -73,7 +73,7 @@ def reais_falado(v: float) -> str:
     if r:
         partes.append(f"{extenso(r)} {'real' if r == 1 else 'reais'}")
     if c:
-        partes.append(extenso(c) + ("" if r else " centavos"))
+        partes.append(extenso(c) + (" centavos" if c < 10 or not r else ""))  # "cinco reais e cinco" confunde
     return " e ".join(partes) or "zero reais"
 
 
