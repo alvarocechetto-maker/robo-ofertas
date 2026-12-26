@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 104,
+  "proximo_codigo": 105,
   "ofertas": [
+    {
+      "id": "9355255471",
+      "nome": "Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal Dupla Face Liso 100% Poliéster",
+      "preco": 74.9,
+      "preco_original": 110.15,
+      "desconto": 32,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-7r98o-lr50p19ephhd20",
+      "link": "https://s.shopee.com.br/40j7Cas9K0",
+      "vendas": 9196,
+      "nota": 4.8,
+      "loja": "A CASA DO LAR",
+      "tema": "travesseiro",
+      "codigo": 104,
+      "data": "2026-12-26T01:09:50"
+    },
     {
       "id": "23498780349",
       "nome": "Ventilador 100w de Teto Silencioso Potente LED 3 Cores Bulbo 12w Controle Bivolt 6 Pás BF BQ NW 3 Velocidades Dimerizado",
@@ -1621,5 +1636,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-24"
+  "ultimo_carrossel": "2026-12-25"
 }
