@@ -220,3 +220,5 @@
 - /entrar/ (bio do Instagram): fbclid deixou de contar como anúncio.
 - Etiquetas para usar: allgrupos (diretório), direct_instagram (ManyChat), anuncio&utm_campaign=nome (anúncio pago), story, bio_instagram.
 - Grupos do Facebook reabertos pelo dono em 26/12: post do dia pronto em /divulgar/facebook/ (1 grupo por dia, publicação manual como Página). Regras em FACEBOOK_GRUPOS.md.
+- Lembrete diário perto das 19h para o post nos grupos (escolha do dono em 26/12, vale a partir de 01/01/2027). Quem publica é ele, pelo iPhone.
+- AllGrupos (26/12): Impulso 7 dias R$ 14,90, 15 dias R$ 27,00, 30 dias R$ 49,90; Pix ou cartão, não renova sozinho, sem reembolso depois de começar. No sorteio de posição, 7 dias pesa 1, 15 pesa 2, 30 pesa 3. As visitas e os cliques em ENTRAR aparecem em allgrupos.com.br/meus-grupos. A regra pede "link de convite" que "precisa abrir no WhatsApp": link nosso com ?fonte=allgrupos não é proibido no texto, mas também não é garantido (o link que para de funcionar tira o grupo do ar). Não trocar sem o AllGrupos confirmar.
