@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 105,
+  "proximo_codigo": 106,
   "ofertas": [
+    {
+      "id": "22898980977",
+      "nome": "Principia Kit Duo c/ 2 Protetores Solares Faciais - PS-01 FPS 60",
+      "preco": 86.39,
+      "preco_original": 107.99,
+      "desconto": 20,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m0-mm1wtgtq87408a",
+      "link": "https://s.shopee.com.br/5qAlgEYLlw",
+      "vendas": 6698,
+      "nota": 4.9,
+      "loja": "Principia Skincare",
+      "tema": "principia",
+      "codigo": 105,
+      "data": "2026-12-26T12:56:51"
+    },
     {
       "id": "9355255471",
       "nome": "Kit 3 Peças Colcha Cobre Leito Porta Travesseiro Casal Dupla Face Liso 100% Poliéster",
