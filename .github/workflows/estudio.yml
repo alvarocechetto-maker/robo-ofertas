@@ -2,6 +2,7 @@ name: Estudio (Shorts dos canais na nuvem)
 
 on:
   push:
+    branches: [main]
     paths: ["estudio/*/roteiros/**", "estudio/*.py"]
   workflow_dispatch:
 

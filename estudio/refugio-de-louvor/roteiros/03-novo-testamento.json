@@ -1,0 +1,24 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "candidatos",
+ "gravuras": {
+  "magos": "Doré wise men guided by the star",
+  "adultera": "Doré Jesus and the woman taken in adultery",
+  "cana": "Doré marriage in Cana",
+  "batismo": "Doré baptism of Jesus",
+  "entrada": "Doré entry of Jesus into Jerusalem",
+  "pedro-nega": "Doré Peter denying Christ",
+  "cruz": "Doré Jesus falling beneath the cross",
+  "ressurreicao": "Doré resurrection angel tomb women",
+  "joao-batista": "Doré John the Baptist preaching wilderness",
+  "peixes": "Doré miraculous draught of fishes",
+  "judas": "Doré Judas kiss betrayal",
+  "paulo": "Doré Saint Paul preaching",
+  "joao": "Doré Saint John Patmos",
+  "debora": "Doré Deborah",
+  "davi-salmos": "David playing harp engraving Doré",
+  "multidao": "Doré Jesus feeding the multitude",
+  "sermao": "Doré sermon on the mount",
+  "mar": "Doré Jesus walking on the sea"
+ }
+}

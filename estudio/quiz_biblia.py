@@ -16,13 +16,13 @@ API = "https://commons.wikimedia.org/w/api.php"
 
 
 def _get(url, **k):
-    for n in range(3):
+    for n in range(8):
         r = requests.get(url, headers=UA, timeout=60, **k)
         if r.status_code != 429:
             r.raise_for_status()
             return r
         print("429", r.headers.get("retry-after"), r.text[:200].replace("\n", " "))
-        time.sleep(int(r.headers.get("retry-after") or 5) + 1)
+        time.sleep(int(r.headers.get("retry-after") or 5) + 2 + 4 * n)
     r.raise_for_status()
 
 
@@ -93,6 +93,7 @@ def gravuras(arq):
             except Exception as e:  # noqa
                 print("busca falhou", nome, e)
                 continue
+            time.sleep(4)
             for k, (t, u, lic) in enumerate(achados):
                 lista.append(f"{nome}\t{k + 1}\t{t}\t{lic}")
                 try:
