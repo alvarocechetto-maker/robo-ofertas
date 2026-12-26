@@ -20,9 +20,11 @@
   <p>Se o WhatsApp não abrir sozinho, toque no botão:</p>
   <a href="https://ofertas.achadosdogarimpo.com.br/grupo/?fonte=entrar">Entrar no grupo grátis</a>
   <script>
-// repassa a origem (anúncio da Meta = fbclid; bio do Instagram = sem nada) para a contagem em /grupo/
-(function(){var u=new URLSearchParams(location.search);
-if(!u.get("fonte"))u.set("fonte",u.get("fbclid")?"anuncio_meta":(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"bio_instagram"));
+// endereço da bio do Instagram: passa a origem para a contagem em /grupo/.
+// 26/12/2026: o Instagram põe fbclid também no link da bio, então fbclid sozinho não quer dizer anúncio. Anúncio usa link próprio: /grupo/?fonte=anuncio&utm_campaign=nome
+(function(){var u=new URLSearchParams(location.search),r="";
+try{r=document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):""}catch(e){}
+if(!u.get("fonte"))u.set("fonte",!r||/instagram/i.test(r+navigator.userAgent)?"bio_instagram":r);
 location.replace("https://ofertas.achadosdogarimpo.com.br/grupo/?"+u.toString());})();
 </script>
 </body>

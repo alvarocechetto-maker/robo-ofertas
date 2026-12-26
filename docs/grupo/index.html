@@ -29,7 +29,17 @@ a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight
   try{
     f=u.get("fonte")||u.get("utm_source")||(u.get("fbclid")?"meta":"")||(document.referrer?new URL(document.referrer).hostname.replace(/^www\./,""):"direto");
   }catch(e){}
+  // 26/12/2026: link sem ?fonte= ganha a origem pelo site ou aplicativo em que foi aberto (perfil_ = aberto sem etiqueta dentro do app).
+  var a=navigator.userAgent||"",app=/Barcelona/i.test(a)?"threads":/Instagram/i.test(a)?"instagram":/FBAN|FBAV|FB_IAB/i.test(a)?"facebook":/musical_ly|BytedanceWebview|TikTok/i.test(a)?"tiktok":/Pinterest/i.test(a)?"pinterest":"";
+  var robo=navigator.webdriver||/bot\b|crawl|spider|preview|headless|facebookexternalhit|lighthouse/i.test(a);
+  if(!u.get("fonte")&&!u.get("utm_source")){
+    var h=String(f).toLowerCase(),r=/threads/.test(h)?"threads":/instagram/.test(h)?"instagram":/facebook|^fb\./.test(h)?"facebook":/tiktok/.test(h)?"tiktok":/pinterest/.test(h)?"pinterest":/whatsapp|^wa\.me/.test(h)?"whatsapp":/(^|\.)(google|bing|duckduckgo)\./.test(h)?"busca":"";
+    if(app||r)f="perfil_"+(app||r);
+  }
+  if(robo)f="robo";
   f=String(f).slice(0,40);
+  // aparelho, para separar gente de abertura automática (só a família, nada que identifique a pessoa)
+  var ap=(app||"navegador")+"/"+(/iPhone|iPad/i.test(a)?"iphone":/Android/i.test(a)?"android":"computador");
   var d=new URLSearchParams({redirect:"1",utm_source:f});
   ["utm_medium","utm_campaign","utm_content","utm_term","utm_id","fbclid","gclid","ttclid","campaign_id","adset_id","ad_id"].forEach(function(k){if(u.get(k))d.set(k,u.get(k))});
   var L=G+"?"+d.toString();
@@ -37,7 +47,7 @@ a{display:inline-block;margin-top:16px;background:#fff;color:#0f5132;font-weight
   try{
     fetch("https://pprdajddyxsvywgfayjj.supabase.co/rest/v1/achados_eventos",{method:"POST",keepalive:true,
       headers:{apikey:"sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX",Authorization:"Bearer sb_publishable_p2Q5gUXqvONkdY8dPzUiFw_M2jwC4FX","Content-Type":"application/json",Prefer:"return=minimal"},
-      body:JSON.stringify({tipo:"grupo",fonte:f,termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):null})});
+      body:JSON.stringify({tipo:"grupo",fonte:f,termo:u.get("utm_campaign")?String(u.get("utm_campaign")).slice(0,120):ap})});
   }catch(e){}
   setTimeout(function(){location.replace(L)},350);
 })();
