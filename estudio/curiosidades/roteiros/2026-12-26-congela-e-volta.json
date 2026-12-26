@@ -1,6 +1,6 @@
 {
  "modelo": "escolha",
- "status": "candidatos",
+ "status": "escolhendo",
  "candidatos": {
   "sapo": [
    "busca:frog",
