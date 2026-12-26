@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achados do Garimpo — Ofertas</title>
+<meta name="description" content="Ofertas de hoje com preço conferido e produtos bem avaliados. Entre no grupo grátis de ofertas no WhatsApp.">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: system-ui, -apple-system, sans-serif; background: #141414; color: #fff; }
@@ -29,6 +30,9 @@
          font-size: .95rem; padding: 9px 16px; border-radius: 999px; margin-top: 4px; }
   .guias { display: inline-block; margin-top: 10px; color: #e8b648; font-size: .9rem; font-weight: 600;
             text-decoration: none; border: 1px solid #e8b648; border-radius: 999px; padding: 6px 14px; }
+  .zap { display: block; width: calc(100% - 32px); max-width: 568px; margin: 14px auto 4px; padding: 14px 16px; border-radius: 14px;
+          background: #25d366; color: #0b2e17; text-align: center; text-decoration: none; }
+  .zap b { display: block; font-size: 1.05rem; } .zap span { font-size: .85rem; }
   footer { text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }
 </style>
 </head>
@@ -38,6 +42,7 @@
   <p>Toque na oferta para comprar na Shopee 👇</p>
   <a class="guias" href="guias/">📖 Guias de compra: os mais bem avaliados</a>
 </header>
+<a class="zap" href="/grupo/?fonte=site_topo"><b>📲 Receba as ofertas no WhatsApp</b><span>Grupo grátis, só os administradores postam</span></a>
 <input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">
       <a class="card" href="https://s.shopee.com.br/5qAlgEYLlw" target="_blank" rel="noopener" data-cod="105">
@@ -112,6 +117,7 @@
           <span class="btn">COMPRAR AGORA ›</span>
         </div>
       </a>
+      <a class="zap" style="width:100%;margin:0" href="/grupo/?fonte=site_lista"><b>Não quer ficar procurando?</b><span>As ofertas chegam no grupo grátis do WhatsApp. Toque para entrar</span></a>
       <a class="card" href="https://s.shopee.com.br/3g6J50ukvo" target="_blank" rel="noopener" data-cod="97">
         <div class="foto"><img src="img/97.jpg" alt="" loading="lazy"><span class="selo">-52%</span></div>
         <div class="info">
@@ -581,7 +587,7 @@
         </div>
       </a>
 </main>
-<footer>Preços conferidos em 26/12/2026 10:37 (podem mudar) · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
+<footer>Preços conferidos em 26/12/2026 10:50 (podem mudar) · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
   // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
   const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');
