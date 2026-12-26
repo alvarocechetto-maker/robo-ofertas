@@ -1,24 +1,8 @@
 {
  "modelo": "escolha",
- "status": "escolhendo",
+ "status": "candidatos",
  "candidatos": {
-  "camarao": [
-   "busca:shrimp",
-   "busca:prawn"
-  ],
-  "caranguejo": [
-   "busca:crab"
-  ],
-  "polvo": [
-   "busca:octopus"
-  ],
-  "bolha": [
-   "busca:underwater bubbles",
-   "busca:bubbles"
-  ],
-  "lagosta": [
-   "busca:lobster",
-   "busca:coral reef"
-  ]
+  "mantis": ["pexels:34724251", "pexels:35266543", "pexels:34385404", "pexels:32997249", "pexels:34385407", "pexels:35266540", "pexels:8856782"],
+  "polvo": ["pexels:34139293", "pexels:34555149", "pexels:15623348", "pexels:1312397", "pexels:34494115"]
  }
 }

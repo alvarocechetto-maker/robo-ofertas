@@ -61,6 +61,8 @@ Fase 2 ("status": "novo"). Campos: titulo, descricao, tags, marca, voz, ritmo, l
 "frases": [{"fala", "cena": cards|revela|gelo|meses|celula|volta|regua|contador|mola|cta, "titulo": ["LINHA", "[DESTAQUE]"], "depois": 0.25,
             "fonte": "mixkit:2", "ini": 0, "foco": [.5, .5]}]
 Cenas com dados próprios na frase: regua {"barras": [["CORPO", 1], ["LÍNGUA", 2.5]], "nota": "..."} ; contador {"numero": 264, "rotulo": ["VEZES", "A GRAVIDADE"]}.
+fato = clipe em tela cheia + título; opcionais "grande": "4.700 °C" (texto enorme no meio) e "clarao": "palavra" (clarão + estalo nessa palavra).
+"contagem": N (no roteiro) = número grande de N até 1 nos últimos N segundos antes da resposta (tempo para escolher).
 gelo, meses, celula e volta são do quiz do sapo (26/12/2026); nenhuma cena além de cards, revela e cta é obrigatória.
 """
 W, H, FPS = 1080, 1920, 30
@@ -307,6 +309,10 @@ def efeitos(dur, marcas, sr=44100):
         elif tipo == "gelo":
             for _ in range(26):
                 poe(t + rng.uniform(0, 1.2), rng.normal(size=500) * np.exp(-np.arange(500) / 60), rng.uniform(.05, .2))
+        elif tipo == "estalo":
+            n = int(sr * .25)
+            poe(t, rng.normal(size=n) * np.exp(-np.arange(n) / (sr * .02)), .55)
+            poe(t, tom(90, .35, 9), .5)
         elif tipo == "vento":
             n = int(sr * .45)
             poe(t, np.cumsum(rng.normal(size=n)) / 60 * np.hanning(n), .35)
@@ -390,6 +396,10 @@ def renderizar(arq):
     if onde("mola") is not None:
         solta = palavra(onde("mola"), fr[onde("mola")].get("solta", "lança"))
         marcas += [("vento", solta - .15)]
+    clar = {i: palavra(i, f["clarao"]) for i, f in enumerate(fr) if f.get("clarao")}
+    marcas += [("estalo", t0) for t0 in clar.values()]
+    marcas += [("vento", ini[i]) for i, f in enumerate(fr) if f["cena"] == "fato" and not f.get("clarao")]
+    cont = r.get("contagem", 0)
     grava(np, tmp / "fx.wav", efeitos(dur, marcas))
     R.musica(tmp / "musica.wav", dur + .5, sum(map(ord, slug)))
 
@@ -437,6 +447,13 @@ def renderizar(arq):
                 p = min(1, t / rev)
                 d.rounded_rectangle((60, 1640, W - 60, 1684), 22, fill=(0, 0, 0, 170), outline=(255, 255, 255), width=4)
                 d.rounded_rectangle((66, 1646, max(100, 66 + (W - 132) * (1 - p)), 1678), 16, fill=AMARELO if p < .7 else (235, 60, 55))
+                falta = rev - t
+                if cont and 0 < falta <= cont:  # contagem regressiva para escolher
+                    k = math.ceil(falta - 1e-6)
+                    pop = 1 + .25 * max(0, 1 - (k - falta) / .2)
+                    rr = int(70 * pop)
+                    d.ellipse((W / 2 - rr, 1790 - rr, W / 2 + rr, 1790 + rr), fill=AMARELO if k > 2 else (235, 60, 55), outline=(0, 0, 0), width=7)
+                    d.text((W / 2, 1792), str(k), font=R.font(int(100 * pop), b"Black"), fill=(10, 10, 10), anchor="mm")
         else:
             # a imagem congela junto com o coração e só volta a andar quando ele volta a bater
             if i in cheio and not (c == "gelo" and t >= para and parada) and not (c == "volta" and t < liga and parada_v):
@@ -474,6 +491,12 @@ def renderizar(arq):
                 contador(R, d, u, fr[i]["numero"], fr[i]["rotulo"])
             elif c == "mola":
                 mola(R, d, u, solta - ini[i])
+            elif c == "fato" and fr[i].get("grande") and u > .25:
+                pop = 1 + .3 * max(0, 1 - (u - .25) / .25)
+                texto(R, d, ["[" + fr[i]["grande"] + "]"], 880, int(190 * pop))
+            if i in clar and 0 <= t - clar[i] < .6:  # clarão
+                img = Image.blend(img, Image.new("RGB", (W, H), (255, 255, 240)), .85 * (1 - (t - clar[i]) / .6))
+                d = ImageDraw.Draw(img, "RGBA")
             if u < .22 and ultimo is not None:  # passagem rápida
                 img = Image.blend(ultimo, img, u / .22)
                 d = ImageDraw.Draw(img, "RGBA")
