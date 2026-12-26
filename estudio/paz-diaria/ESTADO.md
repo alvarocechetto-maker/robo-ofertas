@@ -67,3 +67,11 @@
 - João 3:16 de 25/12 (08AXEJktB4A): Privado, salvo e conferido na lista.
 - Título: "Salmos 37:5 | Dia 02 de 365: gancho". O canal ainda não está no nosso app (yt_channels).
 - Studio no navegador embutido (authuser=2): deixar a aba na frente (tabs_select), senão o envio trava; a data só aceita Enter real do teclado.
+
+## TESTE "papel claro" no YouTube (aprovado pelo dono em 25/12/2026)
+- Muda só o visual: papel claro, versículo literal (Almeida Corrigida Fiel) com marca-texto amarelo e aplicação curta. Mantém 12 s, 06:00, título e música. Final: "Inscreva-se para a palavra de amanhã". Gerador: gerar_papel.py + conteudo-papel.psv; vídeos em youtube-papel/.
+- Programados e conferidos no Studio em 25/12: 26/12 KKlbgwuxLLM; 27/12 QQjhXDrg1nY; 28/12 hJIpnmOC2aI; 29/12 agagHlO9750; 30/12 9rkAa7N7j84; 31/12 8TLeKRUrr28; 02/01 iO_hQnWmUuE. NÃO reenviar.
+- 01/01 (H6E_zN9x0Hs) segue no visual antigo: é o especial de Ano Novo aprovado, fora do teste.
+- Antigos trocados, agora PRIVADOS (não apagar nem reprogramar durante o teste): URWyHkJ11Vk, tai0Etb5c7A, KVZkGVTGhD8, ywCrLkVOtZs, IEa5Yb_o_0k, HWs8ktTCrYM, 07G7d1r0w64.
+- Avaliar em 05/01/2027 contra os cards escuros na mesma idade. O TikTok não mudou.
+- Envio: o Windsor grátis aceita 1 envio por dia; título, data e tags pelo Windsor não têm esse limite. Marcar "privado" pelo Windsor NÃO cancela agendamento; só pelo Studio.
