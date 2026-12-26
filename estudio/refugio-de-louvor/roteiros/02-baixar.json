@@ -1,0 +1,32 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-conferencia",
+ "baixar": {
+  "eva": "File:003.Adam and Eve Are Driven out of Eden.jpg",
+  "pomba": "File:008.A Dove Is Sent Forth from the Ark.jpg",
+  "diluvio": "File:007.The Great Flood.jpg",
+  "babel": "File:010.The Tower of Babel.jpg",
+  "abraao": "File:012.Abraham and the Three Angels.jpg",
+  "sodoma": "File:013.Lot Flees as Sodom and Gomorrah Burn.jpg",
+  "jaco": "File:024.Jacob Wrestles with the Angel.jpg",
+  "jose": "File:026.Joseph Is Sold by His Brothers.jpg",
+  "pragas": "File:034.The Ninth Plague. Darkness.jpg",
+  "mar-vermelho": "File:037.The Egyptians Drown in the Sea.jpg",
+  "moises": "File:039.Moses Comes Down from Mount Sinai.jpg",
+  "luz": "File:001.The Creation of Light.jpg",
+  "balaao": "File:043.An Angel Appears to Balaam.jpg",
+  "raabe": "File:047.Joshua Spares Rahab.jpg",
+  "josue-sol": "File:051.Joshua Commands the Sun to Stand Still.jpg",
+  "sansao-leao": "File:060.Samson Slays a Lion.jpg",
+  "sansao-dalila": "File:063.Samson and Delilah.jpg",
+  "rute": "File:068.Naomi and Her Daughters-in-Law.jpg",
+  "davi": "File:071A.David Slays Goliath.jpg",
+  "elias": "File:091.Elijah Is Nourished by an Angel.jpg",
+  "ester": "File:117.Esther Accuses Haman.jpg",
+  "daniel": "File:131.Daniel in the Lions' Den.jpg",
+  "jonas": "File:137.Jonah Is Spewed Forth by the Whale.jpg",
+  "ursas": "File:095.Some Children Are Destroyed by Bears.jpg",
+  "multidao": "File:JesusFeedingMultitude.jpg",
+  "entrada": "File:The Bible panorama, or The Holy Scriptures in picture and story (1891) (14598369549).jpg"
+ }
+}
