@@ -41,6 +41,42 @@ def _info(titulos=None, busca=None, larg=1280):  # o Commons só entrega largura
     return out
 
 
+def _vizinhos(titulo, dest, nome):
+    import re
+    pg = _get(API, params={"action": "query", "format": "json", "prop": "categories", "cllimit": 50, "titles": titulo}).json()["query"]["pages"]
+    cats = [c["title"] for x in pg.values() for c in x.get("categories", [])]
+    tit = set()
+    for c in cats:
+        p = {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": c, "cmtype": "file", "cmlimit": 500}
+        for _ in range(4):
+            j = _get(API, params=p).json()
+            tit |= {m["title"] for m in j["query"]["categorymembers"] if re.match(r"File:\d{3}[A-Z]?\.", m["title"])}
+            if "continue" not in j:
+                break
+            p.update(j["continue"])
+    tit = sorted(tit)
+    (dest / f"{nome}.txt").write_text("\n".join(["# " + " | ".join(cats)] + tit), encoding="utf-8")
+    mini = {}
+    for i in range(0, len(tit), 40):
+        mini.update({t: u for t, u, _ in _info(titulos=tit[i:i + 40], larg=250)})
+    for f in range(0, len(tit), 40):
+        folha = Image.new("RGB", (8 * 245, 5 * 330), (25, 25, 25))
+        d = ImageDraw.Draw(folha)
+        for k, t in enumerate(tit[f:f + 40]):
+            try:
+                q = dest / "_t.jpg"
+                q.write_bytes(_get(mini[t]).content)
+                im = Image.open(q).convert("RGB")
+                im.thumbnail((240, 305))
+                folha.paste(im, (k % 8 * 245, k // 8 * 330 + 20))
+            except Exception as e:  # noqa
+                print("sem", t, e)
+            d.text((k % 8 * 245 + 4, k // 8 * 330 + 4), t[5:42], fill=(255, 255, 0))
+            time.sleep(.2)
+        folha.save(dest / f"{nome}-{f // 40 + 1}.jpg", quality=80)
+    (dest / "_t.jpg").unlink(missing_ok=True)
+
+
 def gravuras(arq):
     arq = Path(arq)
     r = json.loads(arq.read_text(encoding="utf-8"))
@@ -72,6 +108,8 @@ def gravuras(arq):
         folha.save(pasta / "_folhas" / f"{arq.stem}-{b // 6 + 1}.jpg", quality=80)
     if lista:
         (pasta / "_folhas" / f"{arq.stem}.txt").write_text("\n".join(lista), encoding="utf-8")
+    if r.get("vizinhos_de"):  # todas as gravuras numeradas das categorias desse arquivo
+        _vizinhos(r["vizinhos_de"], pasta / "_folhas", arq.stem)
     fontes = pasta / "FONTES.txt"
     ja = fontes.read_text(encoding="utf-8") if fontes.exists() else ""
     for nome, tit in r.get("baixar", {}).items():
