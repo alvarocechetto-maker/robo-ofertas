@@ -22,7 +22,7 @@
 
 ### Pautas novas (conferir os números na fonte antes de narrar e checar se já não foram feitas)
 1. "Esse tubarão brilha no escuro" — tubarão-lixa/kitefin (Dalatias licha), maior vertebrado bioluminescente conhecido. Fonte: Frontiers in Marine Science 2021, doi 10.3389/fmars.2021.633582. (busca "tubarão" = 17 views)
-2. "Esse sapo congela no inverno e volta à vida" — rã-da-floresta. Fonte: https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm
+2. FEITO em 26/12 (0SHFcNqJ8n8, modelo "escolha 1, 2 ou 3"): sapo que congela e volta à vida. NÃO REPETIR.
 3. "Esse camarão dispara uma bolha quase tão quente quanto o Sol" — camarão-pistola. Fonte: https://www.sciencenews.org/article/shrimps-spew-bubbles-hot-sun
 4. "Esse peixe vira uma armadilha de gosma em menos de 1 segundo" — peixe-bruxa. Fonte: https://www.popsci.com/hagfish-slime-expands/
 5. "Um furacão pode sugar peixes e sapos e fazer chover bicho" (busca "furacão" = 14 views). Só usar se achar fonte oficial ou científica (ex.: Met Office, NOAA) que confirme; se não achar, descartar.
@@ -80,6 +80,7 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 ### Shorts feitos na nuvem
 | Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
 |---|---|---|---|---|---|---|
+| 26/12 14:12 (extra, pedido do dono: "faça agora e jogue no canal") | TESTE "escolha 1, 2 ou 3": sapo que congela | Qual destes congela e volta à vida: urso, sapo ou pinguim? | 31 s | NPS; doi 10.1242/jeb.101931 | https://youtube.com/shorts/0SHFcNqJ8n8 (nosso app) | não (arquivo _tiktok pronto em saida/) |
 | 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | ENVIADO: programado no Metricool em 25/12 para sáb 26/12 19:00 (post 485535627; legenda convida a seguir) |
 | 30/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
 | 31/12 18:00 (programado) | Champanhe: máscara de ferro (como é feito) | Pra fazer champanhe, usavam máscara de ferro | 32 s | https://daily.jstor.org/terroir-terror-the-1911-champagne-riots | https://youtube.com/shorts/pxJV1tTdtiw (nosso app) | NÃO USAR (bebida alcoólica) |
@@ -99,7 +100,7 @@ Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não 
 Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
 
 ### Fatos já publicados ou já programados (nunca repetir)
-Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo; champanhe e a máscara de ferro.
+Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo; champanhe e a máscara de ferro; sapo que congela no inverno e volta à vida (rã-da-floresta).
 E SE: cavar até o outro lado da Terra; Terra parar de girar; perdido na Amazônia; buraco negro; preso no elevador; Lua cair na Terra (estilo anime).
 Só no TikTok: ilusão de ótica do gato (programada no Metricool para 16/12 19:00, a pedido do dono; arquivo saida/2026-12-16-ilusao-gato_tiktok.mp4). NÃO postar no YouTube Curiosidades Curiosas durante o teste.
 TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se possível.

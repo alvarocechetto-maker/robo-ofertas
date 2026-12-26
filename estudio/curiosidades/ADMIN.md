@@ -106,3 +106,10 @@
 - Hipótese: o visual anime segura mais gente que os Shorts normais. Métricas: % que continuaram assistindo e % média assistida. Prazo: 16/01/2027 (7 dias), contra os 10 Shorts anteriores na mesma idade.
 - Critério: ~20% acima da média = levar luz, ritmo e cortes para o Zé Palito e testar de novo. Abaixo disso = encerrar. Um vídeo só é pista, não prova.
 - O final promete "E se a Lua sumisse?" (pauta 6 dos AJUSTES de 22/12): produzir esse episódio, em anime ou com o Zé Palito.
+
+## 26/12/2026 — teste do formato "escolha 1, 2 ou 3" (pedido do dono, com a condição de não confundir o canal)
+- Referência do dono: canal Quiz Toco (vídeos longos de escolha para TV). Aqui só a embalagem é de escolha; o conteúdo é fato de animal com fonte.
+- Vídeo: "Qual destes congela e volta à vida: urso, sapo ou pinguim?" (0SHFcNqJ8n8), 30,8 s, público em 26/12 às 14:12. Roteiro 2026-12-26-congela-e-volta.json; gerador estudio/escolha.py ("modelo": "escolha"; "status": "candidatos" gera folhas de quadros para escolher clipes).
+- ATENÇÃO na leitura: saiu no mesmo dia do Short dos mamutes (18:00). Dias com dois Shorts costumam render menos; comparar com isso em mente.
+- Hipótese: a escolha com tempo correndo segura mais no começo. Métricas: % que continuaram assistindo (meta 55%; base 31–47%), % média assistida e inscritos por 1.000 views engajadas. Conferir com 48 h e 7 dias (02/01/2027).
+- Critério: 55% ou mais = 1 por semana na vaga do dia, com as pautas do tubarão que brilha, camarão-pistola, peixe-bruxa e cobra que rola. Abaixo de 47% = encerrar. Entre os dois = repetir uma vez, sozinho no dia.
