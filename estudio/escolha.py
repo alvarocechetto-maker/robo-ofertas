@@ -58,8 +58,10 @@ def folhas(arq):
 """
 Fase 2 ("status": "novo"). Campos: titulo, descricao, tags, marca, voz, ritmo, legenda_tiktok, cta {youtube, tiktok, sub, botao},
 "opcoes": [{"nome": "URSO-POLAR", "fonte": "mixkit:1", "ini": 0, "foco": [x, y]}, ...3], "certa": 1 (índice), "capa": ["QUAL DELES", "[CONGELA]"],
-"frases": [{"fala", "cena": cards|revela|gelo|meses|celula|volta|cta, "titulo": ["LINHA", "[DESTAQUE]"], "depois": 0.25,
+"frases": [{"fala", "cena": cards|revela|gelo|meses|celula|volta|regua|contador|mola|cta, "titulo": ["LINHA", "[DESTAQUE]"], "depois": 0.25,
             "fonte": "mixkit:2", "ini": 0, "foco": [.5, .5]}]
+Cenas com dados próprios na frase: regua {"barras": [["CORPO", 1], ["LÍNGUA", 2.5]], "nota": "..."} ; contador {"numero": 264, "rotulo": ["VEZES", "A GRAVIDADE"]}.
+gelo, meses, celula e volta são do quiz do sapo (26/12/2026); nenhuma cena além de cards, revela e cta é obrigatória.
 """
 W, H, FPS = 1080, 1920, 30
 CARDS = [(40, 520, 1000, 350), (40, 890, 1000, 350), (40, 1260, 1000, 350)]
@@ -226,6 +228,56 @@ def celula(R, d, t):
         d.text((cx, cy + r + 215), "GELO SÓ DO LADO DE FORA", font=f, fill=GELO, anchor="mm", stroke_width=7, stroke_fill=(0, 0, 0))
 
 
+def regua(R, d, t, barras, nota=""):
+    """Barras de comparação; a última dispara como a língua e pega a mosca no fim."""
+    import math
+    d.rounded_rectangle((50, 930, W - 50, 1440), 40, fill=(5, 14, 22, 225), outline=(255, 255, 255, 110), width=4)
+    esc = 800 / max(v for _, v in barras)
+    for k, (nome, v) in enumerate(barras):
+        y, ult = 1055 + k * 210, k == len(barras) - 1
+        p = min(1, max(0, (t - (.9 if ult else .15)) / (.16 if ult else .4)))
+        x = 100 + v * esc * p
+        d.text((100, y - 62), nome, font=R.font(50, b"Black"), fill=(255, 255, 255), anchor="lm")
+        if p <= 0:
+            continue
+        cor = (255, 92, 130) if ult else VERDE
+        d.rounded_rectangle((100, y - 26, max(x, 152), y + 26), 26, fill=cor)
+        if ult:
+            d.ellipse((x - 40, y - 46, x + 40, y + 46), fill=cor, outline=(255, 190, 205), width=5)
+            d.text((W - 100, y - 78), f"{v:g}x".replace(".", ","), font=R.font(84, b"Black"), fill=AMARELO, anchor="rm")
+    if t < 1.06:  # mosca
+        mx, my = 100 + barras[-1][1] * esc + 10, 1055 + (len(barras) - 1) * 210 + math.sin(t * 9) * 8
+        a = 14 * abs(math.sin(t * 40))
+        for s in (-1, 1):
+            d.ellipse((mx - 14 + s * 20, my - 40 - a, mx + 14 + s * 20, my - 4), fill=(210, 230, 245, 200))
+        d.ellipse((mx - 26, my - 18, mx + 26, my + 18), fill=(120, 130, 150), outline=(240, 240, 240), width=4)
+    if nota:
+        d.text((W / 2, 1385), nota, font=R.font(36, b"Bold"), fill=(215, 225, 235), anchor="mm")
+
+
+def contador(R, d, t, numero, rotulo):
+    v = round(numero * (1 - (1 - min(1, max(0, t - .1) / .9)) ** 3))
+    d.text((W / 2, 1060), str(v), font=R.font(400, b"Black"), fill=(255, 255, 255), anchor="mm", stroke_width=16, stroke_fill=(10, 40, 70))
+    for k, ln in enumerate(rotulo):
+        f = R.font(96, b"Black")
+        d.text((W / 2, 1310 + k * 112), ln, font=f, fill=AMARELO, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
+
+
+def mola(R, d, t, solta):
+    """Mola que aperta até "solta" (s) e lança a ponta da língua para a direita."""
+    y = 1130
+    d.rounded_rectangle((50, 940, W - 50, 1320), 40, fill=(5, 14, 22, 225), outline=(255, 255, 255, 110), width=4)
+    d.rounded_rectangle((90, y - 110, 124, y + 110), 12, fill=(200, 210, 220))
+    if t < solta:
+        x = 440 - 230 * min(1, max(0, t - .2) / max(.3, solta - .5))
+    else:
+        x = 210 + 700 * min(1, (t - solta) / .14)
+    pts = [(124 + (x - 124) * k / 18, y + (0 if k in (0, 18) else 70 * (-1) ** k * (1 if x < 460 else max(.18, 1 - (x - 460) / 520)))) for k in range(19)]
+    d.line(pts, fill=(255, 92, 130), width=20, joint="curve")
+    d.ellipse((x - 56, y - 56, x + 56, y + 56), fill=(255, 92, 130), outline=(255, 190, 205), width=6)
+    d.text((W / 2, 1275), "APERTA..." if t < solta else "E SOLTA!", font=R.font(54, b"Black"), fill=(255, 255, 255) if t < solta else AMARELO, anchor="mm")
+
+
 def efeitos(dur, marcas, sr=44100):
     """Tique do tempo, sino da resposta, bipes do coração e estalo do gelo, tudo sintetizado."""
     import numpy as np
@@ -316,15 +368,28 @@ def renderizar(arq):
     def palavra(i, trecho):
         return next((x["start"] for x in pal if x["frase"] == i and trecho in x["text"].lower()), ini[i] + 1.0)
 
-    ig, iv = cenas.index("gelo"), cenas.index("volta")
-    para = next((x["start"] for x in pal if x["frase"] == ig and x["text"].lower().strip(",.") == "para"), ini[ig] + 1.2)
-    liga = palavra(iv, "coração")
-    marcas = [("tique", k * .5) for k in range(3, int(rev * 2))] + [("sino", rev), ("vento", ini[ig]), ("gelo", ini[ig] + .2),
-              ("reto", para), ("vento", ini[iv])]
-    marcas += [("bipe", ini[ig] + .12 + k * .72) for k in range(9) if ini[ig] + .12 + k * .72 < para]
-    marcas += [("bipe", liga + .12 + k * .72) for k in range(12) if liga + .12 + k * .72 < fim[iv]]
-    im = cenas.index("meses")
-    marcas += [("tique", ini[im] + .15 + k * .2) for k in range(7)]
+    def onde(c):
+        return cenas.index(c) if c in cenas else None
+
+    ig, iv, im, para, liga, solta = onde("gelo"), onde("volta"), onde("meses"), 0, 0, 0
+    marcas = [("tique", k * .5) for k in range(3, int(rev * 2))] + [("sino", rev)]
+    if ig is not None:
+        para = next((x["start"] for x in pal if x["frase"] == ig and x["text"].lower().strip(",.") == "para"), ini[ig] + 1.2)
+        marcas += [("vento", ini[ig]), ("gelo", ini[ig] + .2), ("reto", para)]
+        marcas += [("bipe", ini[ig] + .12 + k * .72) for k in range(9) if ini[ig] + .12 + k * .72 < para]
+    if iv is not None:
+        liga = palavra(iv, "coração")
+        marcas += [("vento", ini[iv])]
+        marcas += [("bipe", liga + .12 + k * .72) for k in range(12) if liga + .12 + k * .72 < fim[iv]]
+    if im is not None:
+        marcas += [("tique", ini[im] + .15 + k * .2) for k in range(7)]
+    if onde("regua") is not None:
+        marcas += [("vento", ini[onde("regua")] + .7)]
+    if onde("contador") is not None:
+        marcas += [("tique", ini[onde("contador")] + .1 + k * .11) for k in range(9)]
+    if onde("mola") is not None:
+        solta = palavra(onde("mola"), fr[onde("mola")].get("solta", "lança"))
+        marcas += [("vento", solta - .15)]
     grava(np, tmp / "fx.wav", efeitos(dur, marcas))
     R.musica(tmp / "musica.wav", dur + .5, sum(map(ord, slug)))
 
@@ -403,6 +468,12 @@ def renderizar(arq):
                 d.text((W / 2, 1310), "MÊS" if k == 1 else "MESES", font=R.font(130, b"Black"), fill=AMARELO, anchor="mm", stroke_width=10, stroke_fill=(0, 0, 0))
             elif c == "celula":
                 celula(R, d, u)
+            elif c == "regua":
+                regua(R, d, u, fr[i]["barras"], fr[i].get("nota", ""))
+            elif c == "contador":
+                contador(R, d, u, fr[i]["numero"], fr[i]["rotulo"])
+            elif c == "mola":
+                mola(R, d, u, solta - ini[i])
             if u < .22 and ultimo is not None:  # passagem rápida
                 img = Image.blend(ultimo, img, u / .22)
                 d = ImageDraw.Draw(img, "RGBA")
