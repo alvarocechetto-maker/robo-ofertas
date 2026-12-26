@@ -187,6 +187,10 @@
 
 ## ORIGEM DAS ENTRADAS NO GRUPO (25/12/2026, aprovado pelo dono)
 - O endereço divulgado continua https://ofertas.achadosdogarimpo.com.br/grupo/ . Por dentro, docs/grupo/index.html passa pela página 116 do Afiliou (afiliou.pro/p/achadosdogarimpo, campanha 42) levando a origem em utm_source, para o Afiliou ligar cada entrada à origem. Nunca divulgar o link do Afiliou.
-- Todo link do grupo leva a origem no final: ?fonte=facebook (Reels da Página), grupos_facebook, threads, convite (mensagem encaminhada do WhatsApp), comentario, canal, links, buscador, guias, suplementos, anuncio (pago, com &utm_campaign=nome).
+- Todo link do grupo leva a origem no final: ?fonte=facebook (Reels da Página), facebook_post (post diário da Página), grupos_facebook (encerrado em 25/12), threads, convite (mensagem encaminhada do WhatsApp), comentario, canal, links, buscador, guias, suplementos, anuncio (pago, com &utm_campaign=nome).
 - Ler: Afiliou read_pages account_conversions, groupBy utm_source (entradas, estimativa pelo horário) e Supabase achados_eventos tipo='grupo' (aberturas). Entradas de antes de 25/12 não têm origem.
 - 25/12 17h: Reel #102 (modelo novo) publicado no Facebook. Story em vídeo #103 falhou por erro passageiro do Buffer (502 ao baixar o arquivo recém-publicado) e saiu a imagem nova. bot/buffer.py agora tenta 4 vezes (site e depois GitHub direto); testado: o Buffer aceita o mp4 pelos dois endereços.
+
+## POST DIÁRIO NA PÁGINA DO FACEBOOK (25/12/2026, aprovado pelo dono)
+- Substitui os posts em grupos do Facebook. Todo dia às 20h17, na nuvem: 3 ofertas com foto e o link do grupo (?fonte=facebook_post). Começa em 26/12. Registro em data/facebook_posts.json.
+- Regra do dono: divulgação automática não pode depender do computador ligado.

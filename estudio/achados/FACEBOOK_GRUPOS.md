@@ -1,7 +1,7 @@
 # Grupos de Facebook (região de Imbituba/Laguna/Tubarão) — a página "Achados do Garimpo" (id 61597079840882) entrou em 18/12/2026
 
-> 25/12/2026 (21h36) — LIBERADO: o dono respondeu "deixe rodar" para a tarefa automática dos sábados, 10h23, que posta nestes grupos como a Página, pelo Chrome dele. Ela PODE postar, seguindo as regras de cada grupo. Vale só para essa tarefa. Se o Chrome não estiver conectado, ela avisa e encerra.
-> Histórico: mais cedo em 25/12 os posts tinham sido suspensos para não depender do PC ligado; essa suspensão não vale mais para a tarefa dos sábados. Continua valendo: não fazer login do Facebook em navegador na nuvem (risco para a conta, restringida em 11/12) e parar ao primeiro aviso de bloqueio ou spam.
+> 25/12/2026 (21h46) — ENCERRADO: o dono escolheu trocar os posts em grupos por um post diário na Página, que roda sem o computador. A tarefa dos sábados foi desligada. Não postar em grupos até o dono pedir de novo.
+> Motivo: a Meta fechou a API de grupos em 2024; só dá para postar em grupo por navegador logado. Não fazer login do Facebook em navegador na nuvem (risco para a conta, restringida em 11/12).
 
 Postar SEMPRE como a página, nunca pelo perfil pessoal do dono. No máximo 1 post por semana por grupo, respeitando as regras fixadas (ler antes do 1º post; pular se proibir links, revenda ou divulgação; usar o "dia da divulgação" se houver).
 
