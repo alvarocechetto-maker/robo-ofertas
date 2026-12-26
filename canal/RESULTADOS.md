@@ -9,20 +9,21 @@ Produção 100% grátis: roteiro (Claude) → voz edge-tts → fotos livres do W
 
 | Data | Vídeo | Duração | Views | Curtidas | Coment. | % assistida | Inscritos | Inscr./mil views | Observação |
 |---|---|---|---|---|---|---|---|---|---|
-| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 935 | 18 | 0 | 52,2% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
-| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.238 | 15 | 0 | 52,9% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
-| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.216 | 13 | 0 | **70,7%** | 1 | 0,8 | 6 cenas; melhor retenção do canal; engajadas 36% |
+| 14/12 | Por que a janela do avião é redonda? (OwOUwFtM4Ms) | 48 s | 936 | 18 | 0 | 52,2% | 2 | 2,1 | Formato antigo, 7 cenas; engajadas 41% |
+| 15/12 | Por que a tampa da caneta tem um furinho? (mIkKSzXYoGU) | 40 s | 1.241 | 15 | 0 | 52,8% | 0 | 0 | Formato antigo, 6 cenas; engajadas 43% |
+| 16/12 | Por que o quadril afunda quando você nada? (T3BAuHd2lU0) | 35 s | 1.217 | 13 | 0 | 70,7% | 1 | 0,8 | 6 cenas; engajadas 36% |
 | 17/12 | Por que todo pneu é preto? (2o4g0OCCn9E) | 33 s | 1.172 | 13 | 2 | 45,9% | 1 | 0,9 | 6 cenas; cena 2 contava história; engajadas 42% |
-| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 403 | 2 | 0 | 46,7% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 34% |
-| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.237 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas **57%**, a melhor; parou em ~1,2 mil |
-| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | **4** | 0 | 0 | n/d | 0 | — | Não distribuído (0 views do feed); refeito como Ep. 6, na fila |
-| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.199 | 10 | 0 | 48,1% | 2 | 1,7 | 5 cenas; 1º com foto em tela cheia; engajadas 43% |
-| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | 853 | 7 | 0 | 38,5% | 0 | 0 | 6 cenas; tela cheia; engajadas 34%, a pior do canal |
-| 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | 1.218 | 10 | 0 | **54,8%** | 1 | 0,8 | 5 cenas; tela cheia; abre com o close da tecla 5; engajadas **52%** |
-| 24/12 | Por que tem bola laranja no fio de alta tensão? 🟠 (wTZNV5zYWUo) | 35 s | 1.235 | **20** | 0 | n/d | n/d | — | 6 cenas; abre com a bola em close; 1.235 views e 1,6% de curtidas no 1º dia, o melhor 1º dia do canal |
-| 25/12 | Essas bolinhas no piso amarelo NÃO são enfeite 🦯 \| Ep. 4 (riRph3OouNw) | 29 s | — | — | — | — | — | — | Publicado hoje; 5 cenas; abre com o close das bolinhas |
+| 18/12 | Por que quase todo avião é branco? ✈️ (loLq3By2n-c) | 35 s | 402 | 2 | 0 | 46,7% | 1 | 2,5 | 6 cenas; travou em ~400 views; engajadas 35% |
+| 19/12 | Por que a tampa do bueiro é redonda? 🕳️ (rci1WIf0v88) | 30 s | 1.237 | 17 | 0 | 43,4% | 1 | 0,8 | 5 cenas; engajadas 57% |
+| 20/12 | Esse caroço no cabo do carregador NÃO é enfeite 🔌 \| Ep. 1 (7jvyZIaO5ps) | 31 s | 5 | 0 | 0 | n/d | 0 | — | Não distribuído (0 views do feed); refeito como Ep. 6, na fila |
+| 21/12 | Essa setinha no painel do carro NÃO é enfeite ⛽ \| Ep. 2 (-u7OSijVf7E) | 27 s | 1.188 | 10 | 0 | 48,1% | 2 | 1,7 | 5 cenas; tela cheia; engajadas 43% |
+| 22/12 | Por que a porta do micro-ondas tem furinhos? 🍿 (SlG1L70SxBE) | 33 s | 858 | 7 | 0 | 38,1% | 0 | 0 | 6 cenas; tela cheia; engajadas 34%, a pior do canal |
+| 23/12 | Esse risquinho no teclado NÃO é enfeite ⌨️ \| Ep. 3 (LVC9CVg45v8) | 29 s | 1.224 | 10 | 0 | **60,9%** | 2 | 1,6 | 5 cenas; tela cheia; abre com o close da tecla 5; engajadas 52% |
+| 24/12 | Por que tem bola laranja no fio de alta tensão? 🟠 (wTZNV5zYWUo) | 35 s | 1.241 | **20** | 0 | **73,8%** | 0 | 0 | 6 cenas; **melhor retenção do canal**; abre com a bola em close; engajadas 51% |
+| 25/12 | Essas bolinhas no piso amarelo NÃO são enfeite 🦯 \| Ep. 4 (riRph3OouNw) | 29 s | 1.123 | 9 | 0 | n/d | n/d | — | 5 cenas; abre com o close das bolinhas; 1.123 views no 1º dia; retenção sai amanhã |
+| 26/12 | Esse bolsinho da calça jeans NÃO é enfeite 👖 \| Ep. 5 (2o8ITHVMzo4) | 32 s | — | — | — | — | — | — | Publicado hoje; 6 cenas; abre com o bolsinho em close |
 
-Inscritos do canal (25/12): 8 no contador · views totais: 10.710 · 11 vídeos antes de hoje
+Inscritos do canal (26/12): 10 no contador · views totais: 10.706 (contador do canal, com atraso) · 12 vídeos antes de hoje
 
 ## Aprendizados (atualizado 14/12)
 - Janela do avião: 80 views e 4 curtidas em ~3 h (5% de curtidas/views — bom sinal de interesse). Ainda sem comentários: a pergunta final precisa ser mais fácil de responder (pergunta de sim/não ou "qual você..." em vez de pedido aberto).
@@ -160,3 +161,16 @@ Métrica-guia de Shorts: % que fica assistindo (em vez de passar) e % média ass
 - Comentários: nenhum novo; o do pneu já foi respondido.
 - Abertura do piso tátil (regra de 20/12): o 1º quadro mostrava o piso amarelo de longe, com as bolinhas pequenas. Troquei as fotos das cenas 1 e 3: abre agora com o close das bolinhas (Taylor Street, San Jose) e a cena 3 usa o piso inteiro na esquina. Renderizado de novo e conferido antes de publicar.
 - Sem roteiros novos hoje: depois do piso ficam 3 prontos (bolsinho, lápis, bolinha no cabo), acima da meta de 2.
+
+## Aprendizados (atualizado 26/12)
+- Virada na fase 1: a bola laranja no fio fechou em **73,8% assistido**, o melhor do canal, e o teclado subiu para **60,9%**. Os dois abrem com o detalhe em close e explicam o porquê já na 2ª frase. Agora são 2 vídeos acima de 70% (bola e quadril). A fórmula fica: detalhe grande no 1º quadro + resposta na 1ª ou 2ª frase + nada de história antes da explicação.
+- Tela cheia, 4ª leitura (engajadas/views): setinha 43%, micro-ondas 34%, teclado 52%, bola 51% = média ~45%, contra ~43% dos 6 primeiros com foto em faixa. Ganho pequeno; os dois mais recentes, com abertura em close, ficam acima de 50%.
+- Teste 5 x 6 cenas: 5 cenas = bueiro 43%, setinha 48%, teclado 61% (média 51%); 6 cenas = quadril 71%, pneu 46%, avião 47%, micro-ondas 38%, bola 74% (média 55%). Segue empatado; o número de cenas pesa menos que a abertura em close. Continua alternando.
+- Views ainda param em ~1,2 mil, mesmo com 74% de retenção. A fase 2 (10 mil) depende de shares e comentários: todos os vídeos têm 0 compartilhamentos. As próximas perguntas finais seguem de sim ou não.
+- Inscritos: 10 no contador (+2). ~0,9 por mil views.
+- Comentários: nenhum novo (o do pneu já foi respondido).
+- Piso tátil (25/12): 1.123 views no 1º dia, no ritmo normal; retenção sai amanhã.
+- Hoje saiu o bolsinho da calça jeans (Ep. 5, 6 cenas); 1º quadro conferido, com o bolsinho grande. Anuncia o lápis, que é o próximo.
+- Lápis: a cena 3 ("mais fácil de segurar") mostrava uma montagem de Escher sem relação; trocada por busca de mão segurando lápis. O fim do lápis agora anuncia a bolinha no cabo, e a bolinha anuncia a trena.
+- Fila nova, com fatos conferidos: "Esse ganchinho solto da trena NÃO é defeito | Ep. 7" (5 cenas; Pro Tool Reviews, Mental Floss) e "Por que tem pedra no trilho do trem?" (6 cenas; Designing Buildings Wiki, EMSD Hong Kong).
+- Fila depois de hoje: lápis, bolinha no cabo, trena, pedras no trilho (4).
