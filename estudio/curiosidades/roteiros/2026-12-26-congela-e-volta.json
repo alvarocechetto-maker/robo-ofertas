@@ -1,0 +1,21 @@
+{
+ "modelo": "escolha",
+ "status": "candidatos",
+ "candidatos": {
+  "sapo": [
+   "busca:frog",
+   "busca:toad"
+  ],
+  "urso": [
+   "busca:polar bear"
+  ],
+  "pinguim": [
+   "busca:penguin"
+  ],
+  "gelo": [
+   "busca:ice",
+   "busca:frozen",
+   "busca:frost"
+  ]
+ }
+}

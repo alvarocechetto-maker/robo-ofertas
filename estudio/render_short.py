@@ -572,6 +572,9 @@ def queimar(bg, saida, leg, dur, cta):
 def renderizar(arq):
     arq = Path(arq)
     r = json.loads(arq.read_text(encoding="utf-8"))
+    if r.get("modelo") == "escolha":  # Short "escolha 1, 2 ou 3": tudo em estudio/escolha.py
+        import escolha
+        return escolha.folhas(arq) if r.get("status") == "candidatos" else escolha.renderizar(arq)
     canal = arq.parent.parent
     if canal.name == "achados":
         r.setdefault("legenda_estilo", "destaque")
@@ -631,7 +634,7 @@ def renderizar(arq):
 
 if __name__ == "__main__":
     alvos = sys.argv[1:] or [p for p in sorted(AQUI.glob("*/roteiros/*.json"))
-                             if json.loads(p.read_text(encoding="utf-8")).get("status") == "novo"]
+                             if json.loads(p.read_text(encoding="utf-8")).get("status") in ("novo", "candidatos")]
     falhas = 0
     for a in alvos:
         try:
