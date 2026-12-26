@@ -200,3 +200,13 @@
 - As notas antigas que aceitavam "na Shop" como certo estão superadas: não aceitar mais.
 - bot/pronuncia.py é o dicionário único (Reels, stories e vídeos de produto em uso): siglas soletradas, medidas por extenso, palavras estrangeiras. Palavra errada nova: acrescentar em PALAVRAS. A legenda não muda.
 - bot/reel.py: voz de +12% para +3% e "Na Shopee tem nota..." no começo da frase.
+
+## 26/12/2026 — PROPAGANDA GRATUITA (pedido do dono: só grátis, prioridade = membros no grupo 304721)
+- Página de convite para o Google e para indicação: /grupo-de-ofertas-whatsapp/ (bot/convite.py, refeita junto com a página de ofertas). /grupo/ continua sendo o link divulgado.
+- Site: botão do grupo no topo (fonte=site_topo) e no meio da lista (site_lista).
+- /zap/ = endereço curto para TikTok (fonte=tiktok). A versão do Reel que vai ao TikTok (docs/reels_tt) chama para o grupo com o endereço na tela; antes dizia "PROMO no direct", que só funciona no Instagram.
+- Toda legenda de Instagram e TikTok do robô convida para o grupo (regra de 18/12 que o robô não seguia). Máximo de 5 hashtags (limite do Instagram; o robô mandava até 11).
+- Vídeo "3 achados da semana" (bot/achados_grupo.py, workflow video-grupo.yml): ter, qui e sáb 18h23, Instagram e TikTok.
+- config.yaml instagram_foto_no_feed: false: foto única sai do feed do Instagram (0 a 2 contas por post); vídeo, carrossel e stories continuam.
+- Pinterest: feed /guias/feed.xml com imagens 2:3 próprias (docs/pins), sem data no guid (antes repetia o mesmo pin todo dia), fonte=pinterest. Falta ligar o feed em uma conta comercial do Pinterest.
+- Medir: entradas por origem no Afiliou (utm_source) e aberturas em achados_eventos tipo='grupo'.
