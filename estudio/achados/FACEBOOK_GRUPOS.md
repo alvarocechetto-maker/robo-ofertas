@@ -1,5 +1,11 @@
 # Grupos de Facebook (região de Imbituba/Laguna/Tubarão) — a página "Achados do Garimpo" (id 61597079840882) entrou em 18/12/2026
 
+> **26/12/2026 — REABERTO pelo dono** ("Reforce a propaganda nos grupos de compras do Facebook"). Vale o que está neste bloco; o de 25/12 abaixo é histórico.
+> - Publicação continua manual (a API de grupos acabou em 2024) e sempre como a Página. O que ficou automático: o post do dia, em https://ofertas.achadosdogarimpo.com.br/divulgar/facebook/ (bot/grupos_facebook.py, refeito com a página de ofertas, 4x por dia).
+> - 7 grupos, 1 por dia da semana, a partir de 01/01/2027 (a última rodada foi em 25/12). Mudou grupo, dia ou regra: editar GRUPOS no bot/grupos_facebook.py.
+> - Origem por grupo: fonte=grupos_facebook&utm_campaign=<tag do grupo> (coluna termo em achados_eventos).
+> - Grupos novos: entrar com a Página, no máximo 3 por dia, ler a regra e anotar aqui antes de pôr na lista.
+
 > 25/12/2026 (21h46) — ENCERRADO: o dono escolheu trocar os posts em grupos por um post diário na Página, que roda sem o computador. A tarefa dos sábados foi desligada. Não postar em grupos até o dono pedir de novo. (Às 22h57 ele pediu uma rodada avulsa, feita na hora: ver registro de 25/12. A tarefa automática segue desligada.)
 > Motivo: a Meta fechou a API de grupos em 2024; só dá para postar em grupo por navegador logado. Não fazer login do Facebook em navegador na nuvem (risco para a conta, restringida em 11/12).
 

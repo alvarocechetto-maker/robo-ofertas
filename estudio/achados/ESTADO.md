@@ -215,7 +215,8 @@
 ## 26/12/2026 — De onde vieram as entradas de 22 e 23/12, e links com origem
 - 17 entradas em dois dias (9 e 8), sem origem gravada: o Afiliou só liga entrada à origem desde 25/12.
 - Os acessos "direto" de /grupo/ nesses dias NÃO são gente, na maior parte: 54 dos 70 aconteceram até 100 segundos depois de um envio no canal do WhatsApp 885211 (1 seguidor), que mandava uma oferta a cada 10 min. Pararam quando o canal foi pausado, em 24/12. Não usar esses números como visitas.
-- No ar nesses dias: canal e grupos de nicho (pausados em 24/12), Threads 2x/dia, posts e stories no Instagram, TikTok e o Reel do veda porta (23/12). Alcance do Instagram: 7 e 21 contas. Nada disso explica 17 entradas. Suspeito a confirmar com o dono: destaque pago do AllGrupos (aprovado em 21/12).
+- No ar nesses dias: canal e grupos de nicho (pausados em 24/12), Threads 2x/dia, posts e stories no Instagram, TikTok e o Reel do veda porta (23/12). Alcance do Instagram: 7 e 21 contas. Nada disso explica 17 entradas. Causa mais provável: Impulso pago do AllGrupos, ativo de 20/12 09h26 a 27/12 09h26 (e-mail de confirmação deles). Não é prova: entradas por dia 20 a 25/12 = 5, 5, 9, 8, 1, 2, ou seja, caíram no Natal com o destaque ainda ligado.
 - /grupo/ agora dá origem também ao link sem ?fonte=: perfil_instagram, perfil_threads, perfil_facebook, perfil_tiktok, perfil_busca, e "robo" para leitor automático. A coluna termo guarda o aparelho (ex.: instagram/iphone) quando não há campanha.
 - /entrar/ (bio do Instagram): fbclid deixou de contar como anúncio.
 - Etiquetas para usar: allgrupos (diretório), direct_instagram (ManyChat), anuncio&utm_campaign=nome (anúncio pago), story, bio_instagram.
+- Grupos do Facebook reabertos pelo dono em 26/12: post do dia pronto em /divulgar/facebook/ (1 grupo por dia, publicação manual como Página). Regras em FACEBOOK_GRUPOS.md.

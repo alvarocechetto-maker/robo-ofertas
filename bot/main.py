@@ -18,6 +18,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import convite  # noqa: E402
 import divulgar  # noqa: E402
+import grupos_facebook  # noqa: E402
 import imagem  # noqa: E402
 import reel  # noqa: E402
 import pagina  # noqa: E402
@@ -321,6 +322,7 @@ def preparar(buscar, fotos=None):
         print("Nenhuma oferta nova passou nos filtros.")
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
+    grupos_facebook.gerar(na_pagina, cfg, DOCS / "divulgar" / "facebook" / "index.html")
     convite.gerar_pagina(na_pagina, cfg, DOCS / "grupo-de-ofertas-whatsapp" / "index.html")
     salvar(DADOS, estado)
     salvar(PENDENTE, pend)
@@ -567,6 +569,7 @@ def atualizar_pagina():
             arq.unlink()
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
+    grupos_facebook.gerar(na_pagina, cfg, DOCS / "divulgar" / "facebook" / "index.html")
     convite.gerar_pagina(na_pagina, cfg, DOCS / "grupo-de-ofertas-whatsapp" / "index.html")
     salvar(DADOS, estado)
     print(f"Conferidas {conferidas}, preço mudado {mudadas}, tiradas {tiradas}, na página {len(na_pagina)}.")
