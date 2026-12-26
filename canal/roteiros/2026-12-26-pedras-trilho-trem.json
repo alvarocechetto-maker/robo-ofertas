@@ -1,0 +1,41 @@
+{
+ "titulo": "Por que tem pedra no trilho do trem? 🚆",
+ "pergunta": "Por que tem pedra no trilho do trem?",
+ "descricao": "As pedras britadas embaixo e em volta dos dormentes se chamam lastro. Elas seguram os dormentes no lugar contra os esforços laterais do trem, espalham o peso para o leito da via e deixam a água escoar. São pedras angulosas de propósito: cascalho redondo rola com a vibração e solta os dormentes. O trilho apoia nos dormentes, não direto nas pedras.\n\nFontes: Designing Buildings Wiki (\"Ballast\"); EMSD, Governo de Hong Kong (Railway FAQ).\n\n#trem #ferrovia #engenharia #curiosidades #porquê #shorts",
+ "tags": [
+  "trilho do trem",
+  "pedras no trilho",
+  "lastro",
+  "ferrovia",
+  "engenharia",
+  "por que",
+  "curiosidades"
+ ],
+ "cenas": [
+  {
+   "texto": "Essas pedras no trilho do trem seguram os dormentes no lugar.",
+   "busca": "railway ballast sleepers"
+  },
+  {
+   "texto": "Sem elas, o empurrão do trem para os lados ia tirar os trilhos da posição.",
+   "busca": "railway track ballast"
+  },
+  {
+   "texto": "As pedras também espalham o peso do trem pelo chão, embaixo da via.",
+   "busca": "railway track construction ballast"
+  },
+  {
+   "texto": "E deixam a água da chuva escorrer, em vez de ficar parada embaixo do trilho.",
+   "busca": "railway track rain"
+  },
+  {
+   "texto": "E são pontudas de propósito: pedra redonda rolaria com a vibração e soltaria os dormentes.",
+   "busca": "track ballast stones"
+  },
+  {
+   "texto": "Você já tinha reparado nessas pedras? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
+   "busca": "railway train track"
+  }
+ ],
+ "status": "novo"
+}
