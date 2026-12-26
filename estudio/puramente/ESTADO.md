@@ -2,6 +2,14 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## LEGENDA E CENAS (26/12, aprovado pelo dono: "Corrigir só nos Shorts novos") — vale para todo Short NOVO com voz; vence os "6 a 8 clipes" dos AJUSTES DA SEMANA
+Não refazer os já programados nem os 4 do teste abaixo. O formato confissão não muda.
+1. UM CLIPE PARA CADA FRASE, na mesma ordem: "clipes" tem exatamente o mesmo número de itens que "frases" (a chamada final conta). Cada cena mostra o que aquela frase diz ("Você acorda e já pega a tela" = mão pegando o celular na cama). Antes os clipes eram repartidos por tempo igual e a imagem trocava no meio da fala. Com números diferentes, o render avisa "AVISO: X clipes para Y frases" e volta ao jeito antigo: corrigir o roteiro antes de enviar.
+2. LEGENDA POR FRASE: o render já faz sozinho (frase inteira, com pontuação; frase de mais de 48 letras é dividida, de preferência na vírgula). Prefira falas de até 48 letras.
+3. VERSÍCULO NA TELA: antes só a referência aparecia enquanto o versículo era falado. Agora o texto do versículo também aparece. Continue preenchendo "legenda" com a referência.
+4. CONFERIR antes de enviar: ver o vídeo sem som, um quadro por frase. Se não der para entender só lendo, refazer.
+5. MEDIR: engaged_views ÷ views com 48 h (meta 30% ou mais) e % assistida, contra os Shorts com voz de 17/12 a 10/01.
+
 ## TESTE DE ABERTURA "QUEM FAZ X VIRA Y" (26/12, aprovado pelo dono) — não trocar estes 4 nem mexer nos outros programados
 Mudaram só o título, a 1ª fala e o texto do 1º quadro (e da capa). Resto do roteiro, cenas, dia e hora iguais aos anteriores. Exceção pontual ao PEDIDO DO DONO de 24/12 sobre ganchos: vale só para estes 4.
 - 28/12 19:00 bsrO40qnOzk "Quem repete o vício vira escravo dele" (antigo sWqLbr3MMn4)

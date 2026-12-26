@@ -21,6 +21,8 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
   "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo",
           "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}},   # botao: opcional; botão animado com "clique"
   "clipes": ["pexels:18089046", "pexels:15365458", "mixkit:40657", "https://.../x.mp4"],
+  "legenda_estilo": "frase" = frase inteira na tela, com pontuação; "sincronizar": "cine" = uma cena por frase, no tom escuro
+  (os dois são o padrão do puramente; por isso lá o roteiro precisa de 1 clipe para CADA frase, na mesma ordem)
   (clipes aceita também "foto:<url>" = foto de produto; "tons": "claro" = cores naturais, para vídeos de produto)
   "voz": "edge:pt-BR-AntonioNeural"   ou   "https://... .mp3" (narração pronta; legendas por pausas),
   "status": "novo"
@@ -282,6 +284,10 @@ def baixar_clipe(fonte, destino):
     return fonte
 
 
+TOM_CINE = ("eq=brightness=-0.07:contrast=1.05:saturation=0.85,"
+            "colorbalance=rs=0.06:gs=0.01:bs=-0.07:rm=0.05:bm=-0.05,vignette=PI/4.5")
+
+
 def fundo(clipes, dur, saida, tmp, tons=""):
     arqs, fontes = [], []
     for i, c in enumerate(clipes):
@@ -298,7 +304,7 @@ def fundo(clipes, dur, saida, tmp, tons=""):
     n = len(arqs)
     X = 0.5
     seg = (dur + X * (n - 1)) / n
-    G = "eq=brightness=-0.07:contrast=1.05:saturation=0.85,colorbalance=rs=0.06:gs=0.01:bs=-0.07:rm=0.05:bm=-0.05,vignette=PI/4.5"
+    G = TOM_CINE
     if tons == "claro":  # vídeos de produto: cores naturais
         G = "eq=brightness=-0.02:contrast=1.04:saturation=1.05"
     P = f"fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920"
@@ -320,16 +326,25 @@ def fundo(clipes, dur, saida, tmp, tons=""):
     return fontes
 
 
-def fundo_sincronizado(clipes, limites, dur, saida, tmp):
+def fundo_sincronizado(clipes, limites, dur, saida, tmp, cine=False):
     """Uma cena por frase ("sincronizar": true). Clipe = texto ou {"fonte", "ini", "fim"} (trecho, em segundos).
-    Trecho mais curto que a frase fica em câmera lenta; mais longo é cortado."""
+    Trecho mais curto que a frase fica em câmera lenta; mais longo é cortado.
+    cine: tom escuro do canal e, se um clipe não baixar, a cena anterior continua."""
     baixados, partes, fontes = {}, [], []
+    tom, fim = (TOM_CINE + ",", f",fade=t=out:st={dur - 0.7 - limites[-1][0] + 0.08:.2f}:d=0.7") if cine else ("", "")
     for i, c in enumerate(clipes):
         c = c if isinstance(c, dict) else {"fonte": c}
         f = c["fonte"]
         if f not in baixados:
-            baixados[f] = tmp / f"s{i}.mp4"
-            fontes.append(baixar_clipe(f, baixados[f]).split("?")[0])
+            try:
+                fontes.append(baixar_clipe(f, tmp / f"s{i}.mp4").split("?")[0])
+                baixados[f] = tmp / f"s{i}.mp4"
+            except Exception as e:  # noqa
+                if not cine or not baixados:
+                    raise
+                print("clipe falhou, a cena anterior continua:", f, e)
+                c = {}
+                baixados[f] = list(baixados.values())[-1]
         arq = baixados[f]
         a = 0.0 if i == 0 else limites[i][0] - 0.08
         b = dur if i == len(clipes) - 1 else limites[i + 1][0] - 0.08
@@ -340,7 +355,7 @@ def fundo_sincronizado(clipes, limites, dur, saida, tmp):
         sh("ffmpeg", "-loglevel", "error", "-y", "-ss", f"{ini:.2f}", "-t", f"{trecho:.2f}", "-i", str(arq), "-vf",
            f"setpts={k:.4f}*(PTS-STARTPTS),fps={FPS},scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,"
            f"crop=1080:1920,scale=w='trunc(1080*(1+0.05*t/{seg:.2f})/2)*2':h=-2:eval=frame,crop=1080:1920,"
-           f"tpad=stop_mode=clone:stop_duration=1,setsar=1,format=yuv420p",
+           f"tpad=stop_mode=clone:stop_duration=1,{tom}setsar=1{fim if i == len(clipes) - 1 else ''},format=yuv420p",
            "-frames:v", str(round(b * FPS) - round(a * FPS)), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
            "-r", str(FPS), str(out))
         partes.append(out)
@@ -431,6 +446,33 @@ def wrap(toks, f, d, maxw=820):
     return lines
 
 
+def telas_da_frase(fala, ws, maximo=48):
+    """Divide a fala em telas que se entendem sem som: frase inteira, com pontuação. Só corta frase longa,
+    de preferência na vírgula. Cada tela herda o tempo da palavra correspondente da narração."""
+    toks = fala.split()
+    telas, cur = [], []
+    for n, w in enumerate(toks):
+        cur.append(n)
+        if w[-1] in ".!?…":
+            telas.append(cur)
+            cur = []
+    if cur:
+        telas.append(cur)
+    larg = lambda ns: len(" ".join(toks[n] for n in ns))  # noqa
+    prontas = []
+    while telas:
+        ns = telas.pop(0)
+        if larg(ns) <= maximo or len(ns) < 4:
+            prontas.append(ns)
+            continue
+        cortes = range(2, len(ns) - 1)  # nunca deixa uma palavra sozinha na tela
+        ponto = [k for k in cortes if toks[ns[k - 1]][-1] in ",;:"]
+        k = min(ponto or cortes, key=lambda k: abs(larg(ns[:k]) - larg(ns[k:])))
+        telas[:0] = [ns[:k], ns[k:]]
+    escala = (lambda n: n) if len(ws) == len(toks) else (lambda n: min(len(ws) - 1, n * len(ws) // len(toks)))
+    return [[{"text": toks[n], "start": ws[escala(n)]["start"]} for n in ns] for ns in prontas]
+
+
 class Legendas:
     def __init__(self, r, palavras, limites, dur):
         self.r = r
@@ -440,10 +482,13 @@ class Legendas:
         self.marca = r.get("marca", "")
         # 25/12/2026, Achados: legenda maior, abaixo do produto, com a palavra falada em destaque; gancho no alto
         self.novo = r.get("legenda_estilo") == "destaque"
+        self.frase = r.get("legenda_estilo") == "frase"  # 26/12/2026, PuraMente: frase inteira, entendida sem som
         self.gancho = [l.split() for l in r["gancho"]]
         self.dur = dur
         frases = r["frases"]
         self.hook_end = min(3.0, limites[0][1] + 0.2)
+        if self.frase and len(limites) > 1:  # o gancho fica até a 2ª frase começar (sem tela vazia)
+            self.hook_end = min(4.5, limites[1][0])
         ic = [i for i, f in enumerate(frases) if f.get("cta")]
         self.cta_start = limites[ic[0]][0] if ic else dur + 1
         self.rotulos = [(limites[i][0], limites[i][1] + 0.3, f["rotulo"]) for i, f in enumerate(frases) if f.get("rotulo")]
@@ -452,11 +497,26 @@ class Legendas:
             ws = [w for w in palavras if w["frase"] == i]
             if not ws or fr.get("cta"):
                 continue
+            if self.frase and fr.get("legenda") and not fr["fala"].rstrip().endswith(":"):
+                # a fala traz o versículo inteiro: ele também vai para a tela, não só a referência
+                toks = fr["fala"].split()
+                k = next((n for n, w in enumerate(toks) if w.endswith(":")), -1) + 1
+                if k and len(ws) == len(toks) and norm(toks[0])[:4] == norm(fr["legenda"])[:4]:
+                    chunks.append([{"text": fr["legenda"], "start": ws[0]["start"], "fixo": True}])
+                    chunks += telas_da_frase(" ".join(toks[k:]), ws[k:])
+                else:
+                    if not fr.get("rotulo"):
+                        self.rotulos.append((limites[i][0], limites[i][1] + 0.3, fr["legenda"]))
+                    chunks += telas_da_frase(fr["fala"], ws)
+                continue
             if fr.get("legenda"):
                 if cur:
                     chunks.append(cur)
                     cur = []
                 chunks.append([{"text": fr["legenda"], "start": ws[0]["start"], "fixo": True}])
+                continue
+            if self.frase:
+                chunks += telas_da_frase(fr["fala"], ws)
                 continue
             for w in ws:
                 cur.append(w)
@@ -470,6 +530,8 @@ class Legendas:
         for k, c in enumerate(chunks):
             c[0]["cs"] = c[0]["start"]
             c[0]["ce"] = chunks[k + 1][0]["start"] if k + 1 < len(chunks) else self.cta_start
+        if self.frase and chunks and chunks[0][0]["cs"] - self.hook_end < 0.5:
+            chunks[0][0]["cs"] = self.hook_end
         self.chunks = chunks
 
     def cor(self, palavra):
@@ -523,7 +585,7 @@ class Legendas:
                 small(d, txt, 960 + 270)
         if t >= self.cta_start and cta:
             p = 1 + 0.04 * math.sin((t - self.cta_start) * 5)
-            y = draw_lines(d, [cta["texto"].split()], 905 if self.r.get("sincronizar") else 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
+            y = draw_lines(d, [cta["texto"].split()], 905 if self.r.get("sincronizar") is True else 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
             if cta.get("sub"):
                 small(d, cta["sub"], y + 20, WHITE)
                 y += 70
@@ -537,8 +599,9 @@ class Legendas:
                 toks = c[0]["text"].split()
                 cmap = lambda w: GOLD  # noqa
             else:
-                toks = [w["text"].upper().strip(",;") for w in c]
-                cm = {w["text"].upper().strip(",;"): self.cor(w["text"]) for w in c}
+                tira = "" if self.frase else ",;"
+                toks = [w["text"].upper().strip(tira) for w in c]
+                cm = {w["text"].upper().strip(tira): self.cor(w["text"]) for w in c}
                 cmap = lambda w: cm.get(w, WHITE)  # noqa
             age = t - c[0]["cs"]
             if self.novo:
@@ -578,6 +641,12 @@ def renderizar(arq):
     canal = arq.parent.parent
     if canal.name == "achados":
         r.setdefault("legenda_estilo", "destaque")
+    if canal.name == "puramente":  # aprovado pelo dono em 26/12/2026: legenda por frase e uma cena por frase
+        r.setdefault("legenda_estilo", "frase")
+        if len(r["clipes"]) == len(r["frases"]):
+            r.setdefault("sincronizar", "cine")
+        elif not r.get("sincronizar"):
+            print(f"AVISO: {len(r['clipes'])} clipes para {len(r['frases'])} frases; as cenas não vão seguir a fala")
     slug = arq.stem
     tmp = canal / "_tmp" / slug
     tmp.mkdir(parents=True, exist_ok=True)
@@ -593,7 +662,7 @@ def renderizar(arq):
     USADOS.clear()
     USADOS.update(usados_arq.read_text().split() if usados_arq.exists() else [])
     if r.get("sincronizar"):
-        fontes = fundo_sincronizado(r["clipes"], limites, dur, tmp / "bg.mp4", tmp)
+        fontes = fundo_sincronizado(r["clipes"], limites, dur, tmp / "bg.mp4", tmp, r["sincronizar"] == "cine")
     else:
         fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp, r.get("tons", ""))
     with open(usados_arq, "a") as f:
