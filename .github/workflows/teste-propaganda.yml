@@ -3,7 +3,7 @@ on:
   push:
     branches: [propaganda-gratis]
 permissions:
-  contents: read
+  contents: write
 jobs:
   teste:
     if: "!contains(github.event.head_commit.message, '[sem teste]')"
@@ -34,5 +34,9 @@ jobs:
           x = guias.gerar_feed(g, c, "https://ofertas.achadosdogarimpo.com.br")
           import xml.dom.minidom as m; m.parseString(x); print(x.count("<item>"), "itens")
           P
-      - uses: actions/upload-artifact@v4
-        with: {name: amostras, path: "docs/reels_grupo\ndocs/reels_tt\ndocs/pins\ndata/pendente_grupo.json"}
+      - name: Guardar as amostras em um ramo separado
+        run: |
+          git config user.name "robo-ofertas"; git config user.email "robo@users.noreply.github.com"
+          git checkout -q -b propaganda-amostras
+          git add docs/reels_grupo docs/reels_tt docs/pins data/pendente_grupo.json
+          git commit -qm "Amostras" && git push -f origin propaganda-amostras
