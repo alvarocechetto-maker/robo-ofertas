@@ -14,28 +14,34 @@
  "cenas": [
   {
    "texto": "Essas pedras no trilho do trem seguram os dormentes no lugar.",
-   "busca": "railway ballast sleepers"
+   "busca": "railway ballast sleepers",
+   "arquivo": "File:Bauende eines neuen Streckenabschnittes mit Betonschwellen.jpg"
   },
   {
    "texto": "Sem elas, o empurrão do trem para os lados ia tirar os trilhos da posição.",
-   "busca": "railway track ballast"
+   "busca": "railway track ballast",
+   "arquivo": "File:Workers manually levelling gravel (Ballast) in the railway track, Tamil Nadu 04.jpg"
   },
   {
    "texto": "As pedras também espalham o peso do trem pelo chão, embaixo da via.",
-   "busca": "railway track construction ballast"
+   "busca": "railway track construction ballast",
+   "arquivo": "File:Cable Laying along Tracks - Fcs Ballast Wagon (49662500302).jpg"
   },
   {
    "texto": "E deixam a água da chuva escorrer, em vez de ficar parada embaixo do trilho.",
-   "busca": "railway track rain"
+   "busca": "railway track rain",
+   "arquivo": "File:Baikal Railway, Khabartuy Cape, Rain, Russia.jpg"
   },
   {
    "texto": "E são pontudas de propósito: pedra redonda rolaria com a vibração e soltaria os dormentes.",
-   "busca": "track ballast stones"
+   "busca": "track ballast stones",
+   "arquivo": "File:Wagon-trémie de ballast vu d'un pont.jpg"
   },
   {
    "texto": "Você já tinha reparado nessas pedras? Sim ou não? Se inscreve: todo dia tem um porquê novo.",
-   "busca": "railway train track"
+   "busca": "railway train track",
+   "arquivo": "File:Rügen asv2022-08 img27 Lauterbach Mole Bahnhof.jpg"
   }
  ],
- "status": "novo"
+ "status": "renderizado"
 }
