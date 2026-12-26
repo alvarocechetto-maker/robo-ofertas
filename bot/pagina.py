@@ -27,6 +27,10 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
         </div>
       </a>""")
 
+        if len(cards) == 8:  # quem rolou até aqui gostou: convite no meio da lista
+            cards.append("""
+      <a class="zap" style="width:100%;margin:0" href="/grupo/?fonte=site_lista"><b>Não quer ficar procurando?</b><span>As ofertas chegam no grupo grátis do WhatsApp. Toque para entrar</span></a>""")
+
     atualizado = (datetime.utcnow() - timedelta(hours=3)).strftime("%d/%m/%Y %H:%M")
     pagina = f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -34,6 +38,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(cfg['nome_loja'])} — Ofertas</title>
+<meta name="description" content="Ofertas de hoje com preço conferido e produtos bem avaliados. Entre no grupo grátis de ofertas no WhatsApp.">
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
   body {{ font-family: system-ui, -apple-system, sans-serif; background: #141414; color: #fff; }}
@@ -59,6 +64,9 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
          font-size: .95rem; padding: 9px 16px; border-radius: 999px; margin-top: 4px; }}
   .guias {{ display: inline-block; margin-top: 10px; color: #e8b648; font-size: .9rem; font-weight: 600;
             text-decoration: none; border: 1px solid #e8b648; border-radius: 999px; padding: 6px 14px; }}
+  .zap {{ display: block; width: calc(100% - 32px); max-width: 568px; margin: 14px auto 4px; padding: 14px 16px; border-radius: 14px;
+          background: #25d366; color: #0b2e17; text-align: center; text-decoration: none; }}
+  .zap b {{ display: block; font-size: 1.05rem; }} .zap span {{ font-size: .85rem; }}
   footer {{ text-align: center; color: #666; font-size: .75rem; padding-bottom: 24px; }}
 </style>
 </head>
@@ -68,6 +76,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
   <p>Toque na oferta para comprar na Shopee 👇</p>
   <a class="guias" href="guias/">📖 Guias de compra: os mais bem avaliados</a>
 </header>
+<a class="zap" href="/grupo/?fonte=site_topo"><b>📲 Receba as ofertas no WhatsApp</b><span>Grupo grátis, só os administradores postam</span></a>
 <input class="busca" id="busca" type="search" inputmode="numeric" placeholder="Procurar pelo número da oferta">
 <main id="lista">{''.join(cards)}
 </main>

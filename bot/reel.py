@@ -4,7 +4,8 @@
 Cenas: gancho -> produto -> prova (nota e vendas) -> preço -> chamada. Tudo o que é dito vem dos dados da oferta:
 nada de depoimento, promessa ou preço inventado.
 
-  gerar(...)       vídeo (chamada: "instagram" = PROMO no direct | "whatsapp" = grupo grátis | "story" = responda PROMO)
+  gerar(...)       vídeo (chamada: "instagram" = PROMO no direct | "whatsapp" = grupo grátis, link na legenda |
+                   "tiktok" = grupo grátis, endereço na tela | "grupo_ig" = GRUPO no direct | "story" = responda PROMO)
   capa(...)        capa JPEG do Reels
   story_foto(...)  story em imagem (usado quando o vídeo falhar)
 
@@ -32,6 +33,7 @@ VERDE1, VERDE2, ESCURO = (16, 92, 86), (4, 34, 36), (6, 40, 42)
 AMARELO, BRANCO, CINZA = (247, 197, 30), (255, 255, 255), (186, 205, 204)
 VERMELHO, ZAP = (222, 48, 48), (37, 211, 102)
 VOZ = "pt-BR-FranciscaNeural"   # a mesma dos vídeos de produto em uso
+SITE_ZAP = "ofertas.achadosdogarimpo.com.br/zap"   # /zap leva ao grupo e conta a origem como TikTok
 RITMO = "+3%"   # 26/12/2026: era +12%, rápido demais: a voz engolia o fim das palavras
 # área livre dos botões do Instagram/TikTok/Facebook: nada importante acima de 215 nem abaixo de 1530
 Y_MARCA, Y_TITULO, Y_CARTAO, LADO = 205, 285, 535, 800
@@ -194,6 +196,12 @@ def estrela(tam, cor=AMARELO):
 
 
 # ------------------------------------------------------------------ roteiro
+FIM = {"whatsapp": "Entre no grupo grátis do WhatsApp. O link está na legenda.",
+       "tiktok": "Entre no grupo grátis do WhatsApp. O endereço está na tela.",
+       "grupo_ig": "Mande GRUPO no direct e entre no grupo grátis do WhatsApp.",
+       "story": "Responda este story com PROMO e receba o link."}
+
+
 def roteiro(o, codigo, chamada):
     """Lista de cenas. "partes" = [(o que aparece na legenda, o que a voz diz)]."""
     nome = nome_curto(o["nome"], o.get("tema") or "")
@@ -224,9 +232,7 @@ def roteiro(o, codigo, chamada):
         preco += [("De", "De"), (reais(o["preco_original"]), reais_falado(o["preco_original"]))]
     preco += [("por" if preco else "Por", "por"), (reais(o["preco"]), reais_falado(o["preco"]))]
     cenas.append({"id": "preco", "partes": preco})
-    fim = {"whatsapp": "Entre no grupo grátis do WhatsApp. O link está na legenda.",
-           "story": "Responda este story com PROMO e receba o link.",
-           }.get(chamada, "Mande PROMO no direct e receba o link.")
+    fim = FIM.get(chamada, "Mande PROMO no direct e receba o link.")
     cenas.append({"id": "fim", "partes": [(p, p) for p in fim.split()]})
     return nome, cenas
 
@@ -286,7 +292,7 @@ def narrar(cenas, tmp):
                 tempos.append((d * i0 / tot, d * pos / tot))
         c["ini"] = t - 0.10 if n else 0.0
         c["tempos"] = [(t + a, t + b) for a, b in tempos]
-        minimo = {"gancho": 1.5, "nome": 1.3, "prova": 1.8, "preco": 2.3, "fim": 3.2}[c["id"]]
+        minimo = {"gancho": 1.5, "nome": 1.3, "prova": 1.8, "preco": 2.3, "fim": 3.2}.get(c["id"], 1.8)
         t += max(d + (0.55 if c["id"] == "preco" else 0.16), minimo)
     total = round(t + 0.7, 2)
     for a, b in zip(cenas, cenas[1:] + [{"ini": total}]):
@@ -358,13 +364,14 @@ class Video:
         f_n = caber(nome, 40, 600, "Bold")
         oferta = [(nome, f_n, ESCURO), (reais(o["preco"]) + (f"  ({o['desconto']}% OFF)" if o.get("desconto") else ""),
                                        fonte(44, "Black"), (12, 120, 70))]
-        if ch == "whatsapp":
+        if ch in ("whatsapp", "tiktok", "grupo_ig"):
+            botao = {"tiktok": SITE_ZAP, "grupo_ig": "MANDE GRUPO NO DIRECT"}.get(ch, "LINK NA LEGENDA")
             ti = [[("GRUPO ", BRANCO), ("GRÁTIS", ZAP)], [("DE OFERTAS", BRANCO)]]
             self.fim_itens = [
                 (0.35, 540, 660, self._balao([("Achados do Garimpo", fonte(34, "Bold"), (12, 120, 70))] + oferta, BRANCO, ESCURO, 860, self.foto)),
                 (1.0, 540, 890, self._balao([("Ofertas novas todo dia,", fonte(46, "ExtraBold"), None),
                                              ("direto no seu WhatsApp", fonte(46, "ExtraBold"), None)], (217, 253, 211), ESCURO, 860)),
-                (1.6, 540, 1125, com_sombra(pilula("LINK NA LEGENDA", fonte(66, "Black"), ZAP, ESCURO, 60, 30), 18, 10, 120))]
+                (1.6, 540, 1125, com_sombra(pilula(botao, caber(botao, 66, 800), ZAP, ESCURO, 50, 30), 18, 10, 120))]
         else:
             ti = [[("RESPONDA COM", BRANCO)] if ch == "story" else [("MANDE NO DIRECT", BRANCO)]]
             promo = self._balao([("PROMO", fonte(84, "Black"), None)], AMARELO, ESCURO, 0)
@@ -432,6 +439,12 @@ class Video:
         q = Image.merge("RGBA", (*q.split(), mascara(LADO, LADO, 48)))
         por(img, q, W / 2, cy, esc, alfa)
 
+    def _legenda(self, img, t):
+        for b in self.legendas:
+            if b["ini"] <= t < b["fim"]:
+                k = max([n for n, q in enumerate(b["pal"]) if q[1] - 0.04 <= t], default=0)
+                por(img, self._bloco(b, k), W / 2, Y_LEGENDA, 0.9 + 0.1 * suave((t - b["ini"]) / 0.12))
+
     def quadro(self, t):
         p = t / self.total
         x, y = int(80 * p), int(120 * (1 - p))
@@ -474,10 +487,7 @@ class Video:
                 k = (s - ini) / 0.35
                 pulso = 1 + 0.025 * math.sin((s - ini) * 5) if im is self.fim_itens[-1][3] and k > 1 else 1
                 por(img, im, cx, cy, mola(k) * pulso, suave(k * 2))
-        for b in self.legendas:
-            if b["ini"] <= t < b["fim"]:
-                k = max([n for n, q in enumerate(b["pal"]) if q[1] - 0.04 <= t], default=0)
-                por(img, self._bloco(b, k), W / 2, Y_LEGENDA, 0.9 + 0.1 * suave((t - b["ini"]) / 0.12))
+        self._legenda(img, t)
         por(img, self.aviso, W / 2, Y_AVISO)
         return img
 
@@ -495,37 +505,43 @@ def _montar(oferta, codigo, foto, chamada, tmp=None):
     return Video(oferta, codigo, foto.convert("RGB"), chamada, cenas, nome, total), vozes
 
 
+def gravar(v: Video, vozes: list, destino: Path, codigo: int):
+    """Desenha os quadros e junta voz e trilha. Chamar antes de apagar a pasta das vozes."""
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    trilha = RAIZ / "assets" / f"base{codigo % 3 + 1}.mp3"
+    ent, flt = ["-stream_loop", "-1", "-i", str(trilha)], ""
+    for n, (wav, ini) in enumerate(vozes):
+        ent += ["-i", str(wav)]
+        flt += f"[{n + 2}:a]adelay={int(ini * 1000)}[v{n}];"
+    fim = f"afade=t=out:st={v.total - 0.6:.2f}:d=0.6,atrim=0:{v.total:.2f}"
+    if vozes:
+        flt += "".join(f"[v{n}]" for n in range(len(vozes)))
+        flt += (f"amix=inputs={len(vozes)}:normalize=0,apad,atrim=0:{v.total:.2f},asplit=2[voz][chave];"
+                f"[1:a]volume=0.42,{fim}[m];[m][chave]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=260[mb];"
+                "[voz][mb]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
+    else:
+        flt = f"[1:a]{fim},loudnorm=I=-16:TP=-1.5[a]"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+           "-i", "-", *ent, "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
+           "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{v.total:.2f}",
+           "-movflags", "+faststart", str(destino)]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    try:
+        for i in range(int(v.total * FPS)):
+            p.stdin.write(v.quadro(i / FPS).tobytes())
+    finally:
+        p.stdin.close()
+        rc = p.wait()
+    if rc != 0:
+        raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+
+
 def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image, chamada: str = "instagram"):
     destino = Path(destino)
     destino.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         v, vozes = _montar(oferta, codigo, foto, chamada, Path(td))
-        trilha = RAIZ / "assets" / f"base{codigo % 3 + 1}.mp3"
-        ent, flt = ["-stream_loop", "-1", "-i", str(trilha)], ""
-        for n, (wav, ini) in enumerate(vozes):
-            ent += ["-i", str(wav)]
-            flt += f"[{n + 2}:a]adelay={int(ini * 1000)}[v{n}];"
-        fim = f"afade=t=out:st={v.total - 0.6:.2f}:d=0.6,atrim=0:{v.total:.2f}"
-        if vozes:
-            flt += "".join(f"[v{n}]" for n in range(len(vozes)))
-            flt += (f"amix=inputs={len(vozes)}:normalize=0,apad,atrim=0:{v.total:.2f},asplit=2[voz][chave];"
-                    f"[1:a]volume=0.42,{fim}[m];[m][chave]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=260[mb];"
-                    "[voz][mb]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
-        else:
-            flt = f"[1:a]{fim},loudnorm=I=-16:TP=-1.5[a]"
-        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-               "-i", "-", *ent, "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
-               "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{v.total:.2f}",
-               "-movflags", "+faststart", str(destino)]
-        p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-        try:
-            for i in range(int(v.total * FPS)):
-                p.stdin.write(v.quadro(i / FPS).tobytes())
-        finally:
-            p.stdin.close()
-            rc = p.wait()
-        if rc != 0:
-            raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+        gravar(v, vozes, destino, codigo)
     return v.total
 
 

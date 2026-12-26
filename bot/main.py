@@ -16,6 +16,7 @@ import requests
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import convite  # noqa: E402
 import divulgar  # noqa: E402
 import imagem  # noqa: E402
 import reel  # noqa: E402
@@ -91,7 +92,16 @@ def hashtags(cfg, tema=None):
     for t in tags:
         if t not in vistos:
             vistos.append(t)
-    return " ".join(vistos[:15])
+    return " ".join(vistos[:cfg.get("hashtags_max", 5)])
+
+
+# Convite para o grupo em toda legenda (regra do dono de 18/12/2026). No Instagram o link não é clicável:
+# a palavra GRUPO no direct aciona a resposta automática. No TikTok, o endereço curto /zap conta a origem.
+CONVITE_IG = "📲 Quer achados assim todo dia? Mande GRUPO no direct: o grupo do WhatsApp é grátis."
+
+
+def convite_tiktok(cfg):
+    return f"📲 Grupo grátis de ofertas no WhatsApp: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/zap"
 
 
 def legenda(o, cfg):
@@ -103,6 +113,7 @@ def legenda(o, cfg):
         + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
         f"⭐ Nota {o['nota']:.1f} · {o['vendas']}+ vendidos\n\n"
         f"💬 Mande PROMO no direct e receba o link na hora!\n"
+        f"{CONVITE_IG}\n"
         f"🛒 Ou acesse: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/?o={o['codigo']}\n"
         f"(abre direto na Shopee · oferta #{o['codigo']})\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
@@ -125,7 +136,7 @@ def legenda_tiktok(o, cfg):
         f"💰 {de}{reais(o['preco'])}" + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
         f"🔥 {mil(o['vendas'])} vendidos · ⭐ {o['nota']:.1f}\n"
         f"🛒 Oferta #{o['codigo']}: {site}/?o={o['codigo']}\n"
-        f"👉 Endereço também no perfil\n"
+        f"{convite_tiktok(cfg)}\n"
         f"⚠️ Preço pode mudar. {tags}"
     )
 
@@ -173,6 +184,7 @@ def preparar_carrossel(cfg, estado, fotos=None):
         f"Arraste para o lado e veja tudo 👉\n\n"
         + "\n".join(linhas) + "\n\n"
         f"💬 Mande PROMO no direct e receba os links!\n"
+        f"{CONVITE_IG}\n"
         f"🛒 Ou acesse {site} e toque no número da oferta.\n"
         f"📌 Salve este post e envie para quem vai gostar.\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
@@ -183,7 +195,7 @@ def preparar_carrossel(cfg, estado, fotos=None):
     leg_tt = (
         f"Top {len(ofertas)} achados de hoje 👉 arraste\n\n"
         + "\n".join(f"#{o['codigo']} · {reais(o['preco'])} ({o['desconto']}% OFF)" for o in ofertas)
-        + f"\n\n🛒 Digite {site} e toque no número da oferta (endereço no perfil).\n"
+        + f"\n\n🛒 Digite {site} e toque no número da oferta.\n{convite_tiktok(cfg)}\n"
         f"⚠️ Preço pode mudar. #achadosshopee #achadinhos #ofertasdodia #shopeebrasil"
     )
     return {
@@ -272,6 +284,9 @@ def preparar(buscar, fotos=None):
                 reel.capa(o, o["codigo"], cfg["nome_loja"], DOCS / "reels" / f"{o['codigo']}.jpg",
                           foto or imagem.baixar_foto(o["imagem"]))
                 com_reel = True
+                # no TikTok não existe a resposta automática do direct: a versão de lá chama para o grupo
+                reel.gerar(o, o["codigo"], cfg["nome_loja"], DOCS / "reels_tt" / f"{o['codigo']}.mp4",
+                           foto or imagem.baixar_foto(o["imagem"]), chamada="tiktok")
             except Exception as e:  # o Reels nunca derruba o post do feed
                 print(f"AVISO: Reels não gerado: {e}")
         estado["ofertas"].insert(0, o)
@@ -290,6 +305,8 @@ def preparar(buscar, fotos=None):
     for arq in reels[:-10]:
         arq.unlink()
         arq.with_suffix(".jpg").unlink(missing_ok=True)
+    for arq in sorted((DOCS / "reels_tt").glob("*.mp4"), key=lambda f: int(f.stem))[:-10]:
+        arq.unlink()
     for arq in sorted((DOCS / "stories" / "ofertas").glob("*.mp4"), key=lambda f: int(f.stem))[:-6]:
         arq.unlink()
     estado["ofertas"] = estado["ofertas"][:500]
@@ -304,6 +321,7 @@ def preparar(buscar, fotos=None):
         print("Nenhuma oferta nova passou nos filtros.")
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
+    convite.gerar_pagina(na_pagina, cfg, DOCS / "grupo-de-ofertas-whatsapp" / "index.html")
     salvar(DADOS, estado)
     salvar(PENDENTE, pend)
     antigos = json.loads(PENDENTE_TT.read_text(encoding="utf-8")) if PENDENTE_TT.exists() else []
@@ -323,7 +341,8 @@ def publicar_instagram_buffer(pend, base):
                 continue
             url = f"{base}/img/{item['codigo']}.jpg"
             esperar_url(url)
-            print(f"IG post #{item['codigo']} (Buffer): {buffer.publicar_instagram([url], item['legenda'])}")
+            if carregar_cfg().get("instagram_foto_no_feed", True):
+                print(f"IG post #{item['codigo']} (Buffer): {buffer.publicar_instagram([url], item['legenda'])}")
             try:
                 if item.get("story_video"):
                     try:
@@ -457,15 +476,16 @@ def publicar_tiktok():
                 print(f"TikTok carrossel: {st}")
             elif item.get("reel"):
                 leg = item.get("legenda_tiktok", item["legenda"])
+                pasta = "reels_tt" if (DOCS / "reels_tt" / f"{item['codigo']}.mp4").exists() else "reels"
                 if usar_buffer:
-                    vurl = f"{base}/reels/{item['codigo']}.mp4"
+                    vurl = f"{base}/{pasta}/{item['codigo']}.mp4"
                     for _ in range(30):
                         if requests.head(vurl, timeout=15).status_code == 200:
                             break
                         time.sleep(10)
                     st = buffer.publicar_video(vurl, leg)
                 else:
-                    st = tiktok.publicar_video(DOCS / "reels" / f"{item['codigo']}.mp4", leg)
+                    st = tiktok.publicar_video(DOCS / pasta / f"{item['codigo']}.mp4", leg)
                 print(f"TikTok vídeo #{item['codigo']}: {st}")
         except Exception as e:
             print(f"AVISO: TikTok não publicou: {e}")
@@ -547,6 +567,7 @@ def atualizar_pagina():
             arq.unlink()
     pagina.gerar(na_pagina, cfg, DOCS / "index.html")
     divulgar.gerar(na_pagina, cfg, DOCS / "divulgar" / "index.html")
+    convite.gerar_pagina(na_pagina, cfg, DOCS / "grupo-de-ofertas-whatsapp" / "index.html")
     salvar(DADOS, estado)
     print(f"Conferidas {conferidas}, preço mudado {mudadas}, tiradas {tiradas}, na página {len(na_pagina)}.")
 

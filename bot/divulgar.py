@@ -11,10 +11,10 @@ def _reais(v: float) -> str:
 
 def gerar(ofertas: list[dict], cfg: dict, destino: Path):
     base = cfg["pagina_links"].rstrip("/")
-    entrar = f"{base}/entrar/"
+    entrar = f"{base}/grupo/?fonte=kit"
     blocos = [(
-        "Convite para o perfil",
-        f"🛍️ Achei um perfil que garimpa ofertas da Shopee todo dia, com link direto e sem enrolação.\n"
+        "Convite para o grupo",
+        f"🛍️ Grupo grátis de ofertas no WhatsApp: produtos bem avaliados, com preço conferido, todo dia. Só os administradores postam.\n"
         f"Entra aqui (grátis): {entrar}",
     )]
     for o in ofertas[:6]:

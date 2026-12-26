@@ -303,6 +303,11 @@ def gerar_guia(guia: dict, produtos: list[dict], atualizado: str, base: str, tod
     <a href="{WHATSAPP}" rel="noopener">Entrar no grupo de ofertas no WhatsApp (grátis)</a><br>
     <small>Só os administradores postam. Saia quando quiser.</small></div>
 </main>
+<script>
+// quem veio do Pinterest continua identificado quando toca no convite do grupo
+(function(){{var f=new URLSearchParams(location.search).get("fonte");
+if(f)document.querySelectorAll('a[href*="/grupo/?fonte=guias"]').forEach(function(a){{a.href=a.href.replace("fonte=guias","fonte="+encodeURIComponent(f))}})}})();
+</script>
 """ + RODAPE
 
 
@@ -352,7 +357,7 @@ def gerar_indice(guias: list[dict], base: str) -> str:
 
 
 def gerar_sitemap(guias: list[dict], base: str, atualizado: str) -> str:
-    urls = [f"{base}/", f"{base}/guias/", f"{base}/buscar/"] + [f"{base}/guias/{g['slug']}/" for g in guias]
+    urls = [f"{base}/", f"{base}/grupo-de-ofertas-whatsapp/", f"{base}/guias/", f"{base}/buscar/"] + [f"{base}/guias/{g['slug']}/" for g in guias]
     pb = DOCS / "buscar" / "paginas.json"
     if pb.exists():
         urls += [f"{base}/buscar/todas/"] + [f"{base}/buscar/{s}/" for s in json.loads(pb.read_text(encoding="utf-8"))]
@@ -398,29 +403,61 @@ def rodar(buscar):
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def pin(titulo: str, produto: dict, destino: Path) -> bool:
+    """Imagem 2:3 (1000x1500) do pin: assunto do guia em cima e a foto grande. Sem preço, porque o pin fica no ar por meses."""
+    if destino.exists():
+        return True
+    import reel
+    from imagem import baixar_foto
+    from PIL import Image
+    try:
+        foto = baixar_foto(produto["imagem"])
+    except Exception as e:
+        print(f"  pin sem foto ({produto['id']}): {e}")
+        return False
+    im = Image.new("RGB", (1000, 1500), (15, 76, 74))
+    linhas, f = reel.quebrar(titulo, 96, 880)
+    reel.por(im, reel.texto(linhas, f), 500, 190)
+    reel.por(im, reel.placa(900, 900, 48, reel.BRANCO), 500, 800)
+    q = reel._dentro(foto, 868).convert("RGBA")
+    q.putalpha(reel.mascara(868, 868, 36))
+    reel.por(im, q, 500, 800)
+    reel.por(im, reel.pilula("Veja a lista dos bem avaliados", reel.fonte(44, "ExtraBold")), 500, 1330)
+    reel.por(im, reel.texto(["Achados do Garimpo"], reel.fonte(34, "Bold"), reel.CINZA), 500, 1430)
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    im.save(destino, "JPEG", quality=88)
+    return True
+
+
 def gerar_feed(guias: list[dict], cache: dict, base: str) -> str:
-    """RSS para o Pinterest criar pins sozinho (1 item por produto do topo de cada guia; link = página do guia, que tem o convite do grupo)."""
+    """RSS para o Pinterest criar pins sozinho (1 item por produto do topo de cada guia; link = página do guia, que tem o convite do grupo).
+    O guid não leva a data: com ela, o mesmo produto virava um pin repetido todo dia."""
     from email.utils import format_datetime
     from datetime import datetime, timezone
     agora = format_datetime(datetime.now(timezone.utc))
-    itens = []
+    itens, usados = [], set()
     for g in guias:
         dados = cache.get(g["slug"], {})
+        titulo_guia = g.get("titulo_curto", g["slug"])
         for p in (dados.get("produtos") or [])[:3]:
-            if not p.get("imagem"):
+            arq = f"{g['slug']}-{p['id']}.jpg"
+            if not p.get("imagem") or not pin(titulo_guia, p, DOCS / "pins" / arq):
                 continue
-            url = f"{base}/guias/{g['slug']}/"
-            preco = f"R$ {p['preco']:.2f}".replace(".", ",") if p.get("preco") else ""
-            titulo = f"{g.get('titulo_curto', g['slug'])}: {p['nome'][:70]}"
-            desc = f"{p['nome'][:200]} {('— a partir de ' + preco) if preco else ''}. Lista atualizada todo dia com os mais bem avaliados da Shopee. Grupo grátis de achados de casa no WhatsApp na página."
+            usados.add(arq)
+            url = f"{base}/guias/{g['slug']}/?fonte=pinterest&p={p['id']}"
+            desc = (f"{p['nome'][:200]}. {titulo_guia}: lista atualizada todo dia com os mais bem avaliados da Shopee, com o preço do dia. "
+                    "Na página tem também o grupo grátis de ofertas no WhatsApp. Contém link de afiliado.")
             itens.append(
-                f"<item><title>{html.escape(titulo)}</title><link>{html.escape(url)}</link>"
-                f"<guid isPermaLink=\"false\">{html.escape(g['slug'] + '-' + str(p['id']) + '-' + str(dados.get('atualizado','')))}</guid>"
+                f"<item><title>{html.escape(titulo_guia + ': ' + p['nome'][:70])}</title><link>{html.escape(url)}</link>"
+                f"<guid isPermaLink=\"false\">{html.escape(g['slug'] + '-' + str(p['id']))}</guid>"
                 f"<description>{html.escape(desc)}</description>"
-                f"<enclosure url=\"{html.escape(p['imagem'])}\" type=\"image/jpeg\" length=\"0\"/>"
+                f"<enclosure url=\"{base}/pins/{arq}\" type=\"image/jpeg\" length=\"{(DOCS / 'pins' / arq).stat().st_size}\"/>"
                 f"<pubDate>{agora}</pubDate></item>")
+    for velho in (DOCS / "pins").glob("*.jpg"):
+        if velho.name not in usados:
+            velho.unlink()
     return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel>"
-            "<title>Achados do Garimpo: achados de casa</title>"
+            "<title>Achados do Garimpo: guias de compra</title>"
             f"<link>{base}/guias/</link><description>Os produtos mais bem avaliados da Shopee, atualizados todo dia.</description>"
             + "".join(itens) + "</channel></rss>\n")
 
