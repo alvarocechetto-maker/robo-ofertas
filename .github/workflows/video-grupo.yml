@@ -46,7 +46,7 @@ jobs:
           git add docs/reels_grupo data/pendente_grupo.json data/videos_grupo.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Vídeo do grupo"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((i*7)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*7)); done; exit 1
       - name: Publicar no Instagram e no TikTok
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -58,4 +58,4 @@ jobs:
           git add data/pendente_grupo.json
           git diff --cached --quiet && exit 0
           git commit -m "Vídeo do grupo publicado"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null; sleep $((i*7)); done; exit 1
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*7)); done; exit 1

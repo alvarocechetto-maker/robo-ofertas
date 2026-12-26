@@ -508,6 +508,7 @@ def gravar(v: Video, vozes: list, destino: Path, codigo: int):
     """Desenha os quadros e junta voz e trilha. Chamar antes de apagar a pasta das vozes."""
     destino.parent.mkdir(parents=True, exist_ok=True)
     trilha = RAIZ / "assets" / f"base{codigo % 3 + 1}.mp3"
+    mudo = destino.with_name(destino.stem + "_mudo.mp4")  # só a imagem; o som entra depois, em outro comando
     ent, flt = ["-stream_loop", "-1", "-i", str(trilha)], ""
     for n, (wav, ini) in enumerate(vozes):
         ent += ["-i", str(wav)]
@@ -520,19 +521,31 @@ def gravar(v: Video, vozes: list, destino: Path, codigo: int):
                 "[voz][mb]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     else:
         flt = f"[1:a]{fim},loudnorm=I=-16:TP=-1.5[a]"
+    # 26/12/2026: com imagem e som no mesmo ffmpeg, ele às vezes parava de ler os quadros e a geração travava para sempre.
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", *ent, "-filter_complex", flt, "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
-           "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{v.total:.2f}",
-           "-movflags", "+faststart", str(destino)]
-    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+           "-i", "-", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(mudo)]
+    som = ["ffmpeg", "-y", "-nostdin", "-loglevel", "error", "-i", str(mudo), *ent, "-filter_complex", flt, "-map", "0:v", "-map", "[a]",
+           "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-t", f"{v.total:.2f}", "-movflags", "+faststart", str(destino)]
     try:
-        for i in range(int(v.total * FPS)):
-            p.stdin.write(v.quadro(i / FPS).tobytes())
+        p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        try:
+            for i in range(int(v.total * FPS)):
+                p.stdin.write(v.quadro(i / FPS).tobytes())
+        finally:
+            p.stdin.close()
+            rc = p.wait()
+        if rc != 0:
+            raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+        for tentativa in range(3):
+            try:
+                subprocess.run(som, check=True, timeout=90)
+                break
+            except subprocess.TimeoutExpired:
+                if tentativa == 2:
+                    raise
+                print("AVISO: o som do vídeo travou; tentando de novo.")
     finally:
-        p.stdin.close()
-        rc = p.wait()
-    if rc != 0:
-        raise RuntimeError(f"ffmpeg falhou ({rc}) ao gerar o Reels")
+        mudo.unlink(missing_ok=True)
 
 
 def gerar(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image, chamada: str = "instagram"):
