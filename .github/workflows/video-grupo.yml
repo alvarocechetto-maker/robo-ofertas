@@ -16,6 +16,10 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
+    # em 26/12/2026 a geração travou e segurou as postagens seguintes: agora tem limite e uma segunda tentativa
+    timeout-minutes: 35
+    env:
+      PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,11 +33,16 @@ jobs:
           pip install -q imageio-ffmpeg
           sudo ln -sf "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
       - name: Gerar os vídeos
-        run: python bot/achados_grupo.py preparar
-      - name: Salvar
         run: |
           git config user.name "robo-ofertas"
           git config user.email "robo@users.noreply.github.com"
+          # se passar de 8 minutos, para, mostra onde travou e tenta de novo
+          timeout -k 20 -s ABRT 480 python -X faulthandler bot/achados_grupo.py preparar && exit 0
+          echo "Primeira tentativa não terminou; tentando de novo."
+          pkill ffmpeg || true
+          timeout -k 20 -s ABRT 480 python -X faulthandler bot/achados_grupo.py preparar
+      - name: Salvar
+        run: |
           git add docs/reels_grupo data/pendente_grupo.json data/videos_grupo.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -m "Vídeo do grupo"
