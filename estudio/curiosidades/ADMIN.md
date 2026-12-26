@@ -119,3 +119,9 @@
 - Mudou em relação ao do sapo: 1º quadro e capa em forma de pergunta ("QUAL..."), pedido "Comenta: um, dois ou três?" antes da resposta e clipe de camaleão de verdade na resposta. Mudam várias coisas e o tema junto: serve como repetição do formato, não prova qual mudança funcionou.
 - Medir: comentários (o do sapo tinha 0 com 5 h), % que continuaram assistindo e inscritos por 1.000 views engajadas, com 48 h (05/01) e 7 dias (10/01), na mesma idade do sapo.
 - estudio/escolha.py: cenas novas regua, contador e mola; gelo, meses e volta deixaram de ser obrigatórias.
+
+## 26/12/2026 20:20 — quiz nº 2 (pedido do dono: "achei muito curto, poderia dar mais tempo para escolha; ao meu ver deu certo")
+- Vídeo: "Qual destes dá um soco que quebra vidro: polvo, caranguejo ou camarão?" (jT1_rjz_gLQ), 30,9 s. Roteiro 2026-12-26-soco-quebra-vidro.json.
+- Mudança: tempo para escolher subiu de ~5 s para ~10 s (pergunta em 2,5 s, resposta em 12,5 s), com contagem regressiva 5-4-3-2-1 na tela (campo "contagem": 5) e explicação mais curta para caber em 32 s.
+- escolha.py ganhou a cena genérica "fato" (clipe em tela cheia + título, "grande" e "clarao") para quizzes de qualquer tema.
+- ATENÇÃO na leitura: terceiro Short do canal no mesmo dia (sapo 14:12, mamutes 18:00, este 20:20).

@@ -80,6 +80,7 @@ Se o workflow Estudio falhar só no passo "Salvar" (outro robô gravou no mesmo 
 ### Shorts feitos na nuvem
 | Data | Tema | Título | Duração | Fonte | Link YouTube | TikTok |
 |---|---|---|---|---|---|---|
+| 26/12 20:20 (extra, pedido do dono: "coloque outro agora de quiz"; mais tempo para escolher) | Quiz "escolha" nº 2: soco do camarão-mantis | Qual destes dá um soco que quebra vidro: polvo, caranguejo ou camarão? | 31 s (10 s para escolher, contagem 5-4-3-2-1) | Berkeley 2004; doi 10.1038/428819a | https://youtube.com/shorts/jT1_rjz_gLQ (nosso app) | não (arquivo _tiktok pronto em saida/) |
 | 26/12 14:12 (extra, pedido do dono: "faça agora e jogue no canal") | TESTE "escolha 1, 2 ou 3": sapo que congela | Qual destes congela e volta à vida: urso, sapo ou pinguim? | 31 s | NPS; doi 10.1242/jeb.101931 | https://youtube.com/shorts/0SHFcNqJ8n8 (nosso app) | não (arquivo _tiktok pronto em saida/) |
 | 24/12 18:00 (programado) | Natal: olho da rena | O olho da rena muda de cor no Natal | 30 s | https://pubmed.ncbi.nlm.nih.gov/24174115/ | https://youtube.com/shorts/oIvYklf24WA (nosso app) | ENVIADO: programado no Metricool em 25/12 para sáb 26/12 19:00 (post 485535627; legenda convida a seguir) |
 | 30/12 18:00 (programado) | Ano-Novo: fogos e pássaros | Na virada do ano, o céu enche de pássaros | 32 s | doi 10.1002/fee.2694 | https://youtube.com/shorts/KDNSBfdDv20 (nosso app) | não. Usar SÓ em qua 30/12 |
