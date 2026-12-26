@@ -1,0 +1,127 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 2,
+ "titulo": "6 perguntas sobre Jesus: você acerta todas? ✝️ Quiz Bíblico 2 #quiz #biblia #jesus",
+ "descricao": "Perguntas sobre a vida de Jesus: o primeiro milagre, o batismo, a cruz e a ressurreição.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: João 2:11 · Mateus 3:13 · João 12:14 · Lucas 22:61 · Mateus 27:32 · Marcos 16:9\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "VOCÊ CONHECE",
+  "[JESUS?]"
+ ],
+ "abertura": "Seis perguntas sobre Jesus. A última é a mais difícil.",
+ "perguntas": [
+  {
+   "p": "Qual foi o primeiro milagre de Jesus?",
+   "op": [
+    "Curar um cego",
+    "Água em vinho",
+    "Andar no mar"
+   ],
+   "c": 1,
+   "resposta": "Água em vinho!",
+   "nota": [
+    "João 2:11",
+    "num casamento em Caná"
+   ],
+   "img": "cana"
+  },
+  {
+   "p": "Quem batizou Jesus?",
+   "op": [
+    "João Batista",
+    "Pedro",
+    "André"
+   ],
+   "c": 0,
+   "resposta": "João Batista!",
+   "nota": [
+    "Mateus 3:13",
+    "no rio Jordão"
+   ],
+   "img": "batismo"
+  },
+  {
+   "p": "Em que animal Jesus entrou em Jerusalém?",
+   "op": [
+    "Cavalo",
+    "Camelo",
+    "Jumentinho"
+   ],
+   "c": 2,
+   "resposta": "Num jumentinho!",
+   "nota": [
+    "João 12:14",
+    "cumprindo uma profecia"
+   ],
+   "img": "entrada"
+  },
+  {
+   "p": "Quantas vezes Pedro negou Jesus?",
+   "op": [
+    "Uma",
+    "Três",
+    "Sete"
+   ],
+   "c": 1,
+   "resposta": "Três vezes!",
+   "nota": [
+    "Lucas 22:61",
+    "antes de o galo cantar"
+   ],
+   "img": "pedro-nega"
+  },
+  {
+   "p": "Quem foi obrigado a carregar a cruz de Jesus?",
+   "op": [
+    "Simão",
+    "Barrabás",
+    "Tomé"
+   ],
+   "c": 0,
+   "resposta": "Simão, de Cirene!",
+   "nota": [
+    "Mateus 27:32",
+    "Simão, de Cirene"
+   ],
+   "img": "cruz"
+  },
+  {
+   "p": "Para quem Jesus ressuscitado apareceu primeiro?",
+   "op": [
+    "Pedro",
+    "João",
+    "Maria Madalena"
+   ],
+   "c": 2,
+   "resposta": "Maria Madalena!",
+   "nota": [
+    "Marcos 16:9",
+    "no primeiro dia da semana"
+   ],
+   "img": "ressurreicao"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã: animais da Bíblia. Se inscreve para não perder."
+ }
+}

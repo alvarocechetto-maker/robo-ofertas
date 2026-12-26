@@ -1,0 +1,127 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 7,
+ "titulo": "Mulheres da Bíblia: você lembra da nº 6? 👑 Quiz Bíblico 7 #quiz #biblia #shorts",
+ "descricao": "As mulheres da Bíblia: Ester, a mulher de Ló, Noemi, Sara, Débora e Raabe.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Ester 7:3 · Gênesis 19:26 · Rute 1:4-16 · Gênesis 18:12 · Juízes 4:4 · Josué 2:1-4\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "MULHERES",
+  "[DA BÍBLIA]"
+ ],
+ "abertura": "Seis mulheres da Bíblia. Você lembra de todas?",
+ "perguntas": [
+  {
+   "p": "Que rainha arriscou a vida para salvar seu povo?",
+   "op": [
+    "Rute",
+    "Ester",
+    "Sara"
+   ],
+   "c": 1,
+   "resposta": "Ester!",
+   "nota": [
+    "Ester 7:3",
+    "“o meu povo, eis o meu rogo”"
+   ],
+   "img": "ester"
+  },
+  {
+   "p": "Quem virou estátua de sal?",
+   "op": [
+    "Mulher de Ló",
+    "Mulher de Jó",
+    "Mulher de Noé"
+   ],
+   "c": 0,
+   "resposta": "A mulher de Ló!",
+   "nota": [
+    "Gênesis 19:26",
+    "ela olhou para trás"
+   ],
+   "img": "sodoma"
+  },
+  {
+   "p": "Quem era a sogra de Rute?",
+   "op": [
+    "Ana",
+    "Lia",
+    "Noemi"
+   ],
+   "c": 2,
+   "resposta": "Noemi!",
+   "nota": [
+    "Rute 1:4-16",
+    "Rute não quis deixá-la"
+   ],
+   "img": "rute"
+  },
+  {
+   "p": "Quem riu ao ouvir que teria um filho na velhice?",
+   "op": [
+    "Sara",
+    "Raquel",
+    "Isabel"
+   ],
+   "c": 0,
+   "resposta": "Sara!",
+   "nota": [
+    "Gênesis 18:12",
+    "depois nasceu Isaque"
+   ],
+   "img": "abraao"
+  },
+  {
+   "p": "Que mulher julgava Israel?",
+   "op": [
+    "Marta",
+    "Débora",
+    "Miriã"
+   ],
+   "c": 1,
+   "resposta": "Débora!",
+   "nota": [
+    "Juízes 4:4",
+    "profetisa e juíza"
+   ],
+   "img": "debora"
+  },
+  {
+   "p": "Quem escondeu os espias em Jericó?",
+   "op": [
+    "Dalila",
+    "Jezabel",
+    "Raabe"
+   ],
+   "c": 2,
+   "resposta": "Raabe!",
+   "nota": [
+    "Josué 2:1-4",
+    "e sua família foi poupada"
+   ],
+   "img": "raabe"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã tem outro quiz. Se inscreve para não perder."
+ }
+}

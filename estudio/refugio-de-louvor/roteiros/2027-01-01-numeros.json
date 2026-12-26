@@ -1,0 +1,127 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 6,
+ "titulo": "Toda resposta é um número: quantas você acerta? 🔢 Quiz Bíblico 6 #quiz #biblia #shorts",
+ "descricao": "Os números da Bíblia: os dias do dilúvio, as pragas do Egito, as moedas de Judas e a idade de Matusalém.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Gênesis 7:12 · Gênesis 35:22 · Êxodo 7 a 12 · Mateus 14:17-21 · Mateus 26:15 · Gênesis 5:27\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "SÓ NÚMEROS",
+  "[DA BÍBLIA]"
+ ],
+ "abertura": "Aqui, toda resposta é um número da Bíblia.",
+ "perguntas": [
+  {
+   "p": "Quantos dias e noites choveu no dilúvio?",
+   "op": [
+    "7",
+    "40",
+    "100"
+   ],
+   "c": 1,
+   "resposta": "Quarenta!",
+   "nota": [
+    "Gênesis 7:12",
+    "quarenta dias e quarenta noites"
+   ],
+   "img": "diluvio"
+  },
+  {
+   "p": "Quantos filhos homens Jacó teve?",
+   "op": [
+    "7",
+    "10",
+    "12"
+   ],
+   "c": 2,
+   "resposta": "Doze!",
+   "nota": [
+    "Gênesis 35:22",
+    "deram origem às tribos de Israel"
+   ],
+   "img": "jose"
+  },
+  {
+   "p": "Quantas pragas caíram sobre o Egito?",
+   "op": [
+    "10",
+    "7",
+    "12"
+   ],
+   "c": 0,
+   "resposta": "Dez!",
+   "nota": [
+    "Êxodo 7 a 12",
+    "a última foi a dos primogênitos"
+   ],
+   "img": "pragas"
+  },
+  {
+   "p": "Quantos pães Jesus usou para alimentar a multidão?",
+   "op": [
+    "2",
+    "5",
+    "12"
+   ],
+   "c": 1,
+   "resposta": "Cinco pães! E dois peixes.",
+   "nota": [
+    "Mateus 14:17-21",
+    "e dois peixes: 5 mil homens"
+   ],
+   "img": "multidao"
+  },
+  {
+   "p": "Por quantas moedas Judas traiu Jesus?",
+   "op": [
+    "30",
+    "50",
+    "100"
+   ],
+   "c": 0,
+   "resposta": "Trinta moedas de prata!",
+   "nota": [
+    "Mateus 26:15",
+    "trinta moedas de prata"
+   ],
+   "img": "judas"
+  },
+  {
+   "p": "Quantos anos viveu Matusalém?",
+   "op": [
+    "120",
+    "777",
+    "969"
+   ],
+   "c": 2,
+   "resposta": "Novecentos e sessenta e nove anos!",
+   "nota": [
+    "Gênesis 5:27",
+    "a maior idade citada na Bíblia"
+   ],
+   "img": "matusalem"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã: mulheres da Bíblia. Se inscreve para não perder."
+ }
+}

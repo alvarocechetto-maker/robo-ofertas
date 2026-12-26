@@ -1,0 +1,117 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 5,
+ "titulo": "Que história da Bíblia é esta? Descubra pela imagem 👀 Quiz Bíblico 5 #quiz #biblia #shorts",
+ "descricao": "Descubra a história da Bíblia pela gravura de Gustave Doré: Jonas, Daniel, Babel, Jacó e Davi.\n\nQuantas você acertou? Comente o número: de 0 a 5.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Jonas 2:10 · Daniel 6:16 · Gênesis 11:9 · Gênesis 32:24 · 1 Samuel 17:51\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "DESCUBRA PELA",
+  "[IMAGEM]"
+ ],
+ "abertura": "Olhe a gravura e diga: que história é esta?",
+ "perguntas": [
+  {
+   "p": "Quem é este homem?",
+   "op": [
+    "Jonas",
+    "Noé",
+    "Pedro"
+   ],
+   "c": 0,
+   "resposta": "Jonas, devolvido pelo peixe!",
+   "nota": [
+    "Jonas 2:10",
+    "o peixe o devolveu à terra"
+   ],
+   "img": "jonas",
+   "grande": true
+  },
+  {
+   "p": "E este, entre as feras?",
+   "op": [
+    "Sansão",
+    "Davi",
+    "Daniel"
+   ],
+   "c": 2,
+   "resposta": "Daniel, na cova dos leões!",
+   "nota": [
+    "Daniel 6:16",
+    "na cova dos leões"
+   ],
+   "img": "daniel",
+   "grande": true
+  },
+  {
+   "p": "Que torre é esta?",
+   "op": [
+    "Siloé",
+    "Babel",
+    "Jericó"
+   ],
+   "c": 1,
+   "resposta": "A torre de Babel!",
+   "nota": [
+    "Gênesis 11:9",
+    "ali Deus confundiu as línguas"
+   ],
+   "img": "babel",
+   "grande": true
+  },
+  {
+   "p": "Quem lutou até o amanhecer?",
+   "op": [
+    "Jacó",
+    "Esaú",
+    "Gideão"
+   ],
+   "c": 0,
+   "resposta": "Jacó!",
+   "nota": [
+    "Gênesis 32:24",
+    "“até o romper do dia”"
+   ],
+   "img": "jaco",
+   "grande": true
+  },
+  {
+   "p": "De quem é esta cabeça?",
+   "op": [
+    "Faraó",
+    "Golias",
+    "Saul"
+   ],
+   "c": 1,
+   "resposta": "Do gigante Golias!",
+   "nota": [
+    "1 Samuel 17:51",
+    "vencido por Davi"
+   ],
+   "img": "davi",
+   "grande": true
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 5"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã tem toda resposta é um número. Se inscreve para não perder."
+ }
+}

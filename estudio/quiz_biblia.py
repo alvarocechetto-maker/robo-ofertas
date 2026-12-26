@@ -22,7 +22,7 @@ def _get(url, **k):
             r.raise_for_status()
             return r
         print("429", r.headers.get("retry-after"), r.text[:200].replace("\n", " "))
-        time.sleep(4 * (n + 1))
+        time.sleep(int(r.headers.get("retry-after") or 5) + 1)
     r.raise_for_status()
 
 
@@ -44,7 +44,7 @@ def _info(titulos=None, busca=None, larg=1280):  # o Commons só entrega largura
 def _vizinhos(titulo, dest, nome):
     import re
     pg = _get(API, params={"action": "query", "format": "json", "prop": "categories", "cllimit": 50, "titles": titulo}).json()["query"]["pages"]
-    cats = [c["title"] for x in pg.values() for c in x.get("categories", [])]
+    cats = [c["title"] for x in pg.values() for c in x.get("categories", []) if "Dor" in c["title"]]
     tit = set()
     for c in cats:
         p = {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": c, "cmtype": "file", "cmlimit": 500}

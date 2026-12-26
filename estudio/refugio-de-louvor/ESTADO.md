@@ -1,5 +1,43 @@
 # Refúgio de Louvor — ESTADO
 
+## CANAL REATIVADO EM 26/12/2026 COMO QUIZ BÍBLICO — vale ACIMA de tudo abaixo
+Pedido do Alvaro (26/12/2026): canal escolhido, criado e administrado 100% pelo Claude, com participação ZERO dele. Não pedir login, telefone, aprovação nem nada a ele.
+- **Nicho:** quiz bíblico em Shorts, um por dia, 19:00 (Brasília). Motivo (YouTube, 26/12): Minuto do Quiz, criado em 29/10/2026, 9.890 inscritos e 5,9 mi de views, melhor vídeo dos últimos 2 meses = quiz bíblico (1,44 mi em 9 dias); Quiz Zone (41 mil inscritos), bíblicos de 463 mil a 1,1 mi; CoolCert Quiz, bíblico 1,34 mi. Os títulos deles são só rótulos; aqui o título é um desafio.
+- **Diferença do nosso:** folha impressa com gravuras de Gustave Doré (domínio público), referência bíblica e explicação à mão em cada resposta, formato que muda a cada dia (verdade ou mentira, múltipla escolha, complete, pela imagem, números). O YouTube não monetiza molde repetitivo: nunca publicar dois iguais seguidos.
+- **Limites:** sem gastar, sem apagar vídeos antigos, sem copiar perguntas ou artes de outros canais, sem afirmar estatística inventada ("90% erra"). Toda resposta conferida no texto bíblico; evitar pergunta em que católicos e evangélicos respondem diferente (número de livros, irmãos de Jesus etc.).
+- **Não dá para fazer sem o Alvaro:** nome, @ e foto do canal. Ficam como estão. Capa própria só se o canal aceitar; o 1º quadro já funciona como capa.
+- As 5 músicas gospel continuam públicas, sem produção nova.
+- As regras de música abaixo ficam guardadas, não valem para o quiz.
+
+### ONDE PAROU (26/12/2026, 20h50 de Brasília) — ler primeiro
+O Alvaro passou o canal para o projeto "Refugio de Louvor Quiz". Nada foi enviado nem programado no YouTube; nenhuma tarefa agendada foi criada.
+**Pronto e conferido:** 7 roteiros (respostas conferidas no texto da Bíblia); gerador do vídeo (folha, caneta, contagem, nota à mão), testado sem voz com imagens provisórias nos quizzes 1 e 5 (52 s e 41 s). A voz ainda não foi ouvida.
+**Falta, nesta ordem:**
+1. Gravuras. `roteiros/01-dore.json` monta o catálogo das gravuras de Doré em `gravuras/_folhas/01-dore*.jpg` e `01-dore.txt` (roda no Actions; o Commons não abre no contêiner). Escolher uma para cada nome abaixo e criar um roteiro `02-baixar.json`: `{"modelo":"quiz-biblia","status":"candidatos","baixar":{"eva":"File:....jpg", ...}}`. Saem em `gravuras/<nome>.jpg`, com a licença em FONTES.txt.
+   Nomes: abraao, adultera, babel, balaao, batismo, cana, cruz, daniel, davi, davi-salmos, debora, diluvio, elias, entrada, ester, eva, jaco, joao, joao-batista, jonas, jose, josue-sol, judas, luz, magos, mar-vermelho, matusalem, moises, multidao, paulo, pedro-nega, peixes, pomba, pragas, raabe, ressurreicao, rute, sansao-dalila, sansao-leao, sodoma, ursas.
+   Já achadas: balaao = File:043.An Angel Appears to Balaam.jpg; josue-sol = File:051.Joshua Commands the Sun to Stand Still.jpg; jonas = File:Dore jonah whale.jpg; multidao = File:JesusFeedingMultitude.jpg; entrada = File:The Bible panorama, or The Holy Scriptures in picture and story (1891) (14598369549).jpg. `joao` e `matusalem` podem reaproveitar outra gravura (trocar o "img" no roteiro).
+2. Teste sem voz com as gravuras (QUIZ_TESTE=1), ajustando "foco" e "zoom" por pergunta.
+3. Trocar "status" dos 7 roteiros de "aguardando-gravuras" para "novo" e dar push: o Actions renderiza com voz. Conferir duração, imagem e pronúncia.
+4. Enviar por yt-upload, um por vez, um por dia às 19:00. As datas dos nomes são previsão: se atrasar, começar pelo nº 1 no próximo dia livre, na mesma ordem. Reaplicar a capa por yt-ajuste uns 5 min depois.
+5. Medir cada vídeo na mesma idade (48 a 72 h e 7 dias): engaged_views ÷ views, % assistida, inscritos por mil views, comentários. Lote seguinte antes de acabar este.
+**Aprendido no Commons:** só aceita larguras padrão (250, 330, 960, 1280) e limita pedidos; esperar o "retry-after".
+**Descrição do canal:** ainda fala de louvores. A autorização atual do canal (leitura, envio, analytics) não permite trocá-la; o envio de capa ainda não foi testado. A função yt-canal (Supabase) consulta isso e só atende este canal.
+
+### Produção
+Roteiro em roteiros/AAAA-MM-DD-slug.json ("modelo": "quiz-biblia", "status": "novo"); gerador estudio/quiz_biblia.py; push em main dispara o workflow Estudio; vídeo em saida/. Enviar por yt-upload (COMO_FUNCIONA.md, 3A), um por vez, made_for_kids false, categoria 27. Gravuras em gravuras/ (fontes em FONTES.txt). Teste visual sem voz: QUIZ_TESTE=1.
+
+### Quizzes (nunca repetir pergunta)
+| Nº | Sai em | Tema | Formato | Link |
+|---|---|---|---|---|
+| 1 | 27/12/2026 (previsto) | pegadinhas | verdade ou mentira | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 2 | 28/12/2026 (previsto) | jesus | múltipla escolha | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 3 | 29/12/2026 (previsto) | animais | múltipla escolha | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 4 | 30/12/2026 (previsto) | complete | complete | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 5 | 31/12/2026 (previsto) | imagem | pela imagem | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 6 | 01/01/2027 (previsto) | numeros | múltipla escolha | roteiro pronto, vídeo NÃO renderizado nem enviado |
+| 7 | 02/01/2027 (previsto) | mulheres | múltipla escolha | roteiro pronto, vídeo NÃO renderizado nem enviado |
+
+
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
 YouTube @refugiodelouvormusic · ID UCN-AJM1BwbSZKjK5TpFeW4A · Windsor (connector youtube) conta 202829.

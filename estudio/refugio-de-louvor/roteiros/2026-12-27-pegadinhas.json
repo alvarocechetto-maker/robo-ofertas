@@ -1,0 +1,121 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 1,
+ "titulo": "Você cai nessas 6 pegadinhas da Bíblia? 😳 Quiz Bíblico 1 #quiz #biblia #shorts",
+ "descricao": "Verdade ou mentira na Bíblia: a maçã de Eva, os três reis magos, a jumenta que fala, o cabelo de Sansão.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Gênesis 3:6 · Números 22:28 · Mateus 2:1-11 · João 8:6 · Josué 10:13 · Juízes 16:19\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "VERDADE OU",
+  "[MENTIRA?]"
+ ],
+ "abertura": "Verdade ou mentira? Cuidado, tem pegadinha.",
+ "perguntas": [
+  {
+   "p": "Eva comeu uma maçã",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! A Bíblia só diz fruto.",
+   "nota": [
+    "Gênesis 3:6",
+    "a Bíblia só diz “fruto”"
+   ],
+   "img": "eva"
+  },
+  {
+   "p": "Uma jumenta já falou",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Foi com Balaão.",
+   "nota": [
+    "Números 22:28",
+    "ela falou com Balaão"
+   ],
+   "img": "balaao"
+  },
+  {
+   "p": "A Bíblia diz que os magos eram três",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Ela não diz quantos eram.",
+   "nota": [
+    "Mateus 2:1-11",
+    "três são os presentes"
+   ],
+   "img": "magos"
+  },
+  {
+   "p": "Jesus escreveu no chão com o dedo",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade!",
+   "nota": [
+    "João 8:6",
+    "diante da mulher acusada"
+   ],
+   "img": "adultera"
+  },
+  {
+   "p": "O sol já ficou parado no céu",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Na batalha de Josué.",
+   "nota": [
+    "Josué 10:13",
+    "na batalha de Josué"
+   ],
+   "img": "josue-sol"
+  },
+  {
+   "p": "Dalila cortou o cabelo de Sansão",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Ela mandou chamar um homem para cortar.",
+   "nota": [
+    "Juízes 16:19",
+    "ela chamou um homem para cortar"
+   ],
+   "img": "sansao-dalila"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã tem quiz sobre Jesus. Se inscreve para não perder."
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 3,
+ "titulo": "Quem lê a Bíblia acerta os 6 animais? 🦁 Quiz Bíblico 3 #quiz #biblia #shorts",
+ "descricao": "Os animais da Bíblia: a pomba de Noé, o leão de Sansão, os corvos de Elias e as ursas de Eliseu.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Gênesis 8:11 · Juízes 14:5-6 · 1 Reis 17:6 · Mateus 3:4 · Mateus 17:27 · 2 Reis 2:24\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "ANIMAIS",
+  "[DA BÍBLIA]"
+ ],
+ "abertura": "Seis animais da Bíblia. Começa fácil, termina difícil.",
+ "perguntas": [
+  {
+   "p": "Que ave voltou para a arca com uma folha no bico?",
+   "op": [
+    "Pomba",
+    "Corvo",
+    "Águia"
+   ],
+   "c": 0,
+   "resposta": "A pomba!",
+   "nota": [
+    "Gênesis 8:11",
+    "uma folha de oliveira"
+   ],
+   "img": "pomba"
+  },
+  {
+   "p": "Que animal Sansão venceu sem nada nas mãos?",
+   "op": [
+    "Urso",
+    "Leão",
+    "Lobo"
+   ],
+   "c": 1,
+   "resposta": "Um leão!",
+   "nota": [
+    "Juízes 14:5-6",
+    "no caminho de Timnate"
+   ],
+   "img": "sansao-leao"
+  },
+  {
+   "p": "Que aves levavam comida para Elias?",
+   "op": [
+    "Pombas",
+    "Corvos",
+    "Águias"
+   ],
+   "c": 1,
+   "resposta": "Corvos!",
+   "nota": [
+    "1 Reis 17:6",
+    "pão e carne, manhã e tarde"
+   ],
+   "img": "elias"
+  },
+  {
+   "p": "Que inseto João Batista comia?",
+   "op": [
+    "Formiga",
+    "Grilo",
+    "Gafanhoto"
+   ],
+   "c": 2,
+   "resposta": "Gafanhotos, com mel silvestre!",
+   "nota": [
+    "Mateus 3:4",
+    "com mel silvestre"
+   ],
+   "img": "joao-batista"
+  },
+  {
+   "p": "Onde Pedro achou a moeda do imposto?",
+   "op": [
+    "Num peixe",
+    "Num poço",
+    "Num ninho"
+   ],
+   "c": 0,
+   "resposta": "Na boca de um peixe!",
+   "nota": [
+    "Mateus 17:27",
+    "na boca do primeiro peixe"
+   ],
+   "img": "peixes"
+  },
+  {
+   "p": "Que animais saíram do bosque depois que zombaram de Eliseu?",
+   "op": [
+    "Lobos",
+    "Leões",
+    "Ursas"
+   ],
+   "c": 2,
+   "resposta": "Duas ursas!",
+   "nota": [
+    "2 Reis 2:24",
+    "duas ursas saíram do bosque"
+   ],
+   "img": "ursas"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã tem complete o versículo. Se inscreve para não perder."
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "aguardando-gravuras",
+ "numero": 4,
+ "titulo": "Complete os 6 versículos sem olhar na Bíblia 📖 Quiz Bíblico 4 #quiz #biblia #shorts",
+ "descricao": "Complete versículos conhecidos: Salmo 23, Gênesis 1, João 1, Salmo 119, Salmo 46 e Hebreus 11.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Salmo 23:1 · Gênesis 1:1 · João 1:1 · Salmo 119:105 · Salmo 46:1 · Hebreus 11:1\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "COMPLETE O",
+  "[VERSÍCULO]"
+ ],
+ "abertura": "Complete os seis versículos sem olhar na Bíblia.",
+ "perguntas": [
+  {
+   "p": "“O Senhor é o meu ____; nada me faltará”",
+   "op": [
+    "pastor",
+    "escudo",
+    "abrigo"
+   ],
+   "c": 0,
+   "resposta": "Pastor!",
+   "nota": [
+    "Salmo 23:1"
+   ],
+   "img": "davi-salmos",
+   "fala": "O Senhor é o meu o quê? Nada me faltará."
+  },
+  {
+   "p": "“No princípio criou Deus os ____ e a terra”",
+   "op": [
+    "mares",
+    "anjos",
+    "céus"
+   ],
+   "c": 2,
+   "resposta": "Os céus!",
+   "nota": [
+    "Gênesis 1:1",
+    "o primeiro versículo da Bíblia"
+   ],
+   "img": "luz",
+   "fala": "No princípio criou Deus o quê, e a terra?"
+  },
+  {
+   "p": "“No princípio era o ____”",
+   "op": [
+    "Amor",
+    "Verbo",
+    "Filho"
+   ],
+   "c": 1,
+   "resposta": "O Verbo!",
+   "nota": [
+    "João 1:1"
+   ],
+   "img": "joao",
+   "fala": "No princípio era quem?"
+  },
+  {
+   "p": "“Lâmpada para os meus ____ é a tua palavra”",
+   "op": [
+    "olhos",
+    "dias",
+    "pés"
+   ],
+   "c": 2,
+   "resposta": "Pés!",
+   "nota": [
+    "Salmo 119:105",
+    "e luz para o meu caminho"
+   ],
+   "img": "moises",
+   "fala": "Lâmpada para os meus o quê, é a tua palavra?"
+  },
+  {
+   "p": "“Deus é o nosso refúgio e ____”",
+   "op": [
+    "fortaleza",
+    "esperança",
+    "descanso"
+   ],
+   "c": 0,
+   "resposta": "Fortaleza!",
+   "nota": [
+    "Salmo 46:1",
+    "socorro bem presente na angústia"
+   ],
+   "img": "mar-vermelho",
+   "fala": "Deus é o nosso refúgio e o quê?"
+  },
+  {
+   "p": "“A fé é o firme ____ das coisas que se esperam”",
+   "op": [
+    "caminho",
+    "fundamento",
+    "sinal"
+   ],
+   "c": 1,
+   "resposta": "Fundamento!",
+   "nota": [
+    "Hebreus 11:1",
+    "e a prova do que não se vê"
+   ],
+   "img": "paulo",
+   "fala": "A fé é o firme o quê, das coisas que se esperam?"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6"
+  ],
+  "fala": "Quantas você acertou? Comenta o número! Amanhã tem que história é esta. Se inscreve para não perder."
+ }
+}
