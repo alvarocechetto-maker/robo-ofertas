@@ -75,3 +75,6 @@
 - Antigos trocados, agora PRIVADOS (não apagar nem reprogramar durante o teste): URWyHkJ11Vk, tai0Etb5c7A, KVZkGVTGhD8, ywCrLkVOtZs, IEa5Yb_o_0k, HWs8ktTCrYM, 07G7d1r0w64.
 - Avaliar em 05/01/2027 contra os cards escuros na mesma idade. O TikTok não mudou.
 - Envio: o Windsor grátis aceita 1 envio por dia; título, data e tags pelo Windsor não têm esse limite. Marcar "privado" pelo Windsor NÃO cancela agendamento; só pelo Studio.
+
+## TikTok: pedido para seguir na legenda (aprovado pelo dono em 25/12/2026)
+- 26/12 a 31/01 (37 posts) cancelados e programados de novo no vidIQ, mesmos vídeos e 12:00, com "Siga @paz_diaria01 para receber a palavra de amanhã." (dez) e "Siga @paz_diaria01 e acompanhe os 365 dias." (jan), antes das hashtags. Manter essa linha nas próximas legendas. NÃO programar de novo.
