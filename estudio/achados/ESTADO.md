@@ -211,4 +211,3 @@
 - config.yaml instagram_foto_no_feed: false: foto única sai do feed do Instagram (0 a 2 contas por post); vídeo, carrossel e stories continuam.
 - Pinterest: feed /guias/feed.xml com imagens 2:3 próprias (docs/pins), sem data no guid (antes repetia o mesmo pin todo dia), fonte=pinterest. Falta ligar o feed em uma conta comercial do Pinterest.
 - Medir: entradas por origem no Afiliou (utm_source) e aberturas em achados_eventos tipo='grupo'.
-- bot/reel.py: voz de +12% para +3%; a cena da nota começa por "Na Shopee tem nota...".
