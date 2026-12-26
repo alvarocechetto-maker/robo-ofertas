@@ -1,0 +1,11 @@
+{
+ "modelo": "escolha",
+ "status": "candidatos",
+ "candidatos": {
+  "camarao": ["busca:shrimp", "busca:prawn"],
+  "caranguejo": ["busca:crab"],
+  "polvo": ["busca:octopus"],
+  "bolha": ["busca:underwater bubbles", "busca:bubbles"],
+  "lagosta": ["busca:lobster", "busca:coral reef"]
+ }
+}
