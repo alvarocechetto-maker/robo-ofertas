@@ -2,6 +2,16 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## PEDIDO DO DONO (25/12, 23h) — FORMATO "CONFISSÃO" PARA OS PRÓXIMOS SHORTS (vale ACIMA de AJUSTES DA SEMANA no que for formato)
+Pedido: "siga o mesmo formato desse vídeo para os outros, copiando o que deu certo" — o vídeo é "Eu adiava até arrumar a cama" (lL1XRJs_ozA, 23/12).
+Dado: com 48 h ficou em 4º de 10 Shorts do canal (683 views; atrás de 6PHS3PR1334, CHHTZdzP5O0 e hfdAsQ8LjHY) e em 1º entre concorrentes de estoicismo na mesma idade. É UM vídeo: indício, não prova.
+1. O QUE COPIAR: (a) gancho em 1ª pessoa, confissão de um ato pequeno e concreto que a pessoa adia ("Eu deixava a cama desarrumada por dias"); (b) arco: confissão → 2ª prova do dia a dia → virada ("Não era preguiça. Era a minha mente me governando.") → 1 estoico → 1 versículo → o menor ato, todo dia → pedido; (c) só texto em tela preta, 7 a 9 telas de 3 a 5 s, ~30 s; (d) sem voz e sem clipes: fundo musical suave. Não gasta ElevenLabs nem banco de clipes.
+2. COMO FAZER: roteiro em estudio/puramente/confissao/roteiros/AAAA-MM-DD-slug.json e render LOCAL com `python3 estudio/puramente/confissao/render_confissao.py <roteiro>` (instruções no topo do script; modelo em 0000-modelo-eu-adiava-a-cama.json). Commit do mp4 e da capa em saida/ e envio pelo nosso app (COMO_FUNCIONA 3A), reaplicando a capa 5 min depois. Não passa pelo workflow do Actions.
+3. Continua valendo: gancho branco com 1–2 palavras em VERMELHO (o script já faz), pedido de INSCRIÇÃO como único pedido no fim, linha do livro na descrição, 1 Short por dia, anti-repetição de tema.
+4. PROPORÇÃO: dos Shorts NOVOS produzidos a partir de 11/01/2027 (os já programados até 10/01 ficam como estão), 3 de cada 4 no formato confissão; 1 de cada 4 continua no formato cinematográfico com voz, como controle (regra 80/20 do dono). Variar o ato confessado: louça, mensagem sem resposta, academia adiada, conta atrasada, Bíblia fechada, conversa difícil, ligação pros pais.
+5. PRIMEIRO DA FILA: 2027-01-11-louca-na-pia (render feito em 25/12, saida/2027-01-11-louca-na-pia.mp4).
+6. MEDIR em 25/01/2027: views com 48 h e engaged_views ÷ views dos Shorts confissão x controles. Se a confissão perder nas duas medidas, volta a ser 1 em 4.
+
 ## SHORTS DE AUTOCONTROLE 24–30/12 (feitos em 22/12 na conversa com o dono)
 Foco pedido: autocontrole, frase mais forte no 1º segundo, um único pedido no final. Meta: engaged_views ÷ views > 30% (avaliar em ~04/01/2027).
 - OS 7 ESTÃO PROGRAMADOS no YouTube (ok do dono em 22/12). Não criar nem enviar outro Short para 24 a 30/12; IDs na tabela de temas. Próxima data livre: 31/12.
