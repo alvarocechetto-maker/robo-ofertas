@@ -14,3 +14,11 @@
 4. Conferir quadros e som, publicar pela função `yt-upload` com `publish_at`.
 
 Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
+
+## Situação em 26/12/2026 (noite)
+- No ar: nome Quiz Geleia, @quizgeleia, descrição nova e link de inscrição (trocados pelo Studio). Foto e banner prontos em `marca/`, faltam entrar.
+- 1º quiz: `Y5xV9pH-e10`, agendado para 27/12 10:00. Slug em yt_uploads: `quiz-geleia/2026-12-27-escolha-seu-beliche`.
+- Episódios 3, 4 e 5 do Zé Palito saíram da programação e ficaram privados (para voltar, basta reagendar). Os públicos continuam públicos.
+- Capa própria recusada (403) até o dono verificar o telefone em youtube.com/verify. O 1º quadro do vídeo já sai pronto como capa.
+- Banner e descrição por API: função `quiz-canal` no Supabase, só este canal; precisa da permissão "gerenciar" (yt-oauth?gerenciar=1), ainda não dada.
+- Produção: segunda, quarta e sexta à tarde, para publicar no dia seguinte às 10:00.

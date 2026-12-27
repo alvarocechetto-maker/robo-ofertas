@@ -1,3 +1,5 @@
+> Desde 26/12/2026 este canal é o Quiz Geleia (@quizgeleia). Veja `estudio/quiz-geleia/ESTADO.md`. O que está abaixo é histórico.
+
 # Aventuras do Zé Palito — estado do canal
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
