@@ -125,3 +125,11 @@
 - Mudança: tempo para escolher subiu de ~5 s para ~10 s (pergunta em 2,5 s, resposta em 12,5 s), com contagem regressiva 5-4-3-2-1 na tela (campo "contagem": 5) e explicação mais curta para caber em 32 s.
 - escolha.py ganhou a cena genérica "fato" (clipe em tela cheia + título, "grande" e "clarao") para quizzes de qualquer tema.
 - ATENÇÃO na leitura: terceiro Short do canal no mesmo dia (sapo 14:12, mamutes 18:00, este 20:20).
+
+## 27/12/2026 — leitura de 24 h dos quizzes e por que os Shorts param em ~1.000 views
+- Números das 14:20 (Windsor): sapo (0SHFcNqJ8n8) 1.100 views, 22 curtidas (2,0%), 0 comentários; mamutes (8qibhQJYFQM, 18:00) 295 views, 20 curtidas (6,8%); camarão (jT1_rjz_gLQ, 20:20) 915 views, 21 curtidas (2,3%), 0 comentários. Média dos 10 Shorts de 16 a 25/12: 3,1% de curtidas por view. Retenção e inscritos de 26/12 ainda não liberados.
+- Leitura: até aqui o quiz rende igual aos outros, não melhor. Três Shorts no mesmo dia atrapalham a comparação.
+- Diagnóstico do teto (17 Shorts de 10 a 23/12): 47% continuaram assistindo; 60% no meio e 29% no fim; retenção relativa mediana 0,42 (0,5 = média do YouTube em duração parecida; nenhum acima de 0,7); 3 compartilhamentos em 16.675 views; quase todas as views de não inscritos.
+- Limite: correlações fracas com as views (0,23 a 0,44, n = 17). É pista, não prova.
+- Decisão, a pedido do dono ("faça o que é necessário"): AJUSTES DE 27/12 no ESTADO.md, itens 7 a 12. Nenhum vídeo publicado ou agendado foi alterado.
+- Agenda conferida no YouTube em 27/12: um Short por dia, sem dias duplicados, de 27/12 a 03/01, e depois 05/01 e 09/01.
