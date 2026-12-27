@@ -579,8 +579,8 @@ def folga_capa(cenas, total):
 
 
 def planejar_capas(r, tmp):
-    """O canal não tem capa própria: o YouTube tira as opções de dentro do vídeo. Dá 1 s a mais a algumas
-    rodadas, o mínimo possível, para 25%, 50% e 75% caírem com as três cartas prontas na tela."""
+    """O canal não tem capa própria: o YouTube tira as opções de dentro do vídeo, por qualidade, sem ponto fixo.
+    Por precaução, dá 1 s a mais a algumas rodadas para 25%, 50% e 75% não caírem em quadro vazio."""
     rds = r["rodadas"]
     quarto = [min(3, i * 4 // len(rds)) for i in range(len(rds))]
     ordem = [sum(q == k for q in quarto[:i]) for i, k in enumerate(quarto)]  # posição da rodada no seu quarto
