@@ -383,6 +383,9 @@ def renderizar(arq):
     escolha.grava(np, tmp / "voz2.wav", tri[:int(dur * 44100)])
     print(slug, "duração", dur)
 
+    sem = [q["img"] for q in ps if q.get("img") and not (canal / "gravuras" / f"{q['img']}.jpg").exists()]
+    if sem:
+        raise RuntimeError(f"faltam gravuras: {sem}")
     pg, bl, fim = _folha(R, r, canal / "gravuras")
     d0 = ImageDraw.Draw(pg, "RGBA")
     # ações da caneta: (início, fim, tipo, dados)
