@@ -16,9 +16,12 @@
 Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 
 ## Situação em 26/12/2026 (noite)
-- No ar: nome Quiz Geleia, @quizgeleia, descrição nova e link de inscrição (trocados pelo Studio). Foto e banner prontos em `marca/`, faltam entrar.
+- No ar: nome Quiz Geleia, @quizgeleia, descrição nova e link de inscrição (trocados pelo Studio). Foto e banner novos também no ar.
 - 1º quiz: `Y5xV9pH-e10`, agendado para 27/12 10:00. Slug em yt_uploads: `quiz-geleia/2026-12-27-escolha-seu-beliche`.
 - Episódios 3, 4 e 5 do Zé Palito saíram da programação e ficaram privados (para voltar, basta reagendar). Os públicos continuam públicos.
-- Capa própria recusada (403) até o dono verificar o telefone em youtube.com/verify. O 1º quadro do vídeo já sai pronto como capa.
+- Capa: o canal não aceita capa própria e o dono não tem como verificar o telefone (27/12): não pedir de novo, nem usar número alheio.
+  Saída: o YouTube tira as opções de capa de dentro do vídeo. O gerador (`planejar_capas`) deixa 25%, 50% e 75% com as três cartas prontas;
+  a "folga das capas" impressa no log precisa ser maior que 0. Por isso as rodadas de 1/4, 1/2 e 3/4 devem ser as mais bonitas do roteiro.
+  Com o computador do dono ligado, dá para escolher a melhor entre as 3 automáticas no Studio.
 - Banner e descrição por API: função `quiz-canal` no Supabase, só este canal; precisa da permissão "gerenciar" (yt-oauth?gerenciar=1), ainda não dada.
 - Produção: segunda, quarta e sexta à tarde, para publicar no dia seguinte às 10:00.

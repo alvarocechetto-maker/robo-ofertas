@@ -12,6 +12,7 @@ Campos do roteiro:
   rodadas [{titulo:["ESCOLHA SEU","BELICHE"], fala, cartas:[[arquivo, nome, fala?] x3], tempo, reacao?}]
 """
 import asyncio
+import itertools
 import json
 import math
 import os
@@ -416,7 +417,17 @@ async def _fala(texto, mp3, r):
                                pitch=r.get("tom", "+18Hz")).save(str(mp3))
 
 
+_VOZES = {}
+
+
 def falar(texto, tmp, r):
+    """Cada frase é falada uma vez só, mesmo que o plano seja refeito."""
+    if texto not in _VOZES:
+        _VOZES[texto] = _falar(texto, tmp, r)
+    return _VOZES[texto]
+
+
+def _falar(texto, tmp, r):
     """Voz em numpy, já sem o silêncio das pontas."""
     if os.environ.get("QUIZ_SEM_VOZ"):
         d = .25 + len(texto) * .062
@@ -505,6 +516,46 @@ def planejar(r, tmp):
     return cenas, vozes, efs, marcas, t0 + dur
 
 
+PONTOS_CAPA = (.25, .5, .75)
+
+
+def folga_capa(cenas, total):
+    """Menor folga, em segundos, entre os pontos de capa e um quadro ruim (troca de cena, cartas entrando ou confete)."""
+    pior = 99.0
+    for p in PONTOS_CAPA:
+        t0 = 0.0
+        for tipo, _, _, T, dur in cenas:
+            if t0 <= p * total < t0 + dur:
+                t = p * total - t0
+                pior = min(pior, min(t - T["barra"], T["fim"] - t) if tipo == "rodada" else -9)
+                break
+            t0 += dur
+    return pior
+
+
+def planejar_capas(r, tmp):
+    """O canal não tem capa própria: o YouTube tira as opções de dentro do vídeo. Dá 1 s a mais a algumas
+    rodadas, o mínimo possível, para 25%, 50% e 75% caírem com as três cartas prontas na tela."""
+    rds = r["rodadas"]
+    quarto = [min(3, i * 4 // len(rds)) for i in range(len(rds))]
+    melhor = None
+    for extra in sorted(itertools.product(range(5), repeat=4), key=sum):
+        resta = list(extra)
+        novas = []
+        for rd, k in zip(rds, quarto):
+            mais = 1 if resta[k] > 0 else 0
+            resta[k] -= mais
+            novas.append({**rd, "tempo": rd.get("tempo", 6) + mais})
+        plano = planejar({**r, "rodadas": novas}, tmp)
+        folga = folga_capa(plano[0], plano[-1])
+        if melhor is None or folga > melhor[0]:
+            melhor = (folga, plano)
+        if folga >= 1:
+            break
+    print("folga das capas:", round(melhor[0], 2), "s", flush=True)
+    return melhor[1]
+
+
 def renderizar(arq, saida=None):
     arq = Path(arq)
     r = json.loads(arq.read_text(encoding="utf-8"))
@@ -512,7 +563,7 @@ def renderizar(arq, saida=None):
     saida = Path(saida) if saida else CANAL / "saida"
     tmp = saida / "_tmp"
     tmp.mkdir(parents=True, exist_ok=True)
-    cenas, vozes, efs, marcas, dur = planejar(r, tmp)
+    cenas, vozes, efs, marcas, dur = planejar_capas(r, tmp)
     print(slug, "duração", round(dur, 1), "s", len(cenas), "cenas", flush=True)
 
     n = int(SR * dur)
