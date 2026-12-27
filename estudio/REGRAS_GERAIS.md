@@ -1,6 +1,6 @@
 # Regras gerais de todos os canais
 
-Versão 3 do prompt master (18/12/2026). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
+Versão 5 do prompt master (27/12/2026; inclui as mudanças da versão 4, de 20/12). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
 Ordem de prioridade: REGRAS DO DONO do canal > AJUSTES DA SEMANA / ORDEM DO ADMINISTRADOR GERAL do canal > este arquivo > instruções da tarefa.
 
 ## REGRA DO DONO (18/12/2026), vale para TODOS os canais. Não remover nem enfraquecer na revisão de domingo
@@ -31,7 +31,9 @@ CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento
 
 ## Políticas (valem mais que métrica)
 - O YouTube não monetiza conteúdo inautêntico: genérico, repetitivo ou em molde quase igual; conteúdo que incomoda ou manipula; persona de IA em tema sensível (detalhado em julho de 2026). Cada vídeo varia de verdade em tema, gancho, cenário e estrutura.
-- Conteúdo realista feito com IA: marcar como sintético quando a rede pedir.
+- Conteúdo realista feito com IA (imagem, vídeo ou voz): rotular sempre, por conta própria. Desde 02/12/2026 Instagram e Facebook tiram das recomendações o que vier sem rótulo, e o YouTube já rotula sozinho. Desenho, animação e arte não precisam.
+- Música feita só com IA não recebe parte da receita do Premium/Music e é menos recomendada (YouTube, 04/12/2026). Nos canais de música, registrar a parte humana (letra escrita ou editada, arranjo, seleção e mixagem), marcar o uso de IA e não contar com receita de assinatura.
+- Short que só reaproveita vídeo de outro criador perde alcance (YouTube, 01/10/2026): todo trecho de terceiros precisa de voz, história ou ponto de vista nosso; banco de imagens livre só como apoio.
 - Publicidade e link de afiliado: #publi e aviso claro.
 - Conteúdo infantil: marcado como feito para crianças.
 - Fatos, estudos, citações e versículos conferidos na fonte. Música, imagem e voz só com uso permitido.
@@ -41,6 +43,14 @@ CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento
 - Entregar o que o gancho prometeu antes da metade; nada de isca enganosa.
 - Cada rede com sua versão: vertical, som, letra grande, longe dos botões, sem marca d'água de outra rede.
 - Um único pedido no final.
+
+## Frequência
+- No máximo 1 Short por dia em cada canal: vídeo extra vai para o próximo dia livre. Dado do Curiosidades Curiosas: sozinhos no dia (16 a 21/12), média de 1.110 views; com 2 no mesmo dia (13 a 15/12), 227 a 352.
+
+## Retorno e foco
+- Regra do YouTube a partir de 01/02/2027: entrar no Programa de Parcerias pede 1.000 inscritos e 8.000 h de exibição em 12 meses (ou 20 milhões de views de Shorts em 90 dias). Receita de anúncio em Shorts só com 10 milhões de views de Shorts em 90 dias.
+- Shorts servem para ganhar inscritos e levar ao vídeo longo; dinheiro de anúncio vem das horas de vídeo longo ou de fora (ebooks, ofertas).
+
 ## Repetir e testar (regra 80/20, pedido do dono em 18/12)
 - Cerca de 8 em cada 10 vídeos repetem o que mais deu certo no canal (gancho, tema, formato e chamada dos campeões).
 - 2 em cada 10 testam algo novo: outro gancho, tema, duração, chamada, capa, horário ou métrica-alvo.
