@@ -1,6 +1,6 @@
 {
  "modelo": "quiz-biblia",
- "status": "candidatos",
+ "status": "feito",
  "baixar": {
   "magos": "File:The Birth of Jesus.jpg",
   "cana": "File:Marriage at Cana engraving by Gustave Doré.jpg",
@@ -19,6 +19,19 @@
   "jardim": "File:DoreJesusPrayingintheGarden.jpg",
   "pedro-prisao": "File:Peter'sEscapefromPrison.jpg",
   "estevao": "File:The Death of Stephen by Gustave Doré.jpg",
+  "marta-maria": "File:Jesus talks with Mary and Martha in their house.jpg",
+  "tributo": "File:Gustave Dore - Jesus talks of the tribute money.jpg",
+  "ramos": "File:Gustave Dore - Jesus rides into Jerusalem on a donkey on Palm Sunday.jpg"
+ },
+ "faltaram": {
+  "ressurreicao": "File:Gusta Dore - The Ascension.jpg",
+  "judas": "File:Gustave Dore - Judas betrays Jesus with a kiss.jpg",
+  "templo-menino": "File:Gustave Dore - Jesus converses with the learned ones in the Temple.jpg",
+  "transfiguracao": "File:Gustave Dore - The Transfiguration.jpg",
+  "anunciacao": "File:Gustave Dore - The Annunciation.jpg",
+  "samaritana": "File:Jesus asks the Samaritan woman for a draft from the well.jpg",
+  "tempestade": "File:JesusCalmingtheTempestDore.jpg",
+  "ceia": "File:Jesus and the disciples at the Last Supper.jpg",
   "marta-maria": "File:Jesus talks with Mary and Martha in their house.jpg",
   "tributo": "File:Gustave Dore - Jesus talks of the tribute money.jpg",
   "ramos": "File:Gustave Dore - Jesus rides into Jerusalem on a donkey on Palm Sunday.jpg"

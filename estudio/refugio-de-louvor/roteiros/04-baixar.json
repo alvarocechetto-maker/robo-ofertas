@@ -1,6 +1,6 @@
 {
  "modelo": "quiz-biblia",
- "status": "candidatos",
+ "status": "feito",
  "baixar": {
   "adultera": "File:Dore adultress.jpg",
   "batismo": "File:Gustave Dore - John the Baptist baptizes Jesus.jpg",
@@ -12,5 +12,8 @@
   "multidao": "File:JesusFeedingMultitude.jpg",
   "entrada": "File:The Bible panorama, or The Holy Scriptures in picture and story (1891) (14598369549).jpg",
   "rebanho": "File:022.Jacob Tends Laban's Flocks and Meets Rachel.jpg"
+ },
+ "faltaram": {
+  "batismo": "File:Gustave Dore - John the Baptist baptizes Jesus.jpg"
  }
 }
