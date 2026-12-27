@@ -1,0 +1,308 @@
+{
+ "modelo": "quiz-sombra",
+ "status": "novo",
+ "titulo": "QUAL É A SOMBRA? Encaixe o objeto certo! Só os espertos acertam as 20",
+ "descricao": "São 20 objetos e só UMA sombra serve em cada rodada. Começa fácil e vai ficando difícil! Será que você acerta todas?\n\nOlhe o desenho, escolha 1, 2 ou 3 antes do tempo acabar e veja o objeto voar e encaixar no lugar certo. Conte seus acertos e brinque com a família inteira na sala!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV.",
+ "tags": [
+  "quiz infantil",
+  "qual é a sombra",
+  "jogo da sombra",
+  "encontre a sombra",
+  "adivinhe a sombra",
+  "encaixar objetos",
+  "jogo de encaixar",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "desafio das sombras",
+  "atividade educativa",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": [
+   "QUAL É A",
+   "SOMBRA?"
+  ],
+  "fala": "Oi! Eu sou a Geleia! Olhe o desenho e descubra em qual sombra ele encaixa. São vinte rodadas, e cada vez fica mais difícil!",
+  "objeto": "foguete",
+  "sombras": [
+   "dragao-roxo",
+   "foguete",
+   "trem"
+  ]
+ },
+ "rodadas": [
+  {
+   "nome": "Foguete",
+   "fala": "Qual é a sombra do foguete?",
+   "sombras": [
+    "abajur",
+    "guitarra",
+    "foguete"
+   ],
+   "certa": 3,
+   "acerto": "Encaixou! É a número três!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Pato",
+   "fala": "Qual é a sombra do patinho?",
+   "sombras": [
+    "pato",
+    "regador",
+    "cavalinho"
+   ],
+   "certa": 1,
+   "acerto": "Número um! Você acertou?",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Guarda-chuva",
+   "fala": "Qual é a sombra do guarda-chuva?",
+   "sombras": [
+    "bota",
+    "guarda-chuva",
+    "despertador"
+   ],
+   "certa": 2,
+   "acerto": "É a dois! Perfeitinho!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Borboleta",
+   "fala": "Qual é a sombra da borboleta?",
+   "sombras": [
+    "caneca",
+    "abacaxi",
+    "borboleta"
+   ],
+   "certa": 3,
+   "acerto": "Isso! Sombra número três!",
+   "nivel": "FÁCIL",
+   "tempo": 5,
+   "erra": 2
+  },
+  {
+   "nome": "Sorvete",
+   "fala": "Qual é a sombra do sorvete?",
+   "sombras": [
+    "polvo",
+    "sorvete",
+    "onibus"
+   ],
+   "certa": 2,
+   "acerto": "Coube direitinho na dois!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Bolinho",
+   "fala": "Qual é a sombra do bolinho?",
+   "sombras": [
+    "bolinho",
+    "batata",
+    "pizza"
+   ],
+   "certa": 1,
+   "acerto": "Encaixou! É a número um!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Coroa",
+   "fala": "Qual é a sombra da coroa?",
+   "sombras": [
+    "peixe",
+    "aviao",
+    "coroa"
+   ],
+   "certa": 3,
+   "acerto": "Número três! Você acertou?",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Trem",
+   "fala": "Agora ficou mais difícil! Qual é a sombra do trem?",
+   "sombras": [
+    "trem",
+    "trator",
+    "caminhao"
+   ],
+   "certa": 1,
+   "acerto": "É a um! Perfeitinho!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Morango",
+   "fala": "Qual é a sombra do morango?",
+   "sombras": [
+    "cereja",
+    "morango",
+    "banana"
+   ],
+   "certa": 2,
+   "acerto": "Isso! Sombra número dois!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Balão",
+   "fala": "Qual é a sombra do balão?",
+   "sombras": [
+    "helicoptero",
+    "disco",
+    "balao"
+   ],
+   "certa": 3,
+   "acerto": "Coube direitinho na três!",
+   "nivel": "MÉDIO",
+   "tempo": 5,
+   "erra": 1
+  },
+  {
+   "nome": "Coelho",
+   "fala": "Qual é a sombra do coelhinho?",
+   "sombras": [
+    "gato",
+    "coelho",
+    "urso"
+   ],
+   "certa": 2,
+   "acerto": "Encaixou! É a número dois!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Barco à vela",
+   "fala": "Qual é a sombra do barco à vela?",
+   "sombras": [
+    "veleiro",
+    "navio",
+    "submarino"
+   ],
+   "certa": 1,
+   "acerto": "Número um! Você acertou?",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Dinossauro",
+   "fala": "Qual é a sombra do dinossauro pescoçudo?",
+   "sombras": [
+    "dino-laranja",
+    "dino-chifre",
+    "dino-pescoco"
+   ],
+   "certa": 3,
+   "acerto": "É a três! Perfeitinho!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Cartola",
+   "fala": "Nível difícil! Qual é a sombra da cartola?",
+   "sombras": [
+    "chapeu-vaqueiro",
+    "cartola",
+    "chapeu-mago"
+   ],
+   "certa": 2,
+   "acerto": "Isso! Sombra número dois!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 1
+  },
+  {
+   "nome": "Golfinho",
+   "fala": "Qual é a sombra do golfinho?",
+   "sombras": [
+    "tubarao",
+    "baleia",
+    "golfinho"
+   ],
+   "certa": 3,
+   "acerto": "Coube direitinho na três!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Bule",
+   "fala": "Qual é a sombra do bule quadrado?",
+   "sombras": [
+    "bule-quadrado",
+    "bule-redondo",
+    "bule-alto"
+   ],
+   "certa": 1,
+   "acerto": "Encaixou! É a número um!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Robô",
+   "fala": "Qual é a sombra do robô azul?",
+   "sombras": [
+    "robo-quadrado",
+    "robo-redondo",
+    "robo-triangulo"
+   ],
+   "certa": 2,
+   "acerto": "Número dois! Você acertou?",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Monstrinho",
+   "fala": "Qual é a sombra do monstrinho peludo?",
+   "sombras": [
+    "monstro-peludo",
+    "monstro-antena",
+    "monstro-asa"
+   ],
+   "certa": 1,
+   "acerto": "É a um! Perfeitinho!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 2
+  },
+  {
+   "nome": "Chave",
+   "fala": "Qual é a sombra da chave de estrela?",
+   "sombras": [
+    "chave-coracao",
+    "chave-flor",
+    "chave-estrela"
+   ],
+   "certa": 3,
+   "acerto": "Isso! Sombra número três!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Dragão",
+   "fala": "Última! Qual é a sombra do dragão roxo?",
+   "sombras": [
+    "dragao-azul",
+    "dragao-roxo",
+    "dragao-vermelho"
+   ],
+   "certa": 2,
+   "acerto": "Coube direitinho na dois!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 3
+  }
+ ],
+ "final": {
+  "titulo": "QUANTAS VOCÊ ACERTOU?",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Acabou! Quantas sombras você acertou? Conte para a sua família! Até o próximo quiz!"
+ }
+}

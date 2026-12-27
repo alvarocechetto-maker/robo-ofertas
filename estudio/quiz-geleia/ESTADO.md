@@ -31,3 +31,9 @@ Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
   Com o computador do dono ligado, dá para escolher a melhor entre as 3 automáticas no Studio.
 - Banner e descrição por API: função `quiz-canal` no Supabase, só este canal; precisa da permissão "gerenciar" (yt-oauth?gerenciar=1), ainda não dada.
 - Produção: segunda, quarta e sexta à tarde, para publicar no dia seguinte às 10:00.
+
+## Quiz "Qual é a sombra?" (pedido do dono em 27/12/2026)
+- Formato à parte, com resposta certa: um objeto em cima, 3 encaixes embaixo, o objeto voa e encaixa. Gerador `estudio/quiz_sombra.py`, `"modelo": "quiz-sombra"`.
+- Objetos em `sombras/<nome>.png`, fundo transparente. Feitos no Suno Visuals (Fast, 16:9): 3 objetos separados, contorno roxo grosso, fundo verde claro liso;
+  o verde é recortado e a sombra sai do próprio desenho. Nas rodadas difíceis os 3 são da mesma família (chaves, bules, dragões).
+- Verde na tela é só para a resposta certa. `erra` faz o objeto tentar uma sombra errada antes; usar em poucas rodadas.

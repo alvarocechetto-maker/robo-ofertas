@@ -644,6 +644,9 @@ def renderizar(arq):
     if r.get("modelo") == "quiz-escolha":  # vídeo de TV do Quiz Geleia: tudo em estudio/quiz_escolha.py
         import quiz_escolha
         return quiz_escolha.renderizar(arq)
+    if r.get("modelo") == "quiz-sombra":  # "Qual é a sombra?" do Quiz Geleia: tudo em estudio/quiz_sombra.py
+        import quiz_sombra
+        return quiz_sombra.renderizar(arq)
     canal = arq.parent.parent
     if canal.name == "achados":
         r.setdefault("legenda_estilo", "destaque")
