@@ -127,7 +127,7 @@ def gravuras(arq):
     fontes = pasta / "FONTES.txt"
     faltam = {n: t for n, t in r.get("baixar", {}).items() if not (pasta / f"{n}.jpg").exists()}
     # o Commons limita muito o arquivo original: pedir sempre uma miniatura de largura padrão menor que ele
-    for larg in (1280, 960, 500):
+    for larg in (1280, 960, 500, 330):
         if not faltam:
             break
         inf = {t.replace("_", " "): (u, lic) for t, u, lic in _info(titulos=list(faltam.values()), larg=larg)}

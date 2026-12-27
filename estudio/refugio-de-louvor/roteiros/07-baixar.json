@@ -1,0 +1,16 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "candidatos",
+ "baixar": {
+  "batismo": "File:Gustave Dore - John the Baptist baptizes Jesus.jpg",
+  "ressurreicao": "File:Gusta Dore - The Ascension.jpg",
+  "judas": "File:Gustave Doré - The Holy Bible - Plate CXLI, The Judas Kiss.jpg",
+  "templo-menino": "File:Gustave Dore - Jesus converses with the learned ones in the Temple.jpg",
+  "transfiguracao": "File:Gustave Dore - The Transfiguration.jpg",
+  "anunciacao": "File:Gustave Dore - The Annunciation.jpg",
+  "samaritana": "File:Jesus asks the Samaritan woman for a draft from the well.jpg",
+  "tempestade": "File:JesusCalmingtheTempestDore.jpg",
+  "ceia": "File:Jesus and the disciples at the Last Supper.jpg",
+  "marta-maria": "File:Jesus talks with Mary and Martha in their house.jpg"
+ }
+}
