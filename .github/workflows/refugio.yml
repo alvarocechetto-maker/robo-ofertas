@@ -4,7 +4,7 @@ name: Refugio de Louvor (quiz biblico)
 on:
   push:
     branches: ["claude/project-thread-xgpqqe"]
-    paths: ["estudio/refugio-de-louvor/roteiros/**", "estudio/quiz_biblia.py"]
+    paths: ["estudio/refugio-de-louvor/roteiros/**", "estudio/quiz_biblia.py", "estudio/refugio-de-louvor/conferir.py"]
   workflow_dispatch:
 
 permissions:
@@ -36,6 +36,8 @@ jobs:
         run: |
           grep -lE '"status": "candidatos"' $PWD/estudio/refugio-de-louvor/roteiros/*.json | xargs -r -n1 python estudio/render_short.py || true
           grep -lE '"status": "novo"' $PWD/estudio/refugio-de-louvor/roteiros/*.json | xargs -r -n1 -P4 python estudio/render_short.py || true
+      - name: Transcrever para conferencia
+        run: (pip install -q faster-whisper && python estudio/refugio-de-louvor/conferir.py) || true
       - name: Salvar
         run: |
           git config user.name "robo-ofertas"
