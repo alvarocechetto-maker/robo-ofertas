@@ -24,6 +24,8 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
   "legenda_estilo": "frase" = frase inteira na tela, com pontuação; "sincronizar": "cine" = uma cena por frase, no tom escuro
   (os dois são o padrão do puramente; por isso lá o roteiro precisa de 1 clipe para CADA frase, na mesma ordem)
   (clipes aceita também "foto:<url>" = foto de produto; "tons": "claro" = cores naturais, para vídeos de produto)
+  "cenas_em": [0, 2, 4, 6] = opcional; número da frase em que cada clipe começa (cenas longas, trocadas junto com a fala)
+  cta: use "\\n" para quebrar o texto final em linhas e "tam" para o tamanho da letra (padrão 90)
   "voz": "edge:pt-BR-AntonioNeural"   ou   "https://... .mp3" (narração pronta; legendas por pausas),
   "status": "novo"
 }
@@ -588,7 +590,7 @@ class Legendas:
                 small(d, txt, 960 + 270)
         if t >= self.cta_start and cta:
             p = 1 + 0.04 * math.sin((t - self.cta_start) * 5)
-            y = draw_lines(d, [cta["texto"].split()], 905 if self.r.get("sincronizar") is True else 800, font(int(90 * p), b"Black"), lambda w: GOLD, 20, b"Black")
+            y = draw_lines(d, [l.split() for l in cta["texto"].split("\n")], 905 if self.r.get("sincronizar") is True else 800, font(int(cta.get("tam", 90) * p), b"Black"), lambda w: GOLD, 20, b"Black")
             if cta.get("sub"):
                 small(d, cta["sub"], y + 20, WHITE)
                 y += 70
@@ -655,7 +657,7 @@ def renderizar(arq):
         r.setdefault("legenda_estilo", "destaque")
     if canal.name == "puramente":  # aprovado pelo dono em 26/12/2026: legenda por frase e uma cena por frase
         r.setdefault("legenda_estilo", "frase")
-        if len(r["clipes"]) == len(r["frases"]):
+        if len(r["clipes"]) == len(r.get("cenas_em") or r["frases"]):
             r.setdefault("sincronizar", "cine")
         elif not r.get("sincronizar"):
             print(f"AVISO: {len(r['clipes'])} clipes para {len(r['frases'])} frases; as cenas não vão seguir a fala")
@@ -674,7 +676,8 @@ def renderizar(arq):
     USADOS.clear()
     USADOS.update(usados_arq.read_text().split() if usados_arq.exists() else [])
     if r.get("sincronizar"):
-        fontes = fundo_sincronizado(r["clipes"], limites, dur, tmp / "bg.mp4", tmp, r["sincronizar"] == "cine")
+        cenas = [limites[i] for i in r["cenas_em"]] if r.get("cenas_em") else limites
+        fontes = fundo_sincronizado(r["clipes"], cenas, dur, tmp / "bg.mp4", tmp, r["sincronizar"] == "cine")
     else:
         fontes = fundo(r["clipes"], dur, tmp / "bg.mp4", tmp, r.get("tons", ""))
     with open(usados_arq, "a") as f:
@@ -686,7 +689,7 @@ def renderizar(arq):
         bt = (cta.get("botao") or {}).get("tiktok" if suf else "youtube")
         if not bt and not suf and "inscrev" in (txt or "").lower():
             bt = "INSCREVER-SE"  # pedido de inscrição no YouTube sempre leva o botão (dono, 27/12/2026)
-        cc = {"texto": txt, "sub": cta.get("sub"),
+        cc = {"texto": txt, "sub": cta.get("sub"), "tam": cta.get("tam", 90),
               "botao": {"texto": bt, "feito": "SEGUINDO" if suf else "INSCRITO"} if bt else None} if txt else None
         mudo = tmp / f"v{suf}.mp4"
         queimar(tmp / "bg.mp4", mudo, leg, dur, cc)
