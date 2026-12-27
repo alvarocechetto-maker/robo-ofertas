@@ -85,23 +85,31 @@
     "“até o romper do dia”"
    ],
    "img": "jaco",
-   "grande": true
+   "grande": true,
+   "foco": [
+    0.6,
+    0.22
+   ]
   },
   {
-   "p": "De quem é esta cabeça?",
+   "p": "Que gigante é este, caído no chão?",
    "op": [
-    "Faraó",
+    "Ogue",
     "Golias",
     "Saul"
    ],
    "c": 1,
-   "resposta": "Do gigante Golias!",
+   "resposta": "Golias, vencido por Davi!",
    "nota": [
     "1 Samuel 17:51",
-    "vencido por Davi"
+    "vencido pelo jovem Davi"
    ],
    "img": "davi",
-   "grande": true
+   "grande": true,
+   "foco": [
+    0.6,
+    1
+   ]
   }
  ],
  "fim": {
