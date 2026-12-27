@@ -32,3 +32,22 @@ Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 4 inscri
 - Flash do clímax, parcial, no dia da estreia: ep. 3 = 41% (418/1.008); ep. 1 = 47% (467/1.000); ep. 2 = 49% (494/1.015). Diferença maior que o acaso esperado, mas é um episódio só; fechar em 30/12 com o ep. 4.
 - Ep. 4: 1.204 views na manhã seguinte.
 - Ordem nova no ESTADO.md: ep. 5 sem o flash; próximo teste = vilão fixo com continuação (leitura em 06/01).
+
+## 27/12/2026 (domingo, noite) — análise completa do administrador sênior
+Operação: ep. 4 (lH98_Z-b2oo) saiu em 26/12 18:00 (público; 1.204 views na manhã de 27/12). Ep. 5 (30/12) ainda não existe: normal, a produção roda seg 28/12 14:23 (última execução 24/12 sem falha; o prompt lê o ESTADO.md inteiro e segue os AJUSTES). Jogo no ar e idêntico ao index.html do main (sha256 48aa2d51…, conferido pelo Vercel).
+Dados (diários até 24/12; mesma idade de 2 dias):
+- Continuaram assistindo: ep. 1 48,9% (590/1.207), ep. 2 48,3% (503/1.042), ep. 3 44,3% (594/1.342, flash). Meta 65%: nenhum chega.
+- Média assistida (dia 1): ep. 1 58,2%, ep. 2 60,6%, ep. 3 63,9%. Meta 60%: ep. 2 e 3 OK.
+- Inscritos: ep. 1 1, ep. 2 1 (e 1 perdido no dia), ep. 3 2. Total ~0,8 por 1.000 views. Comentários: 1 no total. Compartilhamentos: 0.
+- Origem: Shorts 96–97%; busca 17–57 views por episódio; canal 4–13.
+- Totais 27/12: ep. 1 1.225, ep. 2 1.320, ep. 3 1.329, ep. 4 1.204 views. Cada episódio faz ~1.000 no 1º dia e quase para depois.
+Onde saem: em todos os episódios a maior queda (depois do 1º segundo) é a 1ª troca de cena, aos 4,5–6,5 s (ep. 2 1,10→0,90; ep. 3 1,14→0,95 no "Devolvido!" e corte para o cabo de guerra). No ep. 3 também há perda contínua no cabo de guerra (0,95→0,69 entre 6 e 13 s) e no fim (revelação/patinhos, 0,46→0,34), este normal.
+Flash do clímax (parcial): pior em continuaram assistindo (44% contra ~49%), um pouco melhor em média assistida e inscritos (números minúsculos). Fecha em 30/12 com o ep. 4, como mandou o Admin geral.
+Veredito: AJUSTAR (seguir a série, corrigir o corte dos 5 s). Ainda não dá para falar em PARAR: só eps. 1 e 2 têm 7+ dias.
+Franqueza: o esforço não está trazendo inscritos (4 em ~5.000 views). Monetização do YouTube exige 1.000 inscritos e 10 milhões de views de Shorts em 90 dias: neste ritmo (~2.400 views/semana) está muito longe. O jogo não tem medição (decisão do dono). Retorno financeiro hoje: nenhum à vista; o que pode mudar isso é um episódio estourar no feed, e para isso a retenção precisa subir.
+Ações (2):
+1. AJUSTES DA SEMANA (27/12) reescritos: sem flash; mudança da vez "ponte dos 5 segundos" (o 2º perigo entra antes do 1º terminar, sem corte seco). Número: queda de -0,17 a -0,20 na curva aos 5–6 s nos 3 episódios. Meta: -0,10 ou menos nos eps. 5 e 6.
+2. Tabela EPISÓDIOS: ep. 4 no ar.
+Sem mudança: prompt da produção (já lê o ESTADO.md), títulos e descrições (nenhum número que justifique).
+Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor/aventura para público geral; vidIQ não usado para não gastar créditos.
+Observar: quarta 30/12 — fechar o flash com o ep. 4; conferir se o ep. 5 tem a ponte dos 5 s e o Bigode. Domingo 03/01 — curva do ep. 5 aos 5–6 s.
