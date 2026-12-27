@@ -121,3 +121,10 @@ Para o dono colar (o administrador não comenta):
 Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 10 inscritos, 5,6 por 1.000 views engajadas.
 - Ordem nova no ESTADO.md: problema urgente com termo de busca; teste do pedido no meio passa de 03/01 para 10/01, somando vários Shorts, com os faça você mesmo sem o pedido como comparação.
 - Backup do WhatsApp: 150 views em 2 dias e meio. nº 4 (anúncio de site): 45 views em cerca de 14 h. Os dois abaixo do vírus. Leitura final com o Admin sênior em 29/12.
+
+## 27/12/2026 (18h13) — teste aprovado pelo dono: pedido de inscrição na última fala
+Aprovado no projeto do Refine. Próximos 16 vídeos novos, 8 de cada final, alternados, a partir de 31/12. Regras e tabela no topo do ESTADO.md.
+- O botão padrão (pedido do dono do mesmo dia) fica nos 16, mudo e no mesmo lugar, para que só a última fala mude.
+- Pausado: teste do MOMENTO do pedido (misturaria os dois resultados).
+- manual/render.py: campo novo "botao_em" (e "botao_y") põe o botão numa cena do meio e tira da cena "fim". Sem o campo, nada muda.
+- Rodada de 29/12: produzir o par 1 (celular): nº 1 com final A em 31/12 e nº 2 com final B em 01/01.

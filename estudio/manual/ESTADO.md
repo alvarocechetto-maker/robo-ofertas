@@ -2,10 +2,43 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## TESTE DO PEDIDO NA ÚLTIMA FALA (aprovado pelo dono em 27/12/2026, 18h13) — vale acima de tudo sobre a última fala e o momento do pedido
+Vale para os próximos 16 vídeos NOVOS (a partir de 31/12). Não refazer os já programados (27 a 30/12). É teste, não conclusão.
+Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engajadas do que terminar pedindo para salvar ou mandar para alguém?
+- **Final A (inscrição):** a última fala é "Se inscreve para ver a próxima dica para casa." Em vídeo de celular, "Se inscreve para ver a próxima dica de celular." (só o final da frase acompanha o tema).
+- **Final B (pedido atual):** a última fala é a de sempre: "Manda pra quem..." (celular) ou "Salva esse vídeo, e manda pra quem..." (casa).
+- Alternar A, B, A, B, na ordem da tabela. Cada rodada produz um PAR (A e B) do mesmo tipo de tema. Não trocar a ordem nem escolher o final pelo tema.
+- Tudo o mais igual nos dois: 19:00, um por dia, 27 a 31 s (até 2 s de diferença dentro do par), mesmo estilo dentro do par, descrição com o mesmo modelo.
+- **Nenhuma outra fala pede inscrição.** Durante o teste sai a cena "Siga o canal: todo dia um truque do celular.", porque ela poria o pedido também nos vídeos B.
+- **Botão padrão (regra do dono de 27/12) continua nos 16 vídeos, MUDO e no mesmo lugar:** cerca de 2,5 s, logo depois da entrega principal, sem fala sobre ele. Celular: btnInscricao(t, at(k)+.3, y) sobre essa cena. Casa: campo "botao_em": número da cena (a primeira é 0) no roteiro; ele tira o botão da cena "fim". Escolher cena de pelo menos 2,8 s e conferir nos quadros que o botão não cobre o passo ("botao_y" muda a altura).
+- No roteiro, pôr "teste": "pedido-final A" ou "pedido-final B". Preencher a tabela no envio.
+- Este teste ocupa a vaga de teste do canal: não abrir outro (gancho, duração, horário, momento do pedido) até acabar.
+- Se faltar um vídeo ou um sair errado, o próximo par recomeça em A e a falha fica anotada na tabela.
+- Leitura: só quando os 16 tiverem 7 dias no ar, por inscritos por 1.000 views engajadas, no Refine. O canal ganha poucos inscritos: só uma diferença grande vai aparecer. Antes disso, nenhum dos finais vira padrão. Depois dos 16, volta a regra do botão com pedido falado, até o dono decidir.
+
+| Nº | Par | Tipo | Final | Data (19:00) | Slug | ID |
+|---|---|---|---|---|---|---|
+| 1 | 1 | celular | A | 31/12 | | |
+| 2 | 1 | celular | B | 01/01 | | |
+| 3 | 2 | celular | A |  | | |
+| 4 | 2 | celular | B |  | | |
+| 5 | 3 | casa | A |  | | |
+| 6 | 3 | casa | B |  | | |
+| 7 | 4 | celular | A |  | | |
+| 8 | 4 | celular | B |  | | |
+| 9 | 5 | celular | A |  | | |
+| 10 | 5 | celular | B |  | | |
+| 11 | 6 | casa | A |  | | |
+| 12 | 6 | casa | B |  | | |
+| 13 | 7 | celular | A |  | | |
+| 14 | 7 | celular | B |  | | |
+| 15 | 8 | celular | A |  | | |
+| 16 | 8 | celular | B |  | | |
+
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Estilo celular: na cena do pedido, incluir manual/celular/botao_inscricao.js no HTML e usar btnInscricao(t, início, y), no lugar do botão antigo desenhado à mão. Copiar o .js para a pasta do render.
-- Faça você mesmo: automático na cena "fim" (manual/render.py). A última fala passa a pedir inscrição, com o motivo ("Se inscreve: todo dia uma dica dessas"), no lugar de "salva esse vídeo".
+- Faça você mesmo: automático na cena "fim" (manual/render.py). A última fala passa a pedir inscrição, com o motivo ("Se inscreve: todo dia uma dica dessas"), no lugar de "salva esse vídeo". (Suspenso nos 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA, acima.)
 
 Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fazer e por quê).
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.
@@ -21,12 +54,14 @@ Fonte: estudio/REGRAS_GERAIS.md v3 (prioridade nº 1: inscritos). Vale para todo
 5. **Título:** curiosidade + termo de busca ("Seu Android tem uma busca escondida (Circule para Pesquisar)"). Os Shorts de celular que mais crescem usam "escondido / você não sabia / por isso".
 6. **Comentário fixado com pergunta fácil**: o administrador não posta comentários; o texto vai pronto para o dono colar (ver ADMIN.md).
 7. **80/20:** 8 em 10 repetem este padrão; 2 em 10 testam UMA coisa.
+(Itens 3 e 4 suspensos nos 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA, no topo.)
 TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra sem pedido (nº 1 e nº 2). Métrica: inscritos por 1.000 views engajadas, na mesma idade (48 h e 7 dias). Vencendo, vira padrão; perdendo, sai.
 
 ## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
 Números (28 dias até 24/12): 10 inscritos em 1.790 views engajadas = 5,6 por 1.000; 3 perdidos.
 1. PADRÃO A REPETIR: problema URGENTE que a pessoa digita na busca. Vírus de propaganda: 1.520 views, quase metade vinda da busca, 97% assistido, 4 inscritos. Ar-condicionado não gela: 1.270 views, 3 inscritos. Os dois resolvem uma dor de agora.
 2. O QUE NÃO REPETIR: tema de celular sem dor urgente. Backup do WhatsApp fez 150 views em 2 dias e meio e está bem abaixo da linha de 300 em 48 h definida em 25/12. Quem fecha essa leitura é o Admin sênior em 29/12. Até lá, pauta nova de celular só com termo de busca visto nos nossos vídeos.
+(PAUSADO em 27/12 às 18h13: o dono aprovou o TESTE DO PEDIDO NA ÚLTIMA FALA, no topo deste arquivo; o de MOMENTO do pedido só volta depois dele.)
 3. TESTE DA VEZ (mudou em 27/12: o dono quer o pedido em todos os vídeos, então acabou a comparação com vídeos sem pedido): MOMENTO do pedido. Tema de celular = botão no meio, logo depois da entrega; faça você mesmo = botão no fim. Avaliar em 24/01/2027 por inscritos por 1.000 views engajadas. O tema também muda entre os dois grupos: serve de pista, não de prova.
 Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 

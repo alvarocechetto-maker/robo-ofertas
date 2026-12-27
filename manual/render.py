@@ -56,7 +56,8 @@ def quadro(c,r,S,t,fundo):
         ls=["COMENTA","AÍ EMBAIXO"] if "me conta" in r["cenas"][-1][2] else ["SALVA ESSE","VÍDEO"]; p=.85+.15*ease(lt,0,.3)
         if "inscre" in r["cenas"][-1][2].lower(): ls=["SE INSCREVE","NO CANAL"]
         txt(c,ls[0],540,300,100*p,BR,"c");txt(c,ls[1],540,425,124*p,AM,"c"); txt(c,"Manual do Dia a Dia",540,505,44,BR,"c","Poppins Medium")
-        inscrever(c,540,610,lt-.3)
+        if "botao_em" not in r: inscrever(c,540,610,lt-.3)
+    if r.get("botao_em")==i: inscrever(c,540,r.get("botao_y",610),lt-.3)  # botão mudo no meio (teste do pedido na última fala, 27/12/2026)
     for ch in s["leg"]:
         if ch["a"]<=t<ch["b"]:
             tx=ch["t"]; w=larg(c,tx,52,"Poppins SemiBold")+60; rr(c,540-w/2,1440,w,92,26,(0,0,0,.45)); txt(c,tx,540,1504,52,BR,"c","Poppins SemiBold")
