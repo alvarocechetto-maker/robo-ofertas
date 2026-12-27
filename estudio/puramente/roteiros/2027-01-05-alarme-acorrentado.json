@@ -82,7 +82,9 @@
   "mixkit:608"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo",
+ "status": "renderizado",
  "ritmo": "+9%",
- "gancho_tam": 118
+ "gancho_tam": 118,
+ "legenda_estilo": "frase",
+ "sincronizar": "cine"
 }
