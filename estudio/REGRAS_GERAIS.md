@@ -21,6 +21,7 @@ Todo vídeo novo do YouTube mostra o pedido de inscrição típico, nas cores tr
 - Um desenho só para todos: estudio/botao_inscricao.py. Prontos com fundo transparente, para CapCut: estudio/botao-inscricao/botao_pt.mov e botao_en.mov (canal de público estrangeiro).
 - Precisa de uns 2,5 s na tela, visível inteiro e longe dos botões do Shorts. Não usar o logotipo do YouTube.
 - TikTok e Instagram não levam este botão: lá o pedido é "SEGUIR".
+- BANNER do canal: o mesmo pedido, em botão vermelho com sininho, texto e seta para baixo (modelo: o do Sunset Lounge). Prontos em estudio/banners/ (os de antes em estudio/banners/antes/). Quem refizer um banner mantém o botão dentro da área central de 1546 x 423.
 - Canal pausado: vale quando voltar. Vídeo já publicado ou programado não é refeito por causa disso.
 
 ## Prioridade nº 1 agora: inscritos
