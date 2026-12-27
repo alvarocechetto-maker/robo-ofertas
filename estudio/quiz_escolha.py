@@ -11,6 +11,8 @@ Campos do roteiro:
   abertura {fala, titulo, cartas:[arquivo x3]}, final {fala, titulo, sub}
   rodadas [{titulo:["ESCOLHA SEU","BELICHE"], fala, cartas:[[arquivo, nome, fala?] x3], tempo, reacao?,
             presentes?:[arquivo x3]}]  com "presentes", as cartas aparecem fechadas e só viram depois do tempo
+  inscricao (opcional): false tira o pedido de inscrição; {"abertura": fala, "final": fala} troca as falas.
+            Sem o campo, a cena entra sozinha depois da abertura e antes do final. Não repita o pedido na fala final.
   crf (padrão 25): suba nos vídeos longos, o arquivo precisa ficar abaixo de 90 MB (limite do GitHub e da yt-upload)
 """
 import asyncio
@@ -26,7 +28,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 AQUI = Path(__file__).resolve().parent
 CANAL = AQUI / "quiz-geleia"
@@ -314,6 +316,105 @@ class Abertura:
         return q
 
 
+PUNHO = 304  # em mao-gigante.png: à esquerda daqui é só braço, que pode esticar
+AMARELO = (255, 200, 0)
+
+
+@lru_cache(None)
+def geleia_sem_braco(h):
+    """A Geleia sem o bracinho da direita, que dá lugar ao braço gigante."""
+    im = mascote(1, h).copy()
+    e = h / 450
+    borda = [(438, 180), (441, 200), (447, 230), (458, 294), (560, 294), (560, 180)]
+    furo = Image.new("L", im.size, 0)
+    ImageDraw.Draw(furo).polygon([(x * e, y * e) for x, y in borda], fill=255)
+    im.putalpha(ImageChops.subtract(im.getchannel("A"), furo.filter(ImageFilter.GaussianBlur(1.5))))
+    return im
+
+
+def braco(comp):
+    """Mão gigante apontando para a direita, com o braço esticado até o comprimento pedido."""
+    m = Image.open(CANAL / "marca" / "mao-gigante.png").convert("RGBA") if not hasattr(braco, "im") else braco.im
+    braco.im = m
+    mao = m.width - PUNHO
+    est = max(20, round(comp) - mao)
+    im = Image.new("RGBA", (est + mao, m.height), (0, 0, 0, 0))
+    im.paste(m.crop((0, 0, PUNHO, m.height)).resize((est, m.height), Image.BILINEAR), (0, 0))
+    im.paste(m.crop((PUNHO, 0, m.width, m.height)), (est, 0))
+    return im
+
+
+def botao(texto, cor, larg=700, alt=210):
+    im = Image.new("RGBA", (larg + 40, alt + 50), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((8, 24, larg + 32, alt + 46), 64, fill=ROXO)
+    d.rounded_rectangle((8, 4, larg + 32, alt + 26), 64, fill="white")
+    d.rounded_rectangle((22, 18, larg + 18, alt + 12), 52, fill=cor)
+    tam = 112
+    while fonte(tam).getlength(texto) > larg - 80:
+        tam -= 2
+    d.text((im.width / 2, alt / 2 + 14), texto, font=fonte(tam), fill="white", anchor="mm")
+    return im
+
+
+class Inscricao:
+    """A Geleia estica um braço enorme e cutuca o botão de inscrição várias vezes."""
+
+    def __init__(self, r, t, cor_ant):
+        self.t, self.ant = t, cor_ant
+        self.base = fundo(AMARELO)
+        self.tit = letreiro([("SE INSCREVA", "white"), ("NO CANAL!", (255, 120, 180))], 1800, 170)
+        self.m = geleia_sem_braco(540)
+        self.bot = botao("INSCREVER-SE", (235, 20, 40))
+
+    def quadro(self, t):
+        q = self.base.copy()
+        colar(q, self.tit, 960, 120, elastico((t - .05) / .5) * (1 + .02 * math.sin(t * 6)))
+        toque = min((abs(t - c) for c in self.t["toques"]), default=9)
+        aperta = max(0, 1 - toque / .16)  # 1 no instante em que o dedo encosta
+        bx, by = 1490, 610
+        if aperta > 0:  # raios em volta do botão
+            d = ImageDraw.Draw(q)
+            for k in range(20):
+                a = k * math.pi / 10
+                x, y = math.cos(a), math.sin(a)
+                d.line((bx + x * 370, by + y * 175, bx + x * (400 + 70 * aperta), by + y * (205 + 90 * aperta)), fill="white", width=16)
+        colar(q, self.bot, bx + aperta * 14, by + aperta * 10, elastico((t - .25) / .5) * (1 + .03 * math.sin(t * 5) - .1 * aperta))
+        # o braço nasce atrás do corpo, cresce de uma vez e fica indo e vindo
+        ini, ponta = 420, 1215
+        chega = elastico((t - .75) / .6)
+        volta = 1 - aperta if t > self.t["toques"][0] - .2 else 1
+        comp = (ponta - ini - 250 * volta - 30 * math.sin(t * 7) * volta) * min(1.12, chega)
+        if chega > .05:
+            b = braco(max(comp, 500 * min(1, chega)))
+            if chega < .5:
+                b = b.resize((max(2, round(b.width * chega * 2)), max(2, round(b.height * chega * 2))), Image.BILINEAR)
+            q.paste(b, (ini, round(by + 20 - b.height * .545 + 26 * (1 - aperta) * math.sin(t * 7))), b)
+        pulo = abs(math.sin(t * 5)) * 22
+        colar(q, self.m, 310 + 26 * aperta, 690 - pulo, elastico(t / .5), 1 + .05 * aperta + .03 * math.sin(t * 10))
+        return transicao(q, self.ant, t)
+
+
+FALAS_INSCRICAO = {
+    "abertura": "Mas antes, se inscreva no canal! O botão é esse aqui, ó! Aperta, aperta, aperta!",
+    "final": "Gostou da brincadeira? Então se inscreva no Quiz Geleia! É esse botão aqui, ó! Aperta, aperta, aperta! "
+             "Se precisar, chame um adulto para ajudar.",
+}
+
+
+def inscricao(r, qual, tmp, cor_ant):
+    """Cena do pedido de inscrição ("abertura" ou "final"). Devolve (cena, vozes, efeitos), com tempos contados do começo
+    da cena, ou None se o roteiro tiver "inscricao": false. Serve para os outros geradores do canal."""
+    op = r.get("inscricao", {})
+    if op is False:
+        return None
+    v = falar(op.get(qual) or FALAS_INSCRICAO[qual], tmp, r)
+    dur = math.ceil((.35 + len(v) / SR + .6) * FPS) / FPS
+    toques = [1.7 + .75 * k for k in range(99) if 1.7 + .75 * k < dur - .3]
+    efs = [(0, "vum"), (.75, "vum")] + [(t, "boing") for t in toques]
+    return ["inscricao", {"ant": cor_ant}, 0, {"toques": toques}, dur], [(.35, v)], efs
+
+
 class Final:
     def __init__(self, r, t, cor_ant):
         self.t, self.ant = t, cor_ant
@@ -424,6 +525,9 @@ def efeito(nome):
     rng = np.random.default_rng(5)
     if nome == "pop":
         return varre(320, 980, .11) * _env(int(SR * .11), .004, .06) * .5
+    if nome == "boing":
+        t = _t(.32)
+        return np.sin(2 * np.pi * (260 * t + 9 * np.sin(2 * np.pi * 13 * t) / 13 + 190 * t * t)) * np.exp(-t * 9) * .5
     if nome == "vum":
         x = chiado(.5, False, rng)
         return x * np.sin(np.linspace(0, np.pi, len(x))) ** 2 * .5
@@ -488,7 +592,14 @@ def _falar(texto, tmp, r):
 # ------------------------------------------------------------------ montagem
 def cena(args):
     tipo, dados, n, t, dur, arq, crf = args
-    c = Abertura(dados, t) if tipo == "abertura" else Final(dados, t, CORES[(n - 1) % len(CORES)]) if tipo == "final" else Rodada(dados, n, t)
+    if tipo == "abertura":
+        c = Abertura(dados, t)
+    elif tipo == "inscricao":
+        c = Inscricao(dados, t, tuple(dados["ant"]))
+    elif tipo == "final":
+        c = Final(dados, t, tuple(t.get("ant") or CORES[(n - 1) % len(CORES)]))
+    else:
+        c = Rodada(dados, n, t)
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{L}x{A}",
                           "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", str(crf), "-pix_fmt", "yuv420p",
                           "-g", "300", "-threads", "1", str(arq)], stdin=subprocess.PIPE)
@@ -509,6 +620,18 @@ def planejar(r, tmp):
     dur = q(.25 + len(v) / SR + .4)
     cenas.append(["abertura", r["abertura"], 0, {}, dur])
     t0 += dur
+
+    def pedir(qual, cor_ant):
+        nonlocal t0
+        x = inscricao(r, qual, tmp, cor_ant)
+        if x:
+            cenas.append(x[0])
+            vozes.extend((t0 + t, v) for t, v in x[1])
+            efs.extend((t0 + t, e) for t, e in x[2])
+            t0 += x[0][4]
+        return bool(x)
+
+    pedir("abertura", (255, 176, 0))
     for n, rd in enumerate(r["rodadas"], 1):
         T = {"cartas": [], "dcartas": [], "tempo": rd.get("tempo", 6)}
         efs.append((t0, "vum"))
@@ -553,11 +676,12 @@ def planejar(r, tmp):
         marcas.append((t0, " ".join(rd["titulo"])))
         cenas.append(["rodada", rd, n, T, dur])
         t0 += dur
+    pediu = pedir("final", CORES[(len(r["rodadas"]) - 1) % len(CORES)])
     v = falar(r["final"]["fala"], tmp, r)
     vozes.append((t0 + .4, v))
     efs.append((t0, "tcharam"))
     dur = q(max(8, len(v) / SR + 3))
-    cenas.append(["final", r["final"], len(r["rodadas"]), {}, dur])
+    cenas.append(["final", r["final"], len(r["rodadas"]), {"ant": AMARELO} if pediu else {}, dur])
     return cenas, vozes, efs, marcas, t0 + dur
 
 
@@ -617,7 +741,7 @@ def renderizar(arq, saida=None):
     voz, ef = np.zeros(n), np.zeros(n)
     for t, x in vozes:
         soma(voz, x, t)
-    sons = {k: efeito(k) for k in ("pop", "vum", "tique", "tique3", "tcharam")}
+    sons = {k: efeito(k) for k in ("pop", "vum", "boing", "tique", "tique3", "tcharam")}
     for t, k in efs:
         soma(ef, sons[k], t)
     # a música abaixa quando alguém fala

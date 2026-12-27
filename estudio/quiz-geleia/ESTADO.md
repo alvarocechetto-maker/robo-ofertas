@@ -13,6 +13,10 @@
 3. Push na main: o workflow Estudio narra, monta e salva em `saida/`.
 4. Conferir quadros e som, publicar pela função `yt-upload` com `publish_at`.
 
+Pedido de inscrição (regra do dono, 27/12): todo quiz pede inscrição com voz na abertura e no final, com a Geleia apontando de forma exagerada
+para o botão. O gerador já faz isso sozinho (cena `inscricao`), então a fala final do roteiro não repete o pedido. Outro gerador do canal usa
+`quiz_escolha.inscricao(...)` e a classe `Inscricao`. `roteiros/amostra-inscricao.json` é só teste: nunca publicar.
+
 Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 
 ## Situação em 26/12/2026 (noite)

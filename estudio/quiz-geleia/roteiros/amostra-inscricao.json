@@ -1,0 +1,49 @@
+{
+ "modelo": "quiz-escolha",
+ "status": "novo",
+ "titulo": "AMOSTRA: pedido de inscrição (não publicar)",
+ "descricao": "",
+ "tags": [],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": "QUAL VOCÊ ESCOLHE?",
+  "fala": "Oi! Eu sou a Geleia! São vinte rodadas, e você só pode escolher um de cada. Vamos brincar?",
+  "cartas": [
+   "bicho-1",
+   "bicho-2",
+   "bicho-3"
+  ]
+ },
+ "rodadas": [
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BELICHE"
+   ],
+   "fala": "Escolha seu beliche!",
+   "cartas": [
+    [
+     "beliche-1",
+     "MORANGO"
+    ],
+    [
+     "beliche-2",
+     "BALEIA"
+    ],
+    [
+     "beliche-3",
+     "FOGUETE"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Eu dormiria no foguete!"
+  }
+ ],
+ "final": {
+  "titulo": "VOCÊ CONSEGUIU!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Você conseguiu! Volte para brincar de novo. Tchau!"
+ }
+}
