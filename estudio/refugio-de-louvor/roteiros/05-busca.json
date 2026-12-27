@@ -1,0 +1,18 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "candidatos",
+ "categorias_de": [
+  "File:Dore adultress.jpg",
+  "File:JesusFeedingMultitude.jpg",
+  "File:Jesus walks on the sea.jpg"
+ ],
+ "gravuras": {
+  "magos": "Dore magi star",
+  "cana": "Dore Cana wedding",
+  "pedro-nega": "Dore Peter denies",
+  "ressurreicao": "Dore resurrection",
+  "joao-batista": "Dore John the Baptist",
+  "peixes": "Dore draught fishes",
+  "judas": "Dore Judas"
+ }
+}

@@ -78,7 +78,7 @@ def _vizinhos(titulo, dest, nome):
 
 
 def gravuras(arq):
-    arq = Path(arq)
+    arq = Path(arq).resolve()
     r = json.loads(arq.read_text(encoding="utf-8"))
     pasta = arq.parent.parent / "gravuras"
     (pasta / "_folhas").mkdir(parents=True, exist_ok=True)
@@ -111,6 +111,19 @@ def gravuras(arq):
         (pasta / "_folhas" / f"{arq.stem}.txt").write_text("\n".join(lista), encoding="utf-8")
     if r.get("vizinhos_de"):  # todas as gravuras numeradas das categorias desse arquivo
         _vizinhos(r["vizinhos_de"], pasta / "_folhas", arq.stem)
+    if r.get("categorias_de"):  # só nomes: arquivos das categorias de Doré em que estes arquivos estão
+        lin, vistas = [], set()
+        for t in r["categorias_de"]:
+            pg = _get(API, params={"action": "query", "format": "json", "prop": "categories", "cllimit": 50, "titles": t}).json()["query"]["pages"]
+            time.sleep(5)
+            for c in [c["title"] for x in pg.values() for c in x.get("categories", [])]:
+                if c in vistas or not ("Dor" in c or "ible" in c):
+                    continue
+                vistas.add(c)
+                j = _get(API, params={"action": "query", "format": "json", "list": "categorymembers", "cmtitle": c, "cmlimit": 500}).json()
+                lin += ["# " + c] + [m["title"] for m in j["query"]["categorymembers"]]
+                time.sleep(5)
+        (pasta / "_folhas" / f"{arq.stem}-categorias.txt").write_text("\n".join(lin), encoding="utf-8")
     fontes = pasta / "FONTES.txt"
     ja = fontes.read_text(encoding="utf-8") if fontes.exists() else ""
     for nome, tit in r.get("baixar", {}).items():
@@ -325,7 +338,7 @@ def renderizar(arq):
     import escolha
     import numpy as np
     import render_short as R
-    arq = Path(arq)
+    arq = Path(arq).resolve()
     r = json.loads(arq.read_text(encoding="utf-8"))
     canal, slug = arq.parent.parent, arq.stem
     tmp, saida = canal / "_tmp" / slug, canal / "saida"
