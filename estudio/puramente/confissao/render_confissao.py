@@ -13,11 +13,15 @@ Roteiro JSON:
     ["*INSCREVA-SE*", "e comece hoje."]                            <- última tela = um único pedido
   ]
 }
+A linha *INSCREVA-SE* vira sozinha o botão padrão do YouTube, animado (estudio/botao_inscricao.py).
 Marcação: *palavra* = dourado; _palavra_ = vermelho. Cada tela dura 3 a 5 s conforme o nº de palavras (até 4,5 s nas primeiras).
 Precisa só de Python 3 + Pillow + ffmpeg. Não gasta crédito (sem ElevenLabs, sem clipes).
 """
-import json, os, re, subprocess, sys
+import json, os, re, shutil, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+import botao_inscricao as B
 
 W, H = 1080, 1920
 GOLD, WHITE, RED = (212, 175, 55), (245, 245, 245), (225, 45, 45)
@@ -89,6 +93,22 @@ def desenha(linhas, gancho, base):
     return im
 
 
+def pede(linhas):
+    return any("inscrev" in l.lower() for l in linhas)
+
+
+def final_com_botao(linhas, base, dd, pasta):
+    """Última tela em quadros: a linha INSCREVA-SE vira o botão, e o resto do texto fica logo abaixo."""
+    os.makedirs(pasta, exist_ok=True)
+    resto = [l for l in linhas if "inscrev" not in l.lower()]
+    im = desenha(["", ""] + resto, False, base)
+    y = (H - 78 * 1.4 * (len(resto) + 2)) / 2 - 40 + 78 * .7
+    for n in range(round(dd * 30)):
+        q = im.copy()
+        B.colar(q, W / 2, y, n / 30 - .2, 720)
+        q.save(os.path.join(pasta, f"{n:04d}.jpg"), quality=95)
+
+
 def duracao(linhas, i):
     palavras = len(re.sub(r"[*_]", "", " ".join(linhas)).split())
     d = max(3.0, min(5.0, 1.4 + palavras / 3.2))
@@ -111,6 +131,14 @@ def main(caminho):
         if i == 0:
             Image.open(p).convert("RGB").save(os.path.join(saida, f"{slug}_capa.jpg"), quality=90)
         dd = round(duracao(linhas, i), 2)
+        if i == len(telas) - 1 and pede(linhas):
+            dd = max(dd, 3.6)  # tempo para o clique e o sininho
+            final_com_botao(linhas, base, dd, os.path.join(tmp, "fim"))
+            p = os.path.join(tmp, "fim", "%04d.jpg")
+            entradas += ["-framerate", "30", "-i", p]
+            durs.append(dd)
+            filt += f"[{i}:v]fade=in:st=0:d=0.3,fade=out:st={dd - 0.3}:d=0.3,format=yuv420p[v{i}];"
+            continue
         durs.append(dd)
         entradas += ["-loop", "1", "-t", str(dd), "-framerate", "30", "-i", p]
         fin = "" if i == 0 else "fade=in:st=0:d=0.3,"  # 1ª tela aparece já no 1º quadro
@@ -124,9 +152,7 @@ def main(caminho):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-f", "lavfi", "-t", str(total), "-i", som,
                     "-filter_complex", filt, "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "28", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", mp4], check=True)
-    for f in os.listdir(tmp):
-        os.remove(os.path.join(tmp, f))
-    os.rmdir(tmp)
+    shutil.rmtree(tmp)
     print(f"{mp4}  {total:.1f}s  telas={n}  duracoes={durs}")
 
 

@@ -111,6 +111,24 @@ def video(clipes, total, p, tmp):
                 f"[a][b]blend=all_expr='A*(1-N/{tr})+B*(N/{tr})',format=yuv420p[v]", "-map", "[v]", "-r", FPS, *x, o)
             trans[(a, b)] = o
         lista.append(trans[(a, b)])
+    if p.get("inscricao", True):  # botão SUBSCRIBE no canto, na 1ª tomada e depois a cada ~30 min (dono, 27/12/2026)
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        import botao_inscricao as B
+        bot, larg = Path(tmp, "bot.mov"), 520
+        B.video(bot, larg, 5, p.get("idioma_botao", "en"))
+        q = B.quadro(0, larg)
+        pos, prox, t, com = [], 0, 0.0, {}
+        for k, i in enumerate(seq):
+            if t >= prox and corpo[i][1] >= 9:
+                pos.append((2 * k, i)); prox = t + 1800
+            t += corpo[i][1] + TR
+        for k, i in pos:
+            if i not in com:
+                com[i] = Path(tmp, f"b{i}.mp4")
+                run("ffmpeg", "-nostdin", "-y", "-v", "error", "-i", corpo[i][0], "-itsoffset", "3", "-i", bot, "-filter_complex",
+                    f"[0:v][1:v]overlay=60-{q.width - larg}/2+20:H-h-10:eof_action=pass,format=yuv420p[v]", "-map", "[v]", "-r", FPS, *x, com[i])
+            lista[k] = com[i]
+        print(f"botao de inscricao em {len(pos)} pontos", flush=True)
     Path(tmp, "l.txt").write_text("".join(f"file '{f}'\n" for f in lista))
     print(f"video: {len(seq)} tomadas, {len(trans)} transicoes diferentes", flush=True)
     return Path(tmp, "l.txt")

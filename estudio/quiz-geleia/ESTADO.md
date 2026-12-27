@@ -2,6 +2,10 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Automático na abertura e no final (quiz_escolha.py e quiz_sombra.py): a Geleia aperta o botão vermelho e, no último toque, ele vira INSCRITO com sininho.
+
 ## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
 Números: canal novo; 1º quiz no ar desde 27/12 10:00. Ainda não há o que medir.
 1. PADRÃO: ainda não existe. Até haver dado, seguir o formato pedido pelo dono ("Escolha seu...", 3 cartas).

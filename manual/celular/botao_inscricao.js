@@ -1,0 +1,11 @@
+// Botao padrao do YouTube em todos os canais (dono, 27/12/2026): vermelho, clique, INSCRITO e sininho.
+// No HTML do video: <script src="botao_inscricao.js"></script> antes do script das cenas. Copie este arquivo para a pasta do render.
+// Na cena do pedido: h += btnInscricao(t, at(6)+.3, 775)   -> t = tempo, inicio do botao, centro em y. Precisa de ~2,4 s de cena.
+function btnInscricao(t,t0,cy,w=720){const u=t-t0;if(u<0)return'';const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>{x=cl(x);return x*x*(3-2*x)};
+ const feito=u>=1.15,perto=Math.min(Math.abs(u-1.15),Math.abs(u-1.8)),z=(u<.3?ez(u/.25)*(u<.22?1.06:1.03):1)*(1-.07*Math.max(0,1-perto/.12));
+ const ang=u>=1.8?24*Math.sin((u-1.8)*26)*Math.exp(-(u-1.8)*3):0,p=ez((u-.5)/.5),q=ez((u-1.3)/.4),L=(a,b,k)=>a+(b-a)*k;
+ const mx=L(L(560,470,p),500,q),my=L(190,78,p),mk=.95*(1-.12*Math.max(0,1-perto/.12)),bell=u>=1.8?'#0f0f0f':'#606060';
+ const sino=`<g transform="translate(500 66) rotate(${ang} 0 -30)" fill="${bell}"><circle cx="0" cy="-32" r="5"/><path d="M-30 20L-23 9L-22-8A22 22 0 0 1 22-8L23 9L30 20Z"/><path d="M-10 23A10 10 0 0 0 10 23Z"/></g>`;
+ const d='<rect x="-9" y="0" width="18" height="72" rx="9"/><rect x="9" y="32" width="16" height="42" rx="8"/><rect x="25" y="37" width="15" height="39" rx="7"/><rect x="40" y="43" width="13" height="35" rx="6"/><rect x="-11" y="52" width="64" height="50" rx="17"/><path d="M-23 54L-2 82" stroke-width="16" stroke-linecap="round"/>';
+ const mao=u>.5&&u<2.4?`<g transform="translate(${mx} ${my}) scale(${mk})"><g fill="#0f0f0f" stroke="#0f0f0f" stroke-width="9">${d.replace('stroke-width="16"','stroke-width="25"')}</g><g fill="#fff"><g stroke="none">${d}</g><path d="M-23 54L-2 82" stroke="#fff" stroke-width="16" stroke-linecap="round"/></g></g>`:'';
+ return `<svg viewBox="0 0 620 132" style="position:absolute;overflow:visible;z-index:30;left:${540-w/2}px;top:${cy-w*132/1240}px;width:${w}px"><g transform="translate(310 66) scale(${z}) translate(-310 -66)"><rect x="0" y="12" width="620" height="132" rx="66" fill="#0005"/><rect width="620" height="132" rx="66" fill="${feito?'#f2f2f2':'#ff0000'}"/><text x="${feito?258:310}" y="88" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="${feito?62:64}" fill="${feito?'#0f0f0f':'#fff'}">${feito?'INSCRITO':'INSCREVER-SE'}</text>${feito?sino:''}</g>${mao}</svg>`}

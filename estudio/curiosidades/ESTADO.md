@@ -2,6 +2,11 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Automático no YouTube, inclusive no quiz (render_short.py e escolha.py). TikTok continua com SEGUIR.
+- E SE ou animação feita por fora: usar estudio/botao_inscricao.py ou estudio/botao-inscricao/botao_pt.mov.
+
 ## AJUSTES DA SEMANA (22/12) — as tarefas de produção seguem esta seção ACIMA das próprias instruções (abaixo só das REGRAS DO DONO)
 1. MANTER 1 SHORT POR DIA, SÓ CURIOSIDADE (o E SE, quando houver, ocupa a vaga do dia). Teste de 16 a 22/12 APROVADO.
    Dado: 6 Shorts sozinhos no dia (16–21/12) = média de 1.110 views (Saara 1.218, lagarta 1.173, golfinho 1.115, gorilas 1.101, tubarão 1.058, raios 1.004). Com 2 vídeos no mesmo dia (13–15/12), os Shorts de curiosidade fizeram 322, 352 e 227.

@@ -2,6 +2,13 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Short com voz: automático quando o cta do YouTube pede inscrição (render_short.py). A fala final precisa durar uns 2,5 s.
+- Confissão: a linha "*INSCREVA-SE*" da última tela vira o botão sozinha.
+- Vídeo longo (CapCut): entregar junto estudio/botao-inscricao/botao_pt.mov (fundo transparente), para usar no pedido.
+- TikTok continua com SIGA O PERFIL, sem este botão.
+
 ## LEGENDA E CENAS (26/12, aprovado pelo dono: "Corrigir só nos Shorts novos") — vale para todo Short NOVO com voz; vence os "6 a 8 clipes" dos AJUSTES DA SEMANA
 Não refazer os já programados nem os 4 do teste abaixo. O formato confissão não muda.
 1. UM CLIPE PARA CADA FRASE, na mesma ordem: "clipes" tem exatamente o mesmo número de itens que "frases" (a chamada final conta). Cada cena mostra o que aquela frase diz ("Você acorda e já pega a tela" = mão pegando o celular na cama). Antes os clipes eram repartidos por tempo igual e a imagem trocava no meio da fala. Com números diferentes, o render avisa "AVISO: X clipes para Y frases" e volta ao jeito antigo: corrigir o roteiro antes de enviar.

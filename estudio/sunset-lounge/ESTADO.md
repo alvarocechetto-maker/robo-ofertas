@@ -2,6 +2,12 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Em INGLÊS (SUBSCRIBE), porque 80% do público é de fora.
+- Mix longo: automático no canto de baixo, na 1ª tomada e depois a cada ~30 min (mix_longo.py; "inscricao": false desliga).
+- Shorts e mixes montados por fora (CapCut ou outra conversa): usar estudio/botao-inscricao/botao_en.mov nos últimos 4 s do Short, ou entre 3 e 8 s do mix.
+
 ## AJUSTES DA SEMANA (22/12) — quem produzir (pessoa ou tarefa) segue isto ACIMA das outras instruções
 Base: Analytics de 14 a 19/12 (6 dias): 312 views, 3.086 min (51 h), contra 212 views e 967 min de 08 a 13/12. Ainda é amostra pequena.
 

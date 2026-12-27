@@ -414,9 +414,12 @@ def small(d, s, y, col=GOLD, size=38):
 
 
 def botao(d, txt, y, age):
-    """Botão vermelho de inscrição: entra crescendo, leva um "clique" e vira cinza com "INSCRITO"."""
+    """Botão do pedido final. Inscrição no YouTube usa estudio/botao_inscricao.py; os outros (SEGUIR): entra crescendo, leva um "clique" e vira cinza com "INSCRITO"."""
     if age < 0:
         return
+    if txt["texto"].upper().startswith("INSCREV"):  # YouTube: botão padrão de todos os canais, com sininho
+        import botao_inscricao
+        return botao_inscricao.colar(d._image, W / 2, y + 66, age)
     clicou = age >= 1.4
     esc = min(1, age / 0.25) * (0.9 if 1.2 <= age < 1.4 else 1)
     label = txt["feito"] if clicou and txt.get("feito") else txt["texto"]
@@ -681,6 +684,8 @@ def renderizar(arq):
     versoes = {"": cta.get("youtube"), "_tiktok": cta.get("tiktok") or cta.get("youtube")}
     for suf, txt in versoes.items():
         bt = (cta.get("botao") or {}).get("tiktok" if suf else "youtube")
+        if not bt and not suf and "inscrev" in (txt or "").lower():
+            bt = "INSCREVER-SE"  # pedido de inscrição no YouTube sempre leva o botão (dono, 27/12/2026)
         cc = {"texto": txt, "sub": cta.get("sub"),
               "botao": {"texto": bt, "feito": "SEGUINDO" if suf else "INSCRITO"} if bt else None} if txt else None
         mudo = tmp / f"v{suf}.mp4"

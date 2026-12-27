@@ -1,6 +1,6 @@
 # Regras gerais de todos os canais
 
-Versão 6 do prompt master (27/12/2026; inclui as mudanças das versões 4, de 20/12, e 5, de 27/12). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
+Versão 7 do prompt master (27/12/2026; inclui as mudanças das versões 4, de 20/12, 5 e 6, de 27/12). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
 Ordem de prioridade: REGRAS DO DONO do canal > AJUSTES DA SEMANA / ORDEM DO ADMINISTRADOR GERAL do canal > este arquivo > instruções da tarefa.
 
 ## REGRA DO DONO (18/12/2026), vale para TODOS os canais. Não remover nem enfraquecer na revisão de domingo
@@ -15,6 +15,13 @@ CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento
    - Fé e reflexão (PuraMente, Refúgio de Louvor, Paz Diária): uma frase forte que contraria o esperado, sem sensacionalismo nem medo.
    - Música e relaxamento (Noite Serena, Sunset Lounge): sem choque; capa que para o dedo pelo contraste e pela beleza da cena. O vídeo é a cena da capa.
 5. Limites: sem sangue, nojo gratuito ou imagem imprópria, e sem prometer mais que a fonte. O YouTube pune capa enganosa (mais saídas logo no início e risco de política).
+
+## REGRA DO DONO (27/12/2026), vale para TODOS os canais do YouTube: BOTÃO DE INSCRIÇÃO PADRÃO
+Todo vídeo novo do YouTube mostra o pedido de inscrição típico, nas cores tradicionais: botão vermelho com letra branca, clique, "INSCRITO" e sininho.
+- Um desenho só para todos: estudio/botao_inscricao.py. Prontos com fundo transparente, para CapCut: estudio/botao-inscricao/botao_pt.mov e botao_en.mov (canal de público estrangeiro).
+- Precisa de uns 2,5 s na tela, visível inteiro e longe dos botões do Shorts. Não usar o logotipo do YouTube.
+- TikTok e Instagram não levam este botão: lá o pedido é "SEGUIR".
+- Canal pausado: vale quando voltar. Vídeo já publicado ou programado não é refeito por causa disso.
 
 ## Prioridade nº 1 agora: inscritos
 - Meta de cada canal: inscritos por 1.000 views engajadas. Repita o que os 3 vídeos que mais converteram têm em comum.

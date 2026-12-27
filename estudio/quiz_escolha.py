@@ -365,7 +365,8 @@ class Inscricao:
         self.base = fundo(AMARELO)
         self.tit = letreiro([("SE INSCREVA", "white"), ("NO CANAL!", (255, 120, 180))], 1800, 170)
         self.m = geleia_sem_braco(540)
-        self.bot = botao("INSCREVER-SE", (235, 20, 40))
+        import botao_inscricao as B  # botão padrão do YouTube: vermelho até o último toque, depois INSCRITO com sininho
+        self.bot, self.feito = B.quadro(.45, 760), B.quadro(9, 760)
 
     def quadro(self, t):
         q = self.base.copy()
@@ -379,7 +380,7 @@ class Inscricao:
                 a = k * math.pi / 10
                 x, y = math.cos(a), math.sin(a)
                 d.line((bx + x * 370, by + y * 175, bx + x * (400 + 70 * aperta), by + y * (205 + 90 * aperta)), fill="white", width=16)
-        colar(q, self.bot, bx + aperta * 14, by + aperta * 10, elastico((t - .25) / .5) * (1 + .03 * math.sin(t * 5) - .1 * aperta))
+        colar(q, self.feito if self.t["toques"] and t >= self.t["toques"][-1] else self.bot, bx + aperta * 14, by + aperta * 10, elastico((t - .25) / .5) * (1 + .03 * math.sin(t * 5) - .1 * aperta))
         # o braço nasce atrás do corpo, cresce de uma vez e fica indo e vindo
         ini, ponta = 420, 1215
         chega = elastico((t - .75) / .6)

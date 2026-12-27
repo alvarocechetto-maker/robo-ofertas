@@ -150,6 +150,13 @@ function barco(x,y,r,t,mood,k,drv,motor=true){at(x,y,()=>{if(motor){box(-284,-72
 // Tonelada ergue o caminhao acima da cabeca; o bau mostra "INSCREVA-SE NO CANAL!".
 // Uso: na ultima cena, chame fimInscricao(u) (u = tempo desde o inicio da cena, ~3 s).
 // Usa a paleta atual (PAL/BGX) do episodio. Legenda de cima: "Jogue grátis!" / "Link no perfil".
+// Botao padrao do YouTube em todos os canais (dono, 27/12/2026): vermelho, clique, INSCRITO e sininho. u = tempo desde que apareceu.
+function sinoI(x,y,k,cor,a){at(x,y,()=>{c.fillStyle=cor;c.beginPath();c.arc(0,-26,4.5,0,7);c.fill();c.beginPath();c.moveTo(-26,14);c.lineTo(-19,4);c.lineTo(-18,-8);c.arc(0,-8,18,Math.PI,0);c.lineTo(19,4);c.lineTo(26,14);c.closePath();c.fill();c.beginPath();c.arc(0,17,8,0,Math.PI);c.fill()},k,a)}
+function maoI(x,y,k){at(x,y,()=>{for(const [cor,g] of [['#0f0f0f',4],['#fff',0]]){c.fillStyle=cor;for(const [X0,Y0,X1,Y1,r] of [[-9,0,9,70,9],[9,32,25,72,8],[25,37,40,74,7],[40,43,53,76,6],[-11,52,53,102,17]]){c.beginPath();c.roundRect(X0-g,Y0-g,X1-X0+2*g,Y1-Y0+2*g,r+g);c.fill()}c.strokeStyle=cor;c.lineCap='round';c.lineWidth=16+2*g;c.beginPath();c.moveTo(-23,54);c.lineTo(-2,82);c.stroke()}},k)}
+function botaoInscricao(x,y,k,u){if(u<0)return;const feito=u>=1.15,perto=Math.min(Math.abs(u-1.15),Math.abs(u-1.8)),z=pop(u/.3)*(1-.07*Math.max(0,1-perto/.12));
+ at(x,y,()=>{c.fillStyle='rgba(0,0,0,.28)';c.beginPath();c.roundRect(-155,-27,310,66,33);c.fill();c.fillStyle=feito?'#f2f2f2':'#ff0000';c.beginPath();c.roundRect(-155,-33,310,66,33);c.fill();
+  if(feito){txt('INSCRITO',-24,11,30,'#0f0f0f',null);sinoI(88,1,.72,u>=1.8?'#0f0f0f':'#606060',u>=1.8?.42*S((u-1.8)*26)*Math.exp(-(u-1.8)*3):0)}else txt('INSCREVER-SE',0,11,31,'#fff',null);},k*z);
+ if(u>.5&&u<2.4){const p=ez((u-.5)/.5),q=ez((u-1.3)/.4);maoI(x+k*(lerp(lerp(125,80,p),90,q)),y+k*lerp(70,8,p),.52*k*(1-.12*Math.max(0,1-perto/.12)))}}
 function fimInscricao(u,leg=['Jogue grátis!','Link no perfil']){
  c.save();sky(u*30);const GY=860;c.fillStyle='#3b3f58';c.fillRect(-50,GY,W+100,H);c.fillStyle='#ffd43b';for(let x=-40;x<W+60;x+=90)c.fillRect(x-((u*40)%90),GY+40,50,8);
  const up=ez(u/.7),k=.9,hx=W/2,hy=GY+18,shake=u<.7?S(u*60)*2:0;
@@ -157,4 +164,4 @@ function fimInscricao(u,leg=['Jogue grátis!','Link no perfil']){
  hero(hx,hy,k,{m:u<1.1?'forca':'feliz',lh:[-112,lerp(-200,-236,up)],rh:[112,lerp(-200,-236,up)],lb:-1,rb:1,flex:1,strain:u<1.1?.8:0,st:50},u);
  INSC=true;truck(hx+shake,ty,rot,0,u,true,.84,0,true);INSC=false;
  if(u>.7)for(let i=0;i<6;i++){const t=-2.6+i*.3,rr=250+S(u*20+i)*6;line([[hx+C(t)*rr,ty-90+S(t)*rr*.6],[hx+C(t)*(rr+28),ty-90+S(t)*(rr+28)*.6]],6,'#fff')}
- c.restore();cap(leg,pop(u/.4))}
+ c.restore();cap(leg,pop(u/.4));botaoInscricao(W/2,268,1.12,u-.45)}

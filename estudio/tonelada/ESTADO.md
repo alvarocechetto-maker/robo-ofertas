@@ -2,6 +2,10 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Automático em fimInscricao(u) (base.js). A última cena precisa de 3 s ou mais: o botão entra em 0,45 s e termina em 2,85 s.
+
 Canal YouTube: Tonelada (@otoneladaoficial, ID UC76acTQm8KRsL-spcVwTLnw). Era o Capy Tico até 16/12/2026. Os 2 vídeos antigos estão privados: não mexer.
 Conversa principal do canal (a partir de 17/12/2026, a pedido do dono): "Tonelada: administrador sênior do canal".
 Jogo: https://tonelada-jogo.vercel.app (link no perfil).

@@ -5,6 +5,12 @@ from pathlib import Path
 import cairo, numpy as np
 A=Path(__file__).resolve().parent; sys.path.insert(0,str(A))
 from kit import *; import cenas
+sys.path.insert(0,str(A.parent/"estudio")); import botao_inscricao
+def inscrever(c,cx,cy,idade,larg=520):
+    """botão padrão do YouTube (dono, 27/12/2026)"""
+    if idade<0: return
+    a=np.array(botao_inscricao.quadro(idade,larg)).astype(np.uint16);al=a[...,3:];b=np.dstack([a[...,2::-1]*al//255,al]).astype(np.uint8).copy()
+    h,w=b.shape[:2];s=cairo.ImageSurface.create_for_data(b,cairo.FORMAT_ARGB32,w,h);c.set_source_surface(s,cx-w/2,cy-h/2);c.paint()
 def musica(wav,dur,sem):
     sr=44100;n=int(sr*dur);t=np.arange(n)/sr;o=np.zeros(n);rng=np.random.default_rng(sem)
     f=lambda m:440*2**((m-69)/12)
@@ -48,7 +54,9 @@ def quadro(c,r,S,t,fundo):
         c.pop_group_to_source();c.paint_with_alpha(p)
     if tipo=="fim":
         ls=["COMENTA","AÍ EMBAIXO"] if "me conta" in r["cenas"][-1][2] else ["SALVA ESSE","VÍDEO"]; p=.85+.15*ease(lt,0,.3)
+        if "inscre" in r["cenas"][-1][2].lower(): ls=["SE INSCREVE","NO CANAL"]
         txt(c,ls[0],540,300,100*p,BR,"c");txt(c,ls[1],540,425,124*p,AM,"c"); txt(c,"Manual do Dia a Dia",540,505,44,BR,"c","Poppins Medium")
+        inscrever(c,540,610,lt-.3)
     for ch in s["leg"]:
         if ch["a"]<=t<ch["b"]:
             tx=ch["t"]; w=larg(c,tx,52,"Poppins SemiBold")+60; rr(c,540-w/2,1440,w,92,26,(0,0,0,.45)); txt(c,tx,540,1504,52,BR,"c","Poppins SemiBold")

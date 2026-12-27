@@ -51,6 +51,10 @@ Roteiro em roteiros/AAAA-MM-DD-slug.json ("modelo": "quiz-biblia", "status": "no
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Automático no final de todo quiz (render_short.py e botao_inscricao.py, já copiados para o ramo claude/project-thread-xgpqqe).
+
 YouTube @refugiodelouvormusic · ID UCN-AJM1BwbSZKjK5TpFeW4A · Windsor (connector youtube) conta 202829.
 
 ## AJUSTES DA SEMANA (16/12)

@@ -2,6 +2,11 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
+Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
+- Estilo celular: na cena do pedido, incluir manual/celular/botao_inscricao.js no HTML e usar btnInscricao(t, início, y), no lugar do botão antigo desenhado à mão. Copiar o .js para a pasta do render.
+- Faça você mesmo: automático na cena "fim" (manual/render.py). A última fala passa a pedir inscrição, com o motivo ("Se inscreve: todo dia uma dica dessas"), no lugar de "salva esse vídeo".
+
 Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fazer e por quê).
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.
 Diário do administrador: `estudio/manual/ADMIN.md`.
@@ -22,7 +27,7 @@ TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra s
 Números (28 dias até 24/12): 10 inscritos em 1.790 views engajadas = 5,6 por 1.000; 3 perdidos.
 1. PADRÃO A REPETIR: problema URGENTE que a pessoa digita na busca. Vírus de propaganda: 1.520 views, quase metade vinda da busca, 97% assistido, 4 inscritos. Ar-condicionado não gela: 1.270 views, 3 inscritos. Os dois resolvem uma dor de agora.
 2. O QUE NÃO REPETIR: tema de celular sem dor urgente. Backup do WhatsApp fez 150 views em 2 dias e meio e está bem abaixo da linha de 300 em 48 h definida em 25/12. Quem fecha essa leitura é o Admin sênior em 29/12. Até lá, pauta nova de celular só com termo de busca visto nos nossos vídeos.
-3. TESTE DA VEZ (continua o de 18/12): pedido de inscrição logo depois da entrega, no meio do vídeo. Um Short só não decide: juntar os que têm o pedido no meio (nº 4 de 26/12, nº 3 de 27/12, nº 5 de 28/12 e os seguintes) contra os sem pedido. Prazo passa de 03/01 para 10/01/2027. Quem produz mantém o pedido no meio nos temas de celular e deixa os faça você mesmo SEM ele, para servir de comparação.
+3. TESTE DA VEZ (mudou em 27/12: o dono quer o pedido em todos os vídeos, então acabou a comparação com vídeos sem pedido): MOMENTO do pedido. Tema de celular = botão no meio, logo depois da entrega; faça você mesmo = botão no fim. Avaliar em 24/01/2027 por inscritos por 1.000 views engajadas. O tema também muda entre os dois grupos: serve de pista, não de prova.
 Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 
 ## AJUSTES DA SEMANA (25/12)

@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """Paz Diária - cards de 12 s com "DIA 01 DE 365" (2027) e especiais animados de Natal e Ano Novo.
 Uso: python3 gerar_contagem.py conteudo-2027-01.psv saida [AAAA-MM-DD ...]
+YT=1 na frente do comando = versão do YouTube, com o botão de inscrição no lugar do "Siga"; sem YT = TikTok.
 Linhas: data|passagem|gancho|texto"""
 import sys,os,datetime,math,random,subprocess,tempfile
 A=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(A,'base'))
+sys.path.insert(0,os.path.dirname(A))
 import gerar_paz_diaria as g
+import botao_inscricao as B
+YT=os.environ.get('YT')=='1'
 import numpy as np,cv2
 from PIL import Image,ImageDraw
 W,H,DUR,FPS,CTA=1080,1920,12,30,8.3
@@ -36,9 +40,9 @@ def camadas(dt,ref,txt,esp):
     if esp:p,q=('Deseje Feliz Natal ','a alguém nos comentários') if dt.year==2026 else ('Comente: ','dia 01, eu começo com Deus')
     lg=k.textlength(p,font=f1)+k.textlength(q,font=f1);x=CX-lg/2
     k.text((x,c1),p,font=f1,fill=cor(g.TEXTO));k.text((x+k.textlength(p,font=f1),c1),q,font=f1,fill=cor(g.GOLD))
-    g.centralizado(k,'Siga para receber a palavra de amanhã' if dt.year==2026 else 'Siga e caminhe os 365 dias com a gente',g.fonte(28,sans=True),CX,c1+60,cor(g.MUTED))
+    if not YT:g.centralizado(k,'Siga para receber a palavra de amanhã' if dt.year==2026 else 'Siga e caminhe os 365 dias com a gente',g.fonte(28,sans=True),CX,c1+60,cor(g.MUTED))
     assert c1+100<=1480,(ref,c1);assert t>=110,(ref,t)
-    return base,c
+    return base,c,c1+114
 def estrela(im,x,y,r,a):
     """estrela de quatro pontas com brilho"""
     b=np.zeros((H//4,W//4,3),np.uint8);c=(int(x/4),int(y/4));col=(128*a,212*a,240*a)
@@ -69,7 +73,7 @@ def main():
         ds,ref,gan,txt=l.rstrip('\n').split('|')
         if so and ds not in so:continue
         dt=datetime.date.fromisoformat(ds);esp=ds in('2026-12-25','2027-01-01')
-        base,cta=camadas(dt,ref,txt,esp);dst=os.path.join(saida,ds+'.mp4')
+        base,cta,by=camadas(dt,ref,txt,esp);dst=os.path.join(saida,ds+'.mp4')
         off=(dt.toordinal()//7*16)%50
         au=['-ss',str(off),'-i',MUS];af='volume=1.1,afade=t=in:st=0:d=0.3,afade=t=out:st=10.5:d=1.5'
         enc=['-t',str(DUR),'-c:v','libx264','-pix_fmt','yuv420p','-r','30','-preset','medium','-crf','20','-c:a','aac','-b:a','160k','-movflags','+faststart',dst]
@@ -85,7 +89,11 @@ def main():
                 v=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-','-c:v','libx264','-preset','ultrafast','-crf','10',T+'/b.mp4'],stdin=subprocess.PIPE)
                 for i in range(DUR*FPS):v.stdin.write(cv2.add(cv2.multiply(fundo_especial(dt,i,P),inv,scale=1/255),pre).tobytes())
                 v.stdin.close();v.wait();ent=['-i',T+'/b.mp4']
-            subprocess.run(['ffmpeg','-v','error','-y',*ent,'-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/c.png',*au,'-filter_complex',
-              f'[1:v]format=rgba,fade=t=in:st={CTA}:d=0.7:alpha=1[c];[0:v][c]overlay=0:0,fade=t=out:st={DUR-.8}:d=0.8,format=yuv420p[v];[2:a]{af}[a]','-map','[v]','-map','[a]',*enc],check=True)
+            bot,ov=[],''
+            if YT:
+                B.video(T+'/bt.mov',440,DUR-CTA);q=B.quadro(0,440);bot=['-itsoffset',str(CTA),'-i',T+'/bt.mov']
+                ov=f'[u];[u][3:v]overlay={round(CX-q.width/2)}:{round(by-q.height/2)}:eof_action=pass'
+            subprocess.run(['ffmpeg','-v','error','-y',*ent,'-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/c.png',*au,*bot,'-filter_complex',
+              f'[1:v]format=rgba,fade=t=in:st={CTA}:d=0.7:alpha=1[c];[0:v][c]overlay=0:0{ov},fade=t=out:st={DUR-.8}:d=0.8,format=yuv420p[v];[2:a]{af}[a]','-map','[v]','-map','[a]',*enc],check=True)
         print(ds,ref,flush=True)
 main()
