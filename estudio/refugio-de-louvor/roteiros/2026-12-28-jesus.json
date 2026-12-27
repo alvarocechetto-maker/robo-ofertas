@@ -1,6 +1,6 @@
 {
  "modelo": "quiz-biblia",
- "status": "renderizado",
+ "status": "novo",
  "numero": 2,
  "titulo": "6 perguntas sobre Jesus: você acerta todas? ✝️ Quiz Bíblico 2 #quiz #biblia #jesus",
  "descricao": "Perguntas sobre a vida de Jesus: o primeiro milagre, o batismo, a cruz e a ressurreição.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: João 2:11 · Mateus 3:13 · João 12:14 · Lucas 22:61 · Mateus 27:32 · Marcos 16:9\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
@@ -120,7 +120,8 @@
    "ACERTOU?"
   ],
   "mao": [
-   "comente: ___ de 6"
+   "comente: ___ de 6",
+   "amanhã: animais"
   ],
   "fala": "Quantas você acertou? Comenta o número! Amanhã: animais da Bíblia. Se inscreve para não perder."
  }

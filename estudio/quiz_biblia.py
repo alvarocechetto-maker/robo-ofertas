@@ -346,6 +346,10 @@ def _narrar(R, fr, tmp, r):
     return tmp / "voz.wav", [{"text": "", "start": a, "end": b, "frase": k} for k, (a, b) in enumerate(lim)], lim
 
 
+def _t_nota(ln):
+    return min(.75, .016 * len(ln) + .18)
+
+
 def renderizar(arq):
     import math
     import wave
@@ -371,6 +375,9 @@ def renderizar(arq):
     for i, (a, b) in enumerate(lim):  # tira o silêncio que o TTS deixa no fim e põe a pausa de cada fala
         ws = [x["end"] for x in pal if x["frase"] == i]
         b = min(b, max(ws) + .15) if ws else b
+        if i and i % 2 == 0 and i < len(lim) - 1:  # a nota à mão termina e fica um instante na tela antes de rolar
+            nota = ps[i // 2 - 1].get("nota", [])
+            fr[i]["depois"] = max(.45, .32 + sum(_t_nota(x) + .05 for x in nota) + .75 - (b - a))
         novo.append((t, t + b - a))
         t += b - a + fr[i]["depois"]
     dur = round(novo[-1][1] + .9, 2)
@@ -407,7 +414,7 @@ def renderizar(arq):
             f = _fonte_mao(78 if k == 0 else 66)
             while d0.textlength(ln, font=f) > X1 - X0 - 10:
                 f = _fonte_mao(f.size - 2)
-            tt = min(.9, .02 * len(ln) + .2)
+            tt = _t_nota(ln)
             acoes.append((t0, t0 + tt, "nota", (ln, f, X0 + 6, b["nota"] + 84 * k, d0.textlength(ln, font=f), VERDE if k == 0 else AZUL)))
             risco.append((t0, t0 + tt, .7))
             t0 += tt + .05

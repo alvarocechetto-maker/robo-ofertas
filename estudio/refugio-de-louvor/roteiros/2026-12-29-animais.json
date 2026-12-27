@@ -1,6 +1,6 @@
 {
  "modelo": "quiz-biblia",
- "status": "renderizado",
+ "status": "novo",
  "numero": 3,
  "titulo": "Quem lê a Bíblia acerta os 6 animais? 🦁 Quiz Bíblico 3 #quiz #biblia #shorts",
  "descricao": "Os animais da Bíblia: a pomba de Noé, o leão de Sansão, os corvos de Elias e as ursas de Eliseu.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n📖 Todo dia tem um quiz da Bíblia aqui. Inscreva-se: https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Gênesis 8:11 · Juízes 14:5-6 · 1 Reis 17:6 · Mateus 3:4 · Mateus 17:27 · 2 Reis 2:24\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
@@ -128,7 +128,8 @@
    "ACERTOU?"
   ],
   "mao": [
-   "comente: ___ de 6"
+   "comente: ___ de 6",
+   "amanhã: versículos"
   ],
   "fala": "Quantas você acertou? Comenta o número! Amanhã tem complete o versículo. Se inscreve para não perder."
  }
