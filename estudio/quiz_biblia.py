@@ -16,7 +16,7 @@ API = "https://commons.wikimedia.org/w/api.php"
 
 
 def _get(url, **k):
-    for n in range(8):
+    for n in range(5):
         r = requests.get(url, headers=UA, timeout=60, **k)
         if r.status_code != 429:
             r.raise_for_status()
@@ -125,17 +125,32 @@ def gravuras(arq):
                 time.sleep(5)
         (pasta / "_folhas" / f"{arq.stem}-categorias.txt").write_text("\n".join(lin), encoding="utf-8")
     fontes = pasta / "FONTES.txt"
-    ja = fontes.read_text(encoding="utf-8") if fontes.exists() else ""
-    for nome, tit in r.get("baixar", {}).items():
-        (t, u, lic), = _info(titulos=[tit])
-        q = pasta / "_t.jpg"
-        q.write_bytes(_get(u).content)
-        Image.open(q).convert("RGB").save(pasta / f"{nome}.jpg", quality=88)
-        ja += f"{nome}.jpg\t{t}\t{lic}\n"
-        time.sleep(.3)
-    if r.get("baixar"):
-        fontes.write_text(ja, encoding="utf-8")
+    faltam = {n: t for n, t in r.get("baixar", {}).items() if not (pasta / f"{n}.jpg").exists()}
+    # o Commons limita muito o arquivo original: pedir sempre uma miniatura de largura padrão menor que ele
+    for larg in (1280, 960, 500):
+        if not faltam:
+            break
+        inf = {t.replace("_", " "): (u, lic) for t, u, lic in _info(titulos=list(faltam.values()), larg=larg)}
+        for nome, tit in list(faltam.items()):
+            u, lic = inf.get(tit.replace("_", " "), ("", ""))
+            if "/thumb/" not in u:
+                continue
+            try:
+                q = pasta / "_t.jpg"
+                q.write_bytes(_get(u).content)
+                Image.open(q).convert("RGB").save(pasta / f"{nome}.jpg", quality=88)
+            except Exception as e:  # noqa
+                print("sem", nome, e)
+                continue
+            with open(fontes, "a", encoding="utf-8") as f:
+                f.write(f"{nome}.jpg\t{tit}\t{lic}\n")
+            del faltam[nome]
+            time.sleep(1.5)
+        time.sleep(3)
     (pasta / "_t.jpg").unlink(missing_ok=True)
+    if faltam:
+        print("FALTARAM", faltam)
+        r["faltaram"] = faltam
     r["status"] = "feito"
     arq.write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
 
