@@ -41,13 +41,13 @@
    "fala": "Preguiça é corrente macia: não dói, só prende."
   },
   {
-   "fala": "Você desliga o alarme e adia o dia inteiro."
+   "fala": "Desliga o alarme e adia o dia inteiro."
   },
   {
    "fala": "E ainda chama isso de cansaço."
   },
   {
-   "fala": "Marco Aurélio: se custa levantar, lembre que você nasceu para agir.",
+   "fala": "Marco Aurélio: se custa levantar, lembre: você nasceu para agir.",
    "rotulo": "— MARCO AURÉLIO"
   },
   {
@@ -55,7 +55,7 @@
    "legenda": "PROVÉRBIOS 6:9"
   },
   {
-   "fala": "Hoje, levante no primeiro toque. Só isso."
+   "fala": "Hoje, levante no primeiro toque."
   },
   {
    "fala": "Próxima prisão: a inveja. Se inscreve pra não perder.",
@@ -73,17 +73,17 @@
  },
  "clipes": [
   "mixkit:38511",
-  "busca:chains",
+  "mixkit:5294",
   "mixkit:4758",
   "mixkit:48357",
-  "mixkit:22066",
-  "busca:bible",
-  "mixkit:4851",
+  "mixkit:26532",
+  "mixkit:48607",
+  "mixkit:721",
   "mixkit:608"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
- "ritmo": "+9%",
+ "status": "novo",
+ "ritmo": "+11%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
  "sincronizar": "cine"
