@@ -20,6 +20,27 @@
           "preco": 13.99
         }
       ]
+    },
+    {
+      "data": "2026-12-27",
+      "post_id": "1512725348585364_122114299659569328",
+      "produtos": [
+        {
+          "nome": "Robô aspirador WAP W90",
+          "url": "https://www.mercadolivre.com.br/p/MLB19731776?pdp_filters=item_id:MLB5980069984",
+          "preco": 339.99
+        },
+        {
+          "nome": "Garrafa térmica Stanley Quick Flip 710ml",
+          "url": "https://www.mercadolivre.com.br/p/MLB24221867?pdp_filters=item_id:MLB5923674106",
+          "preco": 158.0
+        },
+        {
+          "nome": "Kit 3 camisetas masculinas Polo Wear",
+          "url": "https://produto.mercadolivre.com.br/MLB-4422138861",
+          "preco": 119.99
+        }
+      ]
     }
   ]
 }
