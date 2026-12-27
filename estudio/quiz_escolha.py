@@ -9,7 +9,9 @@ Tudo aqui é próprio: música e efeitos sintetizados, cartas em quiz-geleia/car
 Campos do roteiro:
   titulo, descricao, tags, voz, ritmo, tom
   abertura {fala, titulo, cartas:[arquivo x3]}, final {fala, titulo, sub}
-  rodadas [{titulo:["ESCOLHA SEU","BELICHE"], fala, cartas:[[arquivo, nome, fala?] x3], tempo, reacao?}]
+  rodadas [{titulo:["ESCOLHA SEU","BELICHE"], fala, cartas:[[arquivo, nome, fala?] x3], tempo, reacao?,
+            presentes?:[arquivo x3]}]  com "presentes", as cartas aparecem fechadas e só viram depois do tempo
+  crf (padrão 25): suba nos vídeos longos, o arquivo precisa ficar abaixo de 90 MB (limite do GitHub e da yt-upload)
 """
 import asyncio
 import itertools
@@ -202,6 +204,21 @@ def transicao(q, ant, t, dur=.45):
     return Image.composite(q, Image.new("RGB", (L, A), ant), m.resize((L, A)))
 
 
+VIRA = .5  # segundos que a carta leva para virar
+
+
+def brilho(q, cx, cy, p):
+    """Estrelinhas que saem de trás do presente quando ele abre."""
+    d = ImageDraw.Draw(q)
+    for k in range(18):
+        a = k * math.pi / 9 + .2
+        r = 230 + 260 * p + (k % 3) * 30
+        x, y, s = cx + math.cos(a) * r * .85, cy + math.sin(a) * r * 1.1, (26 + k % 3 * 8) * (1 - p)
+        d.polygon([(x + math.cos(j * math.pi / 4) * s * (1 if j % 2 == 0 else .38),
+                    y + math.sin(j * math.pi / 4) * s * (1 if j % 2 == 0 else .38)) for j in range(8)],
+                  fill=(255, 236, 90) if k % 2 else (255, 255, 255))
+
+
 class Rodada:
     def __init__(self, r, n, t):
         self.t, self.n = t, n
@@ -214,6 +231,7 @@ class Rodada:
         self.tit = letreiro([(r["titulo"][0], "white"), (r["titulo"][1], (255, 225, 40))], 1500)
         self.num = bola(n, self.cor, 150)
         self.cartas = [carta(c[0], c[1], i + 1) for i, c in enumerate(r["cartas"])]
+        self.fechadas = [carta(p, "", i + 1) for i, p in enumerate(r.get("presentes", []))]
         self.cheio, self.vazio = trilho(False), trilho(True)
         self.masc = mascote(1, 118)
 
@@ -230,7 +248,20 @@ class Rodada:
                 e = 1.0
             if 0 < fim < .6:
                 dy -= abs(math.sin(fim / .6 * math.pi)) * 34
-            colar(q, c, XS[i] + CARTA[0] / 2, YC + CARTA[1] / 2 + dy, e)
+            cx, cy = XS[i] + CARTA[0] / 2, YC + CARTA[1] / 2 + dy
+            if self.fechadas:
+                v = (t - T["abre"][i]) / VIRA
+                if v < .5:
+                    c = self.fechadas[i]
+                    if T["fim"] - 3 < t < T["abre"][i]:  # o presente treme antes de abrir
+                        cx += math.sin(t * 34 + i * 2) * 5
+                if 0 < v < 1:
+                    larg = max(.04, abs(math.cos(v * math.pi)))
+                    c = c.resize((max(2, round(c.width * larg)), c.height), Image.BILINEAR)
+                    e = 1 + .1 * math.sin(v * math.pi)
+                if 0 < v < 2.2:
+                    brilho(q, cx, cy, v / 2.2)
+            colar(q, c, cx, cy, e)
         x0, y0, x1, y1 = BARRA
         w, h = x1 - x0, y1 - y0
         ap = elastico((t - T["barra"] + .5) / .5)
@@ -252,8 +283,9 @@ class Rodada:
             if 0 < falta <= 3:
                 k = math.ceil(falta)
                 colar(q, contagem(k), 1838, 985, 1 + .35 * max(0, falta - k + 1 - .7) / .3)
-        if fim > 0:
-            confete(q, fim, self.n)
+        festa = t - T["abre"][-1] - VIRA / 2 if self.fechadas else fim
+        if festa > 0:
+            confete(q, festa, self.n)
         return transicao(q, self.ant, t)
 
 
@@ -455,11 +487,11 @@ def _falar(texto, tmp, r):
 
 # ------------------------------------------------------------------ montagem
 def cena(args):
-    tipo, dados, n, t, dur, arq = args
+    tipo, dados, n, t, dur, arq, crf = args
     c = Abertura(dados, t) if tipo == "abertura" else Final(dados, t, CORES[(n - 1) % len(CORES)]) if tipo == "final" else Rodada(dados, n, t)
     p = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{L}x{A}",
-                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", "25", "-pix_fmt", "yuv420p",
-                          "-g", "60", "-threads", "1", str(arq)], stdin=subprocess.PIPE)
+                          "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "fast", "-crf", str(crf), "-pix_fmt", "yuv420p",
+                          "-g", "300", "-threads", "1", str(arq)], stdin=subprocess.PIPE)
     for k in range(round(dur * FPS)):
         p.stdin.write(c.quadro(k / FPS).tobytes())
     p.stdin.close()
@@ -484,12 +516,13 @@ def planejar(r, tmp):
         vozes.append((t0 + .3, v))
         t = .3 + len(v) / SR + .15
         for i, c in enumerate(rd["cartas"]):
-            v = falar(c[2] if len(c) > 2 else f"{('Um', 'Dois', 'Três')[i]}: {c[1].lower()}!", tmp, r)
+            num = ("Um", "Dois", "Três")[i]
+            v = falar(f"{num}!" if rd.get("presentes") else c[2] if len(c) > 2 else f"{num}: {c[1].lower()}!", tmp, r)
             T["cartas"].append(t)
             T["dcartas"].append(len(v) / SR)
             efs.append((t0 + t, "pop"))
             vozes.append((t0 + t + .08, v))
-            t += max(1.0, len(v) / SR + .28)
+            t += max(.75 if rd.get("presentes") else 1.0, len(v) / SR + .28)
         T["barra"] = t + .1
         for k in range(int(T["tempo"] * 2)):
             falta = T["tempo"] - k / 2
@@ -498,12 +531,24 @@ def planejar(r, tmp):
             elif falta == int(falta):
                 efs.append((t0 + T["barra"] + k / 2, "tique3"))
         T["fim"] = T["barra"] + T["tempo"]
-        efs.append((t0 + T["fim"], "tcharam"))
-        dur = T["fim"] + 1.25
+        fala_fim = T["fim"] + .3
+        if rd.get("presentes"):  # abre um por vez e diz o que tem dentro
+            T["abre"], t = [], T["fim"] + .25
+            for c in rd["cartas"]:
+                v = falar(c[2] if len(c) > 2 else f"{c[1].capitalize()}!", tmp, r)
+                T["abre"].append(t)
+                efs += [(t0 + t, "vum"), (t0 + t + VIRA / 2, "pop")]
+                vozes.append((t0 + t + VIRA * .7, v))
+                t += max(1.5, VIRA * .7 + len(v) / SR + .3)
+            efs.append((t0 + T["abre"][-1] + VIRA / 2, "tcharam"))
+            fala_fim = t
+        else:
+            efs.append((t0 + T["fim"], "tcharam"))
+        dur = fala_fim + .95
         if rd.get("reacao"):
             v = falar(rd["reacao"], tmp, r)
-            vozes.append((t0 + T["fim"] + .3, v))
-            dur = max(dur, T["fim"] + .3 + len(v) / SR + .4)
+            vozes.append((t0 + fala_fim, v))
+            dur = max(dur, fala_fim + len(v) / SR + .4)
         dur = q(dur)
         marcas.append((t0, " ".join(rd["titulo"])))
         cenas.append(["rodada", rd, n, T, dur])
@@ -538,22 +583,24 @@ def planejar_capas(r, tmp):
     rodadas, o mínimo possível, para 25%, 50% e 75% caírem com as três cartas prontas na tela."""
     rds = r["rodadas"]
     quarto = [min(3, i * 4 // len(rds)) for i in range(len(rds))]
+    ordem = [sum(q == k for q in quarto[:i]) for i, k in enumerate(quarto)]  # posição da rodada no seu quarto
+    cenas, *_, total = planejar(r, tmp)
+    maximo = min(max(4, len(rds) // 4), 12)
     melhor = None
-    for extra in sorted(itertools.product(range(5), repeat=4), key=sum):
-        resta = list(extra)
+    # só soma os segundos nas durações: rápido mesmo com 50 rodadas
+    for extra in sorted(itertools.product(range(maximo + 1), repeat=4), key=sum):
         novas = []
-        for rd, k in zip(rds, quarto):
-            mais = 1 if resta[k] > 0 else 0
-            resta[k] -= mais
-            novas.append({**rd, "tempo": rd.get("tempo", 6) + mais})
-        plano = planejar({**r, "rodadas": novas}, tmp)
-        folga = folga_capa(plano[0], plano[-1])
+        for c in cenas:
+            mais = c[0] == "rodada" and ordem[c[2] - 1] < extra[quarto[c[2] - 1]]
+            novas.append((c[0], c[1], c[2], {**c[3], "fim": c[3]["fim"] + 1}, c[4] + 1) if mais else c)
+        folga = folga_capa(novas, total + sum(n[4] - c[4] for n, c in zip(novas, cenas)))
         if melhor is None or folga > melhor[0]:
-            melhor = (folga, plano)
+            melhor = (folga, extra)
         if folga >= 1:
             break
     print("folga das capas:", round(melhor[0], 2), "s", flush=True)
-    return melhor[1]
+    return planejar({**r, "rodadas": [{**rd, "tempo": rd.get("tempo", 6) + (o < melhor[1][k])}
+                                      for rd, k, o in zip(rds, quarto, ordem)]}, tmp)
 
 
 def renderizar(arq, saida=None):
@@ -589,7 +636,7 @@ def renderizar(arq, saida=None):
         w.writeframes((mix * 32767).astype(np.int16).tobytes())
 
     with ProcessPoolExecutor(os.cpu_count()) as ex:
-        feitos = list(ex.map(cena, [(*c, tmp / f"c{i:03d}.mp4") for i, c in enumerate(cenas)]))
+        feitos = list(ex.map(cena, [(*c, tmp / f"c{i:03d}.mp4", r.get("crf", 25)) for i, c in enumerate(cenas)]))
     (tmp / "lista.txt").write_text("".join(f"file '{Path(f).resolve()}'\n" for f in feitos))
     final = saida / f"{slug}.mp4"
     sh("ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", 0, "-i", tmp / "lista.txt", "-i", tmp / "som.wav",

@@ -1,0 +1,1228 @@
+{
+ "modelo": "quiz-escolha",
+ "status": "novo",
+ "crf": 27,
+ "titulo": "ESCOLHA SUA MANSÃO, PISCINA E CARRÃO! 50 rodadas com PRESENTE SURPRESA: 1, 2 ou 3?",
+ "descricao": "São 50 rodadas e só pode escolher UM de cada! Mansões, piscinas gigantes, carrões, comidas deliciosas e cozinhas dos sonhos. E tem mais: em 8 rodadas os cartões são presentes fechados. Escolha primeiro e descubra depois o que tem dentro!\n\nOlhe os três cartões, escolha 1, 2 ou 3 antes do tempo acabar e brinque com a família inteira na sala. Não tem resposta certa: vale o que você mais gostar!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Os presentes são de mentirinha, só para brincar. Imagens criadas com ajuda de inteligência artificial.",
+ "tags": [
+  "quiz infantil",
+  "escolha 1 2 ou 3",
+  "escolha seu presente",
+  "presente surpresa",
+  "escolha sua mansão",
+  "escolha sua piscina",
+  "escolha seu carro",
+  "qual você prefere",
+  "o que você prefere",
+  "quiz para crianças",
+  "jogo de escolher",
+  "brincadeira para crianças",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": "50 ESCOLHAS E SURPRESAS!",
+  "fala": "Oi! Eu sou a Geleia! Hoje são cinquenta rodadas, e algumas têm presente surpresa! Você só pode escolher um de cada. Vamos brincar?",
+  "cartas": [
+   "piscina-gigante-1",
+   "esportivo-1",
+   "presente1-1"
+  ]
+ },
+ "rodadas": [
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "MANSÃO"
+   ],
+   "fala": "Escolha sua mansão!",
+   "cartas": [
+    [
+     "mansao-1",
+     "DE VIDRO"
+    ],
+    [
+     "mansao-2",
+     "BRANCA"
+    ],
+    [
+     "mansao-3",
+     "CACHOEIRA"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Eu ia me perder lá dentro!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA"
+   ],
+   "fala": "Escolha sua piscina!",
+   "cartas": [
+    [
+     "piscina-gigante-1",
+     "TOBOGÃ"
+    ],
+    [
+     "piscina-gigante-2",
+     "CACHOEIRA"
+    ],
+    [
+     "piscina-gigante-3",
+     "ILHA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "HAMBÚRGUER"
+   ],
+   "fala": "Escolha seu hambúrguer!",
+   "cartas": [
+    [
+     "hamburguer-1",
+     "TORRE DE QUEIJO"
+    ],
+    [
+     "hamburguer-2",
+     "FRANGO"
+    ],
+    [
+     "hamburguer-3",
+     "ARCO-ÍRIS"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CARRÃO"
+   ],
+   "fala": "Escolha seu carrão!",
+   "cartas": [
+    [
+     "esportivo-1",
+     "DOURADO"
+    ],
+    [
+     "esportivo-2",
+     "AZUL"
+    ],
+    [
+     "esportivo-3",
+     "VERMELHO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Vrum, vrum!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "COZINHA"
+   ],
+   "fala": "Escolha a cozinha dos seus sonhos!",
+   "cartas": [
+    [
+     "cozinha-1",
+     "BRANCA E OURO"
+    ],
+    [
+     "cozinha-2",
+     "ROSA"
+    ],
+    [
+     "cozinha-3",
+     "LUZ AZUL"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Agora é surpresa! Escolha um presente. O que será que tem dentro?",
+   "cartas": [
+    [
+     "s-brinquedo-1",
+     "URSINHO",
+     "No um, um ursinho gigante!"
+    ],
+    [
+     "s-brinquedo-2",
+     "CARRINHO",
+     "No dois, um carrinho!"
+    ],
+    [
+     "s-brinquedo-3",
+     "PIPA",
+     "No três, uma pipa!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "O que você ganhou?",
+   "presentes": [
+    "presente1-1",
+    "presente1-2",
+    "presente1-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "VISTA"
+   ],
+   "fala": "Escolha a vista da sua janela!",
+   "cartas": [
+    [
+     "vista-1",
+     "PRAIA"
+    ],
+    [
+     "vista-2",
+     "MONTANHA"
+    ],
+    [
+     "vista-3",
+     "CIDADE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "BOIA"
+   ],
+   "fala": "Escolha sua boia!",
+   "cartas": [
+    [
+     "boia-1",
+     "FLAMINGO"
+    ],
+    [
+     "boia-2",
+     "PIZZA"
+    ],
+    [
+     "boia-3",
+     "JACARÉ"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "BATATA"
+   ],
+   "fala": "Escolha sua batata!",
+   "cartas": [
+    [
+     "batata-1",
+     "BALDE"
+    ],
+    [
+     "batata-2",
+     "COM QUEIJO"
+    ],
+    [
+     "batata-3",
+     "ESPIRAL"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Hum, me deu fome!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CARRO MONSTRO"
+   ],
+   "fala": "Escolha seu carro monstro!",
+   "cartas": [
+    [
+     "monstro-1",
+     "TUBARÃO"
+    ],
+    [
+     "monstro-2",
+     "FOGO"
+    ],
+    [
+     "monstro-3",
+     "DRAGÃO"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Já foram dez! Você está indo muito bem!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA NA ÁRVORE"
+   ],
+   "fala": "Escolha sua casa na árvore!",
+   "cartas": [
+    [
+     "casa-arvore-1",
+     "ESCORREGADOR"
+    ],
+    [
+     "casa-arvore-2",
+     "PONTES"
+    ],
+    [
+     "casa-arvore-3",
+     "DE VIDRO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Escolha um presente!",
+   "cartas": [
+    [
+     "s-bichinho-1",
+     "CACHORRINHO",
+     "No um, um cachorrinho!"
+    ],
+    [
+     "s-bichinho-2",
+     "GATINHO",
+     "No dois, um gatinho!"
+    ],
+    [
+     "s-bichinho-3",
+     "COELHINHO",
+     "No três, um coelhinho!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Ai, que fofura!",
+   "presentes": [
+    "presente2-1",
+    "presente2-2",
+    "presente2-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "ESCORREGADOR"
+   ],
+   "fala": "Escolha seu escorregador!",
+   "cartas": [
+    [
+     "tobogua-1",
+     "POLVO"
+    ],
+    [
+     "tobogua-2",
+     "VULCÃO"
+    ],
+    [
+     "tobogua-3",
+     "DRAGÃO"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Uau, que coragem!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PANQUECA"
+   ],
+   "fala": "Escolha sua panqueca!",
+   "cartas": [
+    [
+     "panqueca-1",
+     "MORANGO"
+    ],
+    [
+     "panqueca-2",
+     "CHOCOLATE"
+    ],
+    [
+     "panqueca-3",
+     "MEL"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "GELADEIRA"
+   ],
+   "fala": "Escolha sua geladeira!",
+   "cartas": [
+    [
+     "geladeira-1",
+     "FRUTAS"
+    ],
+    [
+     "geladeira-2",
+     "BOLOS"
+    ],
+    [
+     "geladeira-3",
+     "SORVETES"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "LIMUSINE"
+   ],
+   "fala": "Escolha sua limusine!",
+   "cartas": [
+    [
+     "limusine-1",
+     "ROSA"
+    ],
+    [
+     "limusine-2",
+     "COM PISCINA"
+    ],
+    [
+     "limusine-3",
+     "PRETA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Uma piscina no teto!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA NA PRAIA"
+   ],
+   "fala": "Escolha sua casa na praia!",
+   "cartas": [
+    [
+     "casa-praia-1",
+     "NA ÁGUA"
+    ],
+    [
+     "casa-praia-2",
+     "NA AREIA"
+    ],
+    [
+     "casa-praia-3",
+     "FAROL"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Cuidado, tem pegadinha! Escolha um presente!",
+   "cartas": [
+    [
+     "s-engracado-1",
+     "MEIA FEDIDA",
+     "No um, uma meia fedida! Eca!"
+    ],
+    [
+     "s-engracado-2",
+     "TESOURO",
+     "No dois, um tesouro!"
+    ],
+    [
+     "s-engracado-3",
+     "BRÓCOLIS",
+     "No três, um brócolis de óculos!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quem pegou a meia?",
+   "presentes": [
+    "presente3-1",
+    "presente3-2",
+    "presente3-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA"
+   ],
+   "fala": "Escolha sua piscina!",
+   "cartas": [
+    [
+     "piscina-forma-1",
+     "CORAÇÃO"
+    ],
+    [
+     "piscina-forma-2",
+     "ESTRELA"
+    ],
+    [
+     "piscina-forma-3",
+     "FLOR"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "MACARRÃO"
+   ],
+   "fala": "Escolha seu macarrão!",
+   "cartas": [
+    [
+     "macarrao-1",
+     "ALMÔNDEGAS"
+    ],
+    [
+     "macarrao-2",
+     "COM QUEIJO"
+    ],
+    [
+     "macarrao-3",
+     "LASANHA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Já foram vinte!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "MOTO"
+   ],
+   "fala": "Escolha sua moto!",
+   "cartas": [
+    [
+     "moto-1",
+     "VERDE"
+    ],
+    [
+     "moto-2",
+     "DOURADA"
+    ],
+    [
+     "moto-3",
+     "TIGRE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "QUARTO"
+   ],
+   "fala": "Escolha seu quarto!",
+   "cartas": [
+    [
+     "quarto-1",
+     "AQUÁRIO"
+    ],
+    [
+     "quarto-2",
+     "GALÁXIA"
+    ],
+    [
+     "quarto-3",
+     "SELVA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Boa noite, peixinhos!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "COZINHA COM VISTA"
+   ],
+   "fala": "Escolha sua cozinha com vista!",
+   "cartas": [
+    [
+     "cozinha-vista-1",
+     "MAR"
+    ],
+    [
+     "cozinha-vista-2",
+     "JARDIM"
+    ],
+    [
+     "cozinha-vista-3",
+     "NEVE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Escolha um presente!",
+   "cartas": [
+    [
+     "s-viagem-1",
+     "PRAIA",
+     "No um, uma viagem para a praia!"
+    ],
+    [
+     "s-viagem-2",
+     "PARQUE",
+     "No dois, um dia no parque!"
+    ],
+    [
+     "s-viagem-3",
+     "NEVE",
+     "No três, uma viagem para a neve!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Boa viagem!",
+   "presentes": [
+    "presente4-1",
+    "presente4-2",
+    "presente4-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA INCRÍVEL"
+   ],
+   "fala": "Escolha sua casa incrível!",
+   "cartas": [
+    [
+     "casa-fantasia-1",
+     "FUNDO DO MAR"
+    ],
+    [
+     "casa-fantasia-2",
+     "NAS NUVENS"
+    ],
+    [
+     "casa-fantasia-3",
+     "NA LUA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Metade do quiz! Vamos continuar!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA MALUCA"
+   ],
+   "fala": "Escolha sua piscina maluca!",
+   "cartas": [
+    [
+     "piscina-diferente-1",
+     "BOLINHAS"
+    ],
+    [
+     "piscina-diferente-2",
+     "ONDAS"
+    ],
+    [
+     "piscina-diferente-3",
+     "NAVIO PIRATA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "ROSQUINHA"
+   ],
+   "fala": "Escolha sua rosquinha!",
+   "cartas": [
+    [
+     "donut-1",
+     "GRANULADO"
+    ],
+    [
+     "donut-2",
+     "CHOCOLATE"
+    ],
+    [
+     "donut-3",
+     "GALÁXIA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "JIPE"
+   ],
+   "fala": "Escolha seu jipe!",
+   "cartas": [
+    [
+     "jipe-1",
+     "DESERTO"
+    ],
+    [
+     "jipe-2",
+     "NEVE"
+    ],
+    [
+     "jipe-3",
+     "SELVA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA MALUCA"
+   ],
+   "fala": "Escolha sua casa maluca!",
+   "cartas": [
+    [
+     "casa-maluca-1",
+     "MELANCIA"
+    ],
+    [
+     "casa-maluca-2",
+     "COGUMELO"
+    ],
+    [
+     "casa-maluca-3",
+     "BULE"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Eu moraria na melancia!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA À NOITE"
+   ],
+   "fala": "Escolha sua piscina à noite!",
+   "cartas": [
+    [
+     "piscina-noite-1",
+     "COLORIDA"
+    ],
+    [
+     "piscina-noite-2",
+     "VELINHAS"
+    ],
+    [
+     "piscina-noite-3",
+     "CHAFARIZ"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Já foram trinta!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Tem outra pegadinha! Escolha um presente!",
+   "cartas": [
+    [
+     "s-doce-1",
+     "PIRULITO",
+     "No um, um pirulito gigante!"
+    ],
+    [
+     "s-doce-2",
+     "CEBOLA",
+     "No dois, uma cebola! Xi!"
+    ],
+    [
+     "s-doce-3",
+     "BALINHAS",
+     "No três, um pote de balinhas!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quem ficou com a cebola?",
+   "presentes": [
+    "presente1-1",
+    "presente1-2",
+    "presente1-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "MILK-SHAKE"
+   ],
+   "fala": "Escolha seu milk-shake!",
+   "cartas": [
+    [
+     "milkshake-1",
+     "MORANGO"
+    ],
+    [
+     "milkshake-2",
+     "CHOCOLATE"
+    ],
+    [
+     "milkshake-3",
+     "ALGODÃO-DOCE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CARRO DO FUTURO"
+   ],
+   "fala": "Escolha seu carro do futuro!",
+   "cartas": [
+    [
+     "futuro-1",
+     "VOADOR"
+    ],
+    [
+     "futuro-2",
+     "BOLHA"
+    ],
+    [
+     "futuro-3",
+     "SUBMARINO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "COZINHA MÁGICA"
+   ],
+   "fala": "Escolha sua cozinha mágica!",
+   "cartas": [
+    [
+     "cozinha-doce-1",
+     "DE DOCES"
+    ],
+    [
+     "cozinha-doce-2",
+     "NO ESPAÇO"
+    ],
+    [
+     "cozinha-doce-3",
+     "NO MAR"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CABANA"
+   ],
+   "fala": "Escolha sua cabana!",
+   "cartas": [
+    [
+     "casa-neve-1",
+     "DE MADEIRA"
+    ],
+    [
+     "casa-neve-2",
+     "TRIÂNGULO"
+    ],
+    [
+     "casa-neve-3",
+     "IGLU"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "SALGADINHO"
+   ],
+   "fala": "Escolha seu salgadinho!",
+   "cartas": [
+    [
+     "salgadinho-1",
+     "COXINHA"
+    ],
+    [
+     "salgadinho-2",
+     "PÃO DE QUEIJO"
+    ],
+    [
+     "salgadinho-3",
+     "PASTEL"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Essa é difícil!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Escolha um presente!",
+   "cartas": [
+    [
+     "s-voar-1",
+     "JATINHO",
+     "No um, um jatinho!"
+    ],
+    [
+     "s-voar-2",
+     "BALÃO",
+     "No dois, um balão!"
+    ],
+    [
+     "s-voar-3",
+     "HELICÓPTERO",
+     "No três, um helicóptero!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Vamos voar!",
+   "presentes": [
+    "presente2-1",
+    "presente2-2",
+    "presente2-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CONVERSÍVEL"
+   ],
+   "fala": "Escolha seu conversível!",
+   "cartas": [
+    [
+     "conversivel-1",
+     "ROSA"
+    ],
+    [
+     "conversivel-2",
+     "AZUL"
+    ],
+    [
+     "conversivel-3",
+     "BRILHANTE"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA COM VISTA"
+   ],
+   "fala": "Escolha sua piscina com vista!",
+   "cartas": [
+    [
+     "piscina-terraco-1",
+     "CIDADE"
+    ],
+    [
+     "piscina-terraco-2",
+     "MAR"
+    ],
+    [
+     "piscina-terraco-3",
+     "MONTANHA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "JARDIM"
+   ],
+   "fala": "Escolha seu jardim!",
+   "cartas": [
+    [
+     "jardim-1",
+     "LABIRINTO"
+    ],
+    [
+     "jardim-2",
+     "FLORES"
+    ],
+    [
+     "jardim-3",
+     "DINOSSAUROS"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quarenta! Faltam só dez!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CACHORRO-QUENTE"
+   ],
+   "fala": "Escolha seu cachorro-quente!",
+   "cartas": [
+    [
+     "cachorro-1",
+     "MOSTARDA"
+    ],
+    [
+     "cachorro-2",
+     "COM BATATA"
+    ],
+    [
+     "cachorro-3",
+     "COM QUEIJO"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CASA SOBRE RODAS"
+   ],
+   "fala": "Escolha sua casa sobre rodas!",
+   "cartas": [
+    [
+     "motorhome-1",
+     "ESCORREGADOR"
+    ],
+    [
+     "motorhome-2",
+     "CHALÉ"
+    ],
+    [
+     "motorhome-3",
+     "PRATEADA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Rodada surpresa! Escolha um presente!",
+   "cartas": [
+    [
+     "s-dino-1",
+     "DINOSSAURO",
+     "No um, um bebê dinossauro!"
+    ],
+    [
+     "s-dino-2",
+     "UNICÓRNIO",
+     "No dois, um unicórnio!"
+    ],
+    [
+     "s-dino-3",
+     "DRAGÃO",
+     "No três, um bebê dragão!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Eu queria os três!",
+   "presentes": [
+    "presente3-1",
+    "presente3-2",
+    "presente3-3"
+   ]
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "COZINHA AO AR LIVRE"
+   ],
+   "fala": "Escolha sua cozinha ao ar livre!",
+   "cartas": [
+    [
+     "cozinha-fora-1",
+     "FORNO DE PIZZA"
+    ],
+    [
+     "cozinha-fora-2",
+     "CHURRASCO"
+    ],
+    [
+     "cozinha-fora-3",
+     "SUCOS"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PISCINA SECRETA"
+   ],
+   "fala": "Escolha sua piscina secreta!",
+   "cartas": [
+    [
+     "piscina-dentro-1",
+     "DE OURO"
+    ],
+    [
+     "piscina-dentro-2",
+     "JARDIM"
+    ],
+    [
+     "piscina-dentro-3",
+     "CRISTAIS"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "DOCE DE CHOCOLATE"
+   ],
+   "fala": "Escolha seu doce de chocolate!",
+   "cartas": [
+    [
+     "sobremesa-1",
+     "FONTE"
+    ],
+    [
+     "sobremesa-2",
+     "BOLO"
+    ],
+    [
+     "sobremesa-3",
+     "BRIGADEIRO"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Hum, que delícia!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "VARANDA"
+   ],
+   "fala": "Escolha sua varanda!",
+   "cartas": [
+    [
+     "varanda-1",
+     "BALANÇO"
+    ],
+    [
+     "varanda-2",
+     "TELESCÓPIO"
+    ],
+    [
+     "varanda-3",
+     "BALÕES"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "GARAGEM"
+   ],
+   "fala": "Escolha sua garagem!",
+   "cartas": [
+    [
+     "garagem-1",
+     "TORRE"
+    ],
+    [
+     "garagem-2",
+     "LUZ ROXA"
+    ],
+    [
+     "garagem-3",
+     "CAVERNA"
+    ]
+   ],
+   "tempo": 5
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "MESA"
+   ],
+   "fala": "Escolha sua mesa!",
+   "cartas": [
+    [
+     "mesa-1",
+     "CAFÉ DA MANHÃ"
+    ],
+    [
+     "mesa-2",
+     "LANCHES"
+    ],
+    [
+     "mesa-3",
+     "FESTA"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Agora prepare-se para a última!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PRESENTE"
+   ],
+   "fala": "Última rodada, a de número cinquenta! O maior presente de todos! Escolha um!",
+   "cartas": [
+    [
+     "s-final-1",
+     "ILHA",
+     "No um, uma ilha só sua!"
+    ],
+    [
+     "s-final-2",
+     "PARQUINHO",
+     "No dois, um parquinho gigante!"
+    ],
+    [
+     "s-final-3",
+     "FOGUETE",
+     "No três, um foguete!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Uau! Que presentão!",
+   "presentes": [
+    "presente4-1",
+    "presente4-2",
+    "presente4-3"
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "VOCÊ CONSEGUIU!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Você conseguiu! Foram cinquenta escolhas! Qual foi o seu presente favorito? Peça para um adulto inscrever você no Quiz Geleia, e volte para brincar de novo. Tchau!"
+ }
+}
