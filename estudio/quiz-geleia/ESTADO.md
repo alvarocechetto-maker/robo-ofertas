@@ -17,11 +17,16 @@ Pedido de inscrição (regra do dono, 27/12): todo quiz pede inscrição com voz
 para o botão. O gerador já faz isso sozinho (cena `inscricao`), então a fala final do roteiro não repete o pedido. Outro gerador do canal usa
 `quiz_escolha.inscricao(...)` e a classe `Inscricao`. `roteiros/amostra-inscricao.json` é só teste: nunca publicar.
 
+Rodada de presente surpresa: campo `"presentes": [3 cartas fechadas]` na rodada, e cada carta leva um terceiro texto, a fala de quando abre.
+Vídeo longo: `"crf": 27` no roteiro. O MP4 precisa ficar abaixo de 90 MB (limite do GitHub e da `yt-upload`); 50 rodadas deram 757 s e 82 MB.
+Imagem com fundo branco não serve de carta: pedir cenário ou fundo colorido de ponta a ponta. Objetos gigantes ficam em `cartas/gigante-*`.
+
 Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 
 ## Situação em 26/12/2026 (noite)
 - No ar: nome Quiz Geleia, @quizgeleia, descrição nova e link de inscrição (trocados pelo Studio). Foto e banner novos também no ar.
 - 1º quiz: `Y5xV9pH-e10`, no ar desde 27/12 10:00. Slug em yt_uploads: `quiz-geleia/2026-12-27-escolha-seu-beliche`.
+- Quiz de 50 rodadas (mansões, com presentes): `L8pv0QRM3pA`, agendado para 28/12 10:00. Slug: `quiz-geleia/2026-12-28-escolha-sua-mansao`.
 - Episódios 3, 4 e 5 do Zé Palito saíram da programação e ficaram privados (para voltar, basta reagendar). Os públicos continuam públicos.
 - Capa: o canal não aceita capa própria e o dono não tem como verificar o telefone (27/12): não pedir de novo, nem usar número alheio.
   Saída: o YouTube tira 3 opções de capa de dentro do vídeo e escolhe uma. No 1º quiz as opções foram a abertura, a rodada 14 (~65%, a escolhida)
