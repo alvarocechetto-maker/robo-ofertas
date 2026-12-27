@@ -43,13 +43,15 @@
 6. E SE: "E se a Lua sumisse hoje à noite?" Fonte: https://www.livescience.com/55477-what-if-the-moon-disappeared.html
 
 
-## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
-1. MANTER fato visual e absurdo de animal ou natureza com título "Esse..." / "Um...": os 4 que mais converteram nos últimos 28 dias foram "cocô de 700 mil anos" (21,7 inscritos por 1.000 views engajadas), "raio 5x mais quente que o Sol" (19,8), "homem vê a cara da gata" (13,9) e "cocô em formato de cubo" (13,0). Média do canal: 9,2. E SE ficou entre 3,6 e 5,5; "guerra mais curta" 0.
-2. CHAMADA FINAL: SUBSTITUÍDO em 20/12/2026 pela REGRA DO DONO item 5 (pedir inscrição em todo Short). Antes: alternava escolha de dois lados e pedido de inscrição.
-   Motivo: compartilhamentos estão perto de zero (0 em 6 dos 8 melhores Shorts), enquanto inscritos já vêm a 9,2 por 1.000 views; o pedido direto com motivo deve converter mais.
-3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição (desde 30/12) x os anteriores com chamada de compartilhar/escolha.
-4. FREQUÊNCIA (dono em 20/12/2026: "vamos vendo como fica; se achar melhor espaçar as postagens, tudo bem também"). Na avaliação de 04/01/2027, decidir também a frequência: se as views engajadas por Short estiverem caindo, a fila de temas fraca ou os temas sendo trocados por falta de fonte/clipe, passar para dias alternados. Frequência atual: DIÁRIA. Para mudar, trocar a linha abaixo e avisar o dono.
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 24/12): 86 inscritos ganhos em 8.619 views engajadas = 10,0 por 1.000; 24 perdidos, então o líquido é 62 (7,2 por 1.000).
+1. PADRÃO A REPETIR: título que AFIRMA o absurdo apontando para uma coisa só ("Esse...", "Essa...", "Um..."). Com amostra boa: 49 inscritos em 4.201 views engajadas (11,7 por 1.000) contra 30 em 4.400 (6,8) dos outros títulos. Campeões: tubarão de 400 anos (10 inscritos; 20,1 por 1.000), cocô em cubo (10; 12,9), homem que vê a gata (7; 13,8) e cheiro do espaço (7; 13,6). Fato verificável, 24 a 32 s, bicho ou objeto em close.
+2. TESTE DA VEZ: quiz "escolha 1, 2 ou 3" (sapo e camarão-mantis de 26/12, camaleão em 03/01). Leitura de 29/12 e regra de decisão: item 11 dos AJUSTES DE 27/12. Nenhum quiz novo antes disso.
+3. PACOTE QUE COMEÇA EM 30/12: pedido de inscrição, final que emenda, teste do envio e 1º segundo conferido entram JUNTOS nos Shorts novos. Avaliar como um pacote só, sem dizer qual peça funcionou. Comparar com os 17 Shorts de 10 a 23/12.
+4. AVALIAÇÃO ADIADA de 04/01 para 14/01/2027 (inscritos, ganhos e líquidos, por 1.000 views engajadas): em 04/01 haveria só 3 ou 4 Shorts com 48 h de dados. Na mesma data, decidir a frequência: se as views engajadas por Short estiverem caindo, a fila de temas fraca ou os temas sendo trocados por falta de fonte ou clipe, passar para dias alternados (dono em 20/12/2026: "se achar melhor espaçar as postagens, tudo bem também"). Para mudar, trocar a linha abaixo e avisar o dono.
    FREQUÊNCIA: diária
+5. CHAMADA FINAL: a da REGRA DO DONO item 5 (pedir inscrição em todo Short).
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 
 YouTube @curiosidadescuriosas-c4s (UCISIbbRQTysDAbdIvEkr_4g) · TikTok @fatosqueninguemtecontouu (qua e sáb 19:00, a partir de 24/12) · série "E SE..." com o Zé Palito.
 O histórico de roteiros e os scripts de produção ainda estão no computador do dono (curiosidades_pipeline.tgz → cc/ESTADO.md e scripts.json). Confira lá antes de usar uma pauta, para não repetir tema.

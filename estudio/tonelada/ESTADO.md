@@ -42,6 +42,14 @@ Motivo (dados do ep. 1, 2 dias): só 48,8% continuaram assistindo (meta 65%), ma
 - Depois de publicado, comparar com a média dos episódios normais (% que continuou assistindo e inscritos por 1.000 views). Se for igual ou melhor, manter 1 a cada 4; se for pior, voltar ao formato normal.
 - JOGO: depois que o ep. 5 sair, criar a fase "Quintal Gigante" (mesmas regras de "Fase nova = cenário do episódio novo"); só anunciar quando estiver no ar.
 
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 24/12): 4 inscritos em 1.854 views engajadas = 2,2 por 1.000, o menor dos canais ativos com público.
+1. PADRÃO A REPETIR: perigo inteiro no 1º quadro, título com pergunta e susto ("?!"), 31 a 32 s, força absurda no clímax. Os eps. 1 a 4 fazem de 1.000 a 1.200 views no 1º dia.
+2. TESTE QUE ESTÁ FECHANDO, abertura "flash do clímax" (eps. 3 e 4): leitura parcial é de DERROTA. No dia da estreia, o ep. 3 segurou 41% (418 de 1.008) contra 47% do ep. 1 e 49% do ep. 2. O Admin sênior fecha em 30/12 com o ep. 4.
+3. EP. 5 (30/12, produção de seg 28/12): abrir SEM o flash, com o perigo puro no 1º quadro. Só volta o flash se o ep. 4 passar de 50% e o Admin sênior escrever isso em AJUSTES.
+4. PRÓXIMO TESTE, já no ep. 5 (Mundo Gigante): vilão fixo (gato Bigode) com gancho de continuação e o pedido "Inscreva-se para ver o Bigode de novo". Vale 1 a cada 4 episódios. Hipótese: quem quer a continuação se inscreve. Métricas: inscritos por 1.000 contra os eps. 1 a 4 e % que continuou assistindo. Primeira leitura em 06/01/2027; conclusão só com mais episódios.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
 ## FÓRMULA
 - Quarta e sábado, 18:00 (Brasília). 28 a 40 s, 1080x1920, sem falas, legendas curtas no topo (máx. 2 linhas de ~20 letras).
 - Primeiro quadro já com o perigo na tela e a legenda inteira. Nada de abertura com logo.

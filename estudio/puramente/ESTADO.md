@@ -83,11 +83,15 @@ Motivo: em 30 dias o livro teve 0 vendas e 0 tentativas de pagamento na Cakto (n
 5. Feito em 18/12 (conversa com o dono): linha do livro nas descrições dos 22 vídeos públicos, link no perfil, chamada nos 4 comentários fixados mais vistos (6PHS3PR1334, RMBotb4ldZc, KT52Gqx_Otk, CHHTZdzP5O0) e o Short "Eu adiava até arrumar a cama" (lL1XRJs_ozA, só texto, 32 s) programado para QUA 23/12 19:00 — dia sem Short das outras tarefas; não programe outro Short em 23/12.
 6. Medição: vendas e checkouts na Cakto em 25/12 (lembrete agendado na conversa do dono).
 
-## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
-1. MANTER o gancho de controle/domínio: os 3 Shorts com esse gancho ("Quem te irrita, te controla", "Quem não domina a si mesmo vira escravo", "Você vive preso e nem percebe") trouxeram 33 dos 46 inscritos dos últimos 28 dias (15 a 20 por 1.000 views engajadas; média do canal 16,4).
-2. SÉRIE "PRISÕES INVISÍVEIS" COM CONTINUAÇÃO: em todo Short da série, a última frase anuncia a próxima prisão ("Amanhã: a prisão do <tema>. Se inscreve pra não perder."), conferindo que o tema anunciado é mesmo o próximo da fila; título com "Prisões invisíveis #N" depois do gancho, antes das hashtags. Na vez do pedido de compartilhamento pelo WhatsApp, o anúncio do próximo vem antes, em uma frase curta.
-   Motivo: quem quer a continuação se inscreve; a série já é o formato que mais converte.
-3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 24/12): 50 inscritos em 3.488 views engajadas = 14,3 por 1.000, nenhum perdido. ALERTA: os vídeos publicados até 14/12 deram 18,1 por 1.000 (63 em 3.481); os publicados de 17/12 em diante, 7,2 (6 em 835).
+1. PADRÃO A REPETIR (campeões: "Quem não domina a si mesmo vira escravo" 13 inscritos, "Quem te irrita, te controla" 12, "Você vive preso e nem percebe" 8 = 33 dos 50): frase que aponta para QUEM ASSISTE, com uma ação concreta e a consequência de perder o controle; imagem forte no 1º segundo; um só pedido no fim. Isto NÃO é a fórmula abstrata "<substantivo> manda em/decide por você", que o dono proibiu em 24/12 (e os números dão razão a ele: "pressa", "celular", "culpa" e "passado" ficaram entre 15% e 21% de quem continuou assistindo).
+2. TESTE DA VEZ: abertura "Quem faz X vira Y", só nos 4 Shorts já programados (28/12, 01/01, 03/01 e 09/01; IDs na seção do teste). Avaliar em 12/01/2027: views engajadas ÷ views com 48 h e também inscritos por 1.000.
+3. NÃO COMEÇAR OUTRO TESTE ATÉ 12/01. Já correm juntos: abertura nova, formato confissão, um clipe por frase, inscrição em todo vídeo e capas novas. Mais um e não dá para saber o que funcionou.
+4. SHORT DE QUI 31/12 19:00 (tarefa seg/qui/sáb/dom): não abrir com "Quem...", para não contaminar o teste. Sugestão, das pautas de 22/12: "A ofensa só entra se você abrir a porta", abrindo com a porta batendo. Seguir LEGENDA E CENAS e o pedido de inscrição.
+5. FORMATO CONFISSÃO: a proporção que o dono pediu (3 de cada 4 a partir de 11/01) fica. Na medição de 25/01, a decisão inclui INSCRITOS POR 1.000, não só views e % que continuou assistindo. Motivo: "Eu adiava até arrumar a cama" segurou mais gente (41%), mas deu 1 inscrito em 281 views engajadas (3,6 por 1.000), contra 15 a 20 dos três campeões. É um vídeo só: pista, não prova.
+6. SÉRIE "PRISÕES INVISÍVEIS": manter a última frase anunciando a próxima prisão e o "#N" no título. Primeira leitura em 04/01/2027.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 
 ## AJUSTES DA SEMANA (22/12) — as tarefas seguem esta seção ACIMA das outras instruções
 (Quem escreve esta seção é só a tarefa "Admin sênior — PuraMente", às terças. Outros relatórios: não substituir; anotar sugestões em ADMIN.md.)

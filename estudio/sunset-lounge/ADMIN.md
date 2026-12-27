@@ -101,3 +101,8 @@ Analytics de 14 a 19/12 (6 dias; atraso de 2–3 dias). Comparação com 08 a 13
 - Jazz 1 h, Sunset Jazz 2 h e Sunset Focus com 7 dias: min/view e retenção aos 2%. Abaixo de 3 min/view = estilo fora.
 - CTR depois das miniaturas de 19/12 (Vol. 1 estava em 2%).
 - Ritmo de horas/dia contra a meta de ~11 h/dia.
+
+## 27/12/2026 — administrador geral
+Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 13 inscritos, 13,1 por 1.000 views engajadas; vídeos longos somam 138 h.
+- Sax reavaliado: "Sunset Duet" 37 views, 9,8 h, 16,7 min por view (em 22/12: 5 views, 22 s). "Sunset Jazz 2 Hours": 14 views, 19,2 min por view. Amostra pequena.
+- Ordem nova no ESTADO.md. Nenhum título alterado: o CTR das miniaturas de 19/12 está sendo medido por outra tarefa.

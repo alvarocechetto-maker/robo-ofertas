@@ -26,3 +26,9 @@ Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor par
 Operação: ep. 3 (S-b_0kLnuMY) programado para hoje 18:00 (yt_uploads "enviado"; yt_videos ainda "private" na leitura das 09:17, normal antes da hora). Ep. 4 (26/12) é produzido amanhã 24/12 14:23; produção rodou 21/12 sem falha e o prompt já manda ler o ESTADO.md e seguir os AJUSTES. Jogo no ar e idêntico ao index.html do main (sha256 48aa2d51…).
 Dados (até 20/12): ep. 2 no dia 1: 1.019 views, 48,5% continuaram assistindo (ep. 1 no dia 1: 46,7%), 60,6% média assistida (ep. 1: 58,2%), 1 inscrito. Total ep. 2: 1.317 views. Os dois episódios fazem ~1.000 views no 1º dia e quase param depois (ep. 2: 28 views no dia 2). Padrão consistente: o problema é o 1º segundo e a distribuição morre no dia 2.
 Ações: nenhuma (teste do flash do clímax começa a ser medido com o ep. 3; avaliar no domingo 27/12, ainda cedo, e com o ep. 4 na quarta 30/12).
+
+## 27/12/2026 — administrador geral
+Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 4 inscritos, 2,2 por 1.000 views engajadas.
+- Flash do clímax, parcial, no dia da estreia: ep. 3 = 41% (418/1.008); ep. 1 = 47% (467/1.000); ep. 2 = 49% (494/1.015). Diferença maior que o acaso esperado, mas é um episódio só; fechar em 30/12 com o ep. 4.
+- Ep. 4: 1.204 views na manhã seguinte.
+- Ordem nova no ESTADO.md: ep. 5 sem o flash; próximo teste = vilão fixo com continuação (leitura em 06/01).

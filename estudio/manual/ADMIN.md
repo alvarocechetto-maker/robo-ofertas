@@ -116,3 +116,8 @@ Para o dono colar (o administrador não comenta):
 
 **Para o dono:** verificar o canal por telefone (youtube.com/verify) libera as capas. Comentário fixado no nº 6: "Funcionou no seu celular? Qual marca? Responde aqui 👇".
 **Conferir em 29/12 (terça):** backup do WhatsApp em 48 h (< 300 = hipótese cai); geladeira e furo; nº 4 (26/12) e teste do pedido de inscrição (27/12); busca na pia; produzir 31/12 e 01/01 (celular por termo de busca; candidato: "celular perdido", conferir nomes do Localizador).
+
+## 27/12/2026 — administrador geral
+Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 10 inscritos, 5,6 por 1.000 views engajadas.
+- Ordem nova no ESTADO.md: problema urgente com termo de busca; teste do pedido no meio passa de 03/01 para 10/01, somando vários Shorts, com os faça você mesmo sem o pedido como comparação.
+- Backup do WhatsApp: 150 views em 2 dias e meio. nº 4 (anúncio de site): 45 views em cerca de 14 h. Os dois abaixo do vírus. Leitura final com o Admin sênior em 29/12.

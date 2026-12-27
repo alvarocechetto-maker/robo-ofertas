@@ -1,6 +1,6 @@
 # Regras gerais de todos os canais
 
-Versão 5 do prompt master (27/12/2026; inclui as mudanças da versão 4, de 20/12). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
+Versão 6 do prompt master (27/12/2026; inclui as mudanças das versões 4, de 20/12, e 5, de 27/12). Quem mantém este arquivo é a tarefa "Administrador do prompt master" (domingos). Fonte: documento "Projetos — prompts das referências" (https://claude.ai/artifact/JifrBWPJHidcbZYZRQtJhL).
 Ordem de prioridade: REGRAS DO DONO do canal > AJUSTES DA SEMANA / ORDEM DO ADMINISTRADOR GERAL do canal > este arquivo > instruções da tarefa.
 
 ## REGRA DO DONO (18/12/2026), vale para TODOS os canais. Não remover nem enfraquecer na revisão de domingo
@@ -18,7 +18,7 @@ CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento
 
 ## Prioridade nº 1 agora: inscritos
 - Meta de cada canal: inscritos por 1.000 views engajadas. Repita o que os 3 vídeos que mais converteram têm em comum.
-- Dado de 18/12 (últimos 28 dias): PuraMente 16,4 inscritos por 1.000 views engajadas (46 inscritos), Curiosidades Curiosas 9,2 (39). Os demais canais ainda têm views demais de poucas para medir.
+- Dado de 27/12 (28 dias até 24/12), inscritos por 1.000 views engajadas: PuraMente 14,3 (50 inscritos), Sunset Lounge 13,1 (13), Curiosidades Curiosas 10,0 (86, com 24 perdidos), Paz Diária 7,5 (40), Manual do Dia a Dia 5,6 (10), Tonelada 2,2 (4). Refúgio de Louvor e Quiz Geleia recomeçaram agora: sem dado.
 - Quem vê um Short raramente se inscreve; quem quer a continuação, sim. Prefira série numerada, personagem ou quadro fixo, e anuncie o próximo ("Amanhã: ...").
 - Peça a inscrição com o motivo ("todo dia um fato desses"), logo depois da entrega principal, não só no último segundo.
 - Ligue cada Short a um vídeo do canal (vídeo relacionado) ou à playlist da série, quando a ferramenta de envio permitir.
@@ -55,4 +55,5 @@ CAPA QUE CHOCA, CONTEÚDO QUE JUSTIFICA. A capa e o 1º quadro mostram o momento
 - Cerca de 8 em cada 10 vídeos repetem o que mais deu certo no canal (gancho, tema, formato e chamada dos campeões).
 - 2 em cada 10 testam algo novo: outro gancho, tema, duração, chamada, capa, horário ou métrica-alvo.
 - Cada teste muda uma coisa só e é anotado no ADMIN.md do canal: hipótese, métrica, prazo e resultado. Quem vencer vira o novo padrão; quem perder sai.
+- Mínimo para concluir: para inscritos, pelo menos 4 vídeos e cerca de 2.000 views engajadas de cada lado; para gancho (% que continuou assistindo), cerca de 1.000 views de cada lado. Abaixo disso é pista: não vira padrão nem sai.
 - Sempre deve haver pelo menos 1 teste rodando em cada canal ativo.

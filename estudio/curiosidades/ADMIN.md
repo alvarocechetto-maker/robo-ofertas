@@ -133,3 +133,18 @@
 - Limite: correlações fracas com as views (0,23 a 0,44, n = 17). É pista, não prova.
 - Decisão, a pedido do dono ("faça o que é necessário"): AJUSTES DE 27/12 no ESTADO.md, itens 7 a 12. Nenhum vídeo publicado ou agendado foi alterado.
 - Agenda conferida no YouTube em 27/12: um Short por dia, sem dias duplicados, de 27/12 a 03/01, e depois 05/01 e 09/01.
+
+## 27/12/2026 — administrador geral
+Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 86 ganhos e 24 perdidos; 10,0 por 1.000 views engajadas (7,2 líquido).
+- Títulos "Esse/Essa/Um/Uma/Duas": 49 inscritos em 4.201 views engajadas (11,7 por 1.000); os demais: 30 em 4.400 (6,8).
+- % que continuou assistindo quase não acompanha inscritos por 1.000 (correlação 0,16 em 19 Shorts): segurar gente não garante inscrição.
+- Ordem nova no ESTADO.md. Avaliação de inscrição e frequência passa de 04/01 para 14/01. Motivo: poucos vídeos com 48 h em 04/01.
+- E SE elevador (23/12): 5 inscritos em 496 views engajadas (10,1 por 1.000), acima dos episódios anteriores (3,6 a 5,5) e na média do canal.
+Ordem anterior (18/12):
+> ## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
+> 1. MANTER fato visual e absurdo de animal ou natureza com título "Esse..." / "Um...": os 4 que mais converteram nos últimos 28 dias foram "cocô de 700 mil anos" (21,7 inscritos por 1.000 views engajadas), "raio 5x mais quente que o Sol" (19,8), "homem vê a cara da gata" (13,9) e "cocô em formato de cubo" (13,0). Média do canal: 9,2. E SE ficou entre 3,6 e 5,5; "guerra mais curta" 0.
+> 2. CHAMADA FINAL: SUBSTITUÍDO em 20/12/2026 pela REGRA DO DONO item 5 (pedir inscrição em todo Short). Antes: alternava escolha de dois lados e pedido de inscrição.
+>    Motivo: compartilhamentos estão perto de zero (0 em 6 dos 8 melhores Shorts), enquanto inscritos já vêm a 9,2 por 1.000 views; o pedido direto com motivo deve converter mais.
+> 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição (desde 30/12) x os anteriores com chamada de compartilhar/escolha.
+> 4. FREQUÊNCIA (dono em 20/12/2026: "vamos vendo como fica; se achar melhor espaçar as postagens, tudo bem também"). Na avaliação de 04/01/2027, decidir também a frequência: se as views engajadas por Short estiverem caindo, a fila de temas fraca ou os temas sendo trocados por falta de fonte/clipe, passar para dias alternados. Frequência atual: DIÁRIA. Para mudar, trocar a linha abaixo e avisar o dono.
+>    FREQUÊNCIA: diária

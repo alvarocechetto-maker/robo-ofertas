@@ -1,5 +1,16 @@
 # Refúgio de Louvor — ESTADO
 
+## ATENÇÃO (27/12): O ESTADO ATUAL DESTE CANAL ESTÁ NO RAMO `claude/project-thread-xgpqqe`
+Não produzir nem enviar quiz pelo main. A seção "ONDE PAROU" abaixo está VENCIDA: os quizzes 1 a 7 já foram enviados e estão programados de 27/12 a 02/01, às 19:00 (conferido em yt_uploads em 27/12). Ler o atual com `git show origin/claude/project-thread-xgpqqe:estudio/refugio-de-louvor/ESTADO.md`. Produzir por aqui duplicaria os vídeos.
+
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números: o quiz estreia hoje (27/12, 19:00). A fase de louvores teve 129 views engajadas em 28 dias: não serve de base.
+1. PADRÃO: ainda não existe. Manter a folha com gravura, a referência bíblica e o tema de amanhã anunciado no fim.
+2. TESTE DA VEZ: o formato da pergunta (verdade ou mentira, múltipla escolha, complete, pela imagem). O lote 1 já roda os quatro. Hipótese: um deles segura mais e puxa mais comentários. Métricas: % que continuou assistindo, comentários e inscritos por 1.000. Primeira leitura na rodada de sex 01/01; decisão em 15/01/2027, com 2 lotes.
+3. No lote 2, repetir em 5 de 7 os formatos que mais seguraram e deixar 2 de 7 para os outros. Nunca dois iguais seguidos.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
+
 ## CANAL REATIVADO EM 26/12/2026 COMO QUIZ BÍBLICO — vale ACIMA de tudo abaixo
 Pedido do Alvaro (26/12/2026): canal escolhido, criado e administrado 100% pelo Claude, com participação ZERO dele. Não pedir login, telefone, aprovação nem nada a ele.
 - **Nicho:** quiz bíblico em Shorts, um por dia, 19:00 (Brasília). Motivo (YouTube, 26/12): Minuto do Quiz, criado em 29/10/2026, 9.890 inscritos e 5,9 mi de views, melhor vídeo dos últimos 2 meses = quiz bíblico (1,44 mi em 9 dias); Quiz Zone (41 mil inscritos), bíblicos de 463 mil a 1,1 mi; CoolCert Quiz, bíblico 1,34 mi. Os títulos deles são só rótulos; aqui o título é um desafio.

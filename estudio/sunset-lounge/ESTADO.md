@@ -29,6 +29,14 @@ Miniatura: manter laranja/rosa quente e 2 a 4 palavras grandes; a TV deu 1.426 d
 - Shorts de bossa: continuar, com "Vídeo relacionado" = mix de bossa. O feed de Shorts não conta para as 4.000 h.
 - Músicas próprias (Suno Pro). Cada mix com faixas, imagens e ordem diferentes: conteúdo repetitivo em massa não monetiza.
 
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 24/12): 13 inscritos em 994 views engajadas = 13,1 por 1.000. É o único canal que junta horas de vídeo longo: 138 h desde 08/12, de 8.000 h (1,7%).
+1. PADRÃO A REPETIR: mix longo com VOZ e título com o estilo primeiro. Vocal Chillout Vol. 2: 58 h, 13,9 min por view. Bossa Nova Lounge: 28 h, 11% de clique na capa e 3 inscritos, o que mais converteu.
+2. CORREÇÃO DO DADO DE 22/12 SOBRE SAX: "Sunset Duet" tinha 5 views e 22 s de média; agora tem 37 views, 9,8 h e 16,7 min por view, a melhor média entre os mixes com mais de 30 views. A pausa do sax continua até haver 7 dias de dados, mas não descartar o estilo. Reavaliar em 29/12.
+3. TESTE DA VEZ: voz masculina x feminina nas faixas (experimento aberto no Refine em 26/12, 8 pares). Não abrir outro antes de fechar.
+4. GARGALO: não existe produção recorrente de mix longo e o "Vol. 3" do vencedor ainda não saiu. Um mix por semana na linha vencedora vale mais para as 8.000 h do que um Short por dia: os Shorts somam 8 h em 28 dias e não contam.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
 ## Próximo vídeo sugerido
 "Vocal Chillout Lounge Mix 2026 🌊 Balearic Beach Sunset Music | Vol. 3", 60 a 80 min, continuação do vencedor (PQ6UzDtUxBU), voz em 5 s. O "Blue Hour refeito" (programado para 3/1) deve sair com título de estilo primeiro, ex.: "Vocal Chillout Lounge Mix 2026 🌙 Blue Hour Beach Music | Night Sunset Vol. 1".
 

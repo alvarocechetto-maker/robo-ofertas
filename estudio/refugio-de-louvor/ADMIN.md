@@ -39,3 +39,7 @@ Nos dois: abertura nova com a necessidade da pessoa, link para o outro vídeo, 1
 3. Primeiros dados de impressões/CTR.
 4. Velocidade real dos concorrentes (haverá 7 dias de coleta).
 5. vidIQ com créditos: volume de "louvor para acalmar o coração", "louvor para orar", "louvor para dormir".
+
+## 27/12/2026 — administrador geral
+- O ESTADO.md do main dizia que nada tinha sido enviado, mas os quizzes 1 a 7 estão programados (yt_uploads, 27/12). Aviso posto no topo, para nenhuma tarefa duplicar.
+- Ordem nova no main. A tarefa semanal (trig_01XXWWAnyCGfgyAAiYQE2j9e) lê só o ramo dela. A tentativa de incluir a leitura do main foi recusada: mudar tarefa numa execução agendada pede aprovação do dono.

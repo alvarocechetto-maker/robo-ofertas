@@ -18,6 +18,13 @@ Fonte: estudio/REGRAS_GERAIS.md v3 (prioridade nº 1: inscritos). Vale para todo
 7. **80/20:** 8 em 10 repetem este padrão; 2 em 10 testam UMA coisa.
 TESTE da vez (até 03/01): pedido de inscrição no meio (nº 3, 27/12) contra sem pedido (nº 1 e nº 2). Métrica: inscritos por 1.000 views engajadas, na mesma idade (48 h e 7 dias). Vencendo, vira padrão; perdendo, sai.
 
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 24/12): 10 inscritos em 1.790 views engajadas = 5,6 por 1.000; 3 perdidos.
+1. PADRÃO A REPETIR: problema URGENTE que a pessoa digita na busca. Vírus de propaganda: 1.520 views, quase metade vinda da busca, 97% assistido, 4 inscritos. Ar-condicionado não gela: 1.270 views, 3 inscritos. Os dois resolvem uma dor de agora.
+2. O QUE NÃO REPETIR: tema de celular sem dor urgente. Backup do WhatsApp fez 150 views em 2 dias e meio e está bem abaixo da linha de 300 em 48 h definida em 25/12. Quem fecha essa leitura é o Admin sênior em 29/12. Até lá, pauta nova de celular só com termo de busca visto nos nossos vídeos.
+3. TESTE DA VEZ (continua o de 18/12): pedido de inscrição logo depois da entrega, no meio do vídeo. Um Short só não decide: juntar os que têm o pedido no meio (nº 4 de 26/12, nº 3 de 27/12, nº 5 de 28/12 e os seguintes) contra os sem pedido. Prazo passa de 03/01 para 10/01/2027. Quem produz mantém o pedido no meio nos temas de celular e deixa os faça você mesmo SEM ele, para servir de comparação.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
 ## AJUSTES DA SEMANA (25/12)
 Valem acima dos ajustes de 22/12 e 18/12, para vídeos NOVOS. Base: nosso app (tráfego e totais até 25/12 09:17; por dia até 22/12).
 

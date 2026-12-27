@@ -6,6 +6,12 @@
 - TikTok (17/12): conta paz_diaria01 CONECTADA ao vidIQ. 17/12 (Salmos 23:4) já tinha saído às 06:00 por outra fila: não postar de novo. 18/12 a 31/01: 45 PROGRAMADOS no vidIQ em 17/12 às 12:00, com o sim do dono (ids em tiktok-rascunhos-vidiq.txt). NÃO programar de novo. Próximo a produzir: 01/02 (Dia 32). Tarefa antiga trig_014nh1hE7JJ1eXZ97gFgXaf9 pausada.
 - Antes de programar: conferir que a conta conectada é paz_diaria01 (e não puramenteee) e que não há post igual no perfil.
 
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números (28 dias até 26/12, YouTube): 40 inscritos em 5.314 views engajadas = 7,5 por 1.000, nenhum perdido. Canal com 43 inscritos e quase sem trabalho: tudo está programado até 31/01.
+1. PADRÃO A REPETIR: card de 10 a 13 s com o versículo inteiro no 1º quadro e gancho de CANSAÇO, MEDO ou PROTEÇÃO. Campeões: Isaías 40:31 "Se você está cansado de tentar" (6 inscritos; 18 por 1.000), Salmos 23:1 (5; 8,2) e Provérbios 4:23 (4; 7,9). Na produção de fevereiro (a partir de 01/02), 8 de cada 10 cards seguem isso.
+2. TESTE DA VEZ: visual "papel claro" (26/12 a 02/01, 7 cards). Avaliar em 05/01/2027 contra os cards escuros na mesma idade. Não mexer no que está programado.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
 | Data | Arquivo | Passagem | Legenda | Status |
 |---|---|---|---|---|
 | 17/12/2026 12:00 | tiktok/2026-12-17.mp4 | Salmos 23:4 | Você não atravessa o vale sozinho. 🙏 Salmos 23:4 #fe #oracao #versiculo #cristao #palavradedeus | pronto |

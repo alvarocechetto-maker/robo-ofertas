@@ -1,5 +1,16 @@
 # Quiz Geleia (ex-Aventuras do Zé Palito): estado do canal
 
+> Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
+
+## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
+Números: canal novo; 1º quiz no ar desde 27/12 10:00. Ainda não há o que medir.
+1. PADRÃO: ainda não existe. Até haver dado, seguir o formato pedido pelo dono ("Escolha seu...", 3 cartas).
+2. TESTE DA VEZ: três formatos com a mesma mascote: escolha sem resposta (27 e 28/12), sombra com resposta certa (30/12) e presentes surpresa (01/01). Nas produções seguintes: seg e qua = escolha ou presentes; sex = sombra. Hipótese: a sombra segura mais, porque há acerto. Métricas: minutos por view, % média assistida e inscritos. Avaliar em 24/01/2027.
+3. QUALIDADE INFANTIL (critérios oficiais do YouTube, https://support.google.com/youtube/answer/10774223): o vídeo precisa ensinar, estimular a curiosidade ou a imaginação. Conteúdo infantil sem começo, meio e fim, sensacionalista ou que incentive compra perde recomendação e anúncio. Cada quiz com um fio condutor e rodadas que variam de verdade; nada de marca nem de incentivo a comprar.
+4. LINHA DE CORTE para levar ao dono em 24/01: se nenhum vídeo passar de 1.000 views e o canal tiver menos de 10 inscritos, recomendar pausa.
+Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
+
+
 - Canal: ID `UCrVRo75NT-i0ph47gI4R2CQ`, infantil (`made_for_kids: true`, sem comentários; nunca pedir comentário nem prometer prêmio).
 - Pedido do dono em 26/12/2026: transformar o Zé Palito em canal de quiz no modelo que ele enviou, com nome novo, e o Claude administra
   igual ao Refúgio de Louvor: decide e publica sem perguntar, sem gastar, sem apagar vídeo antigo, sem copiar conteúdo.

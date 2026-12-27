@@ -84,3 +84,15 @@ Referência: "Quem não domina" e "Quem te irrita" tinham 36–37% de quem parou
 **25/12, pedido do dono: "Começar a solicitar inscrição no canal em todos os perfis".** Regra nova no topo do ESTADO.md: todo Short novo, no YouTube e no TikTok, termina pedindo inscrição (fala + INSCREVA-SE/SIGA O PERFIL); os contadores "a cada 3" ficaram suspensos; o WhatsApp passou só para a descrição. Os prompts das tarefas de Shorts seg/qui/sáb/dom (trig_017BQpFXGFkgsLeEV3PWyPpG) e da série (trig_016ts7u9mTJ946EfHXxKL7Xr) foram ajustados só no trecho da chamada. A tarefa de posts da aba Posts não foi alterada: ela precisa do computador do dono, e os posts chegam a quem já é inscrito. Os 14 Shorts já programados até 10/01 não mudam. Medir em 18/01/2027.
 
 **26/12, teste aprovado pelo dono: abertura "Quem faz X vira Y" em 4 Shorts programados** (28/12, 01/01, 03/01 e 09/01). Hipótese: essa abertura faz mais gente passar do início. Métrica: engaged_views ÷ views com 48 h, contra os outros programados de 27/12 a 10/01, separando por horário. Prazo: 12/01/2027. Resultado: (a preencher). IDs no ESTADO.md.
+
+## 27/12/2026 — administrador geral
+Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 50 inscritos, 14,3 por 1.000 views engajadas.
+- Queda clara: 18,1 por 1.000 nos vídeos publicados até 14/12 contra 7,2 nos de 17/12 em diante. Causa não isolada: mudaram juntos o gancho ("X decide por você"), a duração (34 a 36 s) e o número de clipes.
+- Ordem nova no ESTADO.md. Saiu a de 18/12, cujo texto fica abaixo. Mudou: padrão reescrito para respeitar o pedido do dono de 24/12; nenhum teste novo até 12/01; 31/12 sem "Quem..."; inscritos por 1.000 entra na decisão da confissão em 25/01.
+- Em andamento: abertura "Quem faz X vira Y" (prazo 12/01) e série com anúncio (leitura em 04/01).
+Ordem anterior (18/12):
+> ## ORDEM DO ADMINISTRADOR GERAL (18/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, AJUSTES vence)
+> 1. MANTER o gancho de controle/domínio: os 3 Shorts com esse gancho ("Quem te irrita, te controla", "Quem não domina a si mesmo vira escravo", "Você vive preso e nem percebe") trouxeram 33 dos 46 inscritos dos últimos 28 dias (15 a 20 por 1.000 views engajadas; média do canal 16,4).
+> 2. SÉRIE "PRISÕES INVISÍVEIS" COM CONTINUAÇÃO: em todo Short da série, a última frase anuncia a próxima prisão ("Amanhã: a prisão do <tema>. Se inscreve pra não perder."), conferindo que o tema anunciado é mesmo o próximo da fila; título com "Prisões invisíveis #N" depois do gancho, antes das hashtags. Na vez do pedido de compartilhamento pelo WhatsApp, o anúncio do próximo vem antes, em uma frase curta.
+>    Motivo: quem quer a continuação se inscreve; a série já é o formato que mais converte.
+> 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
