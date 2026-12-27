@@ -41,7 +41,6 @@ Mudar ou criar tarefa agendada: me mostre o que muda e espere meu "sim".
 
 ## Pendências conhecidas
 - No painel do Afiliou (não dá pela API): ofertas automáticas do 304721 ainda podem estar restritas a "casa até R$ 50"; desligar as ofertas automáticas do 304720.
-- ManyChat (palavra GRUPO) ainda manda o link afiliou.pro/g/achadosdogarimpo: trocar para /grupo/ no painel do ManyChat.
 
 ## O que eu quero agora
 [escreva aqui]

@@ -35,7 +35,6 @@ Levar gente para o **grupo de ofertas no WhatsApp**. Um caminho só: **https://o
 
 ## Pendências
 - Eu: remover o 2º link da bio (ofertas.achadosdogarimpo.com.br) e fixar o post "Como funciona".
-- ManyChat ainda manda link afiliou.pro: trocar para /grupo/.
 
 ## O que eu quero agora
 [escreva aqui]
