@@ -1,0 +1,660 @@
+{
+ "modelo": "quiz-escolha",
+ "status": "novo",
+ "crf": 25,
+ "titulo": "ESCOLHA SEU PRESENTE SURPRESA! 🎁 20 presentes fechados: 1, 2 ou 3?",
+ "descricao": "Todos os presentes estão fechados! Escolha 1, 2 ou 3 antes do tempo acabar e descubra na hora o que tem dentro. São 20 rodadas com bichinhos fofos, objetos gigantes, presentes mágicos e algumas pegadinhas!\n\nBrinque com a família inteira na sala. Não tem resposta certa: é tudo surpresa!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Os presentes são de mentirinha, só para brincar. Imagens criadas com ajuda de inteligência artificial.",
+ "tags": [
+  "escolha seu presente",
+  "presente surpresa",
+  "escolha um presente",
+  "quiz infantil",
+  "escolha 1 2 ou 3",
+  "abrindo presentes",
+  "caixa surpresa",
+  "quiz para crianças",
+  "jogo de escolher",
+  "brincadeira para crianças",
+  "qual você prefere",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": "ESCOLHA SEU PRESENTE!",
+  "fala": "Oi! Eu sou a Geleia! Hoje todos os presentes estão fechados! Você escolhe um, e a gente abre na hora. Vamos brincar?",
+  "cartas": [
+   "presente10-1",
+   "presente6-2",
+   "presente10-3"
+  ]
+ },
+ "rodadas": [
+  {
+   "titulo": [
+    "PRESENTE",
+    "GIGANTE"
+   ],
+   "fala": "Presente número um! Escolha: um, dois ou três? O que será que tem dentro?",
+   "cartas": [
+    [
+     "ps-gigante-1",
+     "PATINHO GIGANTE",
+     "No um, um patinho gigante!"
+    ],
+    [
+     "ps-gigante-2",
+     "ÓCULOS GIGANTES",
+     "No dois, uns óculos gigantes!"
+    ],
+    [
+     "ps-gigante-3",
+     "ESCOVA GIGANTE",
+     "No três, uma escova de dentes gigante!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Que exagero!",
+   "presentes": [
+    "presente1-1",
+    "presente1-2",
+    "presente1-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "FOFINHO"
+   ],
+   "fala": "Agora só tem fofura! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-fofo-1",
+     "PINGUIM",
+     "No um, um pinguim!"
+    ],
+    [
+     "ps-fofo-2",
+     "PANDA",
+     "No dois, um panda!"
+    ],
+    [
+     "ps-fofo-3",
+     "COALA",
+     "No três, um coala!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Ai, que fofura!",
+   "presentes": [
+    "presente6-1",
+    "presente6-2",
+    "presente6-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "BARULHENTO"
+   ],
+   "fala": "Esse presente faz barulho! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-musica-1",
+     "VIOLÃO",
+     "No um, um violão!"
+    ],
+    [
+     "ps-musica-2",
+     "BATERIA",
+     "No dois, uma bateria!"
+    ],
+    [
+     "ps-musica-3",
+     "PIANO ROSA",
+     "No três, um piano rosa!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Aumenta o som!",
+   "presentes": [
+    "presente5-1",
+    "presente5-2",
+    "presente5-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "COM PEGADINHA"
+   ],
+   "fala": "Cuidado, tem pegadinha! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-pegadinha1-1",
+     "PEDRA TRISTE",
+     "No um, uma pedra! Xi!"
+    ],
+    [
+     "ps-pegadinha1-2",
+     "COROA",
+     "No dois, uma coroa de ouro!"
+    ],
+    [
+     "ps-pegadinha1-3",
+     "PAPEL HIGIÊNICO",
+     "No três, papel higiênico!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quem ganhou a pedra?",
+   "presentes": [
+    "presente9-1",
+    "presente9-2",
+    "presente9-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "COM RODINHAS"
+   ],
+   "fala": "Esse presente tem rodinhas! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-rodas-1",
+     "PATINS",
+     "No um, um par de patins!"
+    ],
+    [
+     "ps-rodas-2",
+     "SKATE",
+     "No dois, um skate!"
+    ],
+    [
+     "ps-rodas-3",
+     "PATINETE",
+     "No três, um patinete!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Vamos dar uma volta?",
+   "presentes": [
+    "presente2-1",
+    "presente2-2",
+    "presente2-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DO MAR"
+   ],
+   "fala": "Esse presente veio do mar! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-mar-1",
+     "TARTARUGA",
+     "No um, uma tartaruga!"
+    ],
+    [
+     "ps-mar-2",
+     "POLVO",
+     "No dois, um polvo!"
+    ],
+    [
+     "ps-mar-3",
+     "GOLFINHO",
+     "No três, um golfinho!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Splash!",
+   "presentes": [
+    "presente8-1",
+    "presente8-2",
+    "presente8-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "BRILHANTE"
+   ],
+   "fala": "Esse presente brilha muito! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-brilho-1",
+     "DIAMANTE",
+     "No um, um diamante!"
+    ],
+    [
+     "ps-brilho-2",
+     "ESTRELA",
+     "No dois, uma estrela!"
+    ],
+    [
+     "ps-brilho-3",
+     "LUA",
+     "No três, a lua!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quanto brilho!",
+   "presentes": [
+    "presente10-1",
+    "presente10-2",
+    "presente10-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "EXAGERADO"
+   ],
+   "fala": "Esse presente é enorme! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-gigante2-1",
+     "RELÓGIO GIGANTE",
+     "No um, um relógio gigante!"
+    ],
+    [
+     "ps-gigante2-2",
+     "LÁPIS GIGANTE",
+     "No dois, um lápis maior que uma casa!"
+    ],
+    [
+     "ps-gigante2-3",
+     "XÍCARA GIGANTE",
+     "No três, uma xícara gigante!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Onde vamos guardar isso?",
+   "presentes": [
+    "presente7-1",
+    "presente7-2",
+    "presente7-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "GOSTOSO"
+   ],
+   "fala": "Esse presente é de comer! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-gostoso-1",
+     "CHOCOLATE",
+     "No um, uma fonte de chocolate!"
+    ],
+    [
+     "ps-gostoso-2",
+     "ALGODÃO-DOCE",
+     "No dois, um algodão-doce!"
+    ],
+    [
+     "ps-gostoso-3",
+     "PIPOCA",
+     "No três, um baldão de pipoca!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Deu até fome!",
+   "presentes": [
+    "presente4-1",
+    "presente4-2",
+    "presente4-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "COM PEGADINHA"
+   ],
+   "fala": "Metade do caminho! E olha a pegadinha! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-pegadinha2-1",
+     "TROFÉU",
+     "No um, um troféu!"
+    ],
+    [
+     "ps-pegadinha2-2",
+     "PEPINO",
+     "No dois, um pepino de bigode!"
+    ],
+    [
+     "ps-pegadinha2-3",
+     "VASSOURA",
+     "No três, uma vassoura! Hora de varrer!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quem ficou com o pepino?",
+   "presentes": [
+    "presente3-1",
+    "presente3-2",
+    "presente3-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DA FAZENDA"
+   ],
+   "fala": "Esse presente veio da fazenda! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-fazenda-1",
+     "PORQUINHO",
+     "No um, um porquinho!"
+    ],
+    [
+     "ps-fazenda-2",
+     "PATINHO",
+     "No dois, um patinho!"
+    ],
+    [
+     "ps-fazenda-3",
+     "OVELHINHA",
+     "No três, uma ovelhinha!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Que gracinha!",
+   "presentes": [
+    "presente9-1",
+    "presente9-2",
+    "presente9-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DE BRINCAR"
+   ],
+   "fala": "Esse presente é para brincar muito! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-brincar-1",
+     "PULA-PULA",
+     "No um, um pula-pula!"
+    ],
+    [
+     "ps-brincar-2",
+     "CABANA",
+     "No dois, uma cabana!"
+    ],
+    [
+     "ps-brincar-3",
+     "BALANÇO",
+     "No três, um balanço!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Vamos brincar!",
+   "presentes": [
+    "presente5-1",
+    "presente5-2",
+    "presente5-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DE HERÓI"
+   ],
+   "fala": "Esse presente é de herói! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-heroi-1",
+     "CAPA",
+     "No um, uma capa de herói!"
+    ],
+    [
+     "ps-heroi-2",
+     "ESCUDO",
+     "No dois, um escudo!"
+    ],
+    [
+     "ps-heroi-3",
+     "BOTAS COM ASAS",
+     "No três, botas com asas!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Qual é o seu poder?",
+   "presentes": [
+    "presente1-1",
+    "presente1-2",
+    "presente1-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "GIGANTE"
+   ],
+   "fala": "Esse presente é uma fruta gigante! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-fruta-1",
+     "MELANCIA GIGANTE",
+     "No um, uma melancia gigante!"
+    ],
+    [
+     "ps-fruta-2",
+     "MORANGO GIGANTE",
+     "No dois, um morango maior que um carro!"
+    ],
+    [
+     "ps-fruta-3",
+     "ABACAXI GIGANTE",
+     "No três, um abacaxi gigante!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Dá para a família inteira!",
+   "presentes": [
+    "presente7-1",
+    "presente7-2",
+    "presente7-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "MÁGICO"
+   ],
+   "fala": "Esse presente é mágico! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-magico-1",
+     "VARINHA",
+     "No um, uma varinha mágica!"
+    ],
+    [
+     "ps-magico-2",
+     "TAPETE VOADOR",
+     "No dois, um tapete voador!"
+    ],
+    [
+     "ps-magico-3",
+     "LIVRO MÁGICO",
+     "No três, um livro mágico!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Abracadabra!",
+   "presentes": [
+    "presente6-1",
+    "presente6-2",
+    "presente6-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "COM PEGADINHA"
+   ],
+   "fala": "Última pegadinha! Será que você escapa? Escolha um presente!",
+   "cartas": [
+    [
+     "ps-pegadinha3-1",
+     "QUEIJO FEDIDO",
+     "No um, um queijo fedido! Eca!"
+    ],
+    [
+     "ps-pegadinha3-2",
+     "CACTO",
+     "No dois, um cacto de gravata! Ai!"
+    ],
+    [
+     "ps-pegadinha3-3",
+     "PEDRAS PRECIOSAS",
+     "No três, pedras preciosas!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Quem pegou o queijo?",
+   "presentes": [
+    "presente8-1",
+    "presente8-2",
+    "presente8-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DA SELVA"
+   ],
+   "fala": "Esse presente veio da selva! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-selva-1",
+     "LEÃOZINHO",
+     "No um, um leãozinho!"
+    ],
+    [
+     "ps-selva-2",
+     "ELEFANTINHO",
+     "No dois, um elefantinho!"
+    ],
+    [
+     "ps-selva-3",
+     "GIRAFINHA",
+     "No três, uma girafinha!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Que bichinho lindo!",
+   "presentes": [
+    "presente2-1",
+    "presente2-2",
+    "presente2-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "COM MOTOR"
+   ],
+   "fala": "Esse presente tem motor! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-maquina-1",
+     "SUBMARINO",
+     "No um, um submarino!"
+    ],
+    [
+     "ps-maquina-2",
+     "BOMBEIROS",
+     "No dois, um caminhão de bombeiros!"
+    ],
+    [
+     "ps-maquina-3",
+     "TRATOR",
+     "No três, um trator roxo!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Vrum, vrum!",
+   "presentes": [
+    "presente3-1",
+    "presente3-2",
+    "presente3-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "DE EXPLORADOR"
+   ],
+   "fala": "Falta só mais um depois desse! Escolha um presente!",
+   "cartas": [
+    [
+     "ps-aventura-1",
+     "TELESCÓPIO",
+     "No um, um telescópio!"
+    ],
+    [
+     "ps-aventura-2",
+     "MAPA",
+     "No dois, um mapa do tesouro!"
+    ],
+    [
+     "ps-aventura-3",
+     "BINÓCULO",
+     "No três, um binóculo!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Partiu aventura!",
+   "presentes": [
+    "presente4-1",
+    "presente4-2",
+    "presente4-3"
+   ]
+  },
+  {
+   "titulo": [
+    "PRESENTE",
+    "FINAL"
+   ],
+   "fala": "Último presente! O maior de todos! Escolha com carinho!",
+   "cartas": [
+    [
+     "ps-final-1",
+     "PARQUE AQUÁTICO",
+     "No um, um parque aquático inteiro!"
+    ],
+    [
+     "ps-final-2",
+     "CIDADE DE DOCES",
+     "No dois, uma cidade de doces!"
+    ],
+    [
+     "ps-final-3",
+     "DISCO VOADOR",
+     "No três, um disco voador!"
+    ]
+   ],
+   "tempo": 5,
+   "reacao": "Uau! Que presentão!",
+   "presentes": [
+    "presente10-1",
+    "presente10-2",
+    "presente10-3"
+   ]
+  }
+ ],
+ "final": {
+  "titulo": "VOCÊ CONSEGUIU!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Acabaram os presentes! Qual foi o seu favorito? Volte para brincar de novo. Tchau!"
+ }
+}
