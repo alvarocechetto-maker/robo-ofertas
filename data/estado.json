@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 109,
+  "proximo_codigo": 110,
   "ofertas": [
+    {
+      "id": "22893738408",
+      "nome": "Jogo de Lençol 400 Fios Extra Macio c/ Fronhas Ponto Palito Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "preco": 15.19,
+      "preco_original": 50.63,
+      "desconto": 70,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c",
+      "link": "https://s.shopee.com.br/1qehI4fpfB",
+      "vendas": 54966,
+      "nota": 4.8,
+      "loja": "Nosso Lar Enxovais",
+      "tema": "travesseiro",
+      "codigo": 109,
+      "data": "2026-12-27T18:54:57"
+    },
     {
       "id": "20098319782",
       "nome": "Guarda Chuva Diversos Modelos Abre e Fecha Automático Reforço Nas Varetas Contra Vento Proteção Solar Blackout",
