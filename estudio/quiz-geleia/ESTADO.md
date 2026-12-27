@@ -7,7 +7,7 @@ Números: canal novo; 1º quiz no ar desde 27/12 10:00. Ainda não há o que med
 1. PADRÃO: ainda não existe. Até haver dado, seguir o formato pedido pelo dono ("Escolha seu...", 3 cartas).
 2. TESTE DA VEZ: três formatos com a mesma mascote: escolha sem resposta (27 e 28/12), sombra com resposta certa (30/12) e presentes surpresa (01/01). Nas produções seguintes: seg e qua = escolha ou presentes; sex = sombra. Hipótese: a sombra segura mais, porque há acerto. Métricas: minutos por view, % média assistida e inscritos. Avaliar em 24/01/2027.
 3. QUALIDADE INFANTIL (critérios oficiais do YouTube, https://support.google.com/youtube/answer/10774223): o vídeo precisa ensinar, estimular a curiosidade ou a imaginação. Conteúdo infantil sem começo, meio e fim, sensacionalista ou que incentive compra perde recomendação e anúncio. Cada quiz com um fio condutor e rodadas que variam de verdade; nada de marca nem de incentivo a comprar.
-4. LINHA DE CORTE para levar ao dono em 24/01: se nenhum vídeo passar de 1.000 views e o canal tiver menos de 10 inscritos, recomendar pausa.
+4. CANAL RECÉM-INICIADO (dono, 27/12): não recomendar pausa antes de 30 vídeos ou 8 semanas (21/02/2027), como diz o Painel de decisão. Em 24/01 a leitura serve só para escolher o melhor dos três formatos.
 Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 
 
