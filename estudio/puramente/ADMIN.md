@@ -96,3 +96,5 @@ Ordem anterior (18/12):
 > 2. SÉRIE "PRISÕES INVISÍVEIS" COM CONTINUAÇÃO: em todo Short da série, a última frase anuncia a próxima prisão ("Amanhã: a prisão do <tema>. Se inscreve pra não perder."), conferindo que o tema anunciado é mesmo o próximo da fila; título com "Prisões invisíveis #N" depois do gancho, antes das hashtags. Na vez do pedido de compartilhamento pelo WhatsApp, o anúncio do próximo vem antes, em uma frase curta.
 >    Motivo: quem quer a continuação se inscreve; a série já é o formato que mais converte.
 > 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
+
+**27/12/2026, noite, com o ok do dono:** formato confissão passa de 3 em 4 para metade, alternando com o estilo dos campeões, nos Shorts novos a partir de 14/01. Os 4 primeiros são no estilo dos campeões, para equilibrar as 4 confissões já programadas. Hipótese: o estilo dos campeões rende mais inscritos por 1.000 views engajadas. Medir em 25/01 (parcial) e 08/02/2027.
