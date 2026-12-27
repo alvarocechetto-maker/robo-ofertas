@@ -10,6 +10,7 @@ Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engaj
 - Alternar A, B, A, B, na ordem da tabela. Cada rodada produz um PAR (A e B) do mesmo tipo de tema. Não trocar a ordem nem escolher o final pelo tema.
 - Tudo o mais igual nos dois: 19:00, um por dia, 27 a 31 s (até 2 s de diferença dentro do par), mesmo estilo dentro do par, descrição com o mesmo modelo.
 - **Nenhuma outra fala pede inscrição.** Durante o teste sai a cena "Siga o canal: todo dia um truque do celular.", porque ela poria o pedido também nos vídeos B.
+- **Palavras proibidas em TODAS as falas dos vídeos B:** "inscreva-se", "se inscreve", qualquer "inscrev...", "siga" e "segue", mesmo com outro sentido ("siga os passos", "segue a dica"). O Refine lê a fala inteira e contaria o vídeo como pedido de inscrição. Procurar essas palavras no roteiro antes de gerar a voz. Nos vídeos A, só a última fala pode ter.
 - **Botão padrão (regra do dono de 27/12) continua nos 16 vídeos, MUDO e no mesmo lugar:** cerca de 2,5 s, logo depois da entrega principal, sem fala sobre ele. Celular: btnInscricao(t, at(k)+.3, y) sobre essa cena. Casa: campo "botao_em": número da cena (a primeira é 0) no roteiro; ele tira o botão da cena "fim". Escolher cena de pelo menos 2,8 s e conferir nos quadros que o botão não cobre o passo ("botao_y" muda a altura).
 - No roteiro, pôr "teste": "pedido-final A" ou "pedido-final B". Preencher a tabela no envio.
 - Este teste ocupa a vaga de teste do canal: não abrir outro (gancho, duração, horário, momento do pedido) até acabar.
