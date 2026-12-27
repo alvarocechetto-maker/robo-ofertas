@@ -516,8 +516,8 @@ def renderizar(arq):
         d.rounded_rectangle((40, 96, W - 40, 186), 45, fill=(*mesa.getpixel((0, 0)), 245), outline=OURO, width=4)
         d.text((78, 141), f"QUIZ BÍBLICO Nº {r['numero']}", font=R.font(42, b"Black"), fill=(255, 255, 255), anchor="lm")
         d.text((W - 78, 141), "FIM" if fimc else f"{q + 1}/{len(ps)}", font=R.font(48, b"Black"), fill=OURO, anchor="rm")
-        if t >= fb - 2.2:
-            R.botao(d, {"texto": "INSCREVER-SE", "feito": "INSCRITO"}, 1180, t - (fb - 2.2))
+        if t >= fb - 2.7:
+            R.botao(d, {"texto": "INSCREVER-SE", "feito": "INSCRITO"}, 1180, t - (fb - 2.7))
         enc.stdin.write(img.tobytes())
         if n == 6:
             img.save(saida / f"{slug}_capa.jpg", quality=92)

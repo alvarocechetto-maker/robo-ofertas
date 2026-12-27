@@ -1,5 +1,8 @@
 # Refúgio de Louvor — ESTADO
 
+## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026)
+Todo quiz NOVO termina com o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Já é automático (estudio/botao_inscricao.py). Os quizzes 1 a 7 ficam como estão. Conferir nos quadros finais se o botão aparece inteiro e não cobre texto.
+
 ## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
 (Cópia da ordem gravada no main, aprovada pelo Alvaro em 27/12/2026. O que já saiu e a tabela de quizzes valem pelo texto deste ramo; os pedidos e limites do Alvaro vencem esta ordem.)
 Números: o quiz estreia hoje (27/12, 19:00). A fase de louvores teve 129 views engajadas em 28 dias: não serve de base.

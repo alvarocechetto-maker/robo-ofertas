@@ -417,6 +417,9 @@ def botao(d, txt, y, age):
     """Botão vermelho de inscrição: entra crescendo, leva um "clique" e vira cinza com "INSCRITO"."""
     if age < 0:
         return
+    if txt["texto"].upper().startswith("INSCREV"):  # YouTube: botão padrão de todos os canais, com sininho
+        import botao_inscricao
+        return botao_inscricao.colar(d._image, W / 2, y + 66, age)
     clicou = age >= 1.4
     esc = min(1, age / 0.25) * (0.9 if 1.2 <= age < 1.4 else 1)
     label = txt["feito"] if clicou and txt.get("feito") else txt["texto"]
