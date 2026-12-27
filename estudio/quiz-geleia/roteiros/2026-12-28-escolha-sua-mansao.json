@@ -3,7 +3,7 @@
  "status": "novo",
  "crf": 27,
  "titulo": "ESCOLHA SUA MANSÃO, PISCINA E CARRÃO! 50 rodadas com PRESENTE SURPRESA: 1, 2 ou 3?",
- "descricao": "São 50 rodadas e só pode escolher UM de cada! Mansões, piscinas gigantes, carrões, comidas deliciosas e cozinhas dos sonhos. E tem mais: em 8 rodadas os cartões são presentes fechados. Escolha primeiro e descubra depois o que tem dentro!\n\nOlhe os três cartões, escolha 1, 2 ou 3 antes do tempo acabar e brinque com a família inteira na sala. Não tem resposta certa: vale o que você mais gostar!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Os presentes são de mentirinha, só para brincar. Imagens criadas com ajuda de inteligência artificial.",
+ "descricao": "São 50 rodadas e só pode escolher UM de cada! Mansões, piscinas gigantes, carrões, comidas deliciosas, cozinhas dos sonhos e objetos gigantes e exagerados. E tem mais: em 8 rodadas os cartões são presentes fechados. Escolha primeiro e descubra depois o que tem dentro!\n\nOlhe os três cartões, escolha 1, 2 ou 3 antes do tempo acabar e brinque com a família inteira na sala. Não tem resposta certa: vale o que você mais gostar!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Os presentes são de mentirinha, só para brincar. Imagens criadas com ajuda de inteligência artificial.",
  "tags": [
   "quiz infantil",
   "escolha 1 2 ou 3",
@@ -343,25 +343,26 @@
   },
   {
    "titulo": [
-    "ESCOLHA SUA",
-    "PANQUECA"
+    "ESCOLHA SEU",
+    "SOFÁ GIGANTE"
    ],
-   "fala": "Escolha sua panqueca!",
+   "fala": "Escolha seu sofá gigante!",
    "cartas": [
     [
-     "panqueca-1",
-     "MORANGO"
+     "gigante-sofa-1",
+     "URSO"
     ],
     [
-     "panqueca-2",
-     "CHOCOLATE"
+     "gigante-sofa-2",
+     "NUVEM"
     ],
     [
-     "panqueca-3",
-     "MEL"
+     "gigante-sofa-3",
+     "MELANCIA"
     ]
    ],
-   "tempo": 5
+   "tempo": 5,
+   "reacao": "Que sofá fofinho!"
   },
   {
    "titulo": [
@@ -508,22 +509,22 @@
   },
   {
    "titulo": [
-    "ESCOLHA SUA",
-    "MOTO"
+    "ESCOLHA SEU",
+    "TÊNIS EXAGERADO"
    ],
-   "fala": "Escolha sua moto!",
+   "fala": "Escolha seu tênis exagerado!",
    "cartas": [
     [
-     "moto-1",
-     "VERDE"
+     "gigante-tenis-1",
+     "COM ASAS"
     ],
     [
-     "moto-2",
-     "DOURADA"
+     "gigante-tenis-2",
+     "COM LUZES"
     ],
     [
-     "moto-3",
-     "TIGRE"
+     "gigante-tenis-3",
+     "FOGUETE"
     ]
    ],
    "tempo": 5
@@ -673,25 +674,26 @@
   },
   {
    "titulo": [
-    "ESCOLHA SEU",
-    "JIPE"
+    "ESCOLHA SUA",
+    "CAMA GIGANTE"
    ],
-   "fala": "Escolha seu jipe!",
+   "fala": "Escolha sua cama gigante!",
    "cartas": [
     [
-     "jipe-1",
-     "DESERTO"
+     "gigante-cama-1",
+     "CASTELO"
     ],
     [
-     "jipe-2",
-     "NEVE"
+     "gigante-cama-2",
+     "NAVIO"
     ],
     [
-     "jipe-3",
-     "SELVA"
+     "gigante-cama-3",
+     "TORRE"
     ]
    ],
-   "tempo": 5
+   "tempo": 5,
+   "reacao": "Cuidado para não cair!"
   },
   {
    "titulo": [
@@ -839,21 +841,21 @@
   {
    "titulo": [
     "ESCOLHA SUA",
-    "CABANA"
+    "BICICLETA EXAGERADA"
    ],
-   "fala": "Escolha sua cabana!",
+   "fala": "Escolha sua bicicleta exagerada!",
    "cartas": [
     [
-     "casa-neve-1",
-     "DE MADEIRA"
+     "gigante-bicicleta-1",
+     "RODÃO"
     ],
     [
-     "casa-neve-2",
-     "TRIÂNGULO"
+     "gigante-bicicleta-2",
+     "DE OURO"
     ],
     [
-     "casa-neve-3",
-     "IGLU"
+     "gigante-bicicleta-3",
+     "COM BALÕES"
     ]
    ],
    "tempo": 5
@@ -982,21 +984,21 @@
   {
    "titulo": [
     "ESCOLHA SEU",
-    "CACHORRO-QUENTE"
+    "CHAPÉU GIGANTE"
    ],
-   "fala": "Escolha seu cachorro-quente!",
+   "fala": "Escolha seu chapéu gigante!",
    "cartas": [
     [
-     "cachorro-1",
-     "MOSTARDA"
+     "gigante-chapeu-1",
+     "COM HÉLICE"
     ],
     [
-     "cachorro-2",
-     "COM BATATA"
+     "gigante-chapeu-2",
+     "DE MAGO"
     ],
     [
-     "cachorro-3",
-     "COM QUEIJO"
+     "gigante-chapeu-3",
+     "COM FLORES"
     ]
    ],
    "tempo": 5
@@ -1124,21 +1126,21 @@
   {
    "titulo": [
     "ESCOLHA SUA",
-    "VARANDA"
+    "MOCHILA GIGANTE"
    ],
-   "fala": "Escolha sua varanda!",
+   "fala": "Escolha sua mochila gigante!",
    "cartas": [
     [
-     "varanda-1",
-     "BALANÇO"
+     "gigante-mochila-1",
+     "DINOSSAURO"
     ],
     [
-     "varanda-2",
-     "TELESCÓPIO"
+     "gigante-mochila-2",
+     "COM BRINQUEDOS"
     ],
     [
-     "varanda-3",
-     "BALÕES"
+     "gigante-mochila-3",
+     "ARCO-ÍRIS"
     ]
    ],
    "tempo": 5
