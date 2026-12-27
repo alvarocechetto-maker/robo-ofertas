@@ -36,7 +36,11 @@
     "Gênesis 8:11",
     "uma folha de oliveira"
    ],
-   "img": "pomba"
+   "img": "pomba",
+   "foco": [
+    0.5,
+    0.15
+   ]
   },
   {
    "p": "Que animal Sansão venceu sem nada nas mãos?",
@@ -111,7 +115,11 @@
     "2 Reis 2:24",
     "duas ursas saíram do bosque"
    ],
-   "img": "ursas"
+   "img": "ursas",
+   "foco": [
+    0.6,
+    0
+   ]
   }
  ],
  "fim": {

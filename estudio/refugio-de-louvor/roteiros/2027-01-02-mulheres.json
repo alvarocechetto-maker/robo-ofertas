@@ -81,7 +81,11 @@
     "Gênesis 18:12",
     "depois nasceu Isaque"
    ],
-   "img": "abraao"
+   "img": "abraao",
+   "foco": [
+    0.5,
+    0.3
+   ]
   },
   {
    "p": "Que mulher julgava Israel?",
@@ -111,7 +115,11 @@
     "Josué 2:1-4",
     "e sua família foi poupada"
    ],
-   "img": "raabe"
+   "img": "raabe",
+   "foco": [
+    0.5,
+    0.15
+   ]
   }
  ],
  "fim": {

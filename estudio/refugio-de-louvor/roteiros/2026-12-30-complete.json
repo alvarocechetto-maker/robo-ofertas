@@ -83,7 +83,11 @@
     "e luz para o meu caminho"
    ],
    "img": "moises",
-   "fala": "Lâmpada para os meus o quê, é a tua palavra?"
+   "fala": "Lâmpada para os meus o quê, é a tua palavra?",
+   "foco": [
+    0.5,
+    0.15
+   ]
   },
   {
    "p": "“Deus é o nosso refúgio e ____”",

@@ -36,7 +36,11 @@
     "Gênesis 7:12",
     "quarenta dias e quarenta noites"
    ],
-   "img": "diluvio"
+   "img": "pomba",
+   "foco": [
+    0.5,
+    0
+   ]
   },
   {
    "p": "Quantos filhos homens Jacó teve?",
