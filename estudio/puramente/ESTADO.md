@@ -2,6 +2,14 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## DATAS RESERVADAS: 31/12, 06/01 e 08/01 às 19:00 (ok do dono em 27/12/2026, 17h54) — NENHUMA tarefa cria outro Short nessas datas
+Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://claude.ai/artifact/YN5uUoUisQFNRzS8VuDM3Y):
+- QUI 31/12 19:00 "Você manda em tudo, menos em você" — EM PRODUÇÃO
+- QUA 06/01 19:00 "A ofensa só entra se você abrir a porta" — EM PRODUÇÃO (sai da sugestão de 31/12 da ORDEM DO ADMINISTRADOR GERAL, item 4)
+- SEX 08/01 19:00 "A alegria do outro te incomoda | Prisões invisíveis #8" (INVEJA) — EM PRODUÇÃO. A próxima da série passa a ser a #9.
+EXCEÇÃO só destes três: não pedem inscrição (sem botão), terminam com "Comente: ..." grande na tela, e usam 4 cenas longas em vez de uma por frase (o AVISO do render é esperado). As duas regras continuam valendo para todos os outros Shorts.
+Não contam como lado do teste "Quem faz X vira Y" nem do confissão x campeões sem anotar isso. O Refine mede em 12/01 e 25/01/2027.
+
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Short com voz: automático quando o cta do YouTube pede inscrição (render_short.py). A fala final precisa durar uns 2,5 s.
