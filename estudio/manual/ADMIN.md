@@ -128,3 +128,11 @@ Aprovado no projeto do Refine. Próximos 16 vídeos novos, 8 de cada final, alte
 - Pausado: teste do MOMENTO do pedido (misturaria os dois resultados).
 - manual/render.py: campo novo "botao_em" (e "botao_y") põe o botão numa cena do meio e tira da cena "fim". Sem o campo, nada muda.
 - Rodada de 29/12: produzir o par 1 (celular): nº 1 com final A em 31/12 e nº 2 com final B em 01/01.
+
+## 28/12/2026 (11h26) — vírus (wgvTEXZZjUk) aponta para o nº 4 (YacLA0nV5V0)
+Pedido do dono: sem verificação por telefone, então sem "Vídeo relacionado". Via Windsor, só a descrição mudou; título, tags, capa e vídeo iguais.
+- Acrescentado como 2º parágrafo (o 1º, que traz a busca, ficou igual): `Fez isso e o anúncio continua? Pode ser um site: veja o outro vídeo do canal, "Celular aparecendo anúncio toda hora? Pode ser um site" (nº 4 da série).`
+- Para desfazer: apagar esse parágrafo. O resto é a descrição de 22/12, sem mudança.
+- Playlist: o canal não tem nenhuma, e as ferramentas ligadas só põem vídeo em playlist que já existe.
+- Comentário: as ferramentas ligadas só respondem a comentários; publicar um novo e fixar é pelo YouTube.
+- Medir: views do nº 4 antes e depois de 28/12 11h26. A leitura da busca do vírus em 29/12 pega só um dia da descrição nova.
