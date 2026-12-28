@@ -88,7 +88,7 @@ TEMAS = {
     "Beleza": ["secador de cabelo", "prancha alisadora", "escova secadora", "pincel de maquiagem",
                "perfume masculino", "perfume feminino", "barbeador elétrico", "aparador de pelos",
                "hidratante corporal", "necessaire"],
-    "Moda": ["tênis masculino", "tênis feminino", "chinelo", "mochila", "bolsa feminina", "relógio masculino",
+    "Moda": ["tênis", "tênis masculino", "tênis feminino", "chinelo", "mochila", "bolsa feminina", "relógio masculino",
              "óculos de sol", "kit meias", "camiseta básica", "carteira masculina"],
     "Esporte": ["garrafa térmica", "tapete de yoga", "halteres", "elástico de exercício", "corda de pular",
                 "balança digital", "creatina", "whey protein"],

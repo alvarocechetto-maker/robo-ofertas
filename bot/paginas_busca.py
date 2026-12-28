@@ -43,10 +43,18 @@ def carregar() -> list[dict]:
     return itens
 
 
+# Termos genéricos: acessórios que citam o termo mas não são o produto buscado.
+FORA_DO_TEMA = {
+    "tenis": ["saco", "lava", "limpa", "organizador", "sapateira", "palmilha", "cadarco", "meia", "protetor", "spray", "chaveiro", "caneta", "tinta", "pintura", "reparador"],
+}
+
+
 def do_termo(itens, termo):
     ws = [w.rstrip("s") for w in norm(termo).split() if len(w) > 1 and w not in STOP]
     moveis = [m for m in ("penteadeira", "comoda", "guarda roupa", "gaveteiro", "rack", "cama", "escrivaninha", "mesa") if m not in norm(termo)]
-    r = [x for x in itens if ws and all(w in x["_n"] for w in ws) and not any(x["_n"].lstrip().startswith(m) for m in moveis)]
+    fora = FORA_DO_TEMA.get(norm(termo).strip(), [])
+    r = [x for x in itens if ws and all(w in x["_n"] for w in ws) and not any(x["_n"].lstrip().startswith(m) for m in moveis)
+         and not any(f in x["_n"] for f in fora)]
     if len(r) < 4:
         r += [x for x in itens if x.get("t") == termo and x not in r]
     vistos, uniq = set(), []
