@@ -136,3 +136,4 @@ Pedido do dono: sem verificação por telefone, então sem "Vídeo relacionado".
 - Playlist: o canal não tem nenhuma, e as ferramentas ligadas só põem vídeo em playlist que já existe.
 - Comentário: as ferramentas ligadas só respondem a comentários; publicar um novo e fixar é pelo YouTube.
 - Medir: views do nº 4 antes e depois de 28/12 11h26. A leitura da busca do vírus em 29/12 pega só um dia da descrição nova.
+- 28/12, 19h57: comentário do canal publicado no vírus: "Fez isso e o anúncio continua? Pode ser um site: veja o outro vídeo do canal, Celular aparecendo anúncio toda hora." (ID UgyNShyarPLjh8w5A7J4AaABAg). Não fixado: o YouTube pede verificação por telefone para fixar, e o dono não quer depender dela.
