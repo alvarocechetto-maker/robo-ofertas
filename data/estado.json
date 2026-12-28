@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 112,
+  "proximo_codigo": 113,
   "ofertas": [
+    {
+      "id": "58256439593",
+      "nome": "Percarbonato Calisul Tira Manchas Roupas Brancas e Coloridas",
+      "preco": 16.49,
+      "preco_original": 31.71,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mqdb9tob0xdu3d",
+      "link": "https://s.shopee.com.br/AUwfiFOEmw",
+      "vendas": 51927,
+      "nota": 4.9,
+      "loja": "Papel fotografico e Papelaria",
+      "tema": "percarbonato tira manchas",
+      "codigo": 112,
+      "data": "2026-12-28T19:02:40"
+    },
     {
       "id": "22594194702",
       "nome": "Porta Escovas e Creme Dental com Encaixe Adesivo",
