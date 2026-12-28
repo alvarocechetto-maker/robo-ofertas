@@ -1,13 +1,18 @@
 {
- "atualizado": "2026-12-21T11:04:08.310833+00:00",
+ "atualizado": "2026-12-28T11:09:23.037173+00:00",
  "vistos": [
   "UC-NXsjo1k4J0TL1pEx814HQ",
   "UC06V3gzUGGIvwD2Qbm_-bUQ",
   "UC0LOe5Jq9jg53hV7ZEnkK4w",
   "UC0RPhsT78tEy5kJDjWTlGcg",
   "UC0wlCePPKpVm1NQQ0U_DqtA",
+  "UC1OTPJpjgesCJnA115JWl7Q",
   "UC1wYAfpFb4svOULNGiRowQA",
   "UC26ylK8_K2_aAOHc5aNXbBw",
+  "UC2_pR56FEkoR9bz8B4RDpeg",
+  "UC2gmHgSnxQHHbQROWIJjqHw",
+  "UC2kc1S0rp_zRs-aFLDgweOg",
+  "UC3DxCSXoRNWpE1Cd9czg1uw",
   "UC3VVueKUkP33HvdfEvDLRQQ",
   "UC3VswsznUdS4NUnDaG24bCw",
   "UC3YlHnwt2yJ60S5gDEUYwpw",
@@ -15,15 +20,26 @@
   "UC4LEEgF8aIhz6BEmH_NSlDw",
   "UC4MijR-Q6RI9xJ-M0Qmrdjw",
   "UC4jPKA_9Ji_YQWXRlWvor8A",
+  "UC51FyhqcE01oH3tCTgGcHSA",
   "UC57avmUDtVOifwFUVMzDGbQ",
+  "UC58AMWODL1ZBBUd35bj5t2Q",
   "UC5LjSGELFC0R_2chJFCW_Xw",
+  "UC5QVCx_CWjCtMqOaaF9FnlQ",
   "UC5d2_L4ychhNZNxDjtMsiDw",
   "UC5fxlOxcNpNqBZvxHSJDSjg",
+  "UC5lf5Y-eWTPpy_3KGLTcMpQ",
+  "UC5qOLM_YZDf_24jXrk8zzpg",
   "UC7ijVM18kX0KgFvU1cTWwIQ",
+  "UC95UMwwBaJnfEN12AHoKQ1Q",
+  "UC9BmtMNP4elJGzXXW5Zr-tw",
   "UC9EgT5zf26lECYBDgCtY3bA",
+  "UC9hvPPxAHJo2F7xUOwEjV4Q",
+  "UCA4JekzRU-Sz6oZIF5tYj1Q",
+  "UCAHQ5_FEGsunzQe93XuJM1w",
   "UCAHo8K1XnL_xKl4HN1efWiw",
   "UCAMnNnih7ooY-lGl-PMwAkQ",
   "UCARDXgmyGkO2UyJnRM8PgDQ",
+  "UCAckNajd8VPO9tQMb7PZdjw",
   "UCAdEYC-x0cpcdlExAE6Eyrg",
   "UCAv37z2d8QaJNnnjdx2i6kA",
   "UCAxKLoJzBztk2ks8jUIFv2Q",
@@ -35,40 +51,68 @@
   "UCBV6H_ZzQHW8O1h7NoiaW_w",
   "UCBWbEnotZQx1Pj8-eJKAr7A",
   "UCBap_ezRVk-EcBzj0vUstDA",
+  "UCBl8LNAQIaTAhOdbYYlzN7g",
+  "UCC5A4y6hmjRhQyGAJLFmunA",
   "UCCCCytvxLbtvOsfDEEOt1IQ",
   "UCCtjG-G7DvWRiAi8lYp3OEg",
   "UCCvz-rdjOqIO1UCzgTO2bAg",
   "UCD5u0m-ApzS-VZlUuOjAXHw",
   "UCDGIg0AJYKkdB_VVZzkverw",
   "UCDITPOg7uz6Gzie7bLZpjFw",
+  "UCDg_IKasy4tizGTBI3DGYPw",
   "UCEE_-VHheSNxjas0KniHZgQ",
   "UCEpfdDN7WcEjDsnmWG4Np8Q",
   "UCFlT9qksvX5TQrdjkFLGa2g",
   "UCFugUEPB5AOopT0BiV77GmQ",
   "UCG3DMkkOzntJ2vFkOMq309g",
   "UCGkzBJOtLHlnWbevtTx_KHQ",
+  "UCGoLMQRI3I0LQhUHNlJ9Mvw",
   "UCHXFqJ7MiB6gRQUU0p-JpRQ",
   "UCHe9NyTSZ57tPiR6FSnj2IA",
   "UCHh6F7FIHMIDaEfzHD4wyQQ",
+  "UCHpLzc0gw2uGVYn7Pn4ezOw",
   "UCIWsiBmo6_TkABHdM_DCGyg",
+  "UCIjmD_zlH8sgnyAlATzGaAg",
   "UCIzITyE9rjv2fz5vSSscKWA",
   "UCJAR-swvigSxojOQVMYE2CQ",
   "UCJDcaJigPEM3Evgvi2kEFDQ",
+  "UCJLYS9bBy0dwECXMLEVdFLg",
+  "UCJc5OQ7-8ZGg0KnEi27nwPw",
   "UCJhqU0XCWm_OMKyzI3Zx5IQ",
   "UCK0yESvKVZvTqewPOJoENpQ",
+  "UCKH_zffZqNoRyCQgTbNU5KQ",
   "UCKOZ9vjCEFdnKUrL6g3AWHA",
+  "UCLC6D2KyDduGQjS8HNyhv9g",
+  "UCLGLO67bfhxME-CI29-3jrA",
+  "UCLYH3CBX2D5kOIgYmZepZxA",
   "UCLl-at6mHgJBoJUBQJL7P8Q",
   "UCLlqRw5VgDyRJ1Hk_jQnEug",
   "UCM4kRTBcGYrqCijZ1R1J5sA",
   "UCMD7hrApKIJRdCSoWRbW1AQ",
+  "UCMKmltxFu2YA-GtMksPjD0g",
+  "UCML1wKa6TPl5aXucSHoQNLA",
   "UCMj9ymm3qpO5kWgkXMotazw",
+  "UCNOskFOLfto-TZVOP8cykDw",
+  "UCNRwZca_HhE0vNXeIQXqCNA",
   "UCNovXZ7WHFnDrF0oJuCv51g",
+  "UCO5cFG9qXffe5W_o-JhPlZg",
   "UCORANgzE03ZDVZqU3NvhjCw",
+  "UCOqAqLm1uj3IWHh_JnSbRHQ",
+  "UCPc9L1JIx6sqGj4YELRY8RQ",
+  "UCPw-pT1vYeRKwom2aIhxJjw",
+  "UCQQtJ5AlQXYKL40NjK3t3Cw",
   "UCR4JTbvA1GJtCqdXKGQN3IA",
+  "UCRebdHSR0v4fLqEz9PkbIAw",
   "UCRgffVMolVRmeWMbMrVgbMw",
   "UCS1_ftAhA1uZ7PgzIx_fYFw",
   "UCSL9faRCqQsTuFLrpOhjTXw",
+  "UCSLYDLh2X5BJv45A_Tz7l0g",
+  "UCSitmm1L3EIEMIpR-wNry1w",
+  "UCTGpv0btrz-mnatiC1lV9VQ",
+  "UCTJTxD3sjwbkrRhaobH0VVQ",
+  "UCTb0WEEZKva-8K05UbjxTCg",
   "UCUMQOBPt0fgim4oph3G0y8g",
+  "UCUf3okqnPtu9g2t42w38veA",
   "UCUm-kyh4mUd9o-ubxv1E1NQ",
   "UCUsCM63F51Kl7725pcn2JUA",
   "UCVST7ao4e6ySdfP276EAOyg",
@@ -85,417 +129,467 @@
   "UCYxei3L-poQi-KCMhweVS8A",
   "UCZpgqtSQBI6Ox7zcTmpg56A",
   "UCZzBuvAZ25jqmE2CabCaJSg",
+  "UC_4FbVvzxsILVncHW7lQ1lw",
+  "UC_Mne7S4I5cNUwLSD8e02FA",
   "UC_go9_0uiGVIZqsaaWobGDQ",
   "UC_hZeRcOa9OzYMtZsAX4L9g",
+  "UCaIMOgrub3NTFY2wyegJ8EQ",
+  "UCaNSVbsGI3dFDP9viIWa19g",
+  "UCaXF9U7zCwHqWG9FotM_Kjw",
+  "UCabFXOA_DfyO0Q6-mOdOwzA",
   "UCadVX3grFN_B8x318hxGWjg",
   "UCb2lj_1s7ZOvnW1hQoYdXaw",
   "UCb5334Q8XUVomdxfRDiJGKw",
+  "UCb_e-fsX5eL9rR2DTII36oA",
   "UCba3LiX8Q4gejpQTfgcLh3Q",
   "UCbfHYsgVF-u421_4Ztl2VCg",
   "UCbg1t4EfgpPxgtF8tGe497w",
   "UCcIsnZkeOTvhuRjdrCRrlmg",
   "UCcKSYoZAc3U_NLsOTXZtzAg",
+  "UCcqqp3_AZAzB2Kj782s3_ww",
   "UCcrLGOwHWOjXy9Gtv93Epnw",
+  "UCcsCnY3OKFaoSsY0FITJl9Q",
   "UCcxcQSUYOEXhc17R_dMiUvA",
   "UCd3DTp-lUyS4YLcBjBdIr2w",
   "UCdUDyrE1kXiLRpOoeW5LerQ",
   "UCdtRgIPFXT523wJ3RbLldVg",
   "UCe49fd4DoWfowad-gl-EzxQ",
+  "UCeAiyJ0yQjdstCksNnizwQw",
   "UCeFkXQEU76pU1pJPsmiZXlw",
   "UCeGHnhESjnFPNYsV6D1_Fgw",
+  "UCeINOC8YbYdklhKwxo1edLQ",
   "UCebF07bulshYvnqXF4UsLmg",
   "UCf0w8UZt2V2ofshxPuJ_U4A",
   "UCfCyd-iNXT7xfsUbDjyR88Q",
+  "UCfGlacn0UsjpfVImQ2udZXg",
   "UCfh5zXxSnXqoYeNjRT0JSLQ",
   "UCfjbSrIx5qGVvk-G75hfW1Q",
   "UCfp9gVFogVesusQVv41_qVQ",
   "UCg0RTbciqetOp7AEd2X7FnQ",
   "UCgOqdpvCdIpRlMRjRFVRqvw",
   "UCgdZnjBt2Dsw6Jiee0bb0mA",
+  "UCgkVTK08_FY_sqp58B-M0cg",
+  "UCgx_GX8tz5udnyqL7CpgXhw",
   "UChQXJgQWWqnquHO7RuG9Veg",
   "UChlw2OCBdQAEoKkoAHGyqaQ",
   "UChnjd1yKgHv9LCXi9f3oDvw",
   "UChwAhW-CarceI3iOV_s471Q",
   "UCjFTPUCLQucNHkHSTuGxraw",
+  "UCjUx2DZ1maaA0CCi40AE7bA",
   "UCjhxV6ZVOW6pciLjVkOCUgg",
+  "UCkAan5U87O2XxPCLXvLN9rw",
   "UCkfs3BoWdTsNLvMAjzVkuAA",
+  "UCkxLBUfoP7MNlnk5xOOoSJw",
   "UClRTv55U4vO_oTvot3nqJ6g",
   "UClUHRYpOGD378G3oNwD9eLw",
   "UCmLohneuYbi9gHL0rTZBKNQ",
+  "UCmNeCUcFQojt_WrzVaAczwQ",
   "UCmO6Y6vRuLiJ2WYpRL1i1uw",
+  "UCm_EXxfX98NRg9fQOCPRHJw",
+  "UCmrTQFczde3wQm6ci5yIrNw",
   "UCmzBv_INHduZseAu9oKbLDw",
   "UCn2gP766RMLel8GQbr-cz6A",
   "UCnNNr1LOLO5bhmQ-EkJ2f1g",
   "UCnbOVgLEjutKJ1EhRkQC0Wg",
+  "UCnjxcVC4ig6VYu-7GThv-Nw",
+  "UCnmgoOUdzPwuuzLv6N_6XdQ",
   "UCnvr36iN4ClQ4gzSWFS1_GA",
   "UCoydsvKOAgLUdMN3YSi_wnA",
+  "UCpJ1IkLAsRXvawlUR7_P0yw",
   "UCpTsOeIOJ_9qcLtwIc6qVSg",
   "UCpmkPgZO17CxFzVyrahw8cg",
   "UCpzBGCKMx7ZH1csLCg--4tA",
   "UCq2vK7xNIneszJ9yXDzs_fw",
   "UCqNV0txxouX8imR3_6Ej81g",
   "UCqW95xAEy9nb7dy3M5JL3vg",
+  "UCqYkAPkcYkNI9qK2-SGJt0A",
+  "UCqziCK-yYvOxX3rs_yMOnwg",
   "UCrHOozIPviAsw-Q6LoUUZCw",
+  "UCrSSgnNv11CjiXwvfFsTHnQ",
   "UCrTmLPORQTYPrGHZDYVPcyA",
   "UCrW7zlNXNUT3_7HG37mlIXw",
   "UCrbC40YxYx2bjkrftDN_3ww",
+  "UCreVR5zhEAE-cm64JrtKy2Q",
+  "UCrkoHSpuFGluCf95O3kLefw",
   "UCs5l6LwAxpvTmGKJZABDWDA",
+  "UCsKGDelM4QRLkVG0vlXqQlw",
   "UCtNy6LZiAK_1EwHzZvZY5ag",
   "UCtp3nEY_hpJ9MNBusjNSMDA",
   "UCtpoVB_i_U_jZwwJ3A6Kl3A",
+  "UCu4wInr5g3iznOXbI0qxVWQ",
+  "UCuJ5CN7p3vqNHceoH78rOiw",
   "UCuJoKCXEBEC9nTKkEBMVP9Q",
+  "UCuPnwLmnA8R0-vZRgeNJRZw",
   "UCuWUxetLCQmw3NYV5qmj45w",
   "UCvg4QufAmhWmSeejuRqU2BA",
   "UCx9j9v9eCLqVg2agC_ocMOg",
+  "UCxjOl8v2iEhZLioHFreBK9g",
   "UCxrziCK4mlV5M0aD9zIC34g",
   "UCxzV_LUUuCMdIs5YqwtTJjw",
   "UCyJjAQ8szklTB9swUXfQA9g",
   "UCyKN8cFVOIEgeOGPDeBXNNA",
+  "UCyOn1wbBCFtkrNc233RRZIA",
   "UCyQkHB4dYEmfJd5pXg8nAWw",
   "UCycaHThzsrWGuX8LO30HUaw",
   "UCzA3melku2YaQcGXIBU4jWA",
+  "UCzP-qSyyvXzwl_7PmumtxrQ",
   "UCzTLOxxtSGSBqqAL7gast3w",
-  "UCza-pXROBA0_39tn6XsEOyg"
+  "UCza-pXROBA0_39tn6XsEOyg",
+  "UCzjfDZ7jGg2iTSs-aZmSo0w"
  ],
  "ultima": {
   "curiosidades": [
    {
-    "id": "UC5d2_L4ychhNZNxDjtMsiDw",
-    "nome": "Seiporquevi",
-    "mediana": 2978,
-    "dias": 19
+    "id": "UCaIMOgrub3NTFY2wyegJ8EQ",
+    "nome": "WikiViki Clips",
+    "mediana": 14824,
+    "dias": 20
    },
    {
-    "id": "UCCtjG-G7DvWRiAi8lYp3OEg",
-    "nome": "AgroViu",
-    "mediana": 29602,
+    "id": "UCmNeCUcFQojt_WrzVaAczwQ",
+    "nome": "Ameaca Lendaria",
+    "mediana": 26878,
+    "dias": 24
+   },
+   {
+    "id": "UCqYkAPkcYkNI9qK2-SGJt0A",
+    "nome": "Bioverso",
+    "mediana": 8826,
     "dias": 26
    },
    {
-    "id": "UCuJoKCXEBEC9nTKkEBMVP9Q",
-    "nome": "Curiosidades Infinitas 360",
-    "mediana": 30809,
-    "dias": 35
+    "id": "UC5d2_L4ychhNZNxDjtMsiDw",
+    "nome": "Seiporquevi",
+    "mediana": 2239,
+    "dias": 26
    },
    {
     "id": "UCRgffVMolVRmeWMbMrVgbMw",
-    "nome": "Horta Explicada",
-    "mediana": 5012,
-    "dias": 39
+    "nome": "Roça Explicada ",
+    "mediana": 10228,
+    "dias": 46
    },
    {
-    "id": "UChwAhW-CarceI3iOV_s471Q",
-    "nome": "Daniel_Shorts🌴",
-    "mediana": 17587,
-    "dias": 43
+    "id": "UCGoLMQRI3I0LQhUHNlJ9Mvw",
+    "nome": "Brunão Desmonta Monta",
+    "mediana": 4790,
+    "dias": 47
    },
    {
-    "id": "UCb2lj_1s7ZOvnW1hQoYdXaw",
-    "nome": "olerdão",
-    "mediana": 31639,
-    "dias": 50
+    "id": "UCxjOl8v2iEhZLioHFreBK9g",
+    "nome": "BioCuriosidades",
+    "mediana": 1920868,
+    "dias": 48
    },
    {
-    "id": "UCoydsvKOAgLUdMN3YSi_wnA",
-    "nome": "O cria curioso",
-    "mediana": 461425,
-    "dias": 53
+    "id": "UCnmgoOUdzPwuuzLv6N_6XdQ",
+    "nome": "Short Animal",
+    "mediana": 697511,
+    "dias": 54
    },
    {
-    "id": "UCDITPOg7uz6Gzie7bLZpjFw",
-    "nome": "Slime video",
-    "mediana": 10498,
-    "dias": 69
+    "id": "UCu4wInr5g3iznOXbI0qxVWQ",
+    "nome": "Agora Eu Sei Como",
+    "mediana": 222966,
+    "dias": 59
+   },
+   {
+    "id": "UCSLYDLh2X5BJv45A_Tz7l0g",
+    "nome": "Além do Porquê",
+    "mediana": 625884,
+    "dias": 63
+   },
+   {
+    "id": "UCOqAqLm1uj3IWHh_JnSbRHQ",
+    "nome": "Desarmado Plus",
+    "mediana": 267579,
+    "dias": 77
    }
   ],
   "e se": [
    {
-    "id": "UCfjbSrIx5qGVvk-G75hfW1Q",
-    "nome": "Realidade Alternativa",
-    "mediana": 1363,
-    "dias": 21
+    "id": "UCb_e-fsX5eL9rR2DTII36oA",
+    "nome": "Fora do Tempo ",
+    "mediana": 67672,
+    "dias": 19
    },
    {
-    "id": "UCmLohneuYbi9gHL0rTZBKNQ",
-    "nome": "E Se Fosse Você",
-    "mediana": 22570,
-    "dias": 28
+    "id": "UCkAan5U87O2XxPCLXvLN9rw",
+    "nome": "historinhas de bloco",
+    "mediana": 1876,
+    "dias": 30
+   },
+   {
+    "id": "UCzP-qSyyvXzwl_7PmumtxrQ",
+    "nome": "Zaack Clips ",
+    "mediana": 424830,
+    "dias": 35
    },
    {
     "id": "UCWphcYrWHQp3S1O6q7SeWoA",
     "nome": "Curioso, Né?",
-    "mediana": 47492,
-    "dias": 29
+    "mediana": 53509,
+    "dias": 36
    },
    {
-    "id": "UCVeCJwBkf8HfNyuj7YfTZKg",
-    "nome": "hipotesedequintal",
-    "mediana": 2159,
-    "dias": 30
+    "id": "UCaNSVbsGI3dFDP9viIWa19g",
+    "nome": "E Se Você Tivesse Essa Chance?",
+    "mediana": 4509,
+    "dias": 36
    },
    {
     "id": "UCrHOozIPviAsw-Q6LoUUZCw",
     "nome": "O Fio da Meada!?",
-    "mediana": 6767,
-    "dias": 32
+    "mediana": 6572,
+    "dias": 39
    },
    {
     "id": "UCadVX3grFN_B8x318hxGWjg",
     "nome": "That's Crazy",
-    "mediana": 38906,
-    "dias": 33
+    "mediana": 58844,
+    "dias": 40
    },
    {
-    "id": "UCSL9faRCqQsTuFLrpOhjTXw",
-    "nome": "Explicando as Coisas",
-    "mediana": 26085,
-    "dias": 38
-   },
-   {
-    "id": "UCycaHThzsrWGuX8LO30HUaw",
-    "nome": "cidades desmontadas",
-    "mediana": 31067,
+    "id": "UCkxLBUfoP7MNlnk5xOOoSJw",
+    "nome": "Rabiscópolis",
+    "mediana": 38557,
     "dias": 43
    },
    {
     "id": "UCx9j9v9eCLqVg2agC_ocMOg",
     "nome": "Mundo Curioso S2",
-    "mediana": 14739,
-    "dias": 44
+    "mediana": 9193,
+    "dias": 51
    },
    {
-    "id": "UCxzV_LUUuCMdIs5YqwtTJjw",
-    "nome": "Hiperfocando",
-    "mediana": 99436,
-    "dias": 48
+    "id": "UCreVR5zhEAE-cm64JrtKy2Q",
+    "nome": "Lenda Studio",
+    "mediana": 167161,
+    "dias": 51
    },
    {
-    "id": "UCbfHYsgVF-u421_4Ztl2VCg",
-    "nome": "Criações Absurdas",
-    "mediana": 40120,
-    "dias": 48
-   },
-   {
-    "id": "UCW010_uZbUNbfM5FTIiHNVQ",
-    "nome": "cenariosimulado",
-    "mediana": 7471,
+    "id": "UCcqqp3_AZAzB2Kj782s3_ww",
+    "nome": "TOI",
+    "mediana": 7566639,
     "dias": 52
+   },
+   {
+    "id": "UCnmgoOUdzPwuuzLv6N_6XdQ",
+    "nome": "Short Animal",
+    "mediana": 697511,
+    "dias": 54
+   },
+   {
+    "id": "UCKH_zffZqNoRyCQgTbNU5KQ",
+    "nome": "Teo Mundo",
+    "mediana": 10401,
+    "dias": 55
    },
    {
     "id": "UCR4JTbvA1GJtCqdXKGQN3IA",
     "nome": "Já Pensou?",
-    "mediana": 55886,
-    "dias": 53
+    "mediana": 53436,
+    "dias": 60
    },
    {
     "id": "UCoydsvKOAgLUdMN3YSi_wnA",
     "nome": "O cria curioso",
-    "mediana": 461425,
-    "dias": 53
-   },
-   {
-    "id": "UCtNy6LZiAK_1EwHzZvZY5ag",
-    "nome": "purolimo",
-    "mediana": 264576,
-    "dias": 57
-   },
-   {
-    "id": "UCBap_ezRVk-EcBzj0vUstDA",
-    "nome": "Supondo",
-    "mediana": 8513,
-    "dias": 76
+    "mediana": 394639,
+    "dias": 61
    },
    {
     "id": "UCAdEYC-x0cpcdlExAE6Eyrg",
     "nome": "SaboNada",
-    "mediana": 40401,
-    "dias": 81
+    "mediana": 45853,
+    "dias": 88
    }
   ],
-  "fatos que ninguém conta": [],
+  "fatos que ninguém conta": [
+   {
+    "id": "UCNOskFOLfto-TZVOP8cykDw",
+    "nome": "DF Revela",
+    "mediana": 19956,
+    "dias": 27
+   }
+  ],
   "dicas iphone": [
    {
-    "id": "UCxrziCK4mlV5M0aD9zIC34g",
-    "nome": "Hipotético",
-    "mediana": 8767,
-    "dias": 51
+    "id": "UC1OTPJpjgesCJnA115JWl7Q",
+    "nome": "Gerai Tecnologia",
+    "mediana": 1180,
+    "dias": 11
    }
   ],
   "truques do dia a dia": [
    {
-    "id": "UC4MijR-Q6RI9xJ-M0Qmrdjw",
-    "nome": "Nivel Zero",
-    "mediana": 4904,
-    "dias": 29
+    "id": "UC5QVCx_CWjCtMqOaaF9FnlQ",
+    "nome": "História em Segundos",
+    "mediana": 1356,
+    "dias": 14
    },
    {
-    "id": "UCCvz-rdjOqIO1UCzgTO2bAg",
-    "nome": "Explicapivara",
-    "mediana": 1261,
-    "dias": 38
+    "id": "UC4MijR-Q6RI9xJ-M0Qmrdjw",
+    "nome": "Nivel Zero",
+    "mediana": 3740,
+    "dias": 36
+   },
+   {
+    "id": "UC3DxCSXoRNWpE1Cd9czg1uw",
+    "nome": "Casa da Dona Neusa",
+    "mediana": 7636,
+    "dias": 55
+   },
+   {
+    "id": "UCrSSgnNv11CjiXwvfFsTHnQ",
+    "nome": "Vitrine Mix",
+    "mediana": 797,
+    "dias": 88
    }
   ],
   "reflexão estoica": [
    {
+    "id": "UCTGpv0btrz-mnatiC1lV9VQ",
+    "nome": "ATLAS DA MENTE ESTOICA",
+    "mediana": 2043,
+    "dias": 31
+   },
+   {
+    "id": "UCDg_IKasy4tizGTBI3DGYPw",
+    "nome": "Código de Hamurabi",
+    "mediana": 922,
+    "dias": 32
+   },
+   {
     "id": "UCrW7zlNXNUT3_7HG37mlIXw",
     "nome": "Mente de Pedra",
-    "mediana": 194,
-    "dias": 26
-   },
-   {
-    "id": "UCqNV0txxouX8imR3_6Ej81g",
-    "nome": "Silêncio Estoico BR",
-    "mediana": 711,
-    "dias": 29
-   },
-   {
-    "id": "UCMD7hrApKIJRdCSoWRbW1AQ",
-    "nome": "Pergaminho Estoico",
-    "mediana": 32,
-    "dias": 32
+    "mediana": 128,
+    "dias": 33
    },
    {
     "id": "UCn2gP766RMLel8GQbr-cz6A",
     "nome": "Alma estoica ",
-    "mediana": 422,
-    "dias": 36
+    "mediana": 453,
+    "dias": 43
    },
    {
     "id": "UC3VVueKUkP33HvdfEvDLRQQ",
     "nome": "Prática Estoica",
-    "mediana": 9501,
-    "dias": 45
+    "mediana": 10105,
+    "dias": 52
    },
    {
-    "id": "UCARDXgmyGkO2UyJnRM8PgDQ",
-    "nome": "ShortzHistória",
-    "mediana": 1351,
-    "dias": 61
+    "id": "UCTJTxD3sjwbkrRhaobH0VVQ",
+    "nome": "Desenrolaando ",
+    "mediana": 2597,
+    "dias": 59
    }
   ],
   "música para dormir": [
    {
-    "id": "UCcIsnZkeOTvhuRjdrCRrlmg",
-    "nome": "Bebê Leo - Canções de Criança",
-    "mediana": 238572,
-    "dias": 27
-   },
-   {
-    "id": "UCmO6Y6vRuLiJ2WYpRL1i1uw",
-    "nome": "Alienergy.storyyy",
-    "mediana": 233403,
-    "dias": 67
+    "id": "UCnjxcVC4ig6VYu-7GThv-Nw",
+    "nome": "Descanso em Deus - Noite Abençoada",
+    "mediana": 731,
+    "dias": 77
    }
   ],
   "louvor gospel": [
    {
     "id": "UCB6o7ac8DFfj_3RR6lyQ-Ow",
     "nome": "Arrocha Gospel BA",
-    "mediana": 18377,
-    "dias": 38
+    "mediana": 7117,
+    "dias": 45
    },
    {
-    "id": "UCpTsOeIOJ_9qcLtwIc6qVSg",
-    "nome": "John Barreto",
-    "mediana": 1586,
-    "dias": 69
-   },
-   {
-    "id": "UC1wYAfpFb4svOULNGiRowQA",
-    "nome": "Lugar Secreto de Adoração ",
-    "mediana": 909,
-    "dias": 69
+    "id": "UC2_pR56FEkoR9bz8B4RDpeg",
+    "nome": "Códigos do Mundo",
+    "mediana": 1298,
+    "dias": 68
    }
   ]
  },
  "ranking": [
+  {
+   "id": "UCgx_GX8tz5udnyqL7CpgXhw",
+   "nome": "KB Datang Main",
+   "handle": "@kbdatangmain",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "US",
+   "views_dia": 23180098,
+   "mediana": 6499579,
+   "dias": 28,
+   "inscritos": 461000,
+   "n_videos": 74,
+   "por_semana": 20.0,
+   "pct_shorts": 95,
+   "dur_media_min": 3.2,
+   "palavras": [
+    "ungu",
+    "bisa",
+    "gerak",
+    "kota",
+    "cuma",
+    "jadi",
+    "satu",
+    "yang"
+   ],
+   "outliers": [
+    {
+     "titulo": "Satu Kota Jadi Ungu, Cuma Gue yang Bisa Gerak 💜",
+     "views": 25798389,
+     "x": 4.0
+    }
+   ],
+   "gatilho": {
+    "id": "xEVilV7J1Zs",
+    "titulo": "Api dan Es 🔥 ❄️",
+    "views": 16110829
+   }
+  },
   {
    "id": "UCkfs3BoWdTsNLvMAjzVkuAA",
    "nome": "Ruhi Creates",
    "handle": "@ruhicreatess",
    "origem": "Pessoas e blogs",
    "regiao_busca": "BR",
-   "views_dia": 14566344,
-   "mediana": 2467844,
-   "dias": 6,
-   "inscritos": 62300,
-   "n_videos": 6,
-   "por_semana": 6.0,
+   "views_dia": 15660661,
+   "mediana": 6313814,
+   "dias": 13,
+   "inscritos": 125000,
+   "n_videos": 9,
+   "por_semana": 5.7,
    "pct_shorts": 100,
-   "dur_media_min": 0.6,
+   "dur_media_min": 0.5,
    "palavras": [
+    "luxury",
     "birthday",
     "tower",
-    "rose",
-    "mom",
     "trash",
-    "leaves",
+    "autumn",
     "tray",
-    "resin"
+    "leaves",
+    "mosaic"
    ],
    "outliers": [
     {
      "titulo": "I Made a LUXURY Chocolate & Rose Tower for My Best Friend’s Birthday! 😍🍫🌹",
-     "views": 52336117,
-     "x": 21.2
+     "views": 80246573,
+     "x": 12.7
     },
     {
      "titulo": "I Turned Mom’s \"Trash\" Autumn Leaves Into a LUXURY Resin Tray! 😍🍁✨",
-     "views": 39670536,
-     "x": 16.1
+     "views": 67660770,
+     "x": 10.7
+    },
+    {
+     "titulo": "I Turned Broken Glass Bangles into a LUXURY Glowing Mosaic Lamp! 😍✨",
+     "views": 39323768,
+     "x": 6.2
     }
    ],
    "gatilho": {
     "id": "bb61EaQNAlc",
     "titulo": "I Made a LUXURY Chocolate & Rose Tower for My Best Friend’s Birthday! 😍🍫🌹",
-    "views": 52336117
-   }
-  },
-  {
-   "id": "UCcKSYoZAc3U_NLsOTXZtzAg",
-   "nome": "Stitch&Pause",
-   "handle": "@stitchpause",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 12839531,
-   "mediana": 729652,
-   "dias": 27,
-   "inscritos": 129000,
-   "n_videos": 71,
-   "por_semana": 20.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.3,
-   "palavras": [
-    "crocheting",
-    "someone",
-    "dive",
-    "did",
-    "swimming",
-    "spelled",
-    "spellingbee",
-    "school"
-   ],
-   "outliers": [
-    {
-     "titulo": "Did someone expected this?😭🧶 #swimming #yarn #crochet #crocheting #dive",
-     "views": 5766480,
-     "x": 7.9
-    },
-    {
-     "titulo": "She spelled it with MY yarn😭🧶 #spellingbee #crochet #yarn #school",
-     "views": 4508369,
-     "x": 6.2
-    },
-    {
-     "titulo": "Share with a crochet lover🥰🧶 #crochet #crocheting #yarn #yarnlove",
-     "views": 3738504,
-     "x": 5.1
-    }
-   ],
-   "gatilho": {
-    "id": "kuCh6hrRdc0",
-    "titulo": "Share with a crochet lover🧶🥰 PT.1 #crochet #crocheting #yarn",
-    "views": 25021120
+    "views": 80246573
    }
   },
   {
@@ -503,174 +597,157 @@
    "nome": "Desarmado",
    "handle": "@desarmadoyoutube",
    "origem": "Educação",
-   "regiao_busca": "US",
-   "views_dia": 7783416,
-   "mediana": 686501,
-   "dias": 51,
-   "inscritos": 419000,
-   "n_videos": 196,
+   "regiao_busca": "BR",
+   "views_dia": 7638008,
+   "mediana": 812144,
+   "dias": 58,
+   "inscritos": 457000,
+   "n_videos": 212,
    "por_semana": 20.0,
-   "pct_shorts": 95,
-   "dur_media_min": 2.9,
-   "palavras": [
-    "levántala",
-    "cárcel",
-    "caminando",
-    "una",
-    "caja",
-    "pintan",
-    "patinaje",
-    "hielo"
-   ],
-   "outliers": [
-    {
-     "titulo": "Si ves una caja caminando en la cárcel, levántala 📦",
-     "views": 21174619,
-     "x": 30.8
-    },
-    {
-     "titulo": "El hielo de la pista de patinaje NO es blanco: lo pintan ⛸️",
-     "views": 5011812,
-     "x": 7.3
-    },
-    {
-     "titulo": "¿Por qué tu pichiciego parece cortado por la mitad? 🩷",
-     "views": 3911975,
-     "x": 5.7
-    }
-   ],
-   "gatilho": {
-    "id": "DdY-_UbpXAo",
-    "titulo": "Esa barra en la caja de los cachorros NO es para sentarse 🐶",
-    "views": 12887607
-   }
-  },
-  {
-   "id": "UCJDcaJigPEM3Evgvi2kEFDQ",
-   "nome": "Another Joy",
-   "handle": "@hiitsjoy",
-   "origem": "Games",
-   "regiao_busca": "BR",
-   "views_dia": 6233604,
-   "mediana": 3428810,
-   "dias": 6,
-   "inscritos": 19500,
-   "n_videos": 7,
-   "por_semana": 7.0,
    "pct_shorts": 100,
-   "dur_media_min": 0.7,
+   "dur_media_min": 2.6,
    "palavras": [
-    "against",
-    "fights",
-    "gravity",
-    "built",
-    "waterslide"
+    "qué",
+    "dice",
+    "cabeza",
+    "caracal",
+    "izquierda",
+    "salón",
+    "entra",
+    "luz"
    ],
    "outliers": [
     {
-     "titulo": "I built a waterslide that fights against gravity | Planet Coaster 2",
-     "views": 15518411,
-     "x": 4.5
+     "titulo": "¿Por qué tu caracal dice que no con la cabeza? 🐾",
+     "views": 7710666,
+     "x": 9.5
+    },
+    {
+     "titulo": "¿Por qué la luz de tu salón entra por la izquierda? 🏫",
+     "views": 7200327,
+     "x": 8.9
     }
    ],
    "gatilho": {
-    "id": "oFJPTsTPpXI",
-    "titulo": "I built a waterslide that fights against gravity | Planet Coaster 2",
-    "views": 15518411
+    "id": "F29pdAEBjE0",
+    "titulo": "¿Por qué la luz de tu salón entra por la izquierda? 🏫",
+    "views": 7200327
    }
   },
   {
-   "id": "UCdtRgIPFXT523wJ3RbLldVg",
-   "nome": "Old Guy Energy",
-   "handle": "@oldguyenergy",
-   "origem": "Entretenimento",
+   "id": "UCAHQ5_FEGsunzQe93XuJM1w",
+   "nome": "BabyGrandMa",
+   "handle": "@babygrandma-n8t",
+   "origem": "Pessoas e blogs",
    "regiao_busca": "BR",
-   "views_dia": 5780275,
-   "mediana": 189902,
-   "dias": 48,
-   "inscritos": 72900,
-   "n_videos": 74,
-   "por_semana": 15.6,
+   "views_dia": 7006531,
+   "mediana": 308496,
+   "dias": 7,
+   "inscritos": 13500,
+   "n_videos": 14,
+   "por_semana": 14.0,
    "pct_shorts": 100,
    "dur_media_min": 0.2,
    "palavras": [
-    "got",
-    "decorating",
-    "kept",
+    "her",
+    "put",
+    "lipstick",
+    "watching",
+    "plan",
+    "socks",
     "christmas",
-    "were",
-    "done",
-    "cookies",
-    "sleigh"
+    "had"
    ],
    "outliers": [
     {
-     "titulo": "The cookies were done. The baby kept decorating 🍪😂 #baby #christmas",
-     "views": 49377589,
-     "x": 260.0
+     "titulo": "Grandma put on her lipstick. The baby was watching 💄👀 #grandma #baby",
+     "views": 36841990,
+     "x": 119.4
     },
     {
-     "titulo": "The baby got a sleigh. Grandpa got the reindeer job 🦌😂 #grandpa #baby",
-     "views": 4836717,
-     "x": 25.5
+     "titulo": "Grandma put on her Christmas socks. The baby had a plan 😂 #grandma #baby",
+     "views": 5132708,
+     "x": 16.6
     },
     {
-     "titulo": "She gave the orders. Grandpa saluted 🫡😂 #grandpa #baby",
-     "views": 4654809,
-     "x": 24.5
+     "titulo": "Grandma painted her nails red 💅👀 #grandma #baby",
+     "views": 2513149,
+     "x": 8.1
     }
    ],
    "gatilho": {
-    "id": "PPMUMnA_oiE",
-    "titulo": "The cookies were done. The baby kept decorating 🍪😂 #baby #christmas",
-    "views": 49377589
+    "id": "hbGcm50mxPc",
+    "titulo": "Grandma put on her lipstick. The baby was watching 💄👀 #grandma #baby",
+    "views": 36841990
    }
   },
   {
-   "id": "UC-NXsjo1k4J0TL1pEx814HQ",
-   "nome": "lucy",
-   "handle": "@professor_lucy",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 5659733,
-   "mediana": 1999533,
-   "dias": 14,
-   "inscritos": 46100,
-   "n_videos": 20,
-   "por_semana": 10.8,
+   "id": "UC95UMwwBaJnfEN12AHoKQ1Q",
+   "nome": "Simply Wordless",
+   "handle": "@simplywordless",
+   "origem": "Filmes e animação",
+   "regiao_busca": "BR",
+   "views_dia": 5480579,
+   "mediana": 53132,
+   "dias": 7,
+   "inscritos": 47200,
+   "n_videos": 11,
+   "por_semana": 12.0,
    "pct_shorts": 100,
-   "dur_media_min": 0.8,
+   "dur_media_min": 1.0,
    "palavras": [
-    "cr7",
-    "cristiano",
-    "draw",
-    "school",
-    "high",
-    "ronaldo",
-    "artist",
-    "exam"
+    "were",
+    "only",
+    "looked",
+    "don't",
+    "crowd",
+    "follow",
+    "blindly",
+    "happens"
    ],
    "outliers": [
     {
-     "titulo": "Art Exam #artexam #art #drawing",
-     "views": 23239725,
-     "x": 11.6
+     "titulo": "What If You Were the Only One Who Looked Up?",
+     "views": 30651991,
+     "x": 576.9
     },
     {
-     "titulo": "Art exam #art #artexam #drawing #sketch",
-     "views": 9353283,
-     "x": 4.7
+     "titulo": "Don't Blindly Follow the Crowd",
+     "views": 7489008,
+     "x": 140.9
     },
     {
-     "titulo": "High School Art Exam | Draw Cristiano Ronaldo #Ronaldo #cr7 #art #draw #drawing",
-     "views": 9131314,
-     "x": 4.6
+     "titulo": "Discipline vs Ego: What Happens Years Later",
+     "views": 179416,
+     "x": 3.4
     }
    ],
    "gatilho": {
-    "id": "qeaViYMDfU8",
-    "titulo": "Art Exam #artexam #art #drawing",
-    "views": 23239725
+    "id": "Grp0cPUgx88",
+    "titulo": "What If You Were the Only One Who Looked Up?",
+    "views": 30651991
+   }
+  },
+  {
+   "id": "UC_4FbVvzxsILVncHW7lQ1lw",
+   "nome": "Bonko Stories",
+   "handle": "@bonkosstories",
+   "origem": "Games",
+   "regiao_busca": "BR",
+   "views_dia": 5219560,
+   "mediana": 8002560,
+   "dias": 3,
+   "inscritos": 59600,
+   "n_videos": 1,
+   "por_semana": 2.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.9,
+   "palavras": [],
+   "outliers": [],
+   "gatilho": {
+    "id": "XPpZmZhYyoM",
+    "titulo": "He kept counting to save his son 😭 #roblox #shorts #robloxanimation #usa",
+    "views": 15005443
    }
   },
   {
@@ -679,45 +756,92 @@
    "handle": "@uvobluvo",
    "origem": "Viagens",
    "regiao_busca": "US",
-   "views_dia": 4215757,
-   "mediana": 400357,
-   "dias": 70,
-   "inscritos": 253000,
-   "n_videos": 130,
-   "por_semana": 10.0,
+   "views_dia": 4766826,
+   "mediana": 260986,
+   "dias": 77,
+   "inscritos": 297000,
+   "n_videos": 137,
+   "por_semana": 7.8,
    "pct_shorts": 100,
-   "dur_media_min": 0.4,
+   "dur_media_min": 0.2,
    "palavras": [
-    "whole",
-    "running",
-    "field",
+    "very",
+    "can",
     "rang",
-    "came",
-    "cowbell",
-    "told",
-    "about"
+    "whole",
+    "field",
+    "running",
+    "pour",
+    "teapot"
    ],
    "outliers": [
     {
      "titulo": "i rang one cowbell – the whole field came running",
-     "views": 5635120,
-     "x": 14.1
-    },
-    {
-     "titulo": "nobody told me about the card. 🥩🇧🇷",
-     "views": 3836167,
-     "x": 9.6
+     "views": 6639123,
+     "x": 25.4
     },
     {
      "titulo": "in marrakech they pour the tea from very high. then they gave me the teapot.",
-     "views": 2761772,
-     "x": 6.9
+     "views": 3003664,
+     "x": 11.5
+    },
+    {
+     "titulo": "my first bunny chow in durban.",
+     "views": 2376030,
+     "x": 9.1
     }
    ],
    "gatilho": {
     "id": "eJO3s2qBtN8",
     "titulo": "thailand said the market is open 🚂🇹🇭 #shorts",
-    "views": 27536720
+    "views": 43287393
+   }
+  },
+  {
+   "id": "UC51FyhqcE01oH3tCTgGcHSA",
+   "nome": "Deskling",
+   "handle": "@deskling",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "US",
+   "views_dia": 4583458,
+   "mediana": 401052,
+   "dias": 12,
+   "inscritos": 20100,
+   "n_videos": 12,
+   "por_semana": 8.3,
+   "pct_shorts": 100,
+   "dur_media_min": 0.3,
+   "palavras": [
+    "fixed",
+    "smudged",
+    "henna",
+    "polish",
+    "chipped",
+    "them",
+    "chose",
+    "then"
+   ],
+   "outliers": [
+    {
+     "titulo": "Phoebe fixed your smudged henna. 🤎 #phoebe #wutheringwaves #wuwa",
+     "views": 23034885,
+     "x": 57.4
+    },
+    {
+     "titulo": "Phoebe fixed your chipped nail polish. 💅 #phoebe #wutheringwaves #wuwa",
+     "views": 20609798,
+     "x": 51.4
+    },
+    {
+     "titulo": "Phoebe found a band-aid in her hat for you. #phoebe #wutheringwaves #wuwa",
+     "views": 7179532,
+     "x": 17.9
+    }
+   ],
+   "gatilho": {
+    "id": "5nG0LGNwbZk",
+    "titulo": "Phoebe fixed your chipped nail polish. 💅 #phoebe #wutheringwaves #wuwa",
+    "views": 20609798
    }
   },
   {
@@ -726,1613 +850,570 @@
    "handle": "@brixynateindonesia",
    "origem": "Filmes e animação",
    "regiao_busca": "BR",
-   "views_dia": 4140300,
-   "mediana": 2858046,
-   "dias": 35,
-   "inscritos": 108000,
-   "n_videos": 35,
+   "views_dia": 4442253,
+   "mediana": 2852169,
+   "dias": 42,
+   "inscritos": 148000,
+   "n_videos": 42,
    "por_semana": 7.4,
    "pct_shorts": 100,
-   "dur_media_min": 1.8,
+   "dur_media_min": 2.0,
    "palavras": [
+    "kalau",
     "dalam",
+    "bahaya",
     "jantungku",
     "nyala",
-    "bahaya",
-    "kalau",
-    "kamu"
+    "sayang",
+    "nangis",
+    "kehujanan"
    ],
    "outliers": [
     {
      "titulo": "Jantungku Nyala Kalau Kamu Dalam Bahaya",
-     "views": 16097180,
+     "views": 18326190,
+     "x": 6.4
+    },
+    {
+     "titulo": "Kalau Kamu Nangis, Semua Orang Yang Sayang Sama Kamu Kehujanan",
+     "views": 15957039,
      "x": 5.6
-    }
-   ],
-   "gatilho": {
-    "id": "b5AAzdPD2kw",
-    "titulo": "Jantungku Nyala Kalau Kamu Dalam Bahaya",
-    "views": 16097180
-   }
-  },
-  {
-   "id": "UC0LOe5Jq9jg53hV7ZEnkK4w",
-   "nome": "ÓRBITA",
-   "handle": "@orbita.curtas",
-   "origem": "Filmes e animação",
-   "regiao_busca": "BR",
-   "views_dia": 3295054,
-   "mediana": 3939020,
-   "dias": 36,
-   "inscritos": 197000,
-   "n_videos": 22,
-   "por_semana": 4.4,
-   "pct_shorts": 100,
-   "dur_media_min": 2.4,
-   "palavras": [
-    "sempre",
-    "rua",
-    "nessa",
-    "cidade",
-    "segunda",
-    "feira",
-    "minha",
-    "anda"
-   ],
-   "outliers": [
-    {
-     "titulo": "Nessa cidade, na minha rua é sempre segunda-feira 😭",
-     "views": 18118529,
-     "x": 4.6
     },
     {
-     "titulo": "Nessa cidade, ninguém anda na rua sem dar a mão… porque aqui venta 🌬️",
-     "views": 17842337,
-     "x": 4.5
-    },
-    {
-     "titulo": "Nessa cidade, quando alguém sente saudade de você, você sai voando até ela 🥲",
-     "views": 15377886,
-     "x": 3.9
-    }
-   ],
-   "gatilho": {
-    "id": "maKQrhey_-4",
-    "titulo": "Nessa cidade, ninguém anda na rua sem dar a mão… porque aqui venta 🌬️",
-    "views": 17842337
-   }
-  },
-  {
-   "id": "UCWM1z-pogSqcmSj729obwCw",
-   "nome": "Boss Pinky",
-   "handle": "@bosspinky06",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 3216977,
-   "mediana": 17171012,
-   "dias": 22,
-   "inscritos": 99600,
-   "n_videos": 4,
-   "por_semana": 2.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.5,
-   "palavras": [],
-   "outliers": [],
-   "gatilho": {
-    "id": "wf-24rZcSRY",
-    "titulo": "He Never Forgot 🥹❤️ #dog #dogs",
-    "views": 30897686
-   }
-  },
-  {
-   "id": "UCFugUEPB5AOopT0BiV77GmQ",
-   "nome": "Mini Mitti Ghar",
-   "handle": "@minimittighar-z",
-   "origem": "Dicas e estilo",
-   "regiao_busca": "BR",
-   "views_dia": 2850509,
-   "mediana": 67825,
-   "dias": 10,
-   "inscritos": 10300,
-   "n_videos": 19,
-   "por_semana": 14.8,
-   "pct_shorts": 100,
-   "dur_media_min": 0.4,
-   "palavras": [
-    "boy",
-    "her",
-    "ruined",
-    "cow",
-    "attacks",
-    "dog",
-    "lychee",
-    "stole"
-   ],
-   "outliers": [
-    {
-     "titulo": "Cow Ruined Her Cooking! #shorts #MiniatureClay #StopMotion #claymation",
-     "views": 13859142,
-     "x": 204.3
-    },
-    {
-     "titulo": "The dog Attacks the baby  #MiniatureClay #StopMotion #claymation #shorts",
-     "views": 7101684,
-     "x": 104.7
-    },
-    {
-     "titulo": "Monkey Stole the Lychee, Boy Shot an Arrow! #MiniatureClay #StopMotion #claymation",
-     "views": 4399843,
-     "x": 64.9
-    }
-   ],
-   "gatilho": {
-    "id": "ZyjUWYRwIEI",
-    "titulo": "Cow Ruined Her Cooking! #shorts #MiniatureClay #StopMotion #claymation",
-    "views": 13859142
-   }
-  },
-  {
-   "id": "UClUHRYpOGD378G3oNwD9eLw",
-   "nome": "BushraWaqas ",
-   "handle": "@bushrawaqas1",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 2703166,
-   "mediana": 243070,
-   "dias": 19,
-   "inscritos": 33300,
-   "n_videos": 12,
-   "por_semana": 4.9,
-   "pct_shorts": 100,
-   "dur_media_min": 0.6,
-   "palavras": [
-    "gift",
-    "diygiftideas",
-    "satisfyingdiy",
-    "forgot",
-    "made",
-    "chocolatebouquet",
-    "car",
-    "train"
-   ],
-   "outliers": [
-    {
-     "titulo": "She Forgot Gift in car😱 so she made this in train🍫😍 #DIYGiftIdeas #SatisfyingDIY #Chocolatebouquet",
-     "views": 44074705,
-     "x": 181.3
-    },
-    {
-     "titulo": "Turned Chocolates into Sweetest Gift for your love'sone😱❤️#shorts #chocolate #trending #diy #gift",
-     "views": 5044808,
-     "x": 20.8
-    },
-    {
-     "titulo": "I Turned old bag into new Beaded Luxury Bag #diy #shorts #trendingshorts  #youtubeshorts",
-     "views": 832564,
-     "x": 3.4
-    }
-   ],
-   "gatilho": {
-    "id": "gHI1fMT8Fu0",
-    "titulo": "She Forgot Gift in car😱 so she made this in train🍫😍 #DIYGiftIdeas #SatisfyingDIY #Chocolatebouquet",
-    "views": 44074705
-   }
-  },
-  {
-   "id": "UCmO6Y6vRuLiJ2WYpRL1i1uw",
-   "nome": "Alienergy.storyyy",
-   "handle": "@alienergy.storyyy",
-   "origem": "música para dormir",
-   "regiao_busca": "BR",
-   "views_dia": 2403834,
-   "mediana": 233403,
-   "dias": 67,
-   "inscritos": 242000,
-   "n_videos": 92,
-   "por_semana": 11.7,
-   "pct_shorts": 100,
-   "dur_media_min": 1.7,
-   "palavras": [
-    "esposa",
-    "copian",
-    "las",
-    "siempre",
-    "chicas",
-    "bodas",
-    "peor",
-    "aniversario"
-   ],
-   "outliers": [
-    {
-     "titulo": "🎀🔥 Las chicas siempre copian a Mía!!",
-     "views": 4802767,
-     "x": 20.6
-    },
-    {
-     "titulo": "💔🥀Es el peor aniversario de bodas de mamá",
-     "views": 2972199,
-     "x": 12.7
-    },
-    {
-     "titulo": "🔥🥩 ¿Por qué mi esposa sigue engordando a pesar de estar a dieta?",
-     "views": 2764662,
-     "x": 11.8
-    }
-   ],
-   "gatilho": {
-    "id": "5n9OQM-wzPE",
-    "titulo": "🌙🔇 ¡No escuches música para dormir mientras duermes!",
-    "views": 172573
-   }
-  },
-  {
-   "id": "UCb5334Q8XUVomdxfRDiJGKw",
-   "nome": "Ghibli Tales",
-   "handle": "@ghiblitales-n4y",
-   "origem": "Filmes e animação",
-   "regiao_busca": "BR",
-   "views_dia": 2370036,
-   "mediana": 46776,
-   "dias": 46,
-   "inscritos": 163000,
-   "n_videos": 41,
-   "por_semana": 6.7,
-   "pct_shorts": 95,
-   "dur_media_min": 4.1,
-   "palavras": [
-    "asmr",
-    "inspired",
-    "journey",
-    "garden",
-    "building",
-    "story",
-    "tiny",
-    "surprising"
-   ],
-   "outliers": [
-    {
-     "titulo": "Surprising My Wife at Midnight With Homemade Cake & Her Dream Gift 🎂🍔🌹 | Studio Ghibli Cooking ASMR",
-     "views": 2685846,
-     "x": 57.4
-    },
-    {
-     "titulo": "A Tiny Cardamom’s Journey🌿✨ | Cozy Indian Village Story | Ghibli Inspired ASMR #shorts #ghibli #cozy",
-     "views": 1175626,
-     "x": 25.1
-    },
-    {
-     "titulo": "Mysterious Rain Footprints Led Us to Ancient Wild Indigo Dyeing 🦚💙 | Natural Indigo Making #shorts",
-     "views": 1119269,
-     "x": 23.9
-    }
-   ],
-   "gatilho": {
-    "id": "bLFI8iTf5yE",
-    "titulo": "Growing Giant Bottle Gourds From Seed to Harvest 🌱🥒 Satisfying Village Farming #shorts #cozy",
-    "views": 15696583
-   }
-  },
-  {
-   "id": "UC7ijVM18kX0KgFvU1cTWwIQ",
-   "nome": "Jessica Schmidt",
-   "handle": "@jessicaschmidt-t6u",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 2323420,
-   "mediana": 27526,
-   "dias": 10,
-   "inscritos": 9820,
-   "n_videos": 15,
-   "por_semana": 15.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.5,
-   "palavras": [
-    "gatekeep",
-    "actually",
-    "stylist",
-    "went",
-    "asked",
-    "want",
-    "bleach",
-    "post"
-   ],
-   "outliers": [
-    {
-     "titulo": "my stylist actually asked me what salon i went to and honestly i kind of want to gatekeep this",
-     "views": 22257567,
-     "x": 808.6
-    },
-    {
-     "titulo": "Brushing through post-bleach hair used to be an actual workout. Switched out my usual routine f",
-     "views": 944586,
-     "x": 34.3
-    },
-    {
-     "titulo": "#karseell #karseellcollagen #karseellhairmask #smoothhair #purplehairmask",
-     "views": 112174,
-     "x": 4.1
-    }
-   ],
-   "gatilho": {
-    "id": "1XUo84wH9Tg",
-    "titulo": "my stylist actually asked me what salon i went to and honestly i kind of want to gatekeep this",
-    "views": 22257567
-   }
-  },
-  {
-   "id": "UCZpgqtSQBI6Ox7zcTmpg56A",
-   "nome": "Denys Reach",
-   "handle": "@denysreach",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "US",
-   "views_dia": 1942875,
-   "mediana": 1367340,
-   "dias": 45,
-   "inscritos": 72600,
-   "n_videos": 32,
-   "por_semana": 20.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.4,
-   "palavras": [
-    "kindness",
-    "couldn",
-    "pay",
-    "lights",
-    "she",
-    "due",
-    "rent",
-    "friday"
-   ],
-   "outliers": [
-    {
-     "titulo": "She couldn’t pay the lights. #kindness #ai #animation",
-     "views": 14039319,
-     "x": 10.3
-    },
-    {
-     "titulo": "Rent’s due Friday. #animation #kindness",
-     "views": 7848032,
-     "x": 5.7
-    },
-    {
-     "titulo": "One rev. #kindness #ai #animation",
-     "views": 5896467,
-     "x": 4.3
-    }
-   ],
-   "gatilho": {
-    "id": "19zAqcjKe8o",
-    "titulo": "First time. #flight #ai #animation",
-    "views": 15165021
-   }
-  },
-  {
-   "id": "UCG3DMkkOzntJ2vFkOMq309g",
-   "nome": "Half Slab",
-   "handle": "@halfslabs",
-   "origem": "Games",
-   "regiao_busca": "BR",
-   "views_dia": 1933031,
-   "mediana": 1549062,
-   "dias": 9,
-   "inscritos": 12500,
-   "n_videos": 7,
-   "por_semana": 7.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.9,
-   "palavras": [
-    "players",
-    "world",
-    "trillion",
-    "entire",
-    "mine",
-    "making",
-    "dig",
-    "down"
-   ],
-   "outliers": [
-    {
-     "titulo": "37 Trillion Players Mine An ENTIRE World",
-     "views": 9105398,
-     "x": 5.9
-    },
-    {
-     "titulo": "Making 1.000.000 Players Dig Straight Down",
-     "views": 4931382,
+     "titulo": "Setahun Sekali, Lantainya Beneran Jadi Lava",
+     "views": 9146318,
      "x": 3.2
     }
    ],
    "gatilho": {
-    "id": "FxSxT1sskjc",
-    "titulo": "37 Trillion Players Mine An ENTIRE World",
-    "views": 9105398
+    "id": "LZtR-kNA3kQ",
+    "titulo": "Kalau Kamu Nangis, Semua Orang Yang Sayang Sama Kamu Kehujanan",
+    "views": 15957039
    }
   },
   {
-   "id": "UCyQkHB4dYEmfJd5pXg8nAWw",
-   "nome": "Nikku Art & Craft",
-   "handle": "@nikhatparween-11p",
-   "origem": "Dicas e estilo",
-   "regiao_busca": "US",
-   "views_dia": 1884404,
-   "mediana": 92799,
-   "dias": 82,
-   "inscritos": 172000,
-   "n_videos": 162,
-   "por_semana": 17.5,
-   "pct_shorts": 100,
-   "dur_media_min": 0.8,
-   "palavras": [
-    "makeover",
-    "creativeideas",
-    "fridgemakeover",
-    "homemakeover",
-    "fridge",
-    "magic",
-    "clear",
-    "white"
-   ],
-   "outliers": [
-    {
-     "titulo": "Purane Fridge Ka Beautiful Makeover! 😍✨#FridgeMakeover #DIYCraft #HomeMakeover #CreativeIdeas",
-     "views": 3346032,
-     "x": 36.1
-    },
-    {
-     "titulo": "White Caps Se Clear Magic! ✨#PlasticRecycling #DIYCraft #CreativeIdeas #HandmadeDecor",
-     "views": 2005092,
-     "x": 21.6
-    },
-    {
-     "titulo": "Chhoti si colourful balls se bana diya glowing lamp! ✨💡#DIYLamp #CreativeCraft #RoomDecor",
-     "views": 1392482,
-     "x": 15.0
-    }
-   ],
-   "gatilho": {
-    "id": "gD-07F59YYc",
-    "titulo": "Chocobar khaya, sticks se kya banega? 😍🍦#IceCreamSticks #DIYCraft #CreativeIdeas #HandmadeCraft",
-    "views": 16388609
-   }
-  },
-  {
-   "id": "UCrTmLPORQTYPrGHZDYVPcyA",
-   "nome": "ÁNGEL SANTOS",
-   "handle": "@angelsantosmusica",
-   "origem": "Música",
-   "regiao_busca": "US",
-   "views_dia": 1861104,
-   "mediana": 772627,
-   "dias": 68,
-   "inscritos": 269000,
-   "n_videos": 88,
-   "por_semana": 7.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.5,
-   "palavras": [
-    "amarte",
-    "quiero",
-    "amor",
-    "declaro",
-    "todo",
-    "besos",
-    "querer",
-    "tus"
-   ],
-   "outliers": [
-    {
-     "titulo": "Ángel Santos - Yo Quiero Amarte 🤍🪽",
-     "views": 42560226,
-     "x": 55.1
-    },
-    {
-     "titulo": "Si querer tus besos y todo tu amor es un delito, me declaro culpable 🤍🪽",
-     "views": 6145435,
-     "x": 8.0
-    },
-    {
-     "titulo": "No hay amor más puro que el de los niños 🤍🪽Feliz jueves mis Angels 🤍🪽",
-     "views": 6104303,
-     "x": 7.9
-    }
-   ],
-   "gatilho": {
-    "id": "-DhkLEYaTnE",
-    "titulo": "Ángel Santos - Yo Quiero Amarte 🤍🪽",
-    "views": 42560226
-   }
-  },
-  {
-   "id": "UCvg4QufAmhWmSeejuRqU2BA",
-   "nome": "Battle Physics",
-   "handle": "@battlephysics",
+   "id": "UC_Mne7S4I5cNUwLSD8e02FA",
+   "nome": "BigLabs",
+   "handle": "@biglabs1",
    "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 1855658,
-   "mediana": 50846,
-   "dias": 37,
-   "inscritos": 15800,
-   "n_videos": 51,
-   "por_semana": 12.7,
-   "pct_shorts": 100,
-   "dur_media_min": 1.0,
-   "palavras": [
-    "bombs",
-    "six",
-    "hole",
-    "hit",
-    "same",
-    "small",
-    "too",
-    "drone"
-   ],
-   "outliers": [
-    {
-     "titulo": "Why Six Bombs Hit The Same Hole",
-     "views": 2880116,
-     "x": 56.6
-    },
-    {
-     "titulo": "The Bullet Too Small For Its Own Gun",
-     "views": 1079402,
-     "x": 21.2
-    },
-    {
-     "titulo": "The Drone on a Ten-Mile Leash",
-     "views": 201286,
-     "x": 4.0
-    }
-   ],
-   "gatilho": {
-    "id": "iOjSfnPil6U",
-    "titulo": "Why Bullets Couldn't Burn a Hydrogen Airship",
-    "views": 13581915
-   }
-  },
-  {
-   "id": "UCHe9NyTSZ57tPiR6FSnj2IA",
-   "nome": "SHUBOLE",
-   "handle": "@shubole",
-   "origem": "Esportes",
-   "regiao_busca": "BR",
-   "views_dia": 1786583,
-   "mediana": 328303,
-   "dias": 58,
-   "inscritos": 29600,
-   "n_videos": 62,
-   "por_semana": 12.7,
-   "pct_shorts": 100,
-   "dur_media_min": 0.2,
-   "palavras": [
-    "home",
-    "shubole",
-    "everyone",
-    "brings",
-    "busy",
-    "days",
-    "challenge",
-    "punch"
-   ],
-   "outliers": [
-    {
-     "titulo": "Boxing Brings Everyone Together 🥊 | SHUBOLE #Shorts",
-     "views": 13057390,
-     "x": 39.8
-    },
-    {
-     "titulo": "Box to the Beat at Home with SHUBOLE 🥊 #Shorts",
-     "views": 6850265,
-     "x": 20.9
-    },
-    {
-     "titulo": "A Boxing Break for Busy Days 🥊 | SHUBOLE #Shorts",
-     "views": 4650549,
-     "x": 14.2
-    }
-   ],
-   "gatilho": {
-    "id": "SPOw9QlrdSY",
-    "titulo": "Boxing Brings Everyone Together 🥊 | SHUBOLE #Shorts",
-    "views": 13057390
-   }
-  },
-  {
-   "id": "UC_go9_0uiGVIZqsaaWobGDQ",
-   "nome": "Veldo",
-   "handle": "@veldopets",
-   "origem": "Animais",
-   "regiao_busca": "BR",
-   "views_dia": 1731590,
-   "mediana": 148643,
-   "dias": 73,
-   "inscritos": 49300,
-   "n_videos": 251,
-   "por_semana": 20.0,
-   "pct_shorts": 95,
-   "dur_media_min": 0.7,
-   "palavras": [
-    "happened",
-    "when",
-    "obsessed",
-    "petgadgets",
-    "thing",
-    "dogadventure",
-    "bear",
-    "met"
-   ],
-   "outliers": [
-    {
-     "titulo": "He’s obsessed with this thing 😭 #doglove #petgadgets",
-     "views": 1393469,
-     "x": 9.4
-    },
-    {
-     "titulo": "What happened when we met a bear ⚠️ #scary #dogadventure",
-     "views": 995195,
-     "x": 6.7
-    },
-    {
-     "titulo": "My dog was so jealous of Fortnite until this happened 😂🐶 #dogmom #funnydogs #gaming",
-     "views": 967044,
-     "x": 6.5
-    }
-   ],
-   "gatilho": {
-    "id": "55tr_dAAhiQ",
-    "titulo": "POV: You finally found the perfect car seat cover for your pup 🐶😍 #dogtravel #cleanride",
-    "views": 7184943
-   }
-  },
-  {
-   "id": "UCLlqRw5VgDyRJ1Hk_jQnEug",
-   "nome": "Chop memes",
-   "handle": "@chopmemes",
-   "origem": "Filmes e animação",
    "regiao_busca": "US",
-   "views_dia": 1704064,
-   "mediana": 267868,
-   "dias": 9,
-   "inscritos": 16300,
-   "n_videos": 20,
-   "por_semana": 15.6,
-   "pct_shorts": 100,
-   "dur_media_min": 0.5,
+   "views_dia": 4355572,
+   "mediana": 2139344,
+   "dias": 8,
+   "inscritos": 25700,
+   "n_videos": 10,
+   "por_semana": 10.0,
+   "pct_shorts": 90,
+   "dur_media_min": 2.0,
    "palavras": [
-    "cut",
-    "only",
-    "100",
-    "real",
-    "fans",
-    "when",
-    "pause",
-    "anime"
+    "darwaze",
+    "haath",
+    "volt",
+    "rukoge",
+    "current",
+    "laga",
+    "lagaoge",
+    "000"
    ],
    "outliers": [
     {
-     "titulo": "This anime character, cut into 13,696 pieces",
-     "views": 9050777,
-     "x": 33.8
+     "titulo": "Papa Phone Pe Hain... Toh Darwaze Pe Kaun Hai? #shorts",
+     "views": 20321545,
+     "x": 9.5
     },
     {
-     "titulo": "Only real anime fans get this before cut 100",
-     "views": 1009822,
-     "x": 3.8
+     "titulo": "Chachu Ko 11,000 Volt Ka Current Laga: Haath Lagaoge Ya Rukoge? #shorts",
+     "views": 7051311,
+     "x": 3.3
+    }
+   ],
+   "gatilho": {
+    "id": "_nIZwFSpX-A",
+    "titulo": "Papa Phone Pe Hain... Toh Darwaze Pe Kaun Hai? #shorts",
+    "views": 20321545
+   }
+  },
+  {
+   "id": "UCcqqp3_AZAzB2Kj782s3_ww",
+   "nome": "TOI",
+   "handle": "@toi-histoire",
+   "origem": "e se",
+   "regiao_busca": "BR",
+   "views_dia": 3939645,
+   "mediana": 7566639,
+   "dias": 52,
+   "inscritos": 630000,
+   "n_videos": 38,
+   "por_semana": 7.8,
+   "pct_shorts": 0,
+   "dur_media_min": 19.0,
+   "palavras": [
+    "grand",
+    "depuis",
+    "t'entraînait",
+    "vitesse",
+    "matin",
+    "chaque",
+    "sans",
+    "mère"
+   ],
+   "outliers": [
+    {
+     "titulo": "Et si ta GRAND MÈRE t'entraînait en secret depuis 10 ANS… sans que TU le Saches...",
+     "views": 41342251,
+     "x": 5.5
     },
     {
-     "titulo": "Pause when you know who it is ⏸️",
-     "views": 922899,
+     "titulo": "Et Si Tu pouvais choisir ta VITESSE chaque Matin ?",
+     "views": 25410272,
      "x": 3.4
     }
    ],
    "gatilho": {
-    "id": "dDxu5ov5gL8",
-    "titulo": "This anime character, cut into 13,696 pieces",
-    "views": 9050777
+    "id": "Pzto4sN0fkM",
+    "titulo": "Et si ta GRAND MÈRE t'entraînait en secret depuis 10 ANS… sans que TU le Saches...",
+    "views": 41342251
    }
   },
   {
-   "id": "UCWXAsCShVUYUfPKJ3WbWlVg",
-   "nome": "Oreo's Paws",
-   "handle": "@oreos.pawscrew",
-   "origem": "Animais",
-   "regiao_busca": "BR",
-   "views_dia": 1698509,
-   "mediana": 127753,
-   "dias": 25,
-   "inscritos": 41100,
-   "n_videos": 15,
-   "por_semana": 5.0,
-   "pct_shorts": 87,
-   "dur_media_min": 1.2,
-   "palavras": [
-    "asmr",
-    "spoiling",
-    "enrichment",
-    "mat",
-    "like",
-    "feeding",
-    "mealtime",
-    "meowchelin"
-   ],
-   "outliers": [
-    {
-     "titulo": "ASMR Cat Feeding | Spoiling My Cats at Dinner Time 🐾",
-     "views": 19260094,
-     "x": 150.8
-    },
-    {
-     "titulo": "ASMR Cat Feeding 🐾 Spoiling My Cats at Mealtime #shorts",
-     "views": 11461286,
-     "x": 89.7
-    },
-    {
-     "titulo": "Satisfying Cat Enrichment Mat ASMR 🐾 | Spoiled Cat Dinner",
-     "views": 5653525,
-     "x": 44.3
-    }
-   ],
-   "gatilho": {
-    "id": "h24wAoJ_s0g",
-    "titulo": "ASMR Cat Feeding | Spoiling My Cats at Dinner Time 🐾",
-    "views": 19260094
-   }
-  },
-  {
-   "id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
-   "nome": "Who Built It?",
-   "handle": "@howgodbuiltit",
+   "id": "UCBl8LNAQIaTAhOdbYYlzN7g",
+   "nome": "QuuUuueeEee???",
+   "handle": "@quuuuueeeee",
    "origem": "Ciência e tecnologia",
-   "regiao_busca": "BR",
-   "views_dia": 1633620,
-   "mediana": 184548,
-   "dias": 14,
-   "inscritos": 55500,
-   "n_videos": 7,
-   "por_semana": 3.8,
+   "regiao_busca": "US",
+   "views_dia": 3363164,
+   "mediana": 16693,
+   "dias": 10,
+   "inscritos": 13200,
+   "n_videos": 160,
+   "por_semana": 20.0,
    "pct_shorts": 100,
-   "dur_media_min": 1.7,
+   "dur_media_min": 0.5,
    "palavras": [
-    "animal",
-    "can't",
-    "build"
+    "back",
+    "section",
+    "what's",
+    "under",
+    "scar",
+    "leg",
+    "stay",
+    "surgery"
    ],
    "outliers": [
     {
-     "titulo": "You Can't Build This Animal",
-     "views": 22524501,
-     "x": 122.1
+     "titulo": "What's Really Under A C-Section Scar?",
+     "views": 490178,
+     "x": 29.4
+    },
+    {
+     "titulo": "Why Does Leg Hair Stay So Short?",
+     "views": 406076,
+     "x": 24.3
+    },
+    {
+     "titulo": "Why Can A Keloid Grow Back After Surgery?",
+     "views": 134251,
+     "x": 8.0
     }
    ],
    "gatilho": {
-    "id": "YL7qMlHJgoc",
-    "titulo": "You Can't Build This Animal",
-    "views": 22524501
+    "id": "e6FHQt-lo8o",
+    "titulo": "What Happens If You Shave Off A Mole?",
+    "views": 15548034
    }
   },
   {
-   "id": "UCza-pXROBA0_39tn6XsEOyg",
-   "nome": "His Clips",
-   "handle": "@hisclipps",
+   "id": "UCPc9L1JIx6sqGj4YELRY8RQ",
+   "nome": "Sticky dude ",
+   "handle": "@stickydude00",
    "origem": "Entretenimento",
-   "regiao_busca": "US",
-   "views_dia": 1610925,
-   "mediana": 450956,
-   "dias": 46,
-   "inscritos": 48500,
-   "n_videos": 57,
-   "por_semana": 15.6,
-   "pct_shorts": 95,
-   "dur_media_min": 1.8,
-   "palavras": [
-    "blue",
-    "breathes",
-    "ocean",
-    "lion",
-    "eagle",
-    "lizard",
-    "fire",
-    "put"
-   ],
-   "outliers": [
-    {
-     "titulo": "What If You Built A Lizard That Breathes Blue Fire!? 😳🦎",
-     "views": 5351107,
-     "x": 11.9
-    },
-    {
-     "titulo": "Never Put A Dragon In The Ocean 🐉🌊",
-     "views": 2938191,
-     "x": 6.5
-    },
-    {
-     "titulo": "Lion + Eagle = ? 🦁🦅",
-     "views": 2356464,
-     "x": 5.2
-    }
-   ],
-   "gatilho": {
-    "id": "le4IA3U9178",
-    "titulo": "What If You Built A Horse With A Horn!? 😳🦄",
-    "views": 15898370
-   }
-  },
-  {
-   "id": "UCX590t6jq9WfarxYI1ZIvJg",
-   "nome": "CobaBayangkan Clip",
-   "handle": "@cobabayangkanclip",
-   "origem": "Filmes e animação",
-   "regiao_busca": "US",
-   "views_dia": 1468330,
-   "mediana": 331489,
-   "dias": 17,
-   "inscritos": 21700,
-   "n_videos": 20,
-   "por_semana": 8.8,
-   "pct_shorts": 85,
-   "dur_media_min": 2.9,
-   "palavras": [
-    "benci",
-    "tetangga",
-    "tanah",
-    "hanya",
-    "punya",
-    "kamu",
-    "gara",
-    "bisa"
-   ],
-   "outliers": [
-    {
-     "titulo": "Kamu Ditertawakan Satu Kampung, Gara Gara Punya Tanah Satu Meter",
-     "views": 8010625,
-     "x": 24.2
-    },
-    {
-     "titulo": "Kamu Kerja Di Kantor 1000 Lantai, Tapi Tempat Kerja Kamu Ada Di Lantai 999",
-     "views": 6983079,
-     "x": 21.1
-    },
-    {
-     "titulo": "Kamu Cuman Nanam Cabai 3 Pot Di Halaman Rumah, Tapi Bisa Di Benci Tetangga?",
-     "views": 2089327,
-     "x": 6.3
-    }
-   ],
-   "gatilho": {
-    "id": "QMCMP3dLdL8",
-    "titulo": "Kamu Ditertawakan Satu Kampung, Gara Gara Punya Tanah Satu Meter",
-    "views": 8010625
-   }
-  },
-  {
-   "id": "UCq2vK7xNIneszJ9yXDzs_fw",
-   "nome": "Backroom Armory",
-   "handle": "@backroomarmory",
-   "origem": "Ciência e tecnologia",
    "regiao_busca": "BR",
-   "views_dia": 1445016,
-   "mediana": 54806,
-   "dias": 16,
-   "inscritos": 16700,
-   "n_videos": 11,
-   "por_semana": 5.1,
+   "views_dia": 3259965,
+   "mediana": 393681,
+   "dias": 18,
+   "inscritos": 39100,
+   "n_videos": 30,
+   "por_semana": 11.7,
    "pct_shorts": 100,
    "dur_media_min": 1.1,
    "palavras": [
-    "points",
-    "sideways",
+    "flood",
+    "dam",
     "every",
-    "bullet",
-    "because",
-    "it's",
-    "works",
-    "loose"
+    "small",
+    "only",
+    "big",
+    "survived",
+    "one"
    ],
    "outliers": [
     {
-     "titulo": "Why Every Bullet in the P90 Points Sideways",
-     "views": 23028763,
-     "x": 420.2
+     "titulo": "Small Bridge vs Big Bridge… Only One Survived the Flood 🌊",
+     "views": 44218974,
+     "x": 112.3
     },
     {
-     "titulo": "Why the AK-47 Works Because It's Loose",
-     "views": 236743,
-     "x": 4.3
+     "titulo": "They Laughed at His House on 100 Drums... Until the Flood Came 🌊 #shorts",
+     "views": 12460171,
+     "x": 31.7
     },
     {
-     "titulo": "Why the Steyr AUG Has No Fire Selector",
-     "views": 228688,
-     "x": 4.2
+     "titulo": "He Built a Dam Out of Rubber and Air 😳",
+     "views": 2999528,
+     "x": 7.6
     }
    ],
    "gatilho": {
-    "id": "D2DBQju4uuQ",
-    "titulo": "Why Every Bullet in the P90 Points Sideways",
-    "views": 23028763
+    "id": "0-YnZBrJF-k",
+    "titulo": "Small Bridge vs Big Bridge… Only One Survived the Flood 🌊",
+    "views": 44218974
    }
   },
   {
-   "id": "UCf0w8UZt2V2ofshxPuJ_U4A",
-   "nome": "MOCHI JAPAN | MOCHIX",
-   "handle": "@mochix_japan",
-   "origem": "Viagens",
+   "id": "UCIjmD_zlH8sgnyAlATzGaAg",
+   "nome": "Vamwhite ",
+   "handle": "@vamwhite",
+   "origem": "Comédia",
    "regiao_busca": "BR",
-   "views_dia": 1437069,
-   "mediana": 70850,
-   "dias": 87,
-   "inscritos": 36800,
-   "n_videos": 98,
-   "por_semana": 10.8,
-   "pct_shorts": 90,
-   "dur_media_min": 1.2,
+   "views_dia": 2945981,
+   "mediana": 14665,
+   "dias": 4,
+   "inscritos": 3300,
+   "n_videos": 25,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.2,
    "palavras": [
-    "swung",
-    "hard",
-    "angle",
-    "away",
-    "ran",
-    "every",
-    "she"
+    "new",
+    "grandpa's",
+    "hack",
+    "seat",
+    "battle",
+    "car",
+    "pony",
+    "sled"
    ],
    "outliers": [
     {
-     "titulo": "He Swung So Hard She Ran Away… Every Angle 😳🍡 #shorts",
-     "views": 249886,
+     "titulo": "​Car Seat Battle Hack! 😂🚗",
+     "views": 10199429,
+     "x": 695.5
+    },
+    {
+     "titulo": "​Grandpa's New Pony! 😂🎀",
+     "views": 896446,
+     "x": 61.1
+    },
+    {
+     "titulo": "​Grandpa's Sled Twist! 😂❄️",
+     "views": 338113,
+     "x": 23.1
+    }
+   ],
+   "gatilho": {
+    "id": "-439mThJ6TU",
+    "titulo": "​Car Seat Battle Hack! 😂🚗",
+    "views": 10199429
+   }
+  },
+  {
+   "id": "UCJLYS9bBy0dwECXMLEVdFLg",
+   "nome": "Learn with Dev",
+   "handle": "@learnwithdev-hq",
+   "origem": "Ciência e tecnologia",
+   "regiao_busca": "BR",
+   "views_dia": 2790015,
+   "mediana": 2728682,
+   "dias": 7,
+   "inscritos": 33500,
+   "n_videos": 7,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 2.2,
+   "palavras": [
+    "ulta",
+    "helicopter",
+    "ghoomta",
+    "nahi",
+    "works",
+    "kyun"
+   ],
+   "outliers": [
+    {
+     "titulo": "Helicopter Ulta Kyun Nahi Ghoomta? 🚁 How Helicopter Works",
+     "views": 8407521,
+     "x": 3.1
+    }
+   ],
+   "gatilho": {
+    "id": "X4l0HHrP4B4",
+    "titulo": "Helicopter Ulta Kyun Nahi Ghoomta? 🚁 How Helicopter Works",
+    "views": 8407521
+   }
+  },
+  {
+   "id": "UCaXF9U7zCwHqWG9FotM_Kjw",
+   "nome": "The Think Crate",
+   "handle": "@the_think_crate",
+   "origem": "Educação",
+   "regiao_busca": "BR",
+   "views_dia": 2717209,
+   "mediana": 464717,
+   "dias": 8,
+   "inscritos": 39600,
+   "n_videos": 8,
+   "por_semana": 9.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.0,
+   "palavras": [
+    "changes",
+    "walk",
+    "past",
+    "photo",
+    "when",
+    "bottle",
+    "times",
+    "projector"
+   ],
+   "outliers": [
+    {
+     "titulo": "Turn a Plastic Bottle Into a Projector 🤯",
+     "views": 17038152,
+     "x": 36.7
+    },
+    {
+     "titulo": "This Photo Changes When You Walk Past It 😱",
+     "views": 4230540,
+     "x": 9.1
+    },
+    {
+     "titulo": "This Photo Changes 3 Times When You Walk Past It 😱",
+     "views": 3937940,
+     "x": 8.5
+    }
+   ],
+   "gatilho": {
+    "id": "u2lfktaAdeM",
+    "titulo": "Turn a Plastic Bottle Into a Projector 🤯",
+    "views": 17038152
+   }
+  },
+  {
+   "id": "UCeINOC8YbYdklhKwxo1edLQ",
+   "nome": "Kibo Animates",
+   "handle": "@kiboanimates",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "BR",
+   "views_dia": 2665701,
+   "mediana": 1038008,
+   "dias": 10,
+   "inscritos": 47100,
+   "n_videos": 7,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 2.7,
+   "palavras": [
+    "away",
+    "rabbit's",
+    "move",
+    "hay",
+    "toilet",
+    "tortoise",
+    "bath",
+    "time"
+   ],
+   "outliers": [
+    {
+     "titulo": "Never Move the Hay Away From Your Rabbit's Toilet",
+     "views": 10591117,
+     "x": 10.2
+    },
+    {
+     "titulo": "Never Skip Bath Time for a Baby Tortoise",
+     "views": 8778532,
+     "x": 8.5
+    },
+    {
+     "titulo": "Never Help a Chick Out of Its Egg",
+     "views": 4091732,
+     "x": 3.9
+    }
+   ],
+   "gatilho": {
+    "id": "T-q07Yca2kY",
+    "titulo": "Never Move the Hay Away From Your Rabbit's Toilet",
+    "views": 10591117
+   }
+  },
+  {
+   "id": "UCLYH3CBX2D5kOIgYmZepZxA",
+   "nome": "Blame My Legs",
+   "handle": "@blamemylegs",
+   "origem": "Filmes e animação",
+   "regiao_busca": "BR",
+   "views_dia": 2605816,
+   "mediana": 229621,
+   "dias": 9,
+   "inscritos": 6170,
+   "n_videos": 23,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.4,
+   "palavras": [
+    "legs",
+    "pulled",
+    "multiplied",
+    "cake",
+    "tteokbokki",
+    "rice",
+    "gangnam",
+    "style"
+   ],
+   "outliers": [
+    {
+     "titulo": "I Pulled One Rice Cake. My Legs Multiplied. 🌶️ #Tteokbokki",
+     "views": 3678403,
+     "x": 16.0
+    },
+    {
+     "titulo": "I Tried Gangnam Style With 12 Legs 👞",
+     "views": 1863500,
+     "x": 8.1
+    },
+    {
+     "titulo": "I Put Down a Picnic Mat. The Wind Had Other Plans. 🍃",
+     "views": 792485,
      "x": 3.5
     }
    ],
    "gatilho": {
-    "id": "9c0oTpz-oe8",
-    "titulo": "We Pound Mochi With Strangers 🍡 This Is MOCHIX #mochi #japan #shorts",
-    "views": 56953263
+    "id": "NpQhrDQXlZ0",
+    "titulo": "I Said Buldak Wasn’t Spicy. My Legs Disagreed. 🌶️",
+    "views": 11247711
    }
   },
   {
-   "id": "UCAxKLoJzBztk2ks8jUIFv2Q",
-   "nome": "LINXI",
-   "handle": "@linxilux3d",
-   "origem": "Animais",
+   "id": "UCm_EXxfX98NRg9fQOCPRHJw",
+   "nome": "Fortimated",
+   "handle": "@fortimated",
+   "origem": "Games",
    "regiao_busca": "BR",
-   "views_dia": 1409316,
-   "mediana": 37261,
-   "dias": 31,
-   "inscritos": 31000,
-   "n_videos": 16,
-   "por_semana": 3.9,
-   "pct_shorts": 100,
-   "dur_media_min": 0.4,
+   "views_dia": 2529236,
+   "mediana": 1558128,
+   "dias": 44,
+   "inscritos": 108000,
+   "n_videos": 60,
+   "por_semana": 11.7,
+   "pct_shorts": 95,
+   "dur_media_min": 4.2,
    "palavras": [
-    "inside",
-    "look",
-    "mystery",
-    "into",
+    "bus",
+    "getting",
+    "quieter",
     "kept",
-    "boxes",
-    "santa",
-    "house"
+    "seconds",
+    "rebuild",
+    "driver",
+    "not"
    ],
    "outliers": [
     {
-     "titulo": "Santa Kept Shoving Mystery Boxes Into My House… Look What Was Inside! 🎄🐾",
-     "views": 35358623,
-     "x": 948.9
+     "titulo": "The Bus Kept Getting Quieter",
+     "views": 12668305,
+     "x": 8.1
     },
     {
-     "titulo": "Why is my husband sneaking a custom pet gift at 2 AM?! 😂❤",
-     "views": 7174986,
-     "x": 192.6
+     "titulo": "We Rebuild Fortnite In 10 Seconds",
+     "views": 6530222,
+     "x": 4.2
     },
     {
-     "titulo": "Strangers Threw a Mystery Box Into My Car… Look What Was Inside! 🥺🎄",
-     "views": 957394,
-     "x": 25.7
+     "titulo": "Do Not Wake The Bus Driver",
+     "views": 5590717,
+     "x": 3.6
     }
    ],
    "gatilho": {
-    "id": "yClw20lR2nk",
-    "titulo": "Why is my husband sneaking a custom pet gift at 2 AM?! 😂❤",
-    "views": 7174986
+    "id": "aHKHxesCxFI",
+    "titulo": "The Bus Kept Getting Quieter",
+    "views": 12668305
    }
   },
   {
-   "id": "UCqW95xAEy9nb7dy3M5JL3vg",
-   "nome": "Timmy",
-   "handle": "@architecturetimmy",
-   "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 1300241,
-   "mediana": 1373784,
-   "dias": 54,
-   "inscritos": 65900,
-   "n_videos": 26,
-   "por_semana": 3.3,
-   "pct_shorts": 100,
-   "dur_media_min": 1.2,
-   "palavras": [
-    "engineering",
-    "behind",
-    "circle",
-    "donut",
-    "guanzhou",
-    "raffles",
-    "sphere",
-    "copenhagen"
-   ],
-   "outliers": [
-    {
-     "titulo": "The donut building (Guanzhou Circle)",
-     "views": 8779688,
-     "x": 6.4
-    },
-    {
-     "titulo": "The engineering behind Raffles Hotel",
-     "views": 8636994,
-     "x": 6.3
-    },
-    {
-     "titulo": "How The Sphere was designed",
-     "views": 8404846,
-     "x": 6.1
-    }
-   ],
-   "gatilho": {
-    "id": "dYtf1LvV4Zw",
-    "titulo": "The engineering behind Raffles Hotel",
-    "views": 8636994
-   }
-  },
-  {
-   "id": "UCyJjAQ8szklTB9swUXfQA9g",
-   "nome": "Sumiit Facts",
-   "handle": "@sumiitfacts",
-   "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 1294853,
-   "mediana": 306701,
-   "dias": 62,
-   "inscritos": 36200,
-   "n_videos": 67,
-   "por_semana": 10.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.3,
-   "palavras": [
-    "head",
-    "collide",
-    "bullets",
-    "barrel",
-    "two",
-    "brakes",
-    "giant",
-    "jagannath"
-   ],
-   "outliers": [
-    {
-     "titulo": "What If Two Bullets Collide Head-On Inside The Barrel😱 #shorts #facts",
-     "views": 8764938,
-     "x": 28.6
-    },
-    {
-     "titulo": "How This Giant Jagannath Rath Stops Without Brakes😱 #shorts #facts",
-     "views": 3162698,
-     "x": 10.3
-    },
-    {
-     "titulo": "What Happens If You Lie Under A Moving Train😱 #facts #shorts",
-     "views": 2980298,
-     "x": 9.7
-    }
-   ],
-   "gatilho": {
-    "id": "zN3jWGp7rhY",
-    "titulo": "What If Two Bullets Collide Head-On Inside The Barrel😱 #shorts #facts",
-    "views": 8764938
-   }
-  },
-  {
-   "id": "UCfCyd-iNXT7xfsUbDjyR88Q",
-   "nome": "Michuno",
-   "handle": "@michunoshop",
+   "id": "UCSitmm1L3EIEMIpR-wNry1w",
+   "nome": "RuffMitts",
+   "handle": "@ruffmitts",
    "origem": "Animais",
    "regiao_busca": "BR",
-   "views_dia": 1248791,
-   "mediana": 600271,
-   "dias": 31,
-   "inscritos": 15700,
-   "n_videos": 68,
-   "por_semana": 17.5,
+   "views_dia": 2491604,
+   "mediana": 274,
+   "dias": 4,
+   "inscritos": 3860,
+   "n_videos": 65,
+   "por_semana": 20.0,
    "pct_shorts": 100,
    "dur_media_min": 0.2,
    "palavras": [
-    "die",
-    "schlammig",
-    "auto",
-    "ins",
-    "matschklamotten",
-    "den",
-    "schlüpfen",
-    "zelt"
-   ],
-   "outliers": [
-    {
-     "titulo": "So schlammig ins Auto? 🚵",
-     "views": 12227703,
-     "x": 20.4
-    },
-    {
-     "titulo": "Mit den Matschklamotten auf die Rückbank? ⚽️😅",
-     "views": 10350875,
-     "x": 17.2
-    },
-    {
-     "titulo": "Zelt an die Heckklappe hängen und in Ruhe in die Skihose schlüpfen.",
-     "views": 4754456,
-     "x": 7.9
-    }
-   ],
-   "gatilho": {
-    "id": "1U8xfCFyfkQ",
-    "titulo": "Mit den Matschklamotten auf die Rückbank? ⚽️😅",
-    "views": 10350875
-   }
-  },
-  {
-   "id": "UCtpoVB_i_U_jZwwJ3A6Kl3A",
-   "nome": "Created Randomly",
-   "handle": "@createdrandomly",
-   "origem": "Educação",
-   "regiao_busca": "US",
-   "views_dia": 1189286,
-   "mediana": 22846,
-   "dias": 48,
-   "inscritos": 41700,
-   "n_videos": 281,
-   "por_semana": 20.0,
-   "pct_shorts": 100,
-   "dur_media_min": 0.8,
-   "palavras": [
-    "whole",
-    "london",
-    "thing",
-    "galaxy",
-    "lines",
-    "bowl",
-    "pho",
-    "hanoi"
-   ],
-   "outliers": [
-    {
-     "titulo": "I Cut the Whole Galaxy Down to One Thing in London",
-     "views": 164361,
-     "x": 7.2
-    },
-    {
-     "titulo": "Hanoi Lines Up Every Morning for This Bowl of Pho",
-     "views": 128854,
-     "x": 5.6
-    },
-    {
-     "titulo": "Could All the King's Men Fix Humpty After 100,000 Cuts? 🥚",
-     "views": 87354,
-     "x": 3.8
-    }
-   ],
-   "gatilho": {
-    "id": "KiWQjaifUtM",
-    "titulo": "Where Do 111 Cuts Through the Solar System Take Me?",
-    "views": 24229147
-   }
-  },
-  {
-   "id": "UCB8NAJplmNL-7JlVm1YCwHw",
-   "nome": "Dino Desmonta",
-   "handle": "@dinodesmonta",
-   "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 1168646,
-   "mediana": 487104,
-   "dias": 50,
-   "inscritos": 159000,
-   "n_videos": 55,
-   "por_semana": 11.7,
-   "pct_shorts": 90,
-   "dur_media_min": 3.0,
-   "palavras": [
-    "luz",
-    "zero",
-    "rasgado",
-    "carrinho",
-    "papelão",
-    "rolimã",
-    "construindo",
-    "casa"
-   ],
-   "outliers": [
-    {
-     "titulo": "Do papelão rasgado ao carrinho de rolimã 🛞",
-     "views": 10716670,
-     "x": 22.0
-    },
-    {
-     "titulo": "Dá pra viver 1 ano sem luz, sem água e sem gás? (construindo uma casa do zero)",
-     "views": 4324595,
-     "x": 8.9
-    },
-    {
-     "titulo": "Como um bate-estacas enfia uma estaca gigante no chão? 🏗️",
-     "views": 2977249,
-     "x": 6.1
-    }
-   ],
-   "gatilho": {
-    "id": "QtESdx9xtp4",
-    "titulo": "Do papelão rasgado ao carrinho de rolimã 🛞",
-    "views": 10716670
-   }
-  },
-  {
-   "id": "UC5LjSGELFC0R_2chJFCW_Xw",
-   "nome": "Casa Imposible",
-   "handle": "@casaimposibleyt",
-   "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 1095376,
-   "mediana": 69065,
-   "dias": 12,
-   "inscritos": 28100,
-   "n_videos": 56,
-   "por_semana": 20.0,
-   "pct_shorts": 95,
-   "dur_media_min": 2.2,
-   "palavras": [
-    "construyendo",
-    "terreno",
-    "ajena",
-    "hermanos",
-    "cruza",
-    "entradas",
-    "caca",
-    "arbol"
-   ],
-   "outliers": [
-    {
-     "titulo": "Dos hermanos, un terreno y dos entradas: nadie cruza por casa ajena #casaimposible #construcción",
-     "views": 1378135,
-     "x": 20.0
-    },
-    {
-     "titulo": "Construyendo caca con arbol en medio #casaimposible #construcción",
-     "views": 444937,
-     "x": 6.4
-    },
-    {
-     "titulo": "Construyendo ennmedio del agua",
-     "views": 421476,
-     "x": 6.1
-    }
-   ],
-   "gatilho": {
-    "id": "9l3-R5PqEcA",
-    "titulo": "Construyendo en un cerro #casaimposible #arquitectura #construcción",
-    "views": 5839185
-   }
-  },
-  {
-   "id": "UCD5u0m-ApzS-VZlUuOjAXHw",
-   "nome": "Cato Baby Moments",
-   "handle": "@catobabymoments",
-   "origem": "Comédia",
-   "regiao_busca": "US",
-   "views_dia": 1068234,
-   "mediana": 26622,
-   "dias": 49,
-   "inscritos": 43800,
-   "n_videos": 52,
-   "por_semana": 10.0,
-   "pct_shorts": 90,
-   "dur_media_min": 1.3,
-   "palavras": [
-    "only",
-    "one",
-    "she's",
-    "gets",
-    "when",
-    "decides",
-    "sibling",
-    "demand"
-   ],
-   "outliers": [
-    {
-     "titulo": "When baby decides she's the only one who gets kisses 👶🥰😂 #cute #shorts #family #shorts #dad #baby",
-     "views": 15211534,
-     "x": 571.4
-    },
-    {
-     "titulo": "This Toddler's Hilarious Demand Before Getting a New Sibling! 💼👶 #funny #family #baby #dad",
-     "views": 743599,
-     "x": 27.9
-    },
-    {
-     "titulo": "Baby Says \"I'm Daddy's Wife!\" Mom's Reaction 😂 #shorts",
-     "views": 703643,
-     "x": 26.4
-    }
-   ],
-   "gatilho": {
-    "id": "uRU1RUluzJw",
-    "titulo": "When baby decides she's the only one who gets kisses 👶🥰😂 #cute #shorts #family #shorts #dad #baby",
-    "views": 15211534
-   }
-  },
-  {
-   "id": "UCS1_ftAhA1uZ7PgzIx_fYFw",
-   "nome": "Virukghibli World",
-   "handle": "@virukghibliworld",
-   "origem": "Pessoas e blogs",
-   "regiao_busca": "BR",
-   "views_dia": 1063775,
-   "mediana": 93384,
-   "dias": 57,
-   "inscritos": 102000,
-   "n_videos": 35,
-   "por_semana": 4.4,
-   "pct_shorts": 90,
-   "dur_media_min": 2.5,
-   "palavras": [
-    "day",
-    "pot",
-    "fishing",
-    "clay",
-    "sea",
-    "dream",
+    "break",
     "our",
-    "house"
+    "lunch",
+    "one",
+    "definitely",
+    "more",
+    "guard",
+    "dog"
    ],
    "outliers": [
     {
-     "titulo": "We Turned a Hidden Sea Cave Into Our Dream House 🌊",
-     "views": 47622832,
-     "x": 510.0
+     "titulo": "Our Guard Dog Is on His Lunch Break",
+     "views": 70282,
+     "x": 256.0
     },
     {
-     "titulo": "They Built a Fence to Protect Turtle Eggs | Village Beach Life#villagelife #sea",
-     "views": 6526996,
-     "x": 69.9
-    },
-    {
-     "titulo": "One Day, One Harvest | Long Line Fishing at Sunrise + Kothu Parotta | 😋 #VillageLife #KothuParotta",
-     "views": 3609369,
-     "x": 38.7
+     "titulo": "My Dog Definitely Needed One More Outfit",
+     "views": 37201,
+     "x": 135.5
     }
    ],
    "gatilho": {
-    "id": "rouUNIPDwqg",
-    "titulo": "We Turned a Hidden Sea Cave Into Our Dream House 🌊",
-    "views": 47622832
+    "id": "ZuMaRZmuCO4",
+    "titulo": "The Funniest Gift for a Frenchie Who Already Has Everything",
+    "views": 6341538
    }
   },
   {
-   "id": "UCUm-kyh4mUd9o-ubxv1E1NQ",
-   "nome": "Prof. Gizzard",
-   "handle": "@prof.gizzard",
-   "origem": "Filmes e animação",
-   "regiao_busca": "US",
-   "views_dia": 1048721,
-   "mediana": 48615,
-   "dias": 39,
-   "inscritos": 21600,
-   "n_videos": 49,
-   "por_semana": 15.6,
-   "pct_shorts": 100,
-   "dur_media_min": 1.0,
-   "palavras": [
-    "doctor",
-    "were",
-    "born",
-    "mask",
-    "doom's",
-    "face",
-    "look",
-    "would"
-   ],
-   "outliers": [
-    {
-     "titulo": "What If You Were Born As Doctor Doom?! 🎭👑 #shorts",
-     "views": 2041239,
-     "x": 42.0
-    },
-    {
-     "titulo": "What Doctor Doom's Face Would Look Like After 20 Years in the Mask 🎭💀 #shorts",
-     "views": 559500,
-     "x": 11.5
-    },
-    {
-     "titulo": "How the Hulk Would Survive Jumping 3 Miles Into the Sky 🟢🚀 #shorts",
-     "views": 480610,
-     "x": 9.9
-    }
-   ],
-   "gatilho": {
-    "id": "YCMuUG425So",
-    "titulo": "What If You Built a Real Cyborg?! 🦾⚡ #shorts",
-    "views": 6764444
-   }
-  },
-  {
-   "id": "UCd3DTp-lUyS4YLcBjBdIr2w",
-   "nome": "FACT TECTIX",
-   "handle": "@facttectix",
-   "origem": "Ciência e tecnologia",
-   "regiao_busca": "BR",
-   "views_dia": 1009911,
-   "mediana": 362362,
-   "dias": 10,
-   "inscritos": 36400,
-   "n_videos": 10,
-   "por_semana": 7.8,
-   "pct_shorts": 100,
-   "dur_media_min": 2.2,
-   "palavras": [
-    "waterproofing",
-    "bedroom",
-    "bathroom",
-    "wall"
-   ],
-   "outliers": [
-    {
-     "titulo": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
-     "views": 4726171,
-     "x": 13.0
-    },
-    {
-     "titulo": "साफ़ और बंद टंकी से भी गंदा पानी क्यों आता है? 🤯 #shorts #shortsfeed",
-     "views": 3143078,
-     "x": 8.7
-    }
-   ],
-   "gatilho": {
-    "id": "fo7SD9rGSzg",
-    "titulo": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
-    "views": 4726171
-   }
-  },
-  {
-   "id": "UCzTLOxxtSGSBqqAL7gast3w",
-   "nome": "Almost Relevant",
-   "handle": "@almostrelevant7",
-   "origem": "Entretenimento",
-   "regiao_busca": "US",
-   "views_dia": 1001080,
-   "mediana": 255555,
-   "dias": 26,
-   "inscritos": 72200,
-   "n_videos": 26,
-   "por_semana": 6.4,
-   "pct_shorts": 85,
-   "dur_media_min": 4.1,
-   "palavras": [
-    "ahiravan",
-    "ramayan",
-    "sanatandharma",
-    "ravana",
-    "son",
-    "hindumythology",
-    "most",
-    "hanuman"
-   ],
-   "outliers": [
-    {
-     "titulo": "The Secret Son Ravana Abandoned | Ahiravan ki kahani | #hindumythology #sanatandharma #ramayan",
-     "views": 14371336,
-     "x": 56.2
-    },
-    {
-     "titulo": "The Most Terrifying form of Hanuman Ji  | Ahiravan part 3 | #hindumythology #sanatandharma #ramayan",
-     "views": 3667660,
-     "x": 14.4
-    },
-    {
-     "titulo": "The Demon who asked Shiva to wear his own Skin. #hindumythology #sanatandharma",
-     "views": 2414913,
-     "x": 9.4
-    }
-   ],
-   "gatilho": {
-    "id": "w_MQg6_Olek",
-    "titulo": "The Secret Son Ravana Abandoned | Ahiravan ki kahani | #hindumythology #sanatandharma #ramayan",
-    "views": 14371336
-   }
-  },
-  {
-   "id": "UCGkzBJOtLHlnWbevtTx_KHQ",
-   "nome": "Roberto Juliana e Léa",
-   "handle": "@robertojulianaelea1",
+   "id": "UC2kc1S0rp_zRs-aFLDgweOg",
+   "nome": "Dr. Fauna",
+   "handle": "@drfaunastudio",
    "origem": "Pessoas e blogs",
    "regiao_busca": "BR",
-   "views_dia": 943042,
-   "mediana": 90935,
-   "dias": 30,
-   "inscritos": 123000,
-   "n_videos": 32,
-   "por_semana": 7.4,
-   "pct_shorts": 95,
-   "dur_media_min": 1.0,
-   "palavras": [
-    "criança",
-    "boba",
-    "rival",
-    "encontrou",
-    "lucas",
-    "parquinho",
-    "perigo",
-    "parou"
-   ],
-   "outliers": [
-    {
-     "titulo": "Criança não é boba não! 😂👏",
-     "views": 649085,
-     "x": 7.1
-    },
-    {
-     "titulo": "Léa encontrou uma rival no parquinho?! 👀⚡ Lucas tá em perigo! ",
-     "views": 451573,
-     "x": 5.0
-    },
-    {
-     "titulo": "​Quando a Léa chega da escola bem na hora errada! 👀😂",
-     "views": 442688,
-     "x": 4.9
-    }
-   ],
-   "gatilho": {
-    "id": "167nHTaCzXg",
-    "titulo": "​Ela achou que a mãe tinha feito o pai chorar 😂🇧🇷 Quem aí também tem uma filha protetora assim?",
-    "views": 23687202
-   }
-  },
-  {
-   "id": "UCrbC40YxYx2bjkrftDN_3ww",
-   "nome": "Little Wild 3D",
-   "handle": "@littlewild3danimations",
-   "origem": "Entretenimento",
-   "regiao_busca": "US",
-   "views_dia": 853190,
-   "mediana": 53366,
-   "dias": 17,
-   "inscritos": 8260,
-   "n_videos": 10,
-   "por_semana": 5.8,
+   "views_dia": 2405485,
+   "mediana": 1482098,
+   "dias": 6,
+   "inscritos": 10600,
+   "n_videos": 6,
+   "por_semana": 6.0,
    "pct_shorts": 100,
-   "dur_media_min": 2.1,
+   "dur_media_min": 1.1,
    "palavras": [
-    "protect",
-    "mother",
-    "her",
-    "fox",
-    "rabbit",
-    "prairie",
-    "ferret",
-    "rattle"
+    "empty",
+    "need",
+    "stomach",
+    "before",
+    "anesthesia",
+    "does"
    ],
    "outliers": [
     {
-     "titulo": "How does a mother rabbit protect her babies from a fox?",
-     "views": 12041181,
-     "x": 225.6
-    },
-    {
-     "titulo": "How does a prairie dog fight a ferret?",
-     "views": 1743832,
-     "x": 32.7
-    },
-    {
-     "titulo": "How does a mother squirrel protect her babies from a rattle snake?",
-     "views": 499169,
-     "x": 9.4
+     "titulo": "Why does your stomach need to be empty before anesthesia? 🏥",
+     "views": 9981379,
+     "x": 6.7
     }
    ],
    "gatilho": {
-    "id": "nZXTPg7L4TM",
-    "titulo": "How does a mother rabbit protect her babies from a fox?",
-    "views": 12041181
+    "id": "bIzasrB9f0w",
+    "titulo": "Why does your stomach need to be empty before anesthesia? 🏥",
+    "views": 9981379
    }
   },
   {
@@ -2341,67 +1422,1366 @@
    "handle": "@kaagazlab",
    "origem": "Educação",
    "regiao_busca": "US",
-   "views_dia": 849339,
-   "mediana": 827261,
-   "dias": 57,
-   "inscritos": 42200,
-   "n_videos": 20,
-   "por_semana": 4.0,
-   "pct_shorts": 100,
-   "dur_media_min": 1.3,
+   "views_dia": 2401991,
+   "mediana": 1686179,
+   "dias": 64,
+   "inscritos": 140000,
+   "n_videos": 24,
+   "por_semana": 3.7,
+   "pct_shorts": 95,
+   "dur_media_min": 1.9,
    "palavras": [
+    "raat",
     "doge",
-    "reh",
-    "chain",
-    "gaya",
-    "beta",
-    "kheenchoge",
-    "chhod",
-    "train"
+    "peecha",
+    "jaoge",
+    "ghar",
+    "raha",
+    "kar",
+    "koi"
    ],
    "outliers": [
     {
-     "titulo": "Chain Kheenchoge Ya Train Chhod Doge? Beta Platform Pe Reh Gaya #shorts",
-     "views": 14308060,
-     "x": 17.3
+     "titulo": "Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts",
+     "views": 65985982,
+     "x": 39.1
     },
     {
      "titulo": "Raat 1:30, Sunsaan Sadak: Gaadi Rokoge Ya 112 Karoge? #shorts",
-     "views": 13549363,
-     "x": 16.4
+     "views": 22786949,
+     "x": 13.5
     },
     {
-     "titulo": "Road Rage Mein Kya Kare? Utroge Ya Jaane Doge? #shorts",
-     "views": 6083708,
-     "x": 7.4
+     "titulo": "Chain Kheenchoge Ya Train Chhod Doge? Beta Platform Pe Reh Gaya #shorts",
+     "views": 22652764,
+     "x": 13.4
     }
    ],
    "gatilho": {
-    "id": "EwQMZXm9M_s",
-    "titulo": "Chain Kheenchoge Ya Train Chhod Doge? Beta Platform Pe Reh Gaya #shorts",
-    "views": 14308060
+    "id": "fOLaON7Hw6M",
+    "titulo": "Raat 11 Baje, Koi Peecha Kar Raha Hai: Ghar Jaoge? #shorts",
+    "views": 65985982
    }
   },
   {
-   "id": "UCyKN8cFVOIEgeOGPDeBXNNA",
-   "nome": "Voile Steps",
-   "handle": "@voilesteps",
+   "id": "UCyQkHB4dYEmfJd5pXg8nAWw",
+   "nome": "Nikku Art & Craft",
+   "handle": "@nikhatparween-11p",
+   "origem": "Dicas e estilo",
+   "regiao_busca": "BR",
+   "views_dia": 2219116,
+   "mediana": 131795,
+   "dias": 89,
+   "inscritos": 214000,
+   "n_videos": 175,
+   "por_semana": 14.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.7,
+   "palavras": [
+    "banaya",
+    "table",
+    "old",
+    "beautiful",
+    "rosecraft",
+    "love",
+    "rose",
+    "shaped"
+   ],
+   "outliers": [
+    {
+     "titulo": "A beautiful heart-shaped rose resin table made with love! 🌹❤️#DIYTable #ResinArt #RoseCraft",
+     "views": 11217204,
+     "x": 85.1
+    },
+    {
+     "titulo": "Old Dining Table Ka Royal Makeover! 💙✨#DiningTableMakeover #DIYFurniture #FurnitureMakeover",
+     "views": 4419747,
+     "x": 33.5
+    },
+    {
+     "titulo": "Balloon aur red stones se banaya beautiful glowing lamp! ❤️✨#DIYLamp #StoneCraft #HandmadeDecor",
+     "views": 2994977,
+     "x": 22.7
+    }
+   ],
+   "gatilho": {
+    "id": "yVXQWfWb8K8",
+    "titulo": "Yellow foam se bana diya itna khoobsurat flower pot! 🌸😍#DIYCraft #FlowerPot #CreativeIdeas",
+    "views": 41260143
+   }
+  },
+  {
+   "id": "UCG3DMkkOzntJ2vFkOMq309g",
+   "nome": "Half Slab",
+   "handle": "@halfslabs",
+   "origem": "Games",
+   "regiao_busca": "BR",
+   "views_dia": 2141097,
+   "mediana": 2716827,
+   "dias": 16,
+   "inscritos": 20300,
+   "n_videos": 8,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.9,
+   "palavras": [
+    "trillion",
+    "mine",
+    "entire",
+    "world",
+    "players"
+   ],
+   "outliers": [
+    {
+     "titulo": "37 Trillion Players Mine An ENTIRE World",
+     "views": 15306076,
+     "x": 5.6
+    }
+   ],
+   "gatilho": {
+    "id": "FxSxT1sskjc",
+    "titulo": "37 Trillion Players Mine An ENTIRE World",
+    "views": 15306076
+   }
+  },
+  {
+   "id": "UCrTmLPORQTYPrGHZDYVPcyA",
+   "nome": "ÁNGEL SANTOS",
+   "handle": "@angelsantosmusica",
+   "origem": "Música",
+   "regiao_busca": "US",
+   "views_dia": 2077940,
+   "mediana": 972689,
+   "dias": 75,
+   "inscritos": 320000,
+   "n_videos": 95,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.5,
+   "palavras": [
+    "amor",
+    "quiero",
+    "amarte",
+    "niños",
+    "jueves",
+    "hay",
+    "puro",
+    "culpable"
+   ],
+   "outliers": [
+    {
+     "titulo": "No hay amor más puro que el de los niños 🤍🪽Feliz jueves mis Angels 🤍🪽",
+     "views": 8072608,
+     "x": 8.3
+    },
+    {
+     "titulo": "Si querer tus besos y todo tu amor es un delito, me declaro culpable 🤍🪽",
+     "views": 7282030,
+     "x": 7.5
+    },
+    {
+     "titulo": "Ángel Santos - Yo Quiero Amarte 🤍🪽",
+     "views": 4456367,
+     "x": 4.6
+    }
+   ],
+   "gatilho": {
+    "id": "-DhkLEYaTnE",
+    "titulo": "Ángel Santos - Yo Quiero Amarte 🤍🪽",
+    "views": 54278119
+   }
+  },
+  {
+   "id": "UCpJ1IkLAsRXvawlUR7_P0yw",
+   "nome": "LoopNest",
+   "handle": "@loopnestshop",
    "origem": "Dicas e estilo",
    "regiao_busca": "US",
-   "views_dia": 824327,
-   "mediana": 4554387,
-   "dias": 35,
-   "inscritos": 15200,
-   "n_videos": 6,
-   "por_semana": 1.6,
+   "views_dia": 2046900,
+   "mediana": 648528,
+   "dias": 27,
+   "inscritos": 31200,
+   "n_videos": 45,
+   "por_semana": 10.8,
+   "pct_shorts": 100,
+   "dur_media_min": 0.2,
+   "palavras": [
+    "expecting",
+    "nobody",
+    "figureskating",
+    "christmasparade",
+    "swimming",
+    "yarnlove",
+    "basketball",
+    "swimmeet"
+   ],
+   "outliers": [
+    {
+     "titulo": "Comment \"YARN\" if you want one 😍🐧 #crochet #yarn #crocheting #giftideas #figureskating",
+     "views": 15657514,
+     "x": 24.1
+    },
+    {
+     "titulo": "Comment \"YARN\" if you want one 😍🎄 #crochet #yarn #crocheting #giftideas #christmasparade",
+     "views": 9410374,
+     "x": 14.5
+    },
+    {
+     "titulo": "Comment \"YARN\" if you want one 😍🏀 #crochet #yarn #crocheting #giftideas #basketball",
+     "views": 4899017,
+     "x": 7.6
+    }
+   ],
+   "gatilho": {
+    "id": "SQBY8LI1sws",
+    "titulo": "Comment \"YARN\" if you want one 😍🐧 #crochet #yarn #crocheting #giftideas #figureskating",
+    "views": 15657514
+   }
+  },
+  {
+   "id": "UC_go9_0uiGVIZqsaaWobGDQ",
+   "nome": "Veldo",
+   "handle": "@veldopets",
+   "origem": "Animais",
+   "regiao_busca": "US",
+   "views_dia": 1955431,
+   "mediana": 57293,
+   "dias": 80,
+   "inscritos": 64100,
+   "n_videos": 280,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.2,
+   "palavras": [
+    "funny",
+    "doglife",
+    "rottweiler",
+    "obsessed",
+    "their",
+    "toys",
+    "alone",
+    "can"
+   ],
+   "outliers": [
+    {
+     "titulo": "Is your dog this obsessed with their toys? 🥺 #dog #rottweiler #shorts",
+     "views": 6254814,
+     "x": 109.2
+    },
+    {
+     "titulo": "This is why you can’t leave your dog alone 🤣 #dog #funny",
+     "views": 5757846,
+     "x": 100.5
+    },
+    {
+     "titulo": "Why I only play Bee Simulator 🐝🍯 #beeswarm #funny",
+     "views": 1692553,
+     "x": 29.5
+    }
+   ],
+   "gatilho": {
+    "id": "htjmncCrT-4",
+    "titulo": "This is why you can’t leave your dog alone 🤣 #dog #funny",
+    "views": 5757846
+   }
+  },
+  {
+   "id": "UCWXAsCShVUYUfPKJ3WbWlVg",
+   "nome": "Oreo's Paws",
+   "handle": "@oreos.pawscrew",
+   "origem": "Animais",
+   "regiao_busca": "BR",
+   "views_dia": 1946603,
+   "mediana": 140031,
+   "dias": 32,
+   "inscritos": 57600,
+   "n_videos": 20,
+   "por_semana": 4.7,
+   "pct_shorts": 85,
+   "dur_media_min": 1.4,
+   "palavras": [
+    "asmr",
+    "cat",
+    "spoiling",
+    "catasmr",
+    "live",
+    "catfoodasmr",
+    "enrichment",
+    "mat"
+   ],
+   "outliers": [
+    {
+     "titulo": "ASMR Cat Feeding | Spoiling My Cats at Dinner Time 🐾",
+     "views": 23842253,
+     "x": 170.3
+    },
+    {
+     "titulo": "ASMR Cat Feeding 🐾 Spoiling My Cats at Mealtime #shorts",
+     "views": 14168357,
+     "x": 101.2
+    },
+    {
+     "titulo": "CAT DINNER ASMR | If I Were a Cat, I’d Want to Live in This House 😭 #catasmr #catfoodasmr #cat",
+     "views": 8105384,
+     "x": 57.9
+    }
+   ],
+   "gatilho": {
+    "id": "0W1hV9lFijE",
+    "titulo": "CAT DINNER ASMR | If I Were a Cat, I’d Want to Live in This House 😭 #catasmr #catfoodasmr #cat",
+    "views": 8105384
+   }
+  },
+  {
+   "id": "UCA4JekzRU-Sz6oZIF5tYj1Q",
+   "nome": "GlowyTails",
+   "handle": "@glowytails",
+   "origem": "Animais",
+   "regiao_busca": "BR",
+   "views_dia": 1882892,
+   "mediana": 699312,
+   "dias": 27,
+   "inscritos": 18900,
+   "n_videos": 7,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.2,
+   "palavras": [
+    "pov",
+    "saw",
+    "duck",
+    "goldenretriever",
+    "dogmom",
+    "frenchie",
+    "want",
+    "one"
+   ],
+   "outliers": [
+    {
+     "titulo": "Comment \"GLOW\" if you want one 😳🐶 #frenchie #dogmom #dogwalk",
+     "views": 50714471,
+     "x": 72.5
+    },
+    {
+     "titulo": "POV: your dog saw a duck 😩🐶 #goldenretriever #dogmom #dogs",
+     "views": 2206398,
+     "x": 3.2
+    }
+   ],
+   "gatilho": {
+    "id": "iWI6K0dqzRA",
+    "titulo": "Comment \"GLOW\" if you want one 😳🐶 #frenchie #dogmom #dogwalk",
+    "views": 50714471
+   }
+  },
+  {
+   "id": "UCzjfDZ7jGg2iTSs-aZmSo0w",
+   "nome": "Ekatom",
+   "handle": "@ekatom",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "US",
+   "views_dia": 1878580,
+   "mediana": 505968,
+   "dias": 82,
+   "inscritos": 255000,
+   "n_videos": 305,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.2,
+   "palavras": [
+    "todos",
+    "los",
+    "mal",
+    "puentes",
+    "hacerlo",
+    "casi",
+    "hacen",
+    "aprender"
+   ],
+   "outliers": [
+    {
+     "titulo": "casi todos hacen mal los puentes aprende a hacerlo bien",
+     "views": 7081439,
+     "x": 14.0
+    },
+    {
+     "titulo": "esto es lo que todos los enchapadores deberian aprender",
+     "views": 5077596,
+     "x": 10.0
+    },
+    {
+     "titulo": "Nadie daba un peso por este tronco… mira el final",
+     "views": 3429537,
+     "x": 6.8
+    }
+   ],
+   "gatilho": {
+    "id": "QHhkj-T_QHE",
+    "titulo": "Así de fácil puedes dibujar un árbol como profesional",
+    "views": 14763273
+   }
+  },
+  {
+   "id": "UCyOn1wbBCFtkrNc233RRZIA",
+   "nome": "Boppy Blocks",
+   "handle": "@boppyblocks",
+   "origem": "Educação",
+   "regiao_busca": "US",
+   "views_dia": 1803431,
+   "mediana": 31037,
+   "dias": 71,
+   "inscritos": 105000,
+   "n_videos": 200,
+   "por_semana": 20.0,
+   "pct_shorts": 80,
+   "dur_media_min": 4.2,
+   "palavras": [
+    "get",
+    "can",
+    "bloo",
+    "away",
+    "out",
+    "game",
+    "escape",
+    "maze"
+   ],
+   "outliers": [
+    {
+     "titulo": "Can Bloo Get Away From Smudge? 🚗💜 | Boppy Blocks #shorts",
+     "views": 2699649,
+     "x": 87.0
+    },
+    {
+     "titulo": "Cartoon Maze Escape! 🗝️ Can Bloo and Ruby Get Out? Fun Maze Game for Kids",
+     "views": 887480,
+     "x": 28.6
+    },
+    {
+     "titulo": "Bath Time with Sunny! 🛁 Sparkly Clean | Boppy Blocks #shorts",
+     "views": 552964,
+     "x": 17.8
+    }
+   ],
+   "gatilho": {
+    "id": "PEGD9ASfPX8",
+    "titulo": "Smudge COPIED Bloo's 6-7 Drawing! 🐰 | Boppy Blocks #shorts  #boppyblocks #kidslearning #kindergarten",
+    "views": 9851400
+   }
+  },
+  {
+   "id": "UCfCyd-iNXT7xfsUbDjyR88Q",
+   "nome": "Michuno",
+   "handle": "@michunoshop",
+   "origem": "Animais",
+   "regiao_busca": "US",
+   "views_dia": 1699065,
+   "mediana": 36745,
+   "dias": 38,
+   "inscritos": 24500,
+   "n_videos": 92,
+   "por_semana": 20.0,
    "pct_shorts": 100,
    "dur_media_min": 0.3,
-   "palavras": [],
-   "outliers": [],
+   "palavras": [
+    "mama",
+    "auto",
+    "fußball",
+    "braucht",
+    "jede",
+    "matsch",
+    "wieder",
+    "nie"
+   ],
+   "outliers": [
+    {
+     "titulo": "Das braucht jede Fußball-Mama! 😍⚽#shorts",
+     "views": 1393329,
+     "x": 37.9
+    },
+    {
+     "titulo": "Nie wieder Matsch im Auto! Diese Mama hat die Lösung! ⚽😱 #Shorts",
+     "views": 1298112,
+     "x": 35.3
+    },
+    {
+     "titulo": "Das braucht jede Mountainbike-Mama! 😍🚵‍♂️",
+     "views": 846419,
+     "x": 23.0
+    }
+   ],
    "gatilho": {
-    "id": "Owg2BjmAJRo",
-    "titulo": "Building a Cozy New Wooden Cat House After the Old One Crumbled! 🛠️🐈 #shorts #renovation",
-    "views": 10833437
+    "id": "T-GHbxN2fks",
+    "titulo": "Nie wieder ein schmutziges Auto! 😍",
+    "views": 12190382
+   }
+  },
+  {
+   "id": "UCC5A4y6hmjRhQyGAJLFmunA",
+   "nome": "SilentFrames",
+   "handle": "@silentframes-11",
+   "origem": "Filmes e animação",
+   "regiao_busca": "US",
+   "views_dia": 1679908,
+   "mediana": 1058407,
+   "dias": 42,
+   "inscritos": 87100,
+   "n_videos": 29,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.8,
+   "palavras": [
+    "gave",
+    "his",
+    "him",
+    "like",
+    "shadow",
+    "swore",
+    "story",
+    "always"
+   ],
+   "outliers": [
+    {
+     "titulo": "He Swore He'd Never Be Like His Dad. Then He Saw His Shadow.",
+     "views": 15597198,
+     "x": 14.7
+    },
+    {
+     "titulo": "His Teacher Gave Him A Zero. Now It Always Finishes First. #shorts #story",
+     "views": 10884636,
+     "x": 10.3
+    },
+    {
+     "titulo": "She Put an X on His Dream. Years Later, It Saved Her.",
+     "views": 7920802,
+     "x": 7.5
+    }
+   ],
+   "gatilho": {
+    "id": "kuUzUU8bfqc",
+    "titulo": "He Swore He'd Never Be Like His Dad. Then He Saw His Shadow.",
+    "views": 15597198
+   }
+  },
+  {
+   "id": "UCvg4QufAmhWmSeejuRqU2BA",
+   "nome": "Battle Physics",
+   "handle": "@battlephysics",
+   "origem": "Educação",
+   "regiao_busca": "US",
+   "views_dia": 1653599,
+   "mediana": 18285,
+   "dias": 44,
+   "inscritos": 17200,
+   "n_videos": 65,
+   "por_semana": 12.7,
+   "pct_shorts": 100,
+   "dur_media_min": 1.1,
+   "palavras": [
+    "holds",
+    "anchor",
+    "ton",
+    "bomb",
+    "wouldn't",
+    "let",
+    "needed",
+    "waist"
+   ],
+   "outliers": [
+    {
+     "titulo": "How a 30-Ton Anchor Holds an Aircraft Carrier",
+     "views": 156209,
+     "x": 8.5
+    },
+    {
+     "titulo": "The Nuclear Bomb That Wouldn't Let Go",
+     "views": 116769,
+     "x": 6.4
+    },
+    {
+     "titulo": "Why This Jet Needed a Waist",
+     "views": 68224,
+     "x": 3.7
+    }
+   ],
+   "gatilho": {
+    "id": "2-9NgAHZVNg",
+    "titulo": "Why Fighter Jets Can't Pop a Balloon",
+    "views": 7014273
+   }
+  },
+  {
+   "id": "UC9BmtMNP4elJGzXXW5Zr-tw",
+   "nome": "Bocah Hokage",
+   "handle": "@bocahhokage",
+   "origem": "Games",
+   "regiao_busca": "BR",
+   "views_dia": 1619683,
+   "mediana": 2209641,
+   "dias": 53,
+   "inscritos": 124000,
+   "n_videos": 23,
+   "por_semana": 7.4,
+   "pct_shorts": 85,
+   "dur_media_min": 3.4,
+   "palavras": [
+    "pisang",
+    "sekolah",
+    "molen",
+    "terenak",
+    "rahasia",
+    "kok",
+    "lautnya",
+    "hilang"
+   ],
+   "outliers": [
+    {
+     "titulo": "Rahasia Pisang Molen Terenak Sekolah Konoha",
+     "views": 16727427,
+     "x": 7.6
+    },
+    {
+     "titulo": "Kok Lautnya Hilang?",
+     "views": 10666436,
+     "x": 4.8
+    },
+    {
+     "titulo": "Garis Misterius Di Tengah Laut Part 1",
+     "views": 8475846,
+     "x": 3.8
+    }
+   ],
+   "gatilho": {
+    "id": "y2SuImggldY",
+    "titulo": "Kok Lautnya Hilang?",
+    "views": 10666436
+   }
+  },
+  {
+   "id": "UCSLYDLh2X5BJv45A_Tz7l0g",
+   "nome": "Além do Porquê",
+   "handle": "@alemdoporquebrasil",
+   "origem": "curiosidades",
+   "regiao_busca": "BR",
+   "views_dia": 1559906,
+   "mediana": 625884,
+   "dias": 63,
+   "inscritos": 86000,
+   "n_videos": 128,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.6,
+   "palavras": [
+    "barco",
+    "cachalote",
+    "dormindo",
+    "lago",
+    "ness",
+    "mosassauro",
+    "ganha",
+    "comeu"
+   ],
+   "outliers": [
+    {
+     "titulo": "Cachalote dormindo vs barco: quem ganha?",
+     "views": 2569759,
+     "x": 4.1
+    },
+    {
+     "titulo": "O mosassauro comeu o monstro do Lago Ness?",
+     "views": 1943295,
+     "x": 3.1
+    }
+   ],
+   "gatilho": {
+    "id": "KaRHRw8AnA8",
+    "titulo": "A orca caça tubarão-branco mas NUNCA comeu gente 🐋 #curiosidades #alemdoporque",
+    "views": 3203892
+   }
+  },
+  {
+   "id": "UCRebdHSR0v4fLqEz9PkbIAw",
+   "nome": "SmartMind Studio",
+   "handle": "@smartmindstudio",
+   "origem": "Filmes e animação",
+   "regiao_busca": "BR",
+   "views_dia": 1534307,
+   "mediana": 22478,
+   "dias": 6,
+   "inscritos": 3750,
+   "n_videos": 15,
+   "por_semana": 15.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.8,
+   "palavras": [
+    "door",
+    "beatsaber",
+    "locked",
+    "became",
+    "smaller",
+    "got",
+    "closer",
+    "edit"
+   ],
+   "outliers": [
+    {
+     "titulo": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
+     "views": 8969183,
+     "x": 399.0
+    },
+    {
+     "titulo": "The Closer He Got, The Smaller It Became #motivation  #masteringdiscipline  #animation  #discipline",
+     "views": 142137,
+     "x": 6.3
+    }
+   ],
+   "gatilho": {
+    "id": "A5bmUijGxFU",
+    "titulo": "Nobody Checked If The Door Was Locked #motivation #animation  #discipline #beatsaber #edit",
+    "views": 8969183
+   }
+  },
+  {
+   "id": "UCuJ5CN7p3vqNHceoH78rOiw",
+   "nome": "Araba",
+   "handle": "@arabaogreninn",
+   "origem": "Carros",
+   "regiao_busca": "BR",
+   "views_dia": 1524028,
+   "mediana": 119876,
+   "dias": 37,
+   "inscritos": 202000,
+   "n_videos": 130,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.0,
+   "palavras": [
+    "temizle",
+    "ses",
+    "dikkat",
+    "parçadan",
+    "çıkarıyorsa",
+    "sesi",
+    "hangi",
+    "sütununa"
+   ],
+   "outliers": [
+    {
+     "titulo": "Araban Bu 7 Sesi Çıkarıyorsa Dikkat! 🔊 Hangi Ses Hangi Parçadan?",
+     "views": 1254605,
+     "x": 10.5
+    },
+    {
+     "titulo": "Geri Park Ederken C Sütununa Bak, Sürtmeden Gir!",
+     "views": 601435,
+     "x": 5.0
+    },
+    {
+     "titulo": "Rölanti Dalgalanıyorsa Bu 8 Sensöre Bak! Sök, Temizle, Tak",
+     "views": 463403,
+     "x": 3.9
+    }
+   ],
+   "gatilho": {
+    "id": "HpgVfXffhtE",
+    "titulo": "Bu 8 Parçayı Kendin Temizle! Parça Değiştirmeden Önce İzle 🔧",
+    "views": 5503563
+   }
+  },
+  {
+   "id": "UCfh5zXxSnXqoYeNjRT0JSLQ",
+   "nome": "Who Built It?",
+   "handle": "@howgodbuiltit",
+   "origem": "Ciência e tecnologia",
+   "regiao_busca": "BR",
+   "views_dia": 1496030,
+   "mediana": 257251,
+   "dias": 21,
+   "inscritos": 83000,
+   "n_videos": 9,
+   "por_semana": 3.3,
+   "pct_shorts": 100,
+   "dur_media_min": 1.6,
+   "palavras": [
+    "can't",
+    "animal",
+    "coldest",
+    "place",
+    "earth",
+    "survive",
+    "hunter"
+   ],
+   "outliers": [
+    {
+     "titulo": "You Can't Build This Animal",
+     "views": 24795517,
+     "x": 96.4
+    },
+    {
+     "titulo": "Can You Survive The Coldest Place On Earth? #engineering",
+     "views": 4197401,
+     "x": 16.3
+    },
+    {
+     "titulo": "You Can't Build This Hunter",
+     "views": 1099520,
+     "x": 4.3
+    }
+   ],
+   "gatilho": {
+    "id": "YL7qMlHJgoc",
+    "titulo": "You Can't Build This Animal",
+    "views": 24795517
+   }
+  },
+  {
+   "id": "UCq2vK7xNIneszJ9yXDzs_fw",
+   "nome": "Backroom Armory",
+   "handle": "@backroomarmory",
+   "origem": "Ciência e tecnologia",
+   "regiao_busca": "BR",
+   "views_dia": 1490563,
+   "mediana": 57538,
+   "dias": 23,
+   "inscritos": 23600,
+   "n_videos": 13,
+   "por_semana": 4.7,
+   "pct_shorts": 100,
+   "dur_media_min": 1.1,
+   "palavras": [
+    "points",
+    "every",
+    "sideways",
+    "bullet",
+    "it's",
+    "loose",
+    "because",
+    "works"
+   ],
+   "outliers": [
+    {
+     "titulo": "Why Every Bullet in the P90 Points Sideways",
+     "views": 33043351,
+     "x": 574.3
+    },
+    {
+     "titulo": "Why the AK-47 Works Because It's Loose",
+     "views": 564226,
+     "x": 9.8
+    },
+    {
+     "titulo": "Why the Spitfire Had to Roll Upside Down to Dive",
+     "views": 445359,
+     "x": 7.7
+    }
+   ],
+   "gatilho": {
+    "id": "D2DBQju4uuQ",
+    "titulo": "Why Every Bullet in the P90 Points Sideways",
+    "views": 33043351
+   }
+  },
+  {
+   "id": "UCqW95xAEy9nb7dy3M5JL3vg",
+   "nome": "Timmy",
+   "handle": "@architecturetimmy",
+   "origem": "Educação",
+   "regiao_busca": "BR",
+   "views_dia": 1460846,
+   "mediana": 1316591,
+   "dias": 61,
+   "inscritos": 79200,
+   "n_videos": 30,
+   "por_semana": 4.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.2,
+   "palavras": [
+    "copenhagen",
+    "mountain",
+    "dwellings",
+    "donut",
+    "building",
+    "guanzhou",
+    "circle",
+    "raffles"
+   ],
+   "outliers": [
+    {
+     "titulo": "The engineering behind Mountain Dwellings in Copenhagen",
+     "views": 17375122,
+     "x": 13.2
+    },
+    {
+     "titulo": "The donut building (Guanzhou Circle)",
+     "views": 9336954,
+     "x": 7.1
+    },
+    {
+     "titulo": "The engineering behind Raffles Hotel",
+     "views": 8826856,
+     "x": 6.7
+    }
+   ],
+   "gatilho": {
+    "id": "oMiRTbHbYaY",
+    "titulo": "The engineering behind Mountain Dwellings in Copenhagen",
+    "views": 17375122
+   }
+  },
+  {
+   "id": "UCHpLzc0gw2uGVYn7Pn4ezOw",
+   "nome": "1Cell1Life",
+   "handle": "@1cell1life",
+   "origem": "Entretenimento",
+   "regiao_busca": "BR",
+   "views_dia": 1403464,
+   "mediana": 561000,
+   "dias": 81,
+   "inscritos": 223000,
+   "n_videos": 235,
+   "por_semana": 20.0,
+   "pct_shorts": 95,
+   "dur_media_min": 2.8,
+   "palavras": [
+    "vuelven",
+    "dedo",
+    "pegar",
+    "estómago",
+    "hoyito",
+    "arete",
+    "hoyo",
+    "duermen"
+   ],
+   "outliers": [
+    {
+     "titulo": "¿Cómo te vuelven a pegar un dedo?",
+     "views": 8386948,
+     "x": 14.9
+    },
+    {
+     "titulo": "¿Cómo sacan a un bebé por el estómago?",
+     "views": 6278400,
+     "x": 11.2
+    },
+    {
+     "titulo": "El hoyito de tu arete no es un hoyo",
+     "views": 2593767,
+     "x": 4.6
+    }
+   ],
+   "gatilho": {
+    "id": "s6cLdBsHhWk",
+    "titulo": "¿Cómo cambian un corazón por otro?",
+    "views": 10008643
+   }
+  },
+  {
+   "id": "UCsKGDelM4QRLkVG0vlXqQlw",
+   "nome": "plum_film_",
+   "handle": "@플럼필름",
+   "origem": "Comédia",
+   "regiao_busca": "US",
+   "views_dia": 1263771,
+   "mediana": 47220,
+   "dias": 19,
+   "inscritos": 41000,
+   "n_videos": 6,
+   "por_semana": 4.7,
+   "pct_shorts": 50,
+   "dur_media_min": 3.4,
+   "palavras": [
+    "fallen",
+    "howl",
+    "last",
+    "rank",
+    "hunter",
+    "world"
+   ],
+   "outliers": [
+    {
+     "titulo": "멸망한 세계의 S급 헌터 | S-Rank Hunter in a Fallen World EP.01 — The Last Howl",
+     "views": 23928872,
+     "x": 506.8
+    }
+   ],
+   "gatilho": {
+    "id": "715tiEzu_Ps",
+    "titulo": "멸망한 세계의 S급 헌터 | S-Rank Hunter in a Fallen World EP.01 — The Last Howl",
+    "views": 23928872
+   }
+  },
+  {
+   "id": "UCB8NAJplmNL-7JlVm1YCwHw",
+   "nome": "Dino Desmonta",
+   "handle": "@dinodesmonta",
+   "origem": "Educação",
+   "regiao_busca": "BR",
+   "views_dia": 1212491,
+   "mediana": 265811,
+   "dias": 57,
+   "inscritos": 185000,
+   "n_videos": 64,
+   "por_semana": 10.0,
+   "pct_shorts": 90,
+   "dur_media_min": 3.1,
+   "palavras": [
+    "luz",
+    "casa",
+    "zero",
+    "carrinho",
+    "papelão",
+    "rasgado",
+    "rolimã",
+    "ano"
+   ],
+   "outliers": [
+    {
+     "titulo": "Do papelão rasgado ao carrinho de rolimã 🛞",
+     "views": 13582947,
+     "x": 51.1
+    },
+    {
+     "titulo": "Dá pra viver 1 ano sem luz, sem água e sem gás? (construindo uma casa do zero)",
+     "views": 4964812,
+     "x": 18.7
+    },
+    {
+     "titulo": "Seu vizinho colocou mais luz de Natal que você… então você foi longe demais 🎄",
+     "views": 3404318,
+     "x": 12.8
+    }
+   ],
+   "gatilho": {
+    "id": "QtESdx9xtp4",
+    "titulo": "Do papelão rasgado ao carrinho de rolimã 🛞",
+    "views": 13582947
+   }
+  },
+  {
+   "id": "UCabFXOA_DfyO0Q6-mOdOwzA",
+   "nome": "The Safe Move",
+   "handle": "@thesafemove",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "BR",
+   "views_dia": 1202308,
+   "mediana": 195323,
+   "dias": 11,
+   "inscritos": 21400,
+   "n_videos": 8,
+   "por_semana": 8.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.0,
+   "palavras": [
+    "something",
+    "put",
+    "swab",
+    "down",
+    "ear",
+    "moving",
+    "child's",
+    "around"
+   ],
+   "outliers": [
+    {
+     "titulo": "Something Is Moving in Your Child's Ear. Put the Swab Down.",
+     "views": 10659027,
+     "x": 54.6
+    },
+    {
+     "titulo": "Baby Goes Quiet in the High Chair? Turn Around",
+     "views": 2310807,
+     "x": 11.8
+    },
+    {
+     "titulo": "You Wake Up With Something in Your Nose. Don't Sniff 🚫👃",
+     "views": 742879,
+     "x": 3.8
+    }
+   ],
+   "gatilho": {
+    "id": "0ldeTyu8v-o",
+    "titulo": "Something Is Moving in Your Child's Ear. Put the Swab Down.",
+    "views": 10659027
+   }
+  },
+  {
+   "id": "UChnjd1yKgHv9LCXi9f3oDvw",
+   "nome": "Bazzle Blox",
+   "handle": "@bazzleblox",
+   "origem": "Games",
+   "regiao_busca": "BR",
+   "views_dia": 1146984,
+   "mediana": 742026,
+   "dias": 74,
+   "inscritos": 58700,
+   "n_videos": 48,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 2.5,
+   "palavras": [
+    "giant",
+    "town",
+    "wheel",
+    "lives",
+    "hamster",
+    "neither",
+    "stop",
+    "zombies"
+   ],
+   "outliers": [
+    {
+     "titulo": "My Town Lives in a Giant Hamster Wheel 🐹",
+     "views": 17984324,
+     "x": 24.2
+    },
+    {
+     "titulo": "Zombies Can't Stop  Neither Can I 🧟",
+     "views": 7267196,
+     "x": 9.8
+    },
+    {
+     "titulo": "My String Goes To The Moon 🌙",
+     "views": 5243619,
+     "x": 7.1
+    }
+   ],
+   "gatilho": {
+    "id": "DQbpBvpA2tY",
+    "titulo": "My Town Lives in a Giant Hamster Wheel 🐹",
+    "views": 17984324
+   }
+  },
+  {
+   "id": "UCeAiyJ0yQjdstCksNnizwQw",
+   "nome": "What's That Thing?",
+   "handle": "@whatsthatthing3d",
+   "origem": "Ciência e tecnologia",
+   "regiao_busca": "BR",
+   "views_dia": 1043049,
+   "mediana": 34301,
+   "dias": 9,
+   "inscritos": 2760,
+   "n_videos": 8,
+   "por_semana": 7.0,
+   "pct_shorts": 100,
+   "dur_media_min": 1.6,
+   "palavras": [
+    "would",
+    "dug",
+    "tunnel",
+    "drills",
+    "channel",
+    "happened",
+    "view",
+    "far"
+   ],
+   "outliers": [
+    {
+     "titulo": "What Happened to the Drills That Dug the Channel Tunnel?",
+     "views": 9258908,
+     "x": 269.9
+    },
+    {
+     "titulo": "How Far Would You Go to Get Your Ocean View Back? 🌊",
+     "views": 142776,
+     "x": 4.2
+    },
+    {
+     "titulo": "Would You Burn a Million Dollars to Stay Warm? 🔥",
+     "views": 103176,
+     "x": 3.0
+    }
+   ],
+   "gatilho": {
+    "id": "ptVaUqxZq04",
+    "titulo": "What Happened to the Drills That Dug the Channel Tunnel?",
+    "views": 9258908
+   }
+  },
+  {
+   "id": "UCAv37z2d8QaJNnnjdx2i6kA",
+   "nome": "플러티 [FLIRTY]",
+   "handle": "@플러티flirty",
+   "origem": "Música",
+   "regiao_busca": "BR",
+   "views_dia": 995627,
+   "mediana": 494231,
+   "dias": 87,
+   "inscritos": 50200,
+   "n_videos": 56,
+   "por_semana": 6.7,
+   "pct_shorts": 90,
+   "dur_media_min": 0.9,
+   "palavras": [
+    "알바생들이",
+    "댄스ㅋㅋ",
+    "이상한데",
+    "'연애의",
+    "조건'",
+    "'체포하겠어'",
+    "'neon'"
+   ],
+   "outliers": [
+    {
+     "titulo": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
+     "views": 19949060,
+     "x": 40.4
+    },
+    {
+     "titulo": "요즘 난리 난 '연애의 조건' 댄스! 근데 뭔가 이상한데?ㅋㅋ",
+     "views": 13280450,
+     "x": 26.9
+    },
+    {
+     "titulo": "흔한 알바생들이 추는 '연애의 조건' 댄스ㅋㅋ",
+     "views": 10600342,
+     "x": 21.4
+    }
+   ],
+   "gatilho": {
+    "id": "FfkfdWaK29s",
+    "titulo": "요즘 난리 난 '연애의 조건' 댄스! 근데 뭔가 이상한데?ㅋㅋ",
+    "views": 13280450
+   }
+  },
+  {
+   "id": "UC2gmHgSnxQHHbQROWIJjqHw",
+   "nome": "Absurd Brian",
+   "handle": "@absurdbrian",
+   "origem": "Comédia",
+   "regiao_busca": "US",
+   "views_dia": 992913,
+   "mediana": 512206,
+   "dias": 34,
+   "inscritos": 45500,
+   "n_videos": 31,
+   "por_semana": 7.4,
+   "pct_shorts": 100,
+   "dur_media_min": 0.6,
+   "palavras": [
+    "chair",
+    "public",
+    "trip",
+    "fall",
+    "like",
+    "sound",
+    "farted",
+    "won't"
+   ],
+   "outliers": [
+    {
+     "titulo": "What To Do If You Trip And Fall In Public?",
+     "views": 9267380,
+     "x": 18.1
+    },
+    {
+     "titulo": "What To Do If Your Chair Makes It Sound Like You Farted?",
+     "views": 7192592,
+     "x": 14.0
+    },
+    {
+     "titulo": "What To Do If a Salesperson Won't Leave You Alone?",
+     "views": 4725810,
+     "x": 9.2
+    }
+   ],
+   "gatilho": {
+    "id": "h9h6Go4UlqY",
+    "titulo": "What To Do If You Trip And Fall In Public?",
+    "views": 9267380
+   }
+  },
+  {
+   "id": "UCuPnwLmnA8R0-vZRgeNJRZw",
+   "nome": "Expert Explained",
+   "handle": "@expertexplained.shorts",
+   "origem": "Educação",
+   "regiao_busca": "BR",
+   "views_dia": 942772,
+   "mediana": 52495,
+   "dias": 9,
+   "inscritos": 2980,
+   "n_videos": 23,
+   "por_semana": 20.0,
+   "pct_shorts": 100,
+   "dur_media_min": 0.9,
+   "palavras": [
+    "whale",
+    "diver",
+    "did",
+    "pound",
+    "photographer",
+    "leopard",
+    "seal",
+    "penguins"
+   ],
+   "outliers": [
+    {
+     "titulo": "Why did a 1,000-pound leopard seal keep bringing this photographer penguins?",
+     "views": 7698196,
+     "x": 146.6
+    },
+    {
+     "titulo": "Why did this giant whale turn back and copy this diver?",
+     "views": 508780,
+     "x": 9.7
+    },
+    {
+     "titulo": "Why did this 70-ton whale stop and wait for him?",
+     "views": 310680,
+     "x": 5.9
+    }
+   ],
+   "gatilho": {
+    "id": "eJ1M-9bXx5s",
+    "titulo": "Why did a 1,000-pound leopard seal keep bringing this photographer penguins?",
+    "views": 7698196
+   }
+  },
+  {
+   "id": "UCDGIg0AJYKkdB_VVZzkverw",
+   "nome": "shirusekaii",
+   "handle": "@shirusekaii",
+   "origem": "Ciência e tecnologia",
+   "regiao_busca": "BR",
+   "views_dia": 904848,
+   "mediana": 397950,
+   "dias": 55,
+   "inscritos": 83800,
+   "n_videos": 29,
+   "por_semana": 3.4,
+   "pct_shorts": 100,
+   "dur_media_min": 2.2,
+   "palavras": [
+    "can't",
+    "rabbits",
+    "baby",
+    "reach",
+    "fox",
+    "burrow",
+    "meerkat",
+    "regret"
+   ],
+   "outliers": [
+    {
+     "titulo": "Why Can't This Fox Reach the Baby Rabbits? 🦊🐰",
+     "views": 18564270,
+     "x": 46.6
+    },
+    {
+     "titulo": "This Is Why Cobras Regret Entering a Meerkat Burrow 🐍",
+     "views": 5170811,
+     "x": 13.0
+    },
+    {
+     "titulo": "Why Is This Chip Almost Impossible to Copy? 🔥",
+     "views": 5028172,
+     "x": 12.6
+    }
+   ],
+   "gatilho": {
+    "id": "YvYVW94Y8NI",
+    "titulo": "Why Can't This Fox Reach the Baby Rabbits? 🦊🐰",
+    "views": 18564270
    }
   },
   {
@@ -2410,86 +2790,78 @@
    "handle": "@momentzero3d",
    "origem": "Educação",
    "regiao_busca": "US",
-   "views_dia": 822532,
-   "mediana": 80593,
-   "dias": 46,
-   "inscritos": 34100,
-   "n_videos": 44,
+   "views_dia": 796144,
+   "mediana": 35637,
+   "dias": 53,
+   "inscritos": 38400,
+   "n_videos": 52,
    "por_semana": 8.8,
-   "pct_shorts": 85,
-   "dur_media_min": 3.0,
+   "pct_shorts": 80,
+   "dur_media_min": 3.4,
    "palavras": [
-    "feet",
-    "kaise",
-    "army",
-    "upar",
-    "mein",
-    "par",
-    "nikala",
-    "1992"
+    "chalu",
+    "pipe",
+    "pump",
+    "tabhi",
+    "mazdoor",
+    "cuttack",
+    "andar",
+    "karte"
    ],
    "outliers": [
     {
-     "titulo": "Malampuzha: 2,000 Feet Upar Phansa. Army Ne Kaise Nikala?",
-     "views": 17526992,
-     "x": 217.5
+     "titulo": "Cuttack Mein Mazdoor Pipe Ke Andar Tha, Tabhi Pump Chalu Ho Gaya | MOMENT ZERO #37",
+     "views": 1527618,
+     "x": 42.9
     },
     {
-     "titulo": "Parwanoo 1992: 1,300 Feet Upar Latki Cable Car. 10 Log Kaise Bache?",
-     "views": 7562656,
-     "x": 93.8
+     "titulo": "Road cross karte hi 3 mahine ki bachchi kahan gayi? | MOMENT ZERO #39",
+     "views": 127984,
+     "x": 3.6
     },
     {
-     "titulo": "Gudalur: Ek Selfie, Aur 150 Feet Neeche Khaai Mein | MOMENT ZERO #26",
-     "views": 1427070,
-     "x": 17.7
+     "titulo": "How I Make Viral 3D Shorts with Claude + Blender (Full Workflow)",
+     "views": 112256,
+     "x": 3.1
     }
    ],
    "gatilho": {
     "id": "vh4lG9qOzmQ",
     "titulo": "Malampuzha: 2,000 Feet Upar Phansa. Army Ne Kaise Nikala?",
-    "views": 17526992
+    "views": 19529242
    }
   },
   {
-   "id": "UCIzITyE9rjv2fz5vSSscKWA",
-   "nome": "PytelShorts",
-   "handle": "@pytelshorts",
-   "origem": "Pessoas e blogs",
+   "id": "UCfGlacn0UsjpfVImQ2udZXg",
+   "nome": "Duck C Films",
+   "handle": "@duckcfilms",
+   "origem": "Comédia",
    "regiao_busca": "US",
-   "views_dia": 787064,
-   "mediana": 231444,
-   "dias": 33,
-   "inscritos": 6770,
-   "n_videos": 15,
-   "por_semana": 8.1,
+   "views_dia": 779597,
+   "mediana": 58350,
+   "dias": 18,
+   "inscritos": 13800,
+   "n_videos": 5,
+   "por_semana": 3.5,
    "pct_shorts": 100,
-   "dur_media_min": 0.8,
+   "dur_media_min": 0.7,
    "palavras": [
-    "pay",
-    "lose",
-    "panda",
-    "kung",
-    "skin",
-    "win",
-    "pickaxe"
+    "ate",
+    "cow",
+    "3danimation",
+    "bullets"
    ],
    "outliers": [
     {
-     "titulo": "Is The Kung Fu Panda Skin Pay To Lose?",
-     "views": 16413665,
-     "x": 70.9
-    },
-    {
-     "titulo": "Is Your Pickaxe Pay To Win?",
-     "views": 7040823,
-     "x": 30.4
+     "titulo": "What If a Cow Ate Bullets? #shorts  #3danimation",
+     "views": 14674193,
+     "x": 251.5
     }
    ],
    "gatilho": {
-    "id": "CxqLJDm1Fjc",
-    "titulo": "Is The Kung Fu Panda Skin Pay To Lose?",
-    "views": 16413665
+    "id": "nds8a--fukw",
+    "titulo": "What If a Cow Ate Bullets? #shorts  #3danimation",
+    "views": 14674193
    }
   },
   {
@@ -2497,11 +2869,11 @@
    "nome": "Gurpreet Shing",
    "handle": "@gurpreetshing-o1n",
    "origem": "Música",
-   "regiao_busca": "BR",
-   "views_dia": 783338,
-   "mediana": 155059,
-   "dias": 60,
-   "inscritos": 56100,
+   "regiao_busca": "US",
+   "views_dia": 757356,
+   "mediana": 176456,
+   "dias": 67,
+   "inscritos": 60000,
    "n_videos": 20,
    "por_semana": 2.6,
    "pct_shorts": 70,
@@ -2512,558 +2884,289 @@
     "know",
     "hero",
     "season",
-    "mocked",
     "father's",
+    "mocked",
     "legacy"
    ],
    "outliers": [
     {
      "titulo": "\"They mocked her father's legacy.\"☠️🔥  | #trending  #shorts",
-     "views": 20835096,
-     "x": 134.4
+     "views": 22997230,
+     "x": 130.3
     },
     {
      "titulo": "\"My family is my only weakness, and your biggest mistake.\"☠️🔥 | The Madness | #trending  #shorts",
-     "views": 9367781,
-     "x": 60.4
+     "views": 9682227,
+     "x": 54.9
     },
     {
      "titulo": "\"To this day, we still don't know why he was imprisoned.\"☠️🔥 | Please Hold | #trending  #shorts",
-     "views": 5284684,
-     "x": 34.1
+     "views": 5672991,
+     "x": 32.1
     }
    ],
    "gatilho": {
     "id": "_J1oAdS9dTc",
     "titulo": "\"They mocked her father's legacy.\"☠️🔥  | #trending  #shorts",
-    "views": 20835096
+    "views": 22997230
    }
   },
   {
-   "id": "UCDGIg0AJYKkdB_VVZzkverw",
-   "nome": "shirusekaii",
-   "handle": "@shirusekaii",
+   "id": "UCd3DTp-lUyS4YLcBjBdIr2w",
+   "nome": "FACT TECTIX",
+   "handle": "@facttectix",
    "origem": "Ciência e tecnologia",
    "regiao_busca": "BR",
-   "views_dia": 751963,
-   "mediana": 544996,
-   "dias": 48,
-   "inscritos": 70300,
-   "n_videos": 23,
-   "por_semana": 3.9,
+   "views_dia": 739242,
+   "mediana": 425635,
+   "dias": 17,
+   "inscritos": 44000,
+   "n_videos": 10,
+   "por_semana": 7.8,
    "pct_shorts": 100,
    "dur_media_min": 2.2,
    "palavras": [
-    "can't",
-    "baby",
-    "fox",
-    "titlewhy",
-    "reach",
-    "rabbits",
-    "almost",
-    "copy"
+    "bathroom",
+    "waterproofing",
+    "bedroom",
+    "wall"
    ],
    "outliers": [
     {
-     "titulo": "TITLEWhy Can't This Fox Reach the Baby Rabbits? 🦊🐰",
-     "views": 16111527,
-     "x": 29.6
+     "titulo": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
+     "views": 5942978,
+     "x": 14.0
     },
     {
-     "titulo": "Why Is This Chip Almost Impossible to Copy? 🔥",
-     "views": 4651330,
-     "x": 8.5
-    },
-    {
-     "titulo": "What Happens When Lightning Strikes a Wind Turbine? ⚡",
-     "views": 3498784,
-     "x": 6.4
+     "titulo": "साफ़ और बंद टंकी से भी गंदा पानी क्यों आता है? 🤯 #shorts #shortsfeed",
+     "views": 4022322,
+     "x": 9.5
     }
    ],
    "gatilho": {
-    "id": "YvYVW94Y8NI",
-    "titulo": "TITLEWhy Can't This Fox Reach the Baby Rabbits? 🦊🐰",
-    "views": 16111527
+    "id": "fo7SD9rGSzg",
+    "titulo": "Bathroom Waterproofing के बाद भी Bedroom की Wall में सीलन क्यों आती है? 😱 #shorts #shortsfeed",
+    "views": 5942978
+   }
+  },
+  {
+   "id": "UCQQtJ5AlQXYKL40NjK3t3Cw",
+   "nome": "Don't Tell Comedy - Legends",
+   "handle": "@donttellcomedylegends",
+   "origem": "Entretenimento",
+   "regiao_busca": "BR",
+   "views_dia": 731235,
+   "mediana": 44619,
+   "dias": 53,
+   "inscritos": 71900,
+   "n_videos": 70,
+   "por_semana": 17.5,
+   "pct_shorts": 55,
+   "dur_media_min": 11.4,
+   "palavras": [
+    "people",
+    "lafayette",
+    "wright",
+    "another",
+    "gen",
+    "language",
+    "speaks",
+    "white"
+   ],
+   "outliers": [
+    {
+     "titulo": "Gen Z speaks another language - Tacarra Williams",
+     "views": 3185010,
+     "x": 71.4
+    },
+    {
+     "titulo": "White People Culture has Changed | Lafayette Wright | Don't Tell Comedy",
+     "views": 506681,
+     "x": 11.4
+    },
+    {
+     "titulo": "We need to stop inviting people to the cookout - Lafayette Wright",
+     "views": 268404,
+     "x": 6.0
+    }
+   ],
+   "gatilho": {
+    "id": "ROE6WEWLv0U",
+    "titulo": "Andy Huggins legendary one liners!",
+    "views": 11977096
+   }
+  },
+  {
+   "id": "UCLC6D2KyDduGQjS8HNyhv9g",
+   "nome": "Real Ghibli Toon",
+   "handle": "@realghiblitoon_yt",
+   "origem": "Pessoas e blogs",
+   "regiao_busca": "US",
+   "views_dia": 712146,
+   "mediana": 3628714,
+   "dias": 36,
+   "inscritos": 40800,
+   "n_videos": 5,
+   "por_semana": 1.1,
+   "pct_shorts": 100,
+   "dur_media_min": 2.7,
+   "palavras": [
+    "fallen",
+    "whole",
+    "turned",
+    "into",
+    "anime",
+    "pumpkin",
+    "farm",
+    "village"
+   ],
+   "outliers": [
+    {
+     "titulo": "One Fallen Pumpkin Turned Into a Whole Farm 🎃| Ghibli Village Story #shorts #anime",
+     "views": 13210558,
+     "x": 3.6
+    }
+   ],
+   "gatilho": {
+    "id": "1nzgGrNFFtY",
+    "titulo": "One Fallen Pumpkin Turned Into a Whole Farm 🎃| Ghibli Village Story #shorts #anime",
+    "views": 13210558
    }
   },
   {
    "id": "UCoydsvKOAgLUdMN3YSi_wnA",
    "nome": "O cria curioso",
    "handle": "@ocriacurioso",
-   "origem": "curiosidades",
+   "origem": "e se",
    "regiao_busca": "BR",
-   "views_dia": 710840,
-   "mediana": 461425,
-   "dias": 53,
-   "inscritos": 105000,
-   "n_videos": 40,
-   "por_semana": 6.7,
-   "pct_shorts": 90,
-   "dur_media_min": 2.8,
+   "views_dia": 710842,
+   "mediana": 394639,
+   "dias": 61,
+   "inscritos": 121000,
+   "n_videos": 48,
+   "por_semana": 7.8,
+   "pct_shorts": 85,
+   "dur_media_min": 3.2,
    "palavras": [
-    "soterrado",
+    "fundo",
+    "sucção",
     "prendesse",
     "piscina",
     "ralo",
-    "fundo",
-    "sucção",
-    "ficar",
-    "areia"
+    "seguidos",
+    "chovesse",
+    "anos"
    ],
    "outliers": [
-    {
-     "titulo": "Como sobreviver se ficar soterrado na areia? 🏖️😱 #sobrevivencia #praia #dicas",
-     "views": 2102872,
-     "x": 4.6
-    },
     {
      "titulo": "E se o ralo da piscina te prendesse no fundo? Como escapar da sucção do ralo?",
-     "views": 1826211,
-     "x": 4.0
+     "views": 2453865,
+     "x": 6.2
+    },
+    {
+     "titulo": "E se chovesse por 2 anos seguidos? Como sobreviver a uma enchente 🌧️😱",
+     "views": 2424223,
+     "x": 6.1
     }
    ],
    "gatilho": {
-    "id": "Yw3T9jR7B0k",
-    "titulo": "Preso num poço abandonado: O que você faria? 🆘 #decisao #curiosidades #shorts",
-    "views": 2533308
+    "id": "jMVC0dwqehg",
+    "titulo": "E se o ralo da piscina te prendesse no fundo? Como escapar da sucção do ralo?",
+    "views": 2453865
    }
   },
   {
-   "id": "UChQXJgQWWqnquHO7RuG9Veg",
-   "nome": "activbeam",
-   "handle": "@activebeam.co7",
-   "origem": "Games",
-   "regiao_busca": "US",
-   "views_dia": 659321,
-   "mediana": 2932,
-   "dias": 14,
-   "inscritos": 3740,
-   "n_videos": 15,
-   "por_semana": 8.1,
-   "pct_shorts": 100,
-   "dur_media_min": 0.3,
-   "palavras": [
-    "games",
-    "movement",
-    "kids'",
-    "cardio",
-    "workouts",
-    "active",
-    "fun",
-    "beam"
-   ],
-   "outliers": [
-    {
-     "titulo": "ACTIVE BEAM brings exciting fitness challenges, fun cardio workouts, kids' movement games,",
-     "views": 8659382,
-     "x": 2953.4
-    },
-    {
-     "titulo": "ACTIVE BEAM brings exciting fitness challenges, fun cardio workouts,movement games,",
-     "views": 640515,
-     "x": 218.5
-    },
-    {
-     "titulo": "ACTIVE BEAM brings exciting fitness challenges, fun cardio workouts, kids' movement games,",
-     "views": 10707,
-     "x": 3.7
-    }
-   ],
-   "gatilho": {
-    "id": "X28BbF4xSnQ",
-    "titulo": "ACTIVE BEAM brings exciting fitness challenges, fun cardio workouts, kids' movement games,",
-    "views": 8659382
-   }
-  },
-  {
-   "id": "UC_hZeRcOa9OzYMtZsAX4L9g",
-   "nome": "Bulb to Big Bang",
-   "handle": "@bulbtobigbang",
-   "origem": "Ciência e tecnologia",
-   "regiao_busca": "US",
-   "views_dia": 638796,
-   "mediana": 382053,
-   "dias": 52,
-   "inscritos": 52000,
-   "n_videos": 39,
-   "por_semana": 6.1,
-   "pct_shorts": 95,
-   "dur_media_min": 3.6,
-   "palavras": [
-    "stop",
-    "non",
-    "phone",
-    "falcon",
-    "heavy",
-    "about",
-    "101",
-    "amur"
-   ],
-   "outliers": [
-    {
-     "titulo": "Amur Falcon: A Bird About as Heavy as a Phone Flew 101 Hours Non-Stop",
-     "views": 1681802,
-     "x": 4.4
-    },
-    {
-     "titulo": "What If You Jumped Into a Hole Through the Earth?",
-     "views": 1301294,
-     "x": 3.4
-    }
-   ],
-   "gatilho": {
-    "id": "OTGtm0puL5E",
-    "titulo": "The Tonga Volcano's Pressure Wave Crossed India and Circled the Earth",
-    "views": 13207657
-   }
-  },
-  {
-   "id": "UC5d2_L4ychhNZNxDjtMsiDw",
-   "nome": "Seiporquevi",
-   "handle": "@seiporquevi",
-   "origem": "curiosidades",
-   "regiao_busca": "BR",
-   "views_dia": 630952,
-   "mediana": 2978,
-   "dias": 19,
-   "inscritos": 36400,
-   "n_videos": 46,
-   "por_semana": 17.5,
-   "pct_shorts": 100,
-   "dur_media_min": 1.8,
-   "palavras": [
-    "outros",
-    "planetas",
-    "tamanho",
-    "comparando",
-    "terror",
-    "aranhas",
-    "lagartixas",
-    "terra"
-   ],
-   "outliers": [
-    {
-     "titulo": "Comparando tamanho da Terra com outros planetas #curiosidades #publi",
-     "views": 78132,
-     "x": 26.2
-    },
-    {
-     "titulo": "Lagartixas, o terror das aranhas #publi",
-     "views": 10302,
-     "x": 3.5
-    }
-   ],
-   "gatilho": {
-    "id": "B6efwozKZ9E",
-    "titulo": "Faça um cachorro feliz! #curiosidades",
-    "views": 6252068
-   }
-  },
-  {
-   "id": "UC3YlHnwt2yJ60S5gDEUYwpw",
-   "nome": "Colony Cable - Hindi",
-   "handle": "@colonycable",
+   "id": "UCaIMOgrub3NTFY2wyegJ8EQ",
+   "nome": "WikiViki Clips",
+   "handle": "@wikivikiclips",
    "origem": "Educação",
    "regiao_busca": "BR",
-   "views_dia": 603681,
-   "mediana": 91797,
-   "dias": 28,
-   "inscritos": 11900,
-   "n_videos": 11,
-   "por_semana": 3.2,
-   "pct_shorts": 100,
-   "dur_media_min": 1.1,
-   "palavras": [
-    "need",
-    "stones",
-    "tons",
-    "stress",
-    "railway",
-    "hidden",
-    "sharp",
-    "tracks"
-   ],
-   "outliers": [
-    {
-     "titulo": "Why Railway Tracks Need Sharp Stones (45 Tons of Hidden Stress!)",
-     "views": 14956268,
-     "x": 162.9
-    },
-    {
-     "titulo": "Why You'd Never Stop Falling Through Earth",
-     "views": 1289528,
-     "x": 14.0
-    }
-   ],
-   "gatilho": {
-    "id": "IYiXIYtbPY8",
-    "titulo": "Why Railway Tracks Need Sharp Stones (45 Tons of Hidden Stress!)",
-    "views": 14956268
-   }
-  },
-  {
-   "id": "UCAv37z2d8QaJNnnjdx2i6kA",
-   "nome": "플러티 [FLIRTY]",
-   "handle": "@플러티flirty",
-   "origem": "Música",
-   "regiao_busca": "BR",
-   "views_dia": 590342,
-   "mediana": 169851,
-   "dias": 80,
-   "inscritos": 25200,
-   "n_videos": 50,
-   "por_semana": 6.7,
-   "pct_shorts": 90,
-   "dur_media_min": 0.9,
-   "palavras": [
-    "'neon'",
-    "알바생들이",
-    "댄스ㅋㅋ",
-    "뭔데ㅋㅋ",
-    "난입한",
-    "neon",
-    "갑자기",
-    "알바생"
-   ],
-   "outliers": [
-    {
-     "titulo": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
-     "views": 16131255,
-     "x": 95.0
-    },
-    {
-     "titulo": "흔한 알바생들이 추는 '연애의 조건' 댄스ㅋㅋ",
-     "views": 1256228,
-     "x": 7.4
-    },
-    {
-     "titulo": "요즘 난리 난 NEON 댄스 중 갑자기 난입한 알바생?! 뭔데ㅋㅋ",
-     "views": 972450,
-     "x": 5.7
-    }
-   ],
-   "gatilho": {
-    "id": "gfnHKzSMN14",
-    "titulo": "흔한 알바생들이 추는 'NEON' 댄스ㅋㅋ",
-    "views": 16131255
-   }
-  },
-  {
-   "id": "UCM4kRTBcGYrqCijZ1R1J5sA",
-   "nome": "Major Reason",
-   "handle": "@majorreason",
-   "origem": "Educação",
-   "regiao_busca": "US",
-   "views_dia": 512718,
-   "mediana": 156596,
+   "views_dia": 709736,
+   "mediana": 14829,
    "dias": 20,
-   "inscritos": 3900,
-   "n_videos": 4,
-   "por_semana": 2.0,
-   "pct_shorts": 100,
-   "dur_media_min": 1.3,
+   "inscritos": 22000,
+   "n_videos": 28,
+   "por_semana": 12.7,
+   "pct_shorts": 90,
+   "dur_media_min": 1.4,
    "palavras": [
-    "one",
-    "street",
-    "tore",
-    "house",
-    "every",
-    "down",
-    "liverpool",
-    "except"
+    "curiosidades",
+    "historias",
+    "anos",
+    "elite",
+    "amazônia",
+    "menina",
+    "dias",
+    "caiu"
    ],
    "outliers": [
     {
-     "titulo": "Liverpool Tore Down Every House on This Street Except One",
-     "views": 10100931,
-     "x": 64.5
+     "titulo": "Só elite dos atiradores  #curiosidades #curiosidadeshistoricas",
+     "views": 9292313,
+     "x": 626.6
+    },
+    {
+     "titulo": "Menina de 17 anos caiu de 3 km e sobreviveu 11 dias na Amazônia #curiosidades #historia",
+     "views": 897466,
+     "x": 60.5
+    },
+    {
+     "titulo": "Gambiarra gerou o recorde que levou 35 Anos para ser quebrado #curiosidades #historias",
+     "views": 688244,
+     "x": 46.4
     }
    ],
    "gatilho": {
-    "id": "1iWGU2HKwtc",
-    "titulo": "Liverpool Tore Down Every House on This Street Except One",
-    "views": 10100931
+    "id": "1ugQ4PqNSGY",
+    "titulo": "Só elite dos atiradores  #curiosidades #curiosidadeshistoricas",
+    "views": 9292313
    }
   },
   {
-   "id": "UChnjd1yKgHv9LCXi9f3oDvw",
-   "nome": "Bazzle Blox",
-   "handle": "@bazzleblox",
-   "origem": "Games",
-   "regiao_busca": "US",
-   "views_dia": 492184,
-   "mediana": 155889,
-   "dias": 67,
-   "inscritos": 30900,
-   "n_videos": 27,
-   "por_semana": 2.9,
-   "pct_shorts": 100,
-   "dur_media_min": 2.6,
-   "palavras": [
-    "giant",
-    "tonight",
-    "tagged",
-    "grow",
-    "don't",
-    "misses",
-    "next",
-    "never"
-   ],
-   "outliers": [
-    {
-     "titulo": "The Giant Tagged Me Tonight 🫈",
-     "views": 18068296,
-     "x": 115.9
-    },
-    {
-     "titulo": "If I Don't Grow, the Giant Takes Me 📏",
-     "views": 8067202,
-     "x": 51.7
-    },
-    {
-     "titulo": "He Never Misses  My House Is Next 🎳",
-     "views": 2453567,
-     "x": 15.7
-    }
-   ],
-   "gatilho": {
-    "id": "X6Yw7LYPzaw",
-    "titulo": "The Giant Tagged Me Tonight 🫈",
-    "views": 18068296
-   }
-  },
-  {
-   "id": "UCIWsiBmo6_TkABHdM_DCGyg",
-   "nome": "CataventoKids",
-   "handle": "@cataventokidsshow",
+   "id": "UCYxei3L-poQi-KCMhweVS8A",
+   "nome": "NowYouAre",
+   "handle": "@nowyouare-d3i",
    "origem": "Pessoas e blogs",
    "regiao_busca": "BR",
-   "views_dia": 492151,
-   "mediana": 22767,
-   "dias": 35,
-   "inscritos": 23200,
-   "n_videos": 31,
-   "por_semana": 6.7,
+   "views_dia": 664475,
+   "mediana": 52772,
+   "dias": 38,
+   "inscritos": 19300,
+   "n_videos": 40,
+   "por_semana": 10.0,
    "pct_shorts": 100,
-   "dur_media_min": 0.4,
+   "dur_media_min": 1.4,
    "palavras": [
-    "canina",
-    "patrulha",
-    "baixo",
-    "alto",
-    "família",
-    "conheça",
-    "lápis",
-    "rapido"
+    "surprise",
+    "story",
+    "toilet",
+    "her",
+    "reason",
+    "comes",
+    "fur",
+    "out"
    ],
    "outliers": [
     {
-     "titulo": "🕵️‍♂️🐶 ALTO ou BAIXO com a DETETIVE LABRADOR 🐾 #kids #kidslearning #shortsinfantil",
-     "views": 16821512,
-     "x": 738.8
+     "titulo": "🐰 She’s pulling out her fur… and the reason comes with a tiny surprise 🍼",
+     "views": 16652698,
+     "x": 315.6
     },
     {
-     "titulo": "✏️📝💖 CONHEÇA A FAMÍLIA LÁPIS! #kidslearning #kids #shorts",
-     "views": 985892,
-     "x": 43.3
+     "titulo": "🐱 Why does your cat choose your closet over its own bed? There’s more to the story!",
+     "views": 5281760,
+     "x": 100.1
     },
     {
-     "titulo": "🐕🐶 GRANDE ou PEQUENO com a PATRULHA CANINA 🐾 #kids #kidslearning #shortsinfantil",
-     "views": 213606,
-     "x": 9.4
+     "titulo": "🚽 That bend under your toilet has a job—and you’d notice if it disappeared 🤢",
+     "views": 1581714,
+     "x": 30.0
     }
    ],
    "gatilho": {
-    "id": "0RKAv2Xbfgk",
-    "titulo": "🕵️‍♂️🐶 ALTO ou BAIXO com a DETETIVE LABRADOR 🐾 #kids #kidslearning #shortsinfantil",
-    "views": 16821512
-   }
-  },
-  {
-   "id": "UCdUDyrE1kXiLRpOoeW5LerQ",
-   "nome": "Fevvix",
-   "handle": "@fevvix",
-   "origem": "Games",
-   "regiao_busca": "BR",
-   "views_dia": 452630,
-   "mediana": 472663,
-   "dias": 22,
-   "inscritos": 8200,
-   "n_videos": 8,
-   "por_semana": 2.8,
-   "pct_shorts": 100,
-   "dur_media_min": 2.7,
-   "palavras": [
-    "she",
-    "seat",
-    "stole",
-    "return",
-    "inch",
-    "tried"
-   ],
-   "outliers": [
-    {
-     "titulo": "She Stole My $90 Seat ✈️",
-     "views": 6791664,
-     "x": 14.4
-    },
-    {
-     "titulo": "She Tried to Return an 85-Inch TV",
-     "views": 1700381,
-     "x": 3.6
-    }
-   ],
-   "gatilho": {
-    "id": "Y-Q__uI_0bg",
-    "titulo": "She Stole My $90 Seat ✈️",
-    "views": 6791664
-   }
-  },
-  {
-   "id": "UCORANgzE03ZDVZqU3NvhjCw",
-   "nome": "رزين - Razeen",
-   "handle": "@razeen-111",
-   "origem": "Educação",
-   "regiao_busca": "BR",
-   "views_dia": 451778,
-   "mediana": 35984,
-   "dias": 70,
-   "inscritos": 39200,
-   "n_videos": 31,
-   "por_semana": 6.7,
-   "pct_shorts": 80,
-   "dur_media_min": 2.6,
-   "palavras": [
-    "تعمل",
-    "سحاب",
-    "نبني",
-    "تعالى",
-    "ناطحة",
-    "قريتك",
-    "تكييف",
-    "رحلة"
-   ],
-   "outliers": [
-    {
-     "titulo": "تعالى نبني ناطحة سحاب في قريتك 🏙",
-     "views": 691666,
-     "x": 19.2
-    },
-    {
-     "titulo": "إزاي تعمل تكييف في البيت ❄",
-     "views": 333405,
-     "x": 9.3
-    },
-    {
-     "titulo": "رحلة توليد ريموت التلفزيون📺",
-     "views": 238759,
-     "x": 6.6
-    }
-   ],
-   "gatilho": {
-    "id": "2W80HwApAFA",
-    "titulo": "إزاي تحول حفرة لمحطة بنزينة⛽",
-    "views": 8237115
+    "id": "rab1m-sRi_Q",
+    "titulo": "🐰 She’s pulling out her fur… and the reason comes with a tiny surprise 🍼",
+    "views": 16652698
    }
   }
  ],
