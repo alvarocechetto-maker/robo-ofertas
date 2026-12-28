@@ -1,56 +1,74 @@
 [
-  {
-    "data": "2026-12-21",
-    "id": "camera-intelbras-im3c-black-20261221",
-    "produto": "Câmera Inteligente iM3 C Black Intelbras",
-    "shopee": 259.9,
-    "ml": 160.0,
-    "vencedor": "mercadolivre",
-    "diferenca": 99.9,
-    "links": {
-      "shopee": "https://shopee.com.br/product/859766415/19161663389",
-      "ml": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id:MLB3456025603",
-      "afiliado_vencedor": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id%3AMLB3456025603&matt_tool=83763357&matt_word=achadosdogarimpo&forceInApp=true"
-    },
-    "imagens": [
-      "docs/duelos/camera-intelbras-im3c-black-20261221_story.jpg",
-      "docs/duelos/camera-intelbras-im3c-black-20261221_feed.jpg"
-    ]
+ {
+  "data": "2026-12-21",
+  "id": "camera-intelbras-im3c-black-20261221",
+  "produto": "Câmera Inteligente iM3 C Black Intelbras",
+  "shopee": 259.9,
+  "ml": 160.0,
+  "vencedor": "mercadolivre",
+  "diferenca": 99.9,
+  "links": {
+   "shopee": "https://shopee.com.br/product/859766415/19161663389",
+   "ml": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id:MLB3456025603",
+   "afiliado_vencedor": "https://www.mercadolivre.com.br/p/MLB18596029?pdp_filters=item_id%3AMLB3456025603&matt_tool=83763357&matt_word=achadosdogarimpo&forceInApp=true"
   },
-  {
-    "data": "2026-12-23",
-    "id": "mixer-philco-pmx1000-20261223",
-    "produto": "Mixer Philco Pro Maxx 2 em 1 500W PMX1000",
-    "shopee": 139.9,
-    "ml": 199.99,
-    "vencedor": "shopee",
-    "diferenca": 60.09,
-    "links": {
-      "shopee": "https://shopee.com.br/product/811034337/23897347611",
-      "ml": "https://www.mercadolivre.com.br/p/MLB28450514?pdp_filters=item_id:MLB4241659568",
-      "afiliado_vencedor": "https://afiliou.pro/produto/cwTNTWElq5"
-    },
-    "imagens": [
-      "docs/duelos/mixer-philco-pmx1000-20261223_story.jpg",
-      "docs/duelos/mixer-philco-pmx1000-20261223_feed.jpg"
-    ]
+  "imagens": [
+   "docs/duelos/camera-intelbras-im3c-black-20261221_story.jpg",
+   "docs/duelos/camera-intelbras-im3c-black-20261221_feed.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-23",
+  "id": "mixer-philco-pmx1000-20261223",
+  "produto": "Mixer Philco Pro Maxx 2 em 1 500W PMX1000",
+  "shopee": 139.9,
+  "ml": 199.99,
+  "vencedor": "shopee",
+  "diferenca": 60.09,
+  "links": {
+   "shopee": "https://shopee.com.br/product/811034337/23897347611",
+   "ml": "https://www.mercadolivre.com.br/p/MLB28450514?pdp_filters=item_id:MLB4241659568",
+   "afiliado_vencedor": "https://afiliou.pro/produto/cwTNTWElq5"
   },
-  {
-    "data": "2026-12-25",
-    "id": "aparador-philips-oneblade-qp2724-20261225",
-    "produto": "Aparador Philips OneBlade QP2724/10",
-    "shopee": 168.9,
-    "ml": 197.69,
-    "vencedor": "shopee",
-    "diferenca": 28.79,
-    "links": {
-      "shopee": "https://shopee.com.br/product/1541325700/22194956841",
-      "ml": "https://www.mercadolivre.com.br/p/MLB23914711?pdp_filters=item_id:MLB7144977074",
-      "afiliado_vencedor": "https://afiliou.pro/produto/28mns4XyFY"
-    },
-    "imagens": [
-      "docs/duelos/aparador-philips-oneblade-qp2724-20261225_story.jpg",
-      "docs/duelos/aparador-philips-oneblade-qp2724-20261225_feed.jpg"
-    ]
-  }
+  "imagens": [
+   "docs/duelos/mixer-philco-pmx1000-20261223_story.jpg",
+   "docs/duelos/mixer-philco-pmx1000-20261223_feed.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-25",
+  "id": "aparador-philips-oneblade-qp2724-20261225",
+  "produto": "Aparador Philips OneBlade QP2724/10",
+  "shopee": 168.9,
+  "ml": 197.69,
+  "vencedor": "shopee",
+  "diferenca": 28.79,
+  "links": {
+   "shopee": "https://shopee.com.br/product/1541325700/22194956841",
+   "ml": "https://www.mercadolivre.com.br/p/MLB23914711?pdp_filters=item_id:MLB7144977074",
+   "afiliado_vencedor": "https://afiliou.pro/produto/28mns4XyFY"
+  },
+  "imagens": [
+   "docs/duelos/aparador-philips-oneblade-qp2724-20261225_story.jpg",
+   "docs/duelos/aparador-philips-oneblade-qp2724-20261225_feed.jpg"
+  ]
+ },
+ {
+  "data": "2026-12-28",
+  "id": "mouse-logitech-m170-20261228",
+  "produto": "Mouse sem fio Logitech M170",
+  "shopee": 75.72,
+  "ml": 57.49,
+  "vencedor": "mercadolivre",
+  "diferenca": 18.23,
+  "links": {
+   "shopee": "https://shopee.com.br/product/427210241/19828844831",
+   "ml": "https://www.mercadolivre.com.br/p/MLB15144095?pdp_filters=item_id:MLB1813853929",
+   "afiliado_vencedor": "https://www.mercadolivre.com.br/p/MLB15144095?pdp_filters=item_id%3AMLB1813853929&matt_tool=83763357&matt_word=achadosdogarimpo&forceInApp=true"
+  },
+  "imagens": [
+   "docs/duelos/mouse-logitech-m170-20261228_story.jpg",
+   "docs/duelos/mouse-logitech-m170-20261228_feed.jpg"
+  ]
+ }
 ]
