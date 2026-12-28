@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Achados do Garimpo</title>
+<script>
+  // Endereço curto: /110 (ou /110/) abre a oferta #110. A página inicial faz o resto.
+  var m = location.pathname.match(/^\/#?(\d{1,6})\/?$/);
+  if (m) location.replace('/?o=' + m[1]);
+</script>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f4c4a;color:#fff;font:16px system-ui,sans-serif;text-align:center}
+  a{display:inline-block;margin-top:14px;background:#25d366;color:#0b2b2a;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:999px}
+</style>
+</head>
+<body>
+<div>
+  <p>Essa página não existe.</p>
+  <a href="/">Ver as ofertas de hoje</a>
+</div>
+</body>
+</html>

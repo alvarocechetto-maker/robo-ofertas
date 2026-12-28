@@ -33,7 +33,8 @@ VERDE1, VERDE2, ESCURO = (16, 92, 86), (4, 34, 36), (6, 40, 42)
 AMARELO, BRANCO, CINZA = (247, 197, 30), (255, 255, 255), (186, 205, 204)
 VERMELHO, ZAP = (222, 48, 48), (37, 211, 102)
 VOZ = "pt-BR-FranciscaNeural"   # a mesma dos vídeos de produto em uso
-SITE_ZAP = "ofertas.achadosdogarimpo.com.br/zap"   # /zap leva ao grupo e conta a origem como TikTok
+SITE = "ofertas.achadosdogarimpo.com.br"
+SITE_ZAP = SITE + "/zap"   # /zap leva ao grupo e conta a origem como TikTok
 RITMO = "+3%"   # 26/12/2026: era +12%, rápido demais: a voz engolia o fim das palavras
 # área livre dos botões do Instagram/TikTok/Facebook: nada importante acima de 215 nem abaixo de 1530
 Y_MARCA, Y_TITULO, Y_CARTAO, LADO = 205, 285, 535, 800
@@ -377,7 +378,7 @@ class Video:
             self.fim_itens = [
                 (0.3, 1010 - promo.width / 2 + 40, 640, promo),
                 (1.1, 540, 880, self._balao(oferta + [("Aqui está o seu link", fonte(38, "Bold"), (70, 95, 95))], BRANCO, ESCURO, 900, self.foto)),
-                (1.8, 540, 1130, com_sombra(pilula(f"OFERTA #{codigo}", fonte(54, "Black"), ZAP, ESCURO, 52, 26), 18, 10, 120))]
+                (1.8, 540, 1130, com_sombra(pilula(f"{SITE}/{codigo}", caber(f"{SITE}/{codigo}", 54, 860), ZAP, ESCURO, 40, 26), 18, 10, 120))]
         self.fim_t = texto(ti, fonte(84, "Black"))
 
     def _legendas(self, cenas):

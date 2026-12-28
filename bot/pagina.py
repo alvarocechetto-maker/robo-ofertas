@@ -82,11 +82,17 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
 </main>
 <footer>Preços conferidos em {atualizado} (podem mudar) · Links de afiliado: podemos receber comissão sem custo extra para você.</footer>
 <script>
-  // ?o=6 (ou #6): abre direto a oferta #6 na Shopee
+  // /6, ?o=6 ou #6: abre direto a oferta #6 na Shopee (o /6 chega aqui pelo 404.html)
   const alvo = new URLSearchParams(location.search).get('o') || location.hash.replace('#', '');
   if (alvo) {{
     const c = document.querySelector('.card[data-cod="' + alvo + '"]');
     if (c) location.replace(c.href);
+    else {{
+      const av = document.createElement('p');
+      av.style.cssText = 'margin:12px 16px;padding:12px 14px;border-radius:12px;background:#fff3cd;color:#5c4400;font:600 15px system-ui,sans-serif;text-align:center';
+      av.textContent = 'A oferta ' + alvo + ' já saiu da lista (o preço mudou ou acabou). Veja as ofertas de hoje abaixo 👇';
+      document.getElementById('lista').before(av);
+    }}
   }}
   const b = document.getElementById('busca');
   b.addEventListener('input', () => {{

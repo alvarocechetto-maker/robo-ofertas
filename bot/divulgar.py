@@ -22,7 +22,7 @@ def gerar(ofertas: list[dict], cfg: dict, destino: Path):
         blocos.append((
             f"Oferta #{o['codigo']}",
             f"🔥 {o['nome'][:70]}\n💰 {_reais(o['preco'])}{de} · {o['desconto']}% OFF\n"
-            f"👉 Toque e compre: {base}/?o={o['codigo']}\n"
+            f"👉 Toque e compre: {base}/{o['codigo']}\n"
             f"Mais ofertas todo dia: {entrar}",
         ))
     itens = []

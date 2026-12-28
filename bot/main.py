@@ -115,8 +115,7 @@ def legenda(o, cfg):
         f"⭐ Nota {o['nota']:.1f} · {o['vendas']}+ vendidos\n\n"
         f"💬 Mande PROMO no direct e receba o link na hora!\n"
         f"{CONVITE_IG}\n"
-        f"🛒 Ou acesse: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/?o={o['codigo']}\n"
-        f"(abre direto na Shopee · oferta #{o['codigo']})\n"
+        f"🛒 Link direto: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/{o['codigo']}\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
         f"{hashtags(cfg, o.get('tema'))}"
     )
@@ -136,7 +135,7 @@ def legenda_tiktok(o, cfg):
         f"{random.choice(GANCHOS)} {o['nome'][:80]}\n"
         f"💰 {de}{reais(o['preco'])}" + (f" ({o['desconto']}% OFF)" if o["desconto"] else "") + "\n"
         f"🔥 {mil(o['vendas'])} vendidos · ⭐ {o['nota']:.1f}\n"
-        f"🛒 Oferta #{o['codigo']}: {site}/?o={o['codigo']}\n"
+        f"🛒 Link direto: {site}/{o['codigo']}\n"
         f"{convite_tiktok(cfg)}\n"
         f"⚠️ Preço pode mudar. {tags}"
     )
@@ -175,18 +174,18 @@ def preparar_carrossel(cfg, estado, fotos=None):
         for f in pasta.glob(f"{velha}_*.jpg"):
             f.unlink()
     numeros = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣"]
+    site = cfg["pagina_links"].rstrip("/").replace("https://", "")
     linhas = []
     for n, o in enumerate(ofertas):
         nome = o["nome"] if len(o["nome"]) <= 48 else o["nome"][:47].rstrip() + "…"
-        linhas.append(f"{numeros[n]} {nome}\n     {reais(o['preco'])} ({o['desconto']}% OFF) · oferta #{o['codigo']}")
-    site = cfg["pagina_links"].rstrip("/").replace("https://", "")
+        linhas.append(f"{numeros[n]} {nome}\n     {reais(o['preco'])} ({o['desconto']}% OFF)\n     👉 {site}/{o['codigo']}")
     leg = (
         f"🏆 TOP {len(ofertas)} ACHADOS DO DIA\n"
         f"Arraste para o lado e veja tudo 👉\n\n"
         + "\n".join(linhas) + "\n\n"
         f"💬 Mande PROMO no direct e receba os links!\n"
         f"{CONVITE_IG}\n"
-        f"🛒 Ou acesse {site} e toque no número da oferta.\n"
+        f"🛒 Toque ou digite o endereço de cada oferta para abrir direto na Shopee.\n"
         f"📌 Salve este post e envie para quem vai gostar.\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
         f"{hashtags(cfg, ofertas[0].get('tema'))}"
@@ -195,8 +194,8 @@ def preparar_carrossel(cfg, estado, fotos=None):
     print(f"Carrossel preparado com {len(ofertas)} ofertas.")
     leg_tt = (
         f"Top {len(ofertas)} achados de hoje 👉 arraste\n\n"
-        + "\n".join(f"#{o['codigo']} · {reais(o['preco'])} ({o['desconto']}% OFF)" for o in ofertas)
-        + f"\n\n🛒 Digite {site} e toque no número da oferta.\n{convite_tiktok(cfg)}\n"
+        + "\n".join(f"{reais(o['preco'])} ({o['desconto']}% OFF) 👉 {site}/{o['codigo']}" for o in ofertas)
+        + f"\n\n🛒 Digite o endereço da oferta para abrir direto na Shopee.\n{convite_tiktok(cfg)}\n"
         f"⚠️ Preço pode mudar. #achadosshopee #achadinhos #ofertasdodia #shopeebrasil"
     )
     return {
