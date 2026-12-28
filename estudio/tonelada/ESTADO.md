@@ -69,6 +69,7 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.
 
 ## COMO PRODUZIR
+- Peças do ep. 5 em `cenas_ep5.js` (Mundo Gigante, reaproveitáveis): quintal(cam,T,{back,mid,flores}) cenário em miniatura, bigode(x,y,k,T,m,{lx,body},r) gato vilão fixo (curioso/preguica/susto/tonto/esperto), pata (pata do gato com perna), formiga, mangueira + jato + poca, gota, joaninha ({bebe,voa}), patoB (patinho de BORRACHA), margarida, poeira.
 - Peças do ep. 4 em `cenas_ep4.js` (reaproveitáveis): boneco (boneco de neve com cara, bravo/susto/tonto/feliz, nariz de cenoura opcional), pinheiro, coelho (com cenoura), avalanche, monte de neve, montanha nevada, serra (estrada na neve com gelo e precipício opcionais), neveFrente, flocos, bolaNeve.
 - Peças do ep. 3 em `cenas_ep3.js` (reaproveitáveis): tornado(x,gy,k,T,m) com cara (bravo/susto/tonto/feliz), celeiro, fardo, ovelha, nuvem, campo/campoFrente (trigal), vento, palha, peso('40 t'), fromHero (posição da mão no mundo).
 - `base.js`: personagens e peças (sky, truck, hero, face, duck, shark, giant, sea, splash, boia, barco, boulder, lava, rain, cap, zoom, start, hearts). `cenas_ep2.js` é o modelo: uma função por cena, SC com os tempos e frame(t).
@@ -84,9 +85,10 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 | 2 | 19/12/2026 18:00 (no ar) | Tem TUBARÃO na estrada?! Olha o que ele fez 🦈 | https://youtube.com/shorts/GW95OXMaGhc (versão com boia; a FnP_GwUriL4 ficou privada, não mexer) | tubarões, malabarismo, tubarão gigante (20 t) | bebê tubarão |
 | 3 | 23/12/2026 18:00 (no ar) | O TORNADO jogou um CELEIRO nele?! 🌪️ | https://youtube.com/shorts/S-b_0kLnuMY | fardo (2 t), cabo de guerra pelo caminhão (15 t), celeiro (40 t); abertura FLASH DO CLÍMAX | ovelhinha (o tornado achou que era nuvem) |
 | 4 | 26/12/2026 18:00 (no ar) | Um BONECO DE NEVE gigante na estrada?! ⛄ | https://youtube.com/shorts/lH98_Z-b2oo | pinheiro (8 t), caminhão escorregando no gelo até o precipício (18 t), avalanche + boneco de neve erguido (50 t); abertura FLASH DO CLÍMAX | coelhinho (comeu a cenoura-nariz do boneco; devolve no fim) |
+| 5 | 30/12/2026 18:00 (programado) | Um GATO GIGANTE quer o caminhão?! 🐱 | https://youtube.com/shorts/0ChQ1TkXPFc | MUNDO GIGANTE (quintal): formiga gigante (3 t), mangueira dobrada no braço (8 t), pata do gato Bigode (50 t, prova aos 11 s) e o Bigode de pernas pro ar; ponte dos 5 s (gota cai com a formiga ainda erguida, câmera desliza sem corte até 9,6 s); sem flash; gancho "Inscreva-se pra ver o Bigode de novo!"; 31,8 s | joaninha bebê (o Bigode queria brincar com ela; volta pra mamãe) |
 
 ## FILA DE TEMAS
-5. MUNDO GIGANTE: o quintal gigante (30/12)
 6. Cidade com um robô gigante (02/01)
 7. Deserto com areia movediça (06/01)
 8. Fundo do mar com um polvo gigante, caminhão no barco() (09/01)
+9. MUNDO GIGANTE: a cozinha (migalhas, torneira-tsunami, Bigode chega mais perto) (13/01)
