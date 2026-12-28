@@ -1,0 +1,63 @@
+{
+ "titulo": "Lençol 400 fios com fronha a partir de R$15",
+ "descricao": "Jogo de lençol 400 fios com fronha, oferta #109 do Achados do Garimpo.",
+ "legenda_tiktok": "Lençol 400 fios com fronha 🛏️",
+ "tags": [],
+ "marca": "ACHADOS DO GARIMPO",
+ "gancho": [
+  "400 FIOS",
+  "COM FRONHA"
+ ],
+ "cores": {
+  "vermelho": [
+   "tamanho",
+   "colchão"
+  ],
+  "dourado": [
+   "lençol",
+   "fronha",
+   "palito",
+   "grupo",
+   "grátis"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "Lençol de quatrocentos fios, com fronha."
+  },
+  {
+   "fala": "Sai a partir de quinze reais e dezenove na Shopee.",
+   "legenda": "A PARTIR DE R$15,19"
+  },
+  {
+   "fala": "Acabamento em ponto palito."
+  },
+  {
+   "fala": "Escolha o tamanho do seu colchão.",
+   "legenda": "CONFIRA O TAMANHO"
+  },
+  {
+   "fala": "Oferta cento e nove. O grupo grátis está no perfil.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "",
+  "tiktok": "GRUPO GRÁTIS NO PERFIL",
+  "sub": "oferta 109 · link de afiliado"
+ },
+ "clipes": [
+  {"fonte": "https://media.canva.com/v2/download/name:Jogo+de+lencol+azul+em+uso+-+oferta+109.mp4/uri:ifs%3A%2F%2FV%2FEh7CSwPN9YJAREOnOOqJF3GHPPyGEaGSf0PvOynDeUs.?csig=AAAAAAAAAAAAAAAAAAAAADHnpFlKewdNfP8NEo1mmrfOGOiWyqhs_NM9chK6OK4x&exp=1798469169&signer=video-rpc&token=AAIAAVYALEVoN0NTd1BOOVlKQVJFT25PT3FKRjNHSFBQeUdFYUdTZjBQdk95bkRlVXMuAAAAAAGivcJ8n-Bgq510VowDfXqx4RC6qPNeLpKFmzLxSiuh-Mu91n00", "ini": 0.1, "fim": 2.95},
+  {"fonte": "https://media.canva.com/v2/download/name:Jogo+de+lencol+azul+em+uso+-+oferta+109.mp4/uri:ifs%3A%2F%2FV%2FEh7CSwPN9YJAREOnOOqJF3GHPPyGEaGSf0PvOynDeUs.?csig=AAAAAAAAAAAAAAAAAAAAADHnpFlKewdNfP8NEo1mmrfOGOiWyqhs_NM9chK6OK4x&exp=1798469169&signer=video-rpc&token=AAIAAVYALEVoN0NTd1BOOVlKQVJFT25PT3FKRjNHSFBQeUdFYUdTZjBQdk95bkRlVXMuAAAAAAGivcJ8n-Bgq510VowDfXqx4RC6qPNeLpKFmzLxSiuh-Mu91n00", "ini": 3.05, "fim": 7.95},
+  {"fonte": "https://media.canva.com/v2/download/name:Jogo+de+lencol+azul+em+uso+-+oferta+109.mp4/uri:ifs%3A%2F%2FV%2FEh7CSwPN9YJAREOnOOqJF3GHPPyGEaGSf0PvOynDeUs.?csig=AAAAAAAAAAAAAAAAAAAAADHnpFlKewdNfP8NEo1mmrfOGOiWyqhs_NM9chK6OK4x&exp=1798469169&signer=video-rpc&token=AAIAAVYALEVoN0NTd1BOOVlKQVJFT25PT3FKRjNHSFBQeUdFYUdTZjBQdk95bkRlVXMuAAAAAAGivcJ8n-Bgq510VowDfXqx4RC6qPNeLpKFmzLxSiuh-Mu91n00", "ini": 12.05, "fim": 14.95},
+  {"fonte": "https://media.canva.com/v2/download/name:Jogo+de+lencol+azul+em+uso+-+oferta+109.mp4/uri:ifs%3A%2F%2FV%2FEh7CSwPN9YJAREOnOOqJF3GHPPyGEaGSf0PvOynDeUs.?csig=AAAAAAAAAAAAAAAAAAAAADHnpFlKewdNfP8NEo1mmrfOGOiWyqhs_NM9chK6OK4x&exp=1798469169&signer=video-rpc&token=AAIAAVYALEVoN0NTd1BOOVlKQVJFT25PT3FKRjNHSFBQeUdFYUdTZjBQdk95bkRlVXMuAAAAAAGivcJ8n-Bgq510VowDfXqx4RC6qPNeLpKFmzLxSiuh-Mu91n00", "ini": 8.05, "fim": 11.95},
+  "foto:https://cf.shopee.com.br/file/br-11134207-7r98o-m6peqntiscvk4c"
+ ],
+ "tons": "claro",
+ "voz": "edge:pt-BR-FranciscaNeural",
+ "status": "novo",
+ "aviso": "cenas ilustrativas feitas com IA",
+ "sincronizar": true,
+ "ritmo": "+3%",
+ "pausa": 0.25
+}
