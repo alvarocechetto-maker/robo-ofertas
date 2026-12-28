@@ -41,6 +41,27 @@
           "preco": 119.99
         }
       ]
+    },
+    {
+      "data": "2026-12-28",
+      "post_id": "1512725348585364_122114614149569328",
+      "produtos": [
+        {
+          "nome": "Fone Bluetooth JBL Wave Buds 2",
+          "url": "https://www.mercadolivre.com.br/p/MLB44895127?pdp_filters=item_id:MLB5327564402",
+          "preco": 251.86
+        },
+        {
+          "nome": "Kit 4 toalhas de banho gigantes 80x150cm",
+          "url": "https://www.mercadolivre.com.br/p/MLB29561684?pdp_filters=item_id:MLB8012747624",
+          "preco": 74.99
+        },
+        {
+          "nome": "Fonte bebedouro para gatos 3L com filtro",
+          "url": "https://shopee.com.br/product/1742408126/58264749694",
+          "preco": 56.98
+        }
+      ]
     }
   ]
 }
