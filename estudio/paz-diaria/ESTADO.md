@@ -66,6 +66,12 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 | 30/01/2027 12:00 | tiktok/2027-01-30.mp4 | Salmos 143:8 | Dia 30 de 365. A primeira voz do seu dia. 🙏 Salmos 143:8 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 | 31/01/2027 12:00 | tiktok/2027-01-31.mp4 | 1 Samuel 7:12 | Dia 31 de 365: até aqui, Deus ajudou. 🙏 1 Samuel 7:12 #fe #oracao #versiculo #cristao #palavradedeus | pronto |
 
+## TikTok: papel claro no lugar dos cards escuros (pedido do dono, 28/12/2026)
+- 29/12 a 31/01 (34 posts): mídia trocada no vidIQ pelos vídeos de tiktok-papel/ (mesmos posts, mesma legenda, 12:00, público, comentários ligados). Gerados com `TT=1 python3 gerar_papel.py conteudo-papel-tiktok.psv tiktok-papel` (versão TikTok: sem botão do YouTube, "Siga @paz_diaria01 e receba a palavra de amanhã" aos 8,3 s, tudo acima da legenda do TikTok). Conferido no vidIQ: 34 agendados, 1 por dia. NÃO programar de novo.
+- Versículos literais da Almeida Corrigida Fiel (um versículo por card). Josué 24:15 e 2 Coríntios 12:9 foram encurtados ao trecho central.
+- Os arquivos de tiktok/ (escuros) continuam só como histórico. Produção de fevereiro no TikTok: usar o papel claro (TT=1).
+- O YouTube continua como estava (teste do papel claro até 05/01).
+
 ## Regras do dono (16/12/2026)
 - Autorizou programar no TikTok como público, com comentários ligados, e aceitou os termos de uso de música do TikTok.
 - Natal (25/12) e Ano Novo (01/01) com salmos próprios. A partir de 01/01/2027, cada card mostra "DIA 01 DE 365" (contagem crescente). Gerador: gerar_contagem.py.
