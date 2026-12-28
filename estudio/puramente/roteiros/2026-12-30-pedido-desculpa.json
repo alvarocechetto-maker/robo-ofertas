@@ -46,21 +46,21 @@
    "fala": "Ele segue a vida. Você segue esperando."
   },
   {
-   "fala": "Epicteto ensinou: quem quer ser livre não espera nada que dependa dos outros.",
+   "fala": "Epicteto: quem quer ser livre não espera nada que dependa dos outros.",
    "rotulo": "— EPICTETO"
   },
   {
-   "fala": "Colossenses três, treze: assim como Cristo vos perdoou, assim fazei vós também.",
+   "fala": "Assim como Cristo vos perdoou, assim fazei vós também.",
    "legenda": "COLOSSENSES 3:13"
   },
   {
    "fala": "Perdoar não é dizer que foi certo. É pegar a chave e sair."
   },
   {
-   "fala": "Hoje, entregue essa dívida a Deus em oração."
+   "fala": "Hoje, entregue essa dívida a Deus."
   },
   {
-   "fala": "Inscreva-se no PuraMente. Ele já esqueceu. Agora, falta você.",
+   "fala": "Inscreva-se. Ele já esqueceu. Agora, falta você.",
    "cta": true
   }
  ],
@@ -83,7 +83,7 @@
    "ini": 0.9
   },
   {
-   "fonte": "pexels:18866694",
+   "fonte": "pexels:33770785",
    "ini": 2
   },
   {
@@ -108,9 +108,9 @@
   }
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "ritmo": "+8%",
+ "ritmo": "+10%",
  "legenda_estilo": "frase",
  "sincronizar": "cine",
- "status": "renderizado",
+ "status": "novo",
  "continua": "c9m9FZ5cqKw"
 }
