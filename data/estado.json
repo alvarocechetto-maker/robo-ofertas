@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 111,
+  "proximo_codigo": 112,
   "ofertas": [
+    {
+      "id": "22594194702",
+      "nome": "Porta Escovas e Creme Dental com Encaixe Adesivo",
+      "preco": 29.9,
+      "preco_original": 39.87,
+      "desconto": 25,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mutzvwvmkg0242",
+      "link": "https://s.shopee.com.br/115cJCxtSM",
+      "vendas": 7835,
+      "nota": 4.8,
+      "loja": "Lapê Shop",
+      "tema": "suporte banheiro",
+      "codigo": 111,
+      "data": "2026-12-28T13:14:18"
+    },
     {
       "id": "23097665129",
       "nome": "Cortina de Luz LED Branco Quente 3x3 m ou 4x3 m USB com Controle Remoto e 8 Modos",
