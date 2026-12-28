@@ -1,0 +1,488 @@
+{
+ "modelo": "quiz-escolha",
+ "status": "novo",
+ "titulo": "ESCOLHA SUAS FÉRIAS DOS SONHOS! 🏖️ Mala, hotel, submarino e mais: 1, 2 ou 3?",
+ "descricao": "Vamos viajar? Neste quiz você monta suas férias inteiras, da mala até a lembrança para levar para casa! São 20 rodadas e só pode escolher UM de cada: balão, hotel no fundo do mar, prancha, submarino, ilha, parque, barraca e muito mais.\n\nNo caminho, a Geleia conta curiosidades de verdade sobre os bichos e a natureza. Olhe os três cartões, escolha 1, 2 ou 3 antes do tempo acabar e brinque com a família inteira na sala. Não tem resposta certa: vale o que você mais gostar!\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Imagens criadas com ajuda de inteligência artificial.",
+ "tags": [
+  "quiz infantil",
+  "escolha 1 2 ou 3",
+  "férias dos sonhos",
+  "escolha suas férias",
+  "quiz de férias",
+  "qual você prefere",
+  "o que você prefere",
+  "quiz para crianças",
+  "jogo de escolher",
+  "brincadeira para crianças",
+  "brincadeira de férias",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": "FÉRIAS DOS SONHOS!",
+  "fala": "Oi! Eu sou a Geleia! Hoje você vai montar as suas férias dos sonhos, da mala até a volta para casa. Só pode escolher um de cada. Vamos viajar?",
+  "cartas": [
+   "balao-1",
+   "submarino-2",
+   "parque-3"
+  ]
+ },
+ "final": {
+  "titulo": "BOA VIAGEM!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Suas férias ficaram prontas! Conte para a sua família tudo o que você escolheu. Até o próximo quiz. Tchau!"
+ },
+ "rodadas": [
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "MALA"
+   ],
+   "fala": "Vamos viajar! Escolha sua mala!",
+   "cartas": [
+    [
+     "mala-1",
+     "POLVO"
+    ],
+    [
+     "mala-2",
+     "DINOSSAURO"
+    ],
+    [
+     "mala-3",
+     "ABELHA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEUS",
+    "ÓCULOS DE SOL"
+   ],
+   "fala": "O sol está forte! Escolha seus óculos!",
+   "cartas": [
+    [
+     "oculos-1",
+     "MELANCIA"
+    ],
+    [
+     "oculos-2",
+     "ESTRELA"
+    ],
+    [
+     "oculos-3",
+     "TUBARÃO"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BALÃO"
+   ],
+   "fala": "Hora de voar! Escolha seu balão!",
+   "cartas": [
+    [
+     "balao-1",
+     "BALEIA"
+    ],
+    [
+     "balao-2",
+     "ABACAXI"
+    ],
+    [
+     "balao-3",
+     "CORAÇÃO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Lá vamos nós, bem alto!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "HOTEL"
+   ],
+   "fala": "Chegamos! Escolha seu hotel!",
+   "cartas": [
+    [
+     "hotel-1",
+     "NO MAR"
+    ],
+    [
+     "hotel-2",
+     "NA NUVEM"
+    ],
+    [
+     "hotel-3",
+     "DE GELO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Você sabia? Dentro do iglu fica mais quentinho do que lá fora!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CAFÉ DA MANHÃ"
+   ],
+   "fala": "Bom dia! Escolha seu café da manhã!",
+   "cartas": [
+    [
+     "cafe-1",
+     "URSINHO"
+    ],
+    [
+     "cafe-2",
+     "OVINHO"
+    ],
+    [
+     "cafe-3",
+     "ARCO-ÍRIS"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "ESCULTURA DE AREIA"
+   ],
+   "fala": "Todo mundo para a praia! O que você quer fazer de areia?",
+   "cartas": [
+    [
+     "areia-1",
+     "DRAGÃO"
+    ],
+    [
+     "areia-2",
+     "CASTELO"
+    ],
+    [
+     "areia-3",
+     "TARTARUGA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PRANCHA"
+   ],
+   "fala": "Olha a onda! Escolha sua prancha!",
+   "cartas": [
+    [
+     "prancha-1",
+     "TUBARÃO"
+    ],
+    [
+     "prancha-2",
+     "FLORES"
+    ],
+    [
+     "prancha-3",
+     "RAIO"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "SUCO"
+   ],
+   "fala": "Que sede! Escolha seu suco!",
+   "cartas": [
+    [
+     "suco-1",
+     "COCO"
+    ],
+    [
+     "suco-2",
+     "ABACAXI"
+    ],
+    [
+     "suco-3",
+     "MELANCIA"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Você sabia? A melancia é quase toda feita de água!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "AMIGO DO MAR"
+   ],
+   "fala": "Tem alguém na água! Escolha seu amigo do mar!",
+   "cartas": [
+    [
+     "amigomar-1",
+     "GOLFINHO"
+    ],
+    [
+     "amigomar-2",
+     "POLVO"
+    ],
+    [
+     "amigomar-3",
+     "CAVALO-MARINHO"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Você sabia? É o papai cavalo-marinho que carrega os filhotes na barriga!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "SUBMARINO"
+   ],
+   "fala": "Vamos para o fundo do mar! Escolha seu submarino!",
+   "cartas": [
+    [
+     "submarino-1",
+     "PEIXINHO"
+    ],
+    [
+     "submarino-2",
+     "CROCODILO"
+    ],
+    [
+     "submarino-3",
+     "ESTRELADO"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "ILHA"
+   ],
+   "fala": "Terra à vista! Escolha sua ilha!",
+   "cartas": [
+    [
+     "ilha-1",
+     "TARTARUGA"
+    ],
+    [
+     "ilha-2",
+     "CORAÇÃO"
+    ],
+    [
+     "ilha-3",
+     "VOADORA"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Eu moraria na ilha voadora!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "PICOLÉ"
+   ],
+   "fala": "Está calor! Escolha seu picolé!",
+   "cartas": [
+    [
+     "picole-1",
+     "GATINHO"
+    ],
+    [
+     "picole-2",
+     "CACTO"
+    ],
+    [
+     "picole-3",
+     "GALÁXIA"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "BRINQUEDO"
+   ],
+   "fala": "Chegamos ao parque! Escolha seu brinquedo!",
+   "cartas": [
+    [
+     "parque-1",
+     "RODA-GIGANTE"
+    ],
+    [
+     "parque-2",
+     "MONTANHA-RUSSA"
+    ],
+    [
+     "parque-3",
+     "CARROSSEL"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Segura firme!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "CACHOEIRA"
+   ],
+   "fala": "Agora, a floresta! Escolha sua cachoeira!",
+   "cartas": [
+    [
+     "cachoeira-1",
+     "COLORIDA"
+    ],
+    [
+     "cachoeira-2",
+     "DE CHOCOLATE"
+    ],
+    [
+     "cachoeira-3",
+     "BRILHANTE"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "AMIGO DA FLORESTA"
+   ],
+   "fala": "Quem está ali na árvore? Escolha seu amigo da floresta!",
+   "cartas": [
+    [
+     "amigofloresta-1",
+     "PREGUIÇA"
+    ],
+    [
+     "amigofloresta-2",
+     "TUCANO"
+    ],
+    [
+     "amigofloresta-3",
+     "ONCINHA"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Você sabia? Os três vivem no Brasil!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "BARRACA"
+   ],
+   "fala": "Está ficando tarde! Escolha sua barraca!",
+   "cartas": [
+    [
+     "barraca-1",
+     "MELANCIA"
+    ],
+    [
+     "barraca-2",
+     "URSINHO"
+    ],
+    [
+     "barraca-3",
+     "TRANSPARENTE"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "LUZ"
+   ],
+   "fala": "Ficou escuro! Escolha sua luz!",
+   "cartas": [
+    [
+     "lanterna-1",
+     "VAGA-LUMES"
+    ],
+    [
+     "lanterna-2",
+     "COGUMELO"
+    ],
+    [
+     "lanterna-3",
+     "LUA"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Vaga-lume de verdade a gente só olha, e deixa voar!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SEU",
+    "CÉU"
+   ],
+   "fala": "Olhe para cima! Escolha seu céu!",
+   "cartas": [
+    [
+     "ceu-1",
+     "AURORA"
+    ],
+    [
+     "ceu-2",
+     "FOGOS"
+    ],
+    [
+     "ceu-3",
+     "PLANETAS"
+    ]
+   ],
+   "tempo": 6,
+   "reacao": "Você sabia? A aurora existe de verdade, perto dos polos da Terra!"
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "PANTUFA"
+   ],
+   "fala": "Que soninho! Escolha sua pantufa!",
+   "cartas": [
+    [
+     "pantufa-1",
+     "PANDA"
+    ],
+    [
+     "pantufa-2",
+     "MONSTRINHO"
+    ],
+    [
+     "pantufa-3",
+     "PATINHO"
+    ]
+   ],
+   "tempo": 6
+  },
+  {
+   "titulo": [
+    "ESCOLHA SUA",
+    "LEMBRANÇA"
+   ],
+   "fala": "A viagem está acabando! Escolha uma lembrança para levar!",
+   "cartas": [
+    [
+     "lembranca-1",
+     "GLOBO DE NEVE"
+    ],
+    [
+     "lembranca-2",
+     "PÉROLA"
+    ],
+    [
+     "lembranca-3",
+     "TESOURO"
+    ]
+   ],
+   "tempo": 6
+  }
+ ]
+}
