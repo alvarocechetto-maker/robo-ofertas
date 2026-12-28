@@ -2,8 +2,8 @@ name: Vídeo do grupo (3 achados da semana)
 
 on:
   schedule:
-    # terça, quinta e sábado às 18h23 (Brasília): convida para o grupo mostrando ofertas reais da semana
-    - cron: "23 21 * * 2,4,6"
+    # todo dia às 18h23 (Brasília): TikTok sempre; Instagram só terça, quinta e sábado (bot/achados_grupo.py, DIAS)
+    - cron: "23 21 * * *"
   workflow_dispatch:
 
 permissions:

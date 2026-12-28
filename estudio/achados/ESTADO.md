@@ -211,7 +211,7 @@
 - Site: botão do grupo no topo (fonte=site_topo) e no meio da lista (site_lista).
 - /zap/ = endereço curto para TikTok (fonte=tiktok). A versão do Reel que vai ao TikTok (docs/reels_tt) chama para o grupo com o endereço na tela; antes dizia "PROMO no direct", que só funciona no Instagram.
 - Toda legenda de Instagram e TikTok do robô convida para o grupo (regra de 18/12 que o robô não seguia). Máximo de 5 hashtags (limite do Instagram; o robô mandava até 11).
-- Vídeo "3 achados da semana" (bot/achados_grupo.py, workflow video-grupo.yml): ter, qui e sáb 18h23, Instagram e TikTok.
+- Vídeo "3 achados da semana" (bot/achados_grupo.py, workflow video-grupo.yml): 18h23, TikTok todo dia (sim do dono em 28/12/2026) e Instagram ter, qui e sáb.
 - config.yaml instagram_foto_no_feed: false: foto única sai do feed do Instagram (0 a 2 contas por post); vídeo, carrossel e stories continuam.
 - Pinterest: feed /guias/feed.xml com imagens 2:3 próprias (docs/pins), sem data no guid (antes repetia o mesmo pin todo dia), fonte=pinterest. Falta ligar o feed em uma conta comercial do Pinterest.
 - Medir: entradas por origem no Afiliou (utm_source) e aberturas em achados_eventos tipo='grupo'.

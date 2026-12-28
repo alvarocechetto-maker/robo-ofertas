@@ -4,6 +4,7 @@ O Reel de cada dia vende UM produto. Este vende o GRUPO: prova, em uns 20 segund
 Sai uma versão por rede, porque o caminho para entrar muda:
   instagram -> "Mande GRUPO no direct" (resposta automática já ligada)
   tiktok    -> endereço na tela (/zap, que conta a origem como TikTok)
+O TikTok recebe todo dia (é onde há alcance); o Instagram, só terça, quinta e sábado. Sim do dono em 28/12/2026.
 
   python bot/achados_grupo.py preparar   gera os vídeos e data/pendente_grupo.json
   python bot/achados_grupo.py publicar   posta pelo Buffer o que foi preparado
@@ -31,6 +32,11 @@ PROIBIDO = ("creatina", "whey", "suplement", "termog", "pré-treino", "pre-trein
             "emagrec", "anti-idade", "antirrugas", "clareador", "sexual", "erótic", "faca", "canivete", "arma", "airsoft",
             "vape", "cigarro", "cerveja", "vinho")
 CHAMADAS = {"instagram": "grupo_ig", "tiktok": "tiktok"}
+DIAS = {"instagram": (1, 3, 5)}  # segunda = 0; rede fora daqui sai todo dia
+
+
+def redes_do_dia(dia) -> dict:
+    return {r: c for r, c in CHAMADAS.items() if dia.weekday() in DIAS.get(r, range(7))}
 
 
 def escolher(estado: dict, ja: set, agora: datetime, n: int = 3) -> list[dict]:
@@ -47,6 +53,15 @@ def escolher(estado: dict, ja: set, agora: datetime, n: int = 3) -> list[dict]:
         if len(saida) == n:
             break
     return sorted(saida, key=lambda x: x["preco"], reverse=True)  # o mais barato fica por último
+
+
+def escolher_sem_repetir(estado: dict, hist: list, agora: datetime) -> list[dict]:
+    """Evita as ofertas dos 3 últimos vídeos; faltando novidade, aceita as mais antigas deles, nunca as do último."""
+    for n in (3, 2, 1):
+        ofertas = escolher(estado, {c for h in hist[-n:] for c in h["codigos"]}, agora)
+        if len(ofertas) == 3:
+            break
+    return ofertas
 
 
 class VideoGrupo(reel.Video):
@@ -138,18 +153,19 @@ def preparar(agora: datetime | None = None):
     cfg = yaml.safe_load((RAIZ / "config.yaml").read_text(encoding="utf-8"))
     estado = json.loads((RAIZ / "data" / "estado.json").read_text(encoding="utf-8"))
     hist = json.loads(HISTORICO.read_text(encoding="utf-8")) if HISTORICO.exists() else []
-    hoje = (datetime.now(timezone.utc) - timedelta(hours=3)).date().isoformat()
+    dia = (datetime.now(timezone.utc) - timedelta(hours=3)).date()
+    hoje = dia.isoformat()
     PENDENTE.write_text("[]", encoding="utf-8")
     if any(h["dia"] == hoje for h in hist):
         print("O vídeo do grupo de hoje já saiu.")
         return
-    ofertas = escolher(estado, {c for h in hist[-3:] for c in h["codigos"]}, agora)
+    ofertas = escolher_sem_repetir(estado, hist, agora)
     if len(ofertas) < 3:
         print(f"Só {len(ofertas)} ofertas novas nesta semana; o vídeo do grupo fica para a próxima rodada.")
         return
     fotos = [imagem.baixar_foto(o["imagem"]) for o in ofertas]
     leg, pend = legendas(ofertas, cfg), []
-    for rede, chamada in CHAMADAS.items():
+    for rede, chamada in redes_do_dia(dia).items():
         destino = PASTA / f"{hoje}_{rede}.mp4"
         print(f"{destino.name}: {gerar(ofertas, fotos, chamada, destino):.1f} s")
         pend.append({"rede": rede, "arquivo": f"reels_grupo/{destino.name}", "legenda": leg[rede]})
