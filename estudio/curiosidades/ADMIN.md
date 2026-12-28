@@ -148,3 +148,7 @@ Ordem anterior (18/12):
 > 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts com pedido de inscrição (desde 30/12) x os anteriores com chamada de compartilhar/escolha.
 > 4. FREQUÊNCIA (dono em 20/12/2026: "vamos vendo como fica; se achar melhor espaçar as postagens, tudo bem também"). Na avaliação de 04/01/2027, decidir também a frequência: se as views engajadas por Short estiverem caindo, a fila de temas fraca ou os temas sendo trocados por falta de fonte/clipe, passar para dias alternados. Frequência atual: DIÁRIA. Para mudar, trocar a linha abaixo e avisar o dono.
 >    FREQUÊNCIA: diária
+
+### 28/12 — capa da dança de 1518 (CXuQ471BEN8), a pedido do dono
+- A capa de 18/12 era um clipe de banco de uma balada moderna ("DANÇARAM SEM [PARAR]"), sem relação com 1518. O dono mandou o print do 1º quadro do vídeo (mulher em pânico na rua medieval, "EM 1518 ELES DANÇARAM SEM PARAR POR DIAS") e disse que essa devia ter sido a capa.
+- Capa refeita a partir do print (sem os botões do app, letreiro redesenhado) e trocada pela yt-ajuste. Título e vídeo não mudaram. lista.json guarda a receita antiga: não gerar de novo por ela.
