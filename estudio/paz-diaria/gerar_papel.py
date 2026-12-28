@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Paz Diária - TESTE "papel claro": versículo literal com marca-texto, 12 s, tudo no 1º quadro.
 Uso: python3 gerar_papel.py conteudo-papel.psv saida [AAAA-MM-DD ...]
-Linhas: data|passagem|versículo literal (ACF)|aplicação|trecho da aplicação sublinhado"""
+Linhas: data|passagem|versículo literal (ACF)|aplicação|trecho da aplicação sublinhado
+TT=1: versão TikTok (sem o botão do YouTube; "Siga @paz_diaria01" no lugar, e tudo acima da legenda do TikTok)."""
 import sys,os,datetime,random,subprocess,tempfile
 import numpy as np,cv2
 from PIL import Image,ImageDraw,ImageFont,ImageChops,ImageFilter
 A=os.path.dirname(os.path.abspath(__file__))
 W,H,DUR,CTA=1080,1920,12,8.3
+TT=os.environ.get('TT')=='1'   # versão TikTok (dono, 28/12/2026)
 X0,LARG=96,800   # margem direita livre para os botões do Shorts
 sys.path.insert(0,os.path.dirname(A));import botao_inscricao as B  # botão padrão do YouTube (dono, 27/12/2026)
 MUS=os.path.join(A,'base','musica_paz.mp3')
@@ -48,11 +50,13 @@ def card(ds,ref,ver,apl,sub):
     ver='“'+ver+'”';tv=74
     while True:
         fv=F(tv,700);LV=quebrar(d,ver,fv,LARG);ev=int(tv*1.36)
-        if len(LV)*ev<=600:break
+        fa=F(48,500);LA=quebrar(d,apl,fa,LARG);ea=68
+        if TT:
+            if 190+62+148+len(LV)*ev+46+len(LA)*ea+40+64+132<=1470:break
+        elif len(LV)*ev<=600:break
         tv-=2
-    fa=F(48,500);LA=quebrar(d,apl,fa,LARG);ea=68
     alto=70+130+len(LV)*ev+50+len(LA)*ea+70+240
-    y=max(190,int(200+(1500-200-alto)/2));topo=y
+    y=max(190,int(200+((1420 if TT else 1500)-200-alto)/2));topo=y
     cab=f'DIA {dt.timetuple().tm_yday:02d} DE 365' if dt.year==2027 else dt.strftime('%d/%m/%Y')
     espacado(d,cab,F(40 if dt.year==2027 else 32,700),X0,y-(8 if dt.year==2027 else 0),(176,120,20) if dt.year==2027 else SUAVE,5);y+=62
     d.text((X0,y),ref,font=F(92,700),fill=TINTA);y+=148
@@ -74,7 +78,12 @@ def card(ds,ref,ver,apl,sub):
     espacado(d,'PAZ DIÁRIA',F(28,600),X0+2*r+22,y-2,SUAVE,6)
     k=Image.new('RGBA',(W,H),(0,0,0,0));q=ImageDraw.Draw(k);y+=64
     by=y+44
-    q.text((X0,y+122),'e receba a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
+    if TT:
+        q.text((X0,y+10),'Siga @paz_diaria01',font=F(52,700),fill=CANETA+(255,))
+        q.text((X0,y+82),'e receba a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
+        assert y+132<=1480,(ds,y)
+    else:
+        q.text((X0,y+122),'e receba a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
     assert y+172<=1560,(ds,y);print(ds,'topo',topo,'fim',y+172,'fonte',tv,flush=True)
     return im,k,by
 def main():
@@ -86,7 +95,12 @@ def main():
         im,k,by=card(*p);dst=os.path.join(saida,p[0]+'.mp4')
         off=(datetime.date.fromisoformat(p[0]).toordinal()//7*16)%50
         with tempfile.TemporaryDirectory() as T:
-            im.save(T+'/b.png');k.save(T+'/c.png');LB=460;B.video(T+'/b.mov',LB,DUR-CTA)
+            im.save(T+'/b.png');k.save(T+'/c.png')
+            if TT:
+                subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/b.png','-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/c.png','-ss',str(off),'-i',MUS,'-filter_complex',
+                 f'[1:v]format=rgba,fade=t=in:st={CTA}:d=0.7:alpha=1[c];[0:v][c]overlay=0:0,format=yuv420p[v];[2:a]volume=1.1,afade=t=in:st=0:d=0.3,afade=t=out:st=10.5:d=1.5[a]','-map','[v]','-map','[a]','-t',str(DUR),'-c:v','libx264','-preset','medium','-tune','stillimage','-crf','19','-r','30','-c:a','aac','-b:a','160k','-movflags','+faststart',dst],check=True)
+                continue
+            LB=460;B.video(T+'/b.mov',LB,DUR-CTA)
             bq=B.quadro(0,LB);bx,yy=round(X0+LB/2-bq.width/2),round(by-bq.height/2)
             subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/b.png','-loop','1','-framerate','30','-t',str(DUR),'-i',T+'/c.png','-ss',str(off),'-i',MUS,'-itsoffset',str(CTA),'-i',T+'/b.mov','-filter_complex',
              f'[1:v]format=rgba,fade=t=in:st={CTA}:d=0.7:alpha=1[c];[0:v][c]overlay=0:0[u];[u][3:v]overlay={bx}:{yy}:eof_action=pass,format=yuv420p[v];[2:a]volume=1.1,afade=t=in:st=0:d=0.3,afade=t=out:st=10.5:d=1.5[a]','-map','[v]','-map','[a]','-t',str(DUR),'-c:v','libx264','-preset','medium','-tune','stillimage','-crf','19','-r','30','-c:a','aac','-b:a','160k','-movflags','+faststart',dst],check=True)
