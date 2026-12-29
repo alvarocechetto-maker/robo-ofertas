@@ -2,10 +2,10 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
-## VERSÕES "-claro" (29/12/2026) — TROCA AUTORIZADA PELO DONO ("sim", 28/12 21h48), EM ANDAMENTO na conversa com ele
-O dono achou os Shorts truncados ("nada se entende"). Os 9 programados com a legenda antiga estão sendo trocados por versões "-claro": 29/12, 30/12 19h, 01, 02, 03, 04, 07, 09 e 10/01. Mesmos título, gancho, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
+## VERSÕES "-claro" (29/12/2026) — TROCA AUTORIZADA PELO DONO ("sim", 28/12 21h48), CONCLUÍDA
+O dono achou os Shorts truncados ("nada se entende"). Os 9 programados com a legenda antiga foram trocados por versões "-claro": 29/12, 30/12 19h, 01, 02, 03, 04, 07, 09 e 10/01. Mesmos título, gancho, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
 Situação: os 9 novos ENVIADOS e programados. Novo (antigo): 29/12 19h T93QNfxt-54 (juOin-1rMeU) · 30/12 19h jHz1zxXexuc (vWba3j6Xa_8) · 01/01 19h 5qTacgxjhlI (01p-6nBmoTY) · 02/01 11h 8sAigqrfMS4 (TlkWmjy9e98) · 03/01 18h AhbnQ3QUvZQ (2v_ZJWF3jm8) · 04/01 19h H6ut6ceIgH4 (Bw6eJ6Mz6xw) · 07/01 19h tDUeC5bdhwU (sCJfwPGno6s) · 09/01 11h t5xYHDwHuX8 (baMje2tBuUE) · 10/01 18h Tb9fmAfExiA (Ht9yjx0P7oc).
-Antigos: vWba3j6Xa_8 já está em 31/12/2030. FALTA APOSENTAR os outros 8 (cota do Windsor volta às 5h de 29/12); até isso acontecer, cada data tem dois vídeos programados. juOin-1rMeU precisa sair antes das 19h de 29/12.
+Antigos: os 9 estão PRIVADOS, com data 31/12/2030 e título [SUBSTITUÍDO] (29/12, 5h12). Nenhuma tarefa deve publicá-los.
 Os 3 do teste de abertura que ainda não saíram (01, 03 e 09/01) mudaram também no roteiro e na legenda: a medição de 12/01 deixa de isolar só a abertura.
 ROTEIRO, regra nova para todo Short com voz: cada frase leva à seguinte (então, mas, por isso); dizer quem fala antes da citação ("Epicteto explica:", "A Bíblia avisa:"); uma citação de filósofo e uma da Bíblia, sem três seguidas; não cortar o versículo antes da conclusão; terminar com a prática que nasce do argumento. Teste: ler só as falas em voz alta; se uma frase puder sair do lugar sem ninguém notar, refazer.
 
