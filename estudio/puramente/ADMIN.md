@@ -98,3 +98,40 @@ Ordem anterior (18/12):
 > 3. Avaliar em 04/01/2027: inscritos por 1.000 views engajadas dos Shorts da série com anúncio x os 3 acima.
 
 **27/12/2026, noite, com o ok do dono:** formato confissão passa de 3 em 4 para metade, alternando com o estilo dos campeões, nos Shorts novos a partir de 14/01. Os 4 primeiros são no estilo dos campeões, para equilibrar as 4 confissões já programadas. Hipótese: o estilo dos campeões rende mais inscritos por 1.000 views engajadas. Medir em 25/01 (parcial) e 08/02/2027.
+
+## 29/12/2026 (3ª semana)
+Fontes: Supabase (diários até 26/12; totais públicos de 29/12). CTR: yt_reach_daily continua vazio. TikTok: sem conta do PuraMente no Windsor (só Achados e Paz Diária) e vidIQ sem créditos (a chamada de 5 créditos foi recusada, nada cobrado).
+
+**Semana 20–26/12 vs 13–19/12:** views 3.493 vs 2.872 (+22%; vs 1.423 em 14–19, sem o dia 13) · engajadas 1.042 vs 810 · inscritos +10 vs +20 · compartilhamentos 0 vs 6. Inscritos por 1.000 engajadas: 9,6 vs 24,7. Zero compartilhamentos desde 17/12.
+
+| Publicado | Vídeo | s | Views 29/12 | Engajadas ÷ views (48 h) | Inscritos (até 26/12) | Retenção relativa 0 → 50% → 100% |
+|---|---|---|---|---|---|---|
+| 21/12 | Sua língua manda em você | 32 | 1.019 | 32% | 3 | 0,46 → 0,50 → 0,75 |
+| 22/12 | Sua culpa ainda domina você #3 | 35 | 133 | 17% | 0 | 0,25 → 0,22 → 0,26 |
+| 23/12 | Eu adiava até arrumar a cama (confissão) | 32 | 704 | 41% | 2 | 0,16 → 0,18 → 0,55 |
+| 24/12 | Você reage. Depois se arrepende | 36 | 286 | 19% | 0 | 0,22 → 0,40 → 0,72 |
+| 25/12 | O medo já disse não por você #4 | 35 | 371 | 18% | 0 | 0,44 → 0,50 → 0,80 |
+| 26/12 | Você trabalha pra pagar o que nem usa | 33 | 686 | 31% | 4 | 0,37 → 0,45 → 0,70 |
+| 27/12 | Ele já esqueceu. Você ainda não | 32 | 983 (~2 dias) | sem dado | — | sem dado |
+| 28/12 | Quem repete o vício vira escravo dele (teste) | 34 | 220 (~1 dia) | sem dado | — | sem dado |
+
+**Diagnóstico**
+- Melhor: "Você trabalha pra pagar o que nem usa" (4 inscritos em 182 engajadas = 22 por 1.000, perto dos campeões). "Ele já esqueceu" deve passar dele (983 views em ~2 dias). Os dois têm uma coisa ou pessoa concreta na 1ª frase.
+- Pior: "Sua culpa ainda domina você" (133 views, 17%, curva 0,22 o tempo todo). A série com emoção abstrata no título (culpa, medo) para pouca gente, mas o medo segurou quem passou do início (0,80 no fim): o gargalo é o gancho.
+- "Você reage", o modelo de capa do dono, ficou em 19% e perdeu 81% do público até a metade. A capa pode seguir o estilo, mas a frase sem objeto não para ninguém.
+- Duração: vencedores 32–33 s; perdedores 35–36 s. A meta de 25–30 s de 22/12 não foi cumprida por nenhum Short.
+- Ajustes de 22/12: quase todos os Shorts da semana foram roteirizados antes deles (programados em 22–24/12), então a avaliação é parcial. A abertura com imagem forte segue sem contra-prova; o "verbo de domínio" perdeu (e já era proibido pelo dono).
+- Origem: feed de Shorts 3.326 de 3.483 (95%), busca 84 (2,4%). Termos do nicho: "estoicismo" 40, "o que é estoicismo", "salmo 23:1", "versículos da bíblia"; o resto é sem relação.
+- Concorrência (22–29/12): Valor Estoico +38 mil em "No necesitarás a nadie", +13,8 mil "Después de los 60", +3,1 mil "No te defiendas…" (silêncio), +2,3 mil "antes de 2027". Os outros quase parados.
+- Público: sem mudança (35–64 anos, Brasil, celular).
+
+**Ações**
+1. AJUSTES DA SEMANA (29/12) no topo do ESTADO.md: gancho com objeto/pessoa visível (sai o verbo de domínio); série com a situação concreta antes do "|"; máximo 33 s; temas dinheiro, mágoa concreta, silêncio, 50+; "estoicismo" na descrição; observar compartilhamentos. Os registros das tarefas que estavam dentro dos AJUSTES de 22/12 ficaram numa seção "REGISTROS DAS TAREFAS".
+2. Títulos/descrições/tags: nenhum alterado. Sem CTR, busca 2,4% e o único termo do nicho ("estoicismo") já está nos títulos.
+3. Prompts das tarefas: nenhum alterado. As regras ficam no ESTADO.md, que elas leem acima das próprias instruções. Todos os Shorts até 15/01 já estão programados; os ajustes valem a partir de 16/01 (e para o roteiro do #9 MENTIRA).
+
+**Conferir em 05/01**
+- "Ele já esqueceu" e "Quem repete o vício" (teste "Quem faz X") com 48 h: engajadas ÷ views e inscritos.
+- Versões "-claro" (29/12 em diante): engajadas ÷ views contra a semana anterior.
+- 31/12 "Você manda em tudo, menos em você" (campeões, final "Comente"): comentários e inscritos.
+- Compartilhamentos continuam em zero? CTR chegou? TikTok conectado?
