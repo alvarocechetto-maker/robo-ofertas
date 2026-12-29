@@ -141,3 +141,24 @@ Pedido do dono: sem verificação por telefone, então sem "Vídeo relacionado".
 ## 29/12/2026 — teste "SÓ PROBLEMA DE CASA" (thread do Refine, aprovado pelo dono às 18h19)
 Mudou: nos nº 1 a 8 do teste do pedido, o tipo passa a ser sempre casa (antes 6 de celular e 2 de casa) e o horário fica metade 19:00, metade 12:00. Finais A/B iguais. Regras e motivo no topo do ESTADO.md. Nenhum vídeo publicado ou programado foi alterado.
 Para desfazer: apagar a seção do teste no ESTADO.md e voltar os tipos dos pares 1, 2 e 4 para celular, todos às 19:00.
+
+## Rodada 29/12/2026 (terça, noite) — administrador na nuvem
+**Números (nosso app; totais e tráfego 29/12 09:17, por dia até 26/12):** 13 públicos, ~7.500 views. Canal: 547 (23/12), 207, 422, 222 (26/12) views por dia. Inscritos 23 a 26/12: +4 / -1. Compartilhamentos no período: 3.
+- MELHOR: vírus wgvTEXZZjUk: 2.189 views, 96% assistida, 1.096 da BUSCA (era 601 em 25/12), 103 → 113 → 131 views por dia no 8º a 10º dia. Busca: "como tirar virus do celular" 232, "como tirar anuncios do celular" 60.
+- Backup do WhatsApp eM19VpiZkyA: 148 em 48 h (linha era 300) → hipótese do estilo cai. 74 das 162 views pela busca, 112% assistida.
+- nº 4 YacLA0nV5V0: 211 views, 139% assistida, metade pela busca. nº 3 qribSmnQTag 61 e nº 5 NqFu_872tf0 28 (1 a 2 dias, sem dado por dia).
+- Furo XdztdWvDGxI: 275 (245 no 1º dia, 23 no 2º), 1 inscrito. Geladeira 384.
+- PIOR com dado: "O banco NUNCA liga" MZwxVQ6D1Ik: 63 views, 43% assistida.
+- Ajustes anteriores: descrição com termo de busca → mantida (busca do vírus +495 em 4 dias). Série de celular de curiosidade → parada (backup, nº 3 e nº 5 fracos). Teste SÓ CASA (aprovado hoje) → começa no par 1.
+
+**Concorrência:** vidIQ com 0 créditos (renova 17/01): sem medição de concorrentes nem volume nesta rodada. Demanda pelos termos de busca dos nossos vídeos (acima). Passos conferidos em O Povo (vaso: detergente 10-15 min, água quente nunca fervente, parar se subir) e Catraca Livre (ralo: fecho hídrico seco, cestinho, nunca misturar produtos, encanador se continuar).
+
+**AÇÕES (4):**
+1. Fórmula: AJUSTES DA SEMANA (29/12) e placar no estudio/manual/ESTADO.md. Motivo: backup 148 em 48 h (< 300); busca do vírus 601 → 1.096.
+2. Produção nº 1 (final A): "Vaso entupido? Desentupa assim, sem chamar ninguém" (28,0 s, -15,4 LUFS). Capa/1º quadro = vaso quase transbordando; a água desce já na abertura. Botão mudo na cena 4 (desentupidor), botao_y 470.
+3. Produção nº 2 (final B): "Ralo com cheiro de esgoto? Pode ser só falta de água" (28,5 s, -15,4 LUFS). Trocado do chuveiro (risco elétrico). Capa = ralo soltando cheiro; a água cai e o cheiro para na abertura. Botão mudo na cena 3, botao_y 470. Nenhuma palavra de inscrição nas falas (conferido). Descrições dos dois sem pedido de inscrição, mesmo modelo.
+   Quadros de todas as cenas, volume, duração e texto falado (tempos de palavra da voz) conferidos. manual/render.py: prévia aceita roteiro com menos de 8 cenas.
+4. Envio pelo app: nº 1 em 31/12 19:00 (zga3RwpYKCc), nº 2 em 01/01 19:00 (USPDndsvyp0). Capa recusada de novo (403, canal sem verificação por telefone); o 1º quadro de cada um já é a cena da capa.
+Nenhum vídeo publicado editado nesta rodada (sem texto atual em mãos para antes/depois seguro).
+
+**Conferir em 01/01 (sexta):** vaso (31/12) nas primeiras horas; mofo (30/12) e DNS (29/12); produzir o par 2 (nº 3 A e nº 4 B, 02/01 e 03/01 às 12:00; ar-condicionado pingando só sem abrir a parte elétrica, senão a reserva).

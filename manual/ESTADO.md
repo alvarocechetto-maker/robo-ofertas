@@ -24,9 +24,11 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 
 | 29/12 19:00 | Como tirar anúncios do celular: DNS privado (2026-12-29-bloquear-anuncios), série nº 6 | programado em 25/12 pelo app, ID pgV6itZ544w (capa recusada) |
 | 30/12 12:00 | Como tirar mofo da parede (2026-12-30-tirar-mofo), faça você mesmo abrindo no estrago | programado em 25/12 pelo app, ID _inzVGBtvJY (capa recusada) |
+| 31/12 19:00 | Vaso entupido (2026-12-31-vaso-entupido), teste nº 1, final A | programado em 29/12 pelo app, ID zga3RwpYKCc (capa recusada; 1º quadro = capa) |
+| 01/01 19:00 | Ralo com cheiro de esgoto (2027-01-01-ralo-mau-cheiro), teste nº 2, final B | programado em 29/12 pelo app, ID USPDndsvyp0 (capa recusada; 1º quadro = capa) |
 
 **De 31/12 em diante: 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA** (finais A e B alternados; os 8 primeiros são só problema de casa, metade 19:00 e metade 12:00, teste aprovado em 29/12; regras e tabela no topo de `estudio/manual/ESTADO.md`).
-Fila acaba em 30/12. Produzir 31/12 e 01/01 na rodada de terça (29/12).
+Fila acaba em 01/01. Produzir o par 2 (nº 3 A e nº 4 B, 02/01 e 03/01 às 12:00) na rodada de sexta (01/01). Fila abaixo de 5 dias: a regra permite só 2 por rodada.
 Fontes Poppins ExtraBold/SemiBold não vêm na máquina da nuvem: baixar de raw.githubusercontent.com/google/fonts/main/ofl/poppins/ para ~/.fonts antes do render.py.
 
 Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado às 15:48; os 6 entraram.
