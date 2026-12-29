@@ -178,3 +178,38 @@ Fonte: YouTube Analytics (Windsor e nosso app), dados até 26/12 no fuso do YouT
 - ~1.100 views de cada lado: atinge o mínimo para concluir sobre gancho. Sai: perigo do dia a dia e chamada de uma palavra. Fica como pista (1 vídeo só): o elevador converteu mais inscritos que os E SE anteriores.
 - Correção: as bases anotadas antes (53% e ~39%/~37%) não batem com a mesma métrica no app; a base do app é 48,5%.
 - Nenhum vídeo alterado: o elevador já parou de crescer (15 views no dia seguinte) e trocar título de Short parado não traz views de volta.
+
+## 29/12/2026 — análise semanal (dados diários até 26/12; contadores de 29/12 09:17)
+| | 13–19/12 | 20–26/12 |
+|---|---|---|
+| Views | 7.932 | 9.557 (+20%) |
+| Views engajadas | 3.571 | 4.518 (+27%) |
+| Curtidas | 219 | 264 |
+| Compartilhamentos | 2 | 1 |
+| Inscritos (ganhos/perdidos) | +36 / −9 (líquido 27) | +36 / −8 (líquido 28) |
+| Inscritos por 1.000 views engajadas | 10,1 | 8,0 |
+| Views da busca | 192 | 274 (+43%) |
+- Origem 20–26/12: feed de Shorts 9.208 (96%), busca 274, página do canal 47. yt_reach_daily segue vazio (sem impressões/CTR). vidIQ com 0 créditos (renova 17/01); TikTok @fatosqueninguemtecontouu sem conector com dados (Windsor não tem a conta): sem números do TikTok nesta semana.
+- Melhor da semana: cheiro do espaço (73CyEuyQw4g) — 7 inscritos em 517 engajadas (13,5 por 1.000), 53% continuaram assistindo, 76% de público aos 40% do vídeo. Mais views: gorilas (2BinzVtu874), 1.500.
+- Pior: mamutes e pirâmides (8qibhQJYFQM) — 338 views em 3 dias, 0 inscritos, desempenho relativo 0,34; 3º Short do dia 26/12 e tema "no passado". Depois dele, dança de 1518 (73 views em 1,5 dia) e Torre Eiffel (336 em 1 dia), também "no passado".
+- Rena (oIvYklf24WA): só 30,5% passaram do começo, mas 58% chegaram ao fim (laço do final funcionou).
+- Curva: queda média de 116% (~3 s) para 69% (~40% do vídeo, ~12 s) nos 9 Shorts de 20–26/12. É o trecho a consertar.
+- Concorrentes: os 3 da base seguem parados (Curiosidades Do Mundo: 1 vídeo em 21/12, 10 views). Nada a copiar; trocar a lista de concorrentes por canais ativos continua pendente.
+- Buscas com tema: "tubarão" (nº 1, tubarão de 400 anos), "deserto do saara", "golfinho", "vídeos de raio", "furacão", "tubarão gigante". O resto ("pião fênix", "caloi arenita" etc.) é Short aparecendo em busca alheia.
+
+### Ajustes da semana anterior: o que funcionou
+- 1 Short por dia: mantido (os dias com 1 Short ficaram em 950–1.500 views; o dia com 3 derrubou o 3º e os dois seguintes).
+- 1º quadro em close (22/12): efeito misto. Continuaram assistindo 47% em média (base 44,8%), com faixa de 30,5% (rena) a 56,5% (sapo). Mantido, sem conclusão.
+- Evitar "no passado": confirmado e endurecido (virou proibição).
+
+### Decisões (ações da semana)
+1. ESTADO.md: AJUSTES DA SEMANA (29/12), itens 14 a 18 (proibir tema só do passado; s6–s12 sem explicação; manter o laço; tubarão que brilha como próximo bicho; nunca 3 Shorts no dia). Histórico atualizado.
+2. Fila de temas: tubarão que brilha marcado como PRÓXIMO SHORT DE BICHO (busca "tubarão" é a nº 1).
+3. Tarefas de produção: não alteradas. Já mandam ler o ESTADO.md e seguir AJUSTES (conferido em 22/12); mudar prompt numa execução agendada foi recusado nas duas vezes anteriores.
+4. Vídeos publicados: NENHUM alterado. Sem CTR para justificar troca, e os termos de busca reais já estão nos títulos. Os agendados de tema "no passado" (champanhe 31/12, melaço 01/01) ficam como estão (regra: não mexer em agendado).
+
+### Conferir em 05/01
+- Buraco em chamas (29/12) e pássaros (30/12): passaram de 500 views no 1º dia? Se não, o canal foi freado depois de 26/12 (não é só tema).
+- Champanhe (31/12) e melaço (01/01), temas "no passado": confirmar se ficam abaixo de 500.
+- Público aos 40% do vídeo nos Shorts feitos com o item 15 (base 69%).
+- Inscritos por 1.000 views engajadas com o pacote de 30/12 (base 8,0 na semana; 10,0 em 28 dias).

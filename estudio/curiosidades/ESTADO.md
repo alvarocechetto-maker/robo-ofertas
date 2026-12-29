@@ -7,6 +7,16 @@ Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com l
 - Automático no YouTube, inclusive no quiz (render_short.py e escolha.py). TikTok continua com SEGUIR.
 - E SE ou animação feita por fora: usar estudio/botao_inscricao.py ou estudio/botao-inscricao/botao_pt.mov.
 
+## AJUSTES DA SEMANA (29/12) — somam-se aos itens 1 a 13 abaixo e vencem em conflito; acima só as REGRAS DO DONO e o BOTÃO PADRÃO
+Dados: YouTube Analytics até 26/12 (nosso app); contadores públicos de 29/12 09:17.
+14. TEMA "NO PASSADO" CONFIRMADO COMO O PIOR: os 3 últimos que contavam o passado afundaram — mamutes e pirâmides 338 views em 3 dias (0 inscritos), dança de 1518 73 views em 1,5 dia, Torre Eiffel 336 em 1 dia. Os de fato visível no presente fizeram 950 a 1.500 cada (16 a 26/12). Item 6 vira REGRA: proibido produzir tema cujo absurdo só existiu no passado. ANTIGO x ATUAL (item 13) só se o lado de hoje aparecer na tela desde o quadro 0 e o título falar do objeto de hoje; se a cena não mostrar os dois lados juntos, trocar por bicho ou cidade.
+   Cuidado: 27 e 28/12 vieram logo depois do dia com 3 Shorts (26/12). Conferir no próximo administrador o buraco em chamas (29/12) e os pássaros (30/12): se também ficarem abaixo de 500 views no 1º dia, o problema é o canal ter sido freado, não só o tema.
+15. O MEIO É ONDE SE PERDE GENTE: nos 9 Shorts de 20 a 26/12 o público cai em média de 116% (aos ~3 s) para 69% (aos ~40% do vídeo, ~12 s). Entre os segundos 6 e 12 NÃO pode haver frase de explicação nem contexto: nesse trecho entra a imagem mais forte do vídeo (o momento do absurdo, em close) e o número do fato. Explicação, se houver, depois do segundo 12 e em uma frase.
+   Melhor exemplo: cheiro do espaço (73CyEuyQw4g) segurou 76% aos 40% e trouxe 7 inscritos em 517 views engajadas (13,5 por 1.000).
+16. LAÇO DO FINAL FUNCIONA: a rena (oIvYklf24WA) chegou com 58% ao fim (média dos outros: 20%) e desempenho relativo 0,55, mas só 30,5% passaram do 1º segundo (Natal + olho parado). Manter o item 8 (final que emenda) e o item 3 (1º quadro em movimento): os dois juntos são o pacote.
+17. BUSCA CRESCEU 43% (192 → 274 views da busca de uma semana para outra). Termos ligados ao canal: "tubarão" (o maior de todos, sempre no tubarão de 400 anos), "deserto do saara", "golfinho", "vídeos de raio", "furacão", "tubarão gigante". Próximo Short de bicho = "Esse tubarão brilha no escuro" (já na Fila, com fonte), com "tubarão" na 2ª palavra do título. Pauta de raio nova só se tiver fato inédito (o lugar com raios já saiu).
+18. NÃO REPETIR 3 SHORTS NO MESMO DIA (vale o item 10). Dia 26/12 (3 Shorts) somou 2.157 views no canal, mas o 3º (mamutes) fez 338 em 3 dias e os dois dias seguintes despencaram.
+
 ## AJUSTES DA SEMANA (22/12) — as tarefas de produção seguem esta seção ACIMA das próprias instruções (abaixo só das REGRAS DO DONO)
 1. MANTER 1 SHORT POR DIA, SÓ CURIOSIDADE (o E SE, quando houver, ocupa a vaga do dia). Teste de 16 a 22/12 APROVADO.
    Dado: 6 Shorts sozinhos no dia (16–21/12) = média de 1.110 views (Saara 1.218, lagarta 1.173, golfinho 1.115, gorilas 1.101, tubarão 1.058, raios 1.004). Com 2 vídeos no mesmo dia (13–15/12), os Shorts de curiosidade fizeram 322, 352 e 227.
@@ -99,7 +109,7 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
 | Tema | Situação | Fonte |
 |---|---|---|
 | Formigas que amputam a perna das amigas | FEITO: programado para 02/01/2027 às 18:00 (qpKBRZye-gg) | Proc. R. Soc. B 2025, doi 10.1098/rspb.2025.1688 |
-| Tubarão que brilha no escuro (kitefin, Dalatias licha) | a fazer (admin 22/12: busca "tubarão" trouxe 17 views; modelo do tubarão de 400 anos) | Front. Mar. Sci. 2021, doi 10.3389/fmars.2021.633582 |
+| Tubarão que brilha no escuro (kitefin, Dalatias licha) | a fazer. PRÓXIMO SHORT DE BICHO (admin 29/12: "tubarão" é a busca nº 1 do canal; modelo do tubarão de 400 anos) | Front. Mar. Sci. 2021, doi 10.3389/fmars.2021.633582 |
 | Orcas que explodem o peixe-lua | a fazer. ATENÇÃO: o peixe já estava morto antes do choque; não dizer que explode vivo | Front. Ethology 2026, https://www.frontiersin.org/journals/ethology/articles/10.3389/fetho.2026.1835536/full |
 | Cobra que foge rolando | a fazer. Descrita em 2023; usar a pesquisa nova citada pela Smithsonian | https://www.smithsonianmag.com/smart-news/these-snakes-can-cartwheel-away-from-danger-scientists-just-uncovered-how-the-slithering-creatures-perform-their-acrobatic-rolls-180989720/ |
 | Peixe de 130 anos (blue sucker) | a fazer | https://www.eurekalert.org/news-releases/1152855 |
@@ -150,3 +160,4 @@ TikTok: pode haver fatos só lá; conferir o perfil @fatosqueninguemtecontouu se
 - 13/12 (nos prompts): 25–30 s + chamada para compartilhar. Duração funcionou (~126 → ~838 views). Compartilhamento: sem resultado mensurável ainda (0,4 por 1.000 views).
 - 16/12: segundo gancho no segundo 5; um Short por dia; tema visual/animal; chamada de escolha; 4 pautas. Avaliar em 22/12.
 - 22/12 (avaliação): segundo gancho FUNCIONOU (público no s10 64% → 82%) e fica; um Short por dia FUNCIONOU (~300 → ~1.110 views) e fica; chamada de escolha já tinha sido trocada pelo dono por pedido de inscrição em 20/12 (avaliar em 04/01). Novos: 1º quadro em close e em movimento; modelo do tubarão; evitar tema "no passado"; nome popular do bicho no título; 2 pautas novas tiradas de buscas reais.
+- 29/12 (avaliação): segundo gancho e 1 Short/dia seguem; 1º quadro em close teve efeito misto (continuaram assistindo 30,5% a 56,5%; média 47%, base 44,8%). Novos: tema "no passado" vira proibido (3 de 300 views ou menos), trecho dos s6–s12 sem explicação, laço do final mantido, tubarão que brilha como próximo bicho (busca "tubarão"), nunca 3 Shorts no dia.
