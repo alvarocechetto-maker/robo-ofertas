@@ -80,6 +80,7 @@ def render(slug,so=None):
         for s in S:
             for q in (.45,.9): quadro(c,r,S,s["a"]+s["d"]*q,fundo);sf.flush();ims.append(np.ndarray((H,W,4),np.uint8,sf.get_data())[::4,::4,2::-1].copy())
         from PIL import Image
+        while len(ims)%8: ims.append(np.zeros_like(ims[0]))
         Image.fromarray(np.vstack([np.hstack(ims[:8]),np.hstack(ims[8:16])])).save(f"{so}/{slug}.png");return
     (A/"saida").mkdir(exist_ok=True);tmp=Path("/tmp")/slug;tmp.mkdir(exist_ok=True)
     musica(tmp/"m.wav",D,sum(map(ord,slug)))

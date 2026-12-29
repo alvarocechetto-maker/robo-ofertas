@@ -4,19 +4,61 @@
  "voz": "pt-BR-AntonioNeural",
  "teste": "pedido-final A",
  "botao_em": 4,
- "abre": ["VASO", "ENTUPIDO?", "DESCE ASSIM"],
+ "botao_y": 470,
+ "abre": [
+  "VASO",
+  "ENTUPIDO?",
+  "DESCE ASSIM"
+ ],
  "selo": "SÓ DETERGENTE E ÁGUA",
  "categoria": "22",
  "obs": "Teste SÓ PROBLEMA DE CASA nº 1 (par 1, final A). Capa/1º quadro = vaso cheio quase transbordando; a água desce já na abertura (prova antes da metade).",
  "cenas": [
-  ["abre", "", "Vaso entupido? Não dá descarga de novo!"],
-  ["1", "Espere a água baixar e use luvas", "Espere a água baixar, e coloque luvas."],
-  ["2", "Meia xícara de detergente. Espere 15 min", "Coloque meia xícara de detergente, e espere quinze minutos."],
-  ["3", "Água quente devagar. Nunca fervendo", "Depois, água quente, devagar. Nunca fervendo, que pode rachar a louça."],
-  ["4", "Ainda parado? Use o desentupidor", "Ainda parado? Use o desentupidor, com força, sem espirrar."],
-  ["5", "Subiu de novo? Pare e chame o encanador", "Subiu de novo, ou caiu algum objeto? Pare, e chame o encanador."],
-  ["fim", "", "Se inscreve para ver a próxima dica para casa."]
+  [
+   "abre",
+   "",
+   "Vaso entupido? Não dá descarga de novo!"
+  ],
+  [
+   "1",
+   "Espere a água baixar e use luvas",
+   "Espere a água baixar, e coloque luvas."
+  ],
+  [
+   "2",
+   "Meia xícara de detergente. Espere 15 min",
+   "Coloque meia xícara de detergente, e espere quinze minutos."
+  ],
+  [
+   "3",
+   "Água quente devagar. Nunca fervendo",
+   "Depois, água quente, devagar. Nunca fervendo, que pode rachar a louça."
+  ],
+  [
+   "4",
+   "Ainda parado? Use o desentupidor",
+   "Ainda parado? Use o desentupidor, com força, sem espirrar."
+  ],
+  [
+   "5",
+   "Subiu de novo? Pare e chame o encanador",
+   "Subiu de novo, ou caiu algum objeto? Pare, e chame o encanador."
+  ],
+  [
+   "fim",
+   "",
+   "Se inscreve para ver a próxima dica para casa."
+  ]
  ],
  "desc": "Vaso entupido, o que fazer? Como desentupir o vaso sanitário com detergente e água quente, do jeito seguro.\n\nPasso a passo:\n1. Não dê descarga de novo: a água pode transbordar. Espere o nível baixar e use luvas\n2. Coloque cerca de meia xícara de detergente líquido e espere de 10 a 15 minutos\n3. Jogue água quente devagar, sem encher demais. Nunca água fervendo: pode danificar a louça e a vedação\n4. Ainda parado? Use um desentupidor próprio para vaso, com movimentos firmes\n5. Só dê descarga quando a água estiver descendo normalmente\n\nPare e chame um encanador se a água voltar a subir, se caiu algum objeto no vaso ou se outros ralos da casa também estão escoando devagar.\nNão use soda cáustica como primeira opção e nunca misture produtos de limpeza: alguns soltam gás tóxico.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #dicasdecasa #vasoentupido #desentupir",
- "tags": ["vaso entupido", "como desentupir vaso", "desentupir vaso sanitário", "vaso sanitário entupido o que fazer", "desentupir vaso com detergente", "privada entupida", "dicas de casa", "manual do dia a dia"]
+ "tags": [
+  "vaso entupido",
+  "como desentupir vaso",
+  "desentupir vaso sanitário",
+  "vaso sanitário entupido o que fazer",
+  "desentupir vaso com detergente",
+  "privada entupida",
+  "dicas de casa",
+  "manual do dia a dia"
+ ]
 }

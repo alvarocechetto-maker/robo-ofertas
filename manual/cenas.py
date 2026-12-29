@@ -353,3 +353,115 @@ def tirar_mofo(c,k,t,d):
             pill(c,"VOLTOU? ACHE A UMIDADE",540,1300,VM,BR,36)
     elif k=="fim":
         _mofo(c,1);[brilho(c,x,y,52,t) for x,y in((350,700),(700,640),(790,900),(300,980))];certo(c,540,830,120)
+# ------------------------------------------------ VASO ENTUPIDO (31/12)
+def _oval(c,x,y,rx,ry,f=None,s=None,lw=6):
+    c.save();c.translate(x,y);c.scale(rx,ry);c.new_path();c.arc(0,0,1,0,2*pi);c.restore();pinta(c,f,s,lw)
+_TURVA=hx("7D8F7A")
+def _privada(c,nivel=1,t=0,gira=0,limpa=0,cheia_alerta=0):
+    rr(c,330,440,420,250,26,hx("F4F7F8"),CZ3,10);rr(c,500,470,80,30,12,CZ2,CZ3,5)
+    poli(c,[(400,1000),(680,1000),(640,1310),(440,1310)],hx("F4F7F8"),CZ3,10)
+    _oval(c,540,900,320,200,hx("F4F7F8"),CZ3,10);_oval(c,540,905,262,152,CZ,CZ3,6)
+    rx=95+150*nivel;ry=50+92*nivel;k=_mix(_TURVA,AZ,limpa)
+    _oval(c,540,915+30*(1-nivel),rx,ry,k)
+    if gira:
+        for i in range(3):
+            c.save();c.translate(540,915+30*(1-nivel));c.scale(1,ry/rx);c.new_path();a=t*5*gira+i*2.1;c.arc(0,0,rx*(.3+.2*i),a,a+2.2);c.restore();cor(c,(1,1,1,.55));c.set_line_width(8);c.stroke()
+    if cheia_alerta:
+        for i,(x,y) in enumerate(((250,960),(830,960),(290,1080))): gota(c,x,y+((t*120+i*40)%120),18,_TURVA)
+def _detergente(c,x,y,a=0,p=0,t=0):
+    c.save();c.translate(x,y);c.rotate(a);rr(c,-70,-150,140,300,40,VD,ESC,7);rr(c,-25,-210,50,70,10,BR,ESC,5);rr(c,-55,-40,110,110,12,BR);txt(c,"DET",0,30,40,ESC,"c");c.restore()
+    if p: [circ(c,x-150-((t*40+i*9)%30),y+80+((t*400+i*50)%260),12,(*VD,.9)) for i in range(5)]
+def _jarra(c,x,y,a=0,jato=0,t=0,vapor=1):
+    c.save();c.translate(x,y);c.rotate(a);poli(c,[(-110,-140),(110,-140),(90,150),(-90,150)],(1,1,1,.85),CZ3,8);poli(c,[(-100,-40),(100,-40),(90,145),(-90,145)],(*AZ,.8));linha(c,[(110,-100),(170,-60),(170,60),(100,90)],CZ3,14);poli(c,[(-110,-140),(-160,-170),(-110,-110)],(1,1,1,.85),CZ3,6);c.restore()
+    if jato: linha(c,[(x-150,y-120),(x-175,y+260)],(*AZ,.85),26)
+    if vapor:
+        for i in range(3): q=(t*.7+i/3)%1;linha(c,[(x-60+i*50+18*sin(t*3+i),y-170-q*140),(x-60+i*50-18*sin(t*3+i),y-230-q*140)],(1,1,1,.5*(1-q)),10)
+def _desentupidor(c,x,y):
+    linha(c,[(x,y),(x,y-430)],MR,34);linha(c,[(x,y),(x,y-430)],(*MR2,.5),8)
+    c.new_path();c.move_to(x-120,y+60);c.curve_to(x-120,y-60,x+120,y-60,x+120,y+60);c.close_path();pinta(c,VM,ESC,7)
+def vaso_entupido(c,k,t,d):
+    if k=="abre":
+        p=ease(t,d*.35,d*.9);_privada(c,1-.65*p,t,gira=p>0,limpa=.6*p,cheia_alerta=p<.05)
+        if p<.05: pill(c,"QUASE TRANSBORDANDO",540,1330,VM,BR,38)
+        else: seta(c,900,820,900,1000,AM,22);pill(c,"DESCEU!",540,1330,VD,BR,46)
+    elif k=="1":
+        p=ease(t,.2,d*.7);_privada(c,1-.15*p,t);_luva(c,860,880,.8*ease(t,d*.4,d*.7)+.01)
+        pill(c,"NÃO DÊ DESCARGA",540,1330,VM,BR,40);errado(c,180,560,60,ease(t,.1,.4))
+    elif k=="2":
+        _privada(c,.85,t);_detergente(c,780,620,-.9,1,t)
+        relogio(c,230,1170,110,min(1,t/(d*.9)));pill(c,"½ XÍCARA",780,1330,AM,ESC,42)
+    elif k=="3":
+        _privada(c,.85+.08*ease(t,.2,d*.6),t);_jarra(c,800,600,-.7,1,t)
+        pill(c,"QUENTE, NÃO FERVENDO",540,1330,VM,BR,38)
+    elif k=="4":
+        q=ease(t,d*.55,d*.95);_privada(c,.9-.5*q,t,gira=q>0,limpa=.4*q)
+        y=900-40*abs(sin(t*6)) if q<.5 else 860;_desentupidor(c,560,y)
+        pill(c,"DESENTUPIDOR DE VASO",540,1330,AM,ESC,38)
+    elif k=="5":
+        _privada(c,1,t,cheia_alerta=1);seta(c,880,1000,880,760,VM,22)
+        c.save();c.translate(230,1120);c.rotate(-.6);rr(c,-30,-130,60,200,20,CZ2,ESC,6);circ(c,0,-150,60,CZ2,ESC,6);circ(c,0,-170,26,hx("135F7C"));c.restore()
+        pill(c,"PARE",540,1330,VM,BR,52)
+    elif k=="fim":
+        _privada(c,.35,t,limpa=1);[brilho(c,x,y,52,t) for x,y in((300,700),(780,700),(840,1050),(250,1050))];certo(c,540,1180,90)
+# ------------------------------------------------ RALO COM MAU CHEIRO (01/01)
+def _piso(c):
+    rr(c,110,500,860,820,10,hx("DCE3E6"),ESC,8)
+    for i in range(1,4): linha(c,[(110+i*215,500),(110+i*215,1320)],CZ2,5);linha(c,[(110,500+i*205),(970,500+i*205)],CZ2,5)
+def _cheiro(c,x,y,t,a=1,n=4):
+    if a<=0.02: return
+    for i in range(n):
+        q=(t*.55+i/n)%1;yy=y-q*360;xx=x+(i-1.5)*70
+        c.new_path();c.move_to(xx,yy)
+        for s in range(1,6): c.line_to(xx+28*sin(s*1.6+t*3+i),yy-s*28)
+        cor(c,(.45,.7,.2,a*(1-q)));c.set_line_width(14);c.set_line_cap(1);c.stroke()
+def _grelha(c,x,y,s=1,suja=0):
+    c.save();c.translate(x,y);c.scale(s,s);rr(c,-190,-190,380,380,26,CZ,CZ3,10)
+    for i in range(-2,3): rr(c,-150,-16+i*60,300,32,14,GR)
+    c.restore()
+def _ralo_topo(c,t,cheiro=1,grelha=1,suj=0):
+    _piso(c);rr(c,330,690,420,420,30,CZ3)
+    if not grelha:
+        circ(c,540,900,150,GR,ESC,8);circ(c,540,900,110,hx("26323A"))
+        for i in range(9): circ(c,540+80*cos(i*.7+1),900+70*sin(i*1.3),14+i%3*5,(*MR2,suj))
+    else: _grelha(c,540,900)
+    _cheiro(c,540,760,t,cheiro)
+def _corte(c,agua=0,t=0,gas=1,jato=0):
+    rr(c,110,500,860,180,10,hx("DCE3E6"),ESC,8);rr(c,440,500,200,40,6,CZ3)
+    c.set_line_cap(0)
+    def path(): c.new_path();c.move_to(540,540);c.line_to(540,980);c.arc_negative(670,980,130,pi,0);c.line_to(800,760);c.line_to(960,760)
+    for k,lw in((CZ3,104),(hx("ECEFF1"),84)): path();cor(c,k);c.set_line_width(lw);c.stroke()
+    if agua>0:
+        h=agua*170;c.save();c.new_path();c.rectangle(0,1150-h,1080,h);c.clip();path();cor(c,AZ);c.set_line_width(80);c.stroke();c.restore()
+    txt(c,"ESGOTO",880,1010,40,BR,"c")
+    if gas>0:
+        for i in range(5):
+            q=(t*.5+i/5)%1;pts=[(960-q*0,760),(800,760),(800,980)]
+            x=800 if q<.35 else 670+130*cos(pi*(q-.35)/.3) if q<.65 else 540;y=760+q*600 if q<.35 else 980+130*sin(pi*(q-.35)/.3) if q<.65 else 980-(q-.65)*1300
+            circ(c,x,y,20,(.45,.7,.2,.8*gas))
+        _cheiro(c,540,470,t,gas,3)
+    if jato: linha(c,[(540,420),(540,520)],(*AZ,.9),26)
+def ralo_mau_cheiro(c,k,t,d):
+    if k=="abre":
+        p=ease(t,d*.35,d*.7);_ralo_topo(c,t,1-p)
+        if p>0 and p<1: _jarra(c,760,560,-.9,1,t,0)
+        if p<.05: pill(c,"CHEIRO DE ESGOTO",540,1330,VM,BR,42)
+        else: pill(c,"PAROU!",540,1330,VD,BR,48)
+    elif k=="1": _corte(c,0,t,1);pill(c,"SECOU",300,1250,VM,BR,46)
+    elif k=="2":
+        p=ease(t,.3,d*.7);_corte(c,p,t,1-p,jato=p<.98);_jarra(c,700,430,-.9,0,t,0) if p<.98 else None
+        if p>.9: pill(c,"VIRA UMA TAMPA",300,1250,VD,BR,40)
+    elif k=="3":
+        p=ease(t,.2,d*.4);_ralo_topo(c,t,.4,grelha=0,suj=1-ease(t,d*.5,d*.9))
+        _grelha(c,540+380*p,900-330*p,.55)
+        if t>d*.5: _esponja(c,540+90*sin(t*7),900+50*cos(t*7),.3*sin(t*5))
+    elif k=="!":
+        _frasco(c,250,640,"ÁGUA","SANITÁRIA",BR);_frasco(c,830,640,"VINAGRE","",hx("FFF59D"))
+        txt(c,"+",540,860,200,BR,"c");errado(c,540,1180,110,ease(t,.3,.7))
+        for i in range(6):
+            q=((t*.6+i/6)%1);circ(c,540+(i-2.5)*80+30*sin(t*2+i),560-q*200,40+30*q,(.75,.9,.45,.5*(1-q)))
+    elif k=="4":
+        _corte(c,1,t,.8)
+        c.save();c.translate(260,1180);c.rotate(-.6);rr(c,-30,-130,60,200,20,CZ2,ESC,6);circ(c,0,-150,60,CZ2,ESC,6);circ(c,0,-170,26,hx("135F7C"));c.restore()
+        pill(c,"ENCANADOR",620,1250,AM,ESC,44)
+    elif k=="fim":
+        _ralo_topo(c,t,0);[brilho(c,x,y,52,t) for x,y in((300,650),(800,650),(820,1150),(260,1150))];certo(c,540,1200,80)
