@@ -166,3 +166,8 @@ Fonte: YouTube Analytics (Windsor e nosso app), dados até 26/12 no fuso do YouT
 - Tempo de escolha maior (camarão, resposta aos 12,5 s) não ajudou: aos 8 s restavam 76%, contra 87% no sapo.
 - Limites: 2 vídeos, três Shorts no mesmo dia, camarão abaixo do mínimo de ~1.000 views para concluir.
 - Decisão pela regra: um passou e o outro não = "no meio" = esperar o do camaleão (03/01). Nenhum vídeo alterado. Item 11 do ESTADO.md atualizado.
+
+## 29/12/2026 — temas novos a pedido do dono: cidades e antigo x atual
+- Pedido: "continuar apostando em fatos absurdos, incluir mais temas de cidades, comparação entre coisas antigas e atuais". Virou o item 13 dos AJUSTES e 9 temas na Fila, com fonte.
+- Risco anotado: tema que conta o passado rende pouco (contadores de 29/12, 13:12): dança de 1518, 79 views em 43 h; mamutes, 338 em 69 h (três Shorts no dia); Torre Eiffel, 450 em 19 h, ainda correndo. Por isso a comparação abre pelo objeto de hoje e pelo número, nunca pela data.
+- Hipótese: cidade absurda e comparação trazem tantos inscritos por 1.000 views engajadas quanto bicho. Avaliar com 4 vídeos de cada.
