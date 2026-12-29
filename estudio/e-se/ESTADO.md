@@ -1,10 +1,14 @@
 # E SE (Zé Palito)
 
+## PADRÃO A REPETIR (29/12/2026)
+- Tema: curiosidade grande e impossível (Terra, espaço, corpo, natureza), como "cavar até o outro lado" e "a Terra parar de girar". NÃO usar perigo do dia a dia (elevador, trânsito, afogamento etc.): segurou menos e, no Zé Palito, a regra infantil pede surpresa, não medo.
+- Chamada: nada de "comenta uma palavra". Use pergunta fácil no comentário fixado e o próximo episódio anunciado no fim ("Amanhã: ...").
+- Teste rodando: estilo anime ("E se a Lua caísse", 09/01/2027); avaliação em 16/01/2027.
+
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
 - ep5 "E se você ficasse preso no elevador?": 31,6 s, programado para 23/12/2026 18:00 (g02edaNVcD8). Vídeo em estudio/curiosidades/saida/2026-12-29-e-se-elevador.mp4.
-- Hipótese em teste: perigo do dia a dia + rosto no 1º quadro + closes + comentário de uma palavra.
-- Refazer: voz.py (precisa de acesso ao edge-tts, via GitHub Actions), depois som.py e node anim.cjs dentro de ep5-elevador (precisa de @napi-rs/canvas).
+- Teste "perigo do dia a dia" (rosto no 1º quadro, closes, "Comenta PORTA"): ENCERRADO em 29/12, perdeu (resultado abaixo). Já publicado: não refazer.
 - TESTE anime "E se a Lua caísse na Terra?": 28,5 s, 09/01/2027 18:00 (_GOmLjj9Cew). Fontes em lua-anime/ (c.html desenha cada quadro com draw(t); capa() gera a capa; snd2.py faz a trilha). Voz: Supertonic 3, voz 5, gerada offline.
 
 ## Resultado do teste ep5 "elevador" (conferido em 27/12/2026)

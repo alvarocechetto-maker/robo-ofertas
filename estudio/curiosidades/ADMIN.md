@@ -171,3 +171,10 @@ Fonte: YouTube Analytics (Windsor e nosso app), dados até 26/12 no fuso do YouT
 - Pedido: "continuar apostando em fatos absurdos, incluir mais temas de cidades, comparação entre coisas antigas e atuais". Virou o item 13 dos AJUSTES e 9 temas na Fila, com fonte.
 - Risco anotado: tema que conta o passado rende pouco (contadores de 29/12, 13:12): dança de 1518, 79 views em 43 h; mamutes, 338 em 69 h (três Shorts no dia); Torre Eiffel, 450 em 19 h, ainda correndo. Por isso a comparação abre pelo objeto de hoje e pelo número, nunca pela data.
 - Hipótese: cidade absurda e comparação trazem tantos inscritos por 1.000 views engajadas quanto bicho. Avaliar com 4 vídeos de cada.
+
+## 29/12/2026 — teste E SE "perigo do dia a dia" (elevador, g02edaNVcD8): PERDEU
+- Hipótese: perigo do dia a dia + rosto no 1º quadro + closes + "Comenta PORTA" segura mais que os E SE de curiosidade. Métrica: % que continuaram assistindo (meta 55%).
+- Resultado (dia 0+1, app): elevador 45,5% (496/1.091); ep1 cavar 48,5% (545/1.123); ep2 Terra parar 48,5% (533/1.099). Views iguais (~1,1 mil), apesar da véspera de Natal. % média assistida 76% (81% e 57%); chegaram ao fim 39% (50% e 27%). Comentários "PORTA": 0 (o único comentário foi "Porra"). Compartilhamentos 1 (0 e 2). Inscritos +5 no dia 0+1, saldo +4 até 26/12 (+2 e +3).
+- ~1.100 views de cada lado: atinge o mínimo para concluir sobre gancho. Sai: perigo do dia a dia e chamada de uma palavra. Fica como pista (1 vídeo só): o elevador converteu mais inscritos que os E SE anteriores.
+- Correção: as bases anotadas antes (53% e ~39%/~37%) não batem com a mesma métrica no app; a base do app é 48,5%.
+- Nenhum vídeo alterado: o elevador já parou de crescer (15 views no dia seguinte) e trocar título de Short parado não traz views de volta.

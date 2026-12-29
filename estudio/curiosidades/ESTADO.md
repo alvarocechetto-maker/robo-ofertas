@@ -134,11 +134,11 @@ Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não 
 ### E SE já programados (ocupam a vaga do dia no YouTube; NÃO usar na tarefa do TikTok)
 | Data | Tema | Link |
 |---|---|---|
-| 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") | https://youtube.com/shorts/g02edaNVcD8 |
+| 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") — teste NÃO passou (45,5% x meta 55%) | https://youtube.com/shorts/g02edaNVcD8 |
 | **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
 | **09/01/2027 18:00** | TESTE estilo anime: E se a Lua caísse. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/_GOmLjj9Cew (nosso app) |
 
-Comparar o do elevador com os eps. 1 e 2 (53% continuaram assistindo, ~39% e ~37% assistido), na mesma idade.
+RESULTADO DO ELEVADOR (lido em 27/12, conferido em 29/12): NÃO passou. Continuaram assistindo 45,5% (496 de 1.091, dia 0+1), contra 48,5% dos eps. 1 e 2 na mesma idade; meta 55%. Ninguém comentou "PORTA". Inscritos: +5 no dia 0+1, saldo +4 até 26/12 (melhor E SE, mas é pista: só 1 vídeo). Decisão: E SE só com curiosidade grande (Terra, espaço, corpo, natureza); nada de "perigo do dia a dia" nem chamada de uma palavra ("Comenta X"). Detalhes em estudio/e-se/ESTADO.md. (Os "53%" e "~39%/~37%" anotados antes não batem com a mesma métrica no app; base certa do app: 48,5%.)
 
 ### Fatos já publicados ou já programados (nunca repetir)
 Altura de manhã x noite; dia de Vênus maior que o ano; Cleópatra e as pirâmides; cócegas em si mesmo; lago que vira animais em estátua; ilha que nasceu no mar; anéis de Saturno; polvo com 3 corações; raio mais quente que o Sol; guerra mais curta; cocô em cubo (vombate); planeta onde chove vidro; homem que vê a gata no rosto das pessoas; cocô de 700 mil anos; pedras que andam; água-viva imortal; pedra de gelo de 1 kg; mamutes e pirâmides; dança de 1518; buraco em chamas desde 1971; tubarão de 400 anos; onda de melaço; lugar com raios quase toda noite; Torre Eiffel; cheiro do espaço; Saara verde; formigas que amputam a perna das companheiras; olho da rena que muda de cor no inverno; pássaros que fogem dos fogos de Ano-Novo; champanhe e a máscara de ferro; sapo que congela no inverno e volta à vida (rã-da-floresta); língua do camaleão maior que o corpo.
