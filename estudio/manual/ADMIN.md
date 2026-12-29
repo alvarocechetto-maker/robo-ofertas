@@ -115,7 +115,7 @@ Para o dono colar (o administrador não comenta):
 5. Envio pelo app: nº 6 em 29/12 19:00 (pgV6itZ544w) e mofo em 30/12 12:00 (_inzVGBtvJY). Capa recusada de novo (403, canal sem verificação por telefone); o 1º quadro de cada um já é a cena da capa.
 
 **Para o dono:** verificar o canal por telefone (youtube.com/verify) libera as capas. Comentário fixado no nº 6: "Funcionou no seu celular? Qual marca? Responde aqui 👇".
-**Conferir em 29/12 (terça):** backup do WhatsApp em 48 h (< 300 = hipótese cai); geladeira e furo; nº 4 (26/12) e teste do pedido de inscrição (27/12); busca na pia; produzir 31/12 e 01/01 (celular por termo de busca; candidato: "celular perdido", conferir nomes do Localizador).
+**Conferir em 29/12 (terça):** backup do WhatsApp em 48 h (< 300 = hipótese cai); geladeira e furo; nº 4 (26/12) e teste do pedido de inscrição (27/12); busca na pia; produzir 31/12 e 01/01 (só problema de casa, conforme o topo do ESTADO.md; a pauta de celular ficou suspensa em 29/12).
 
 ## 27/12/2026 — administrador geral
 Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 10 inscritos, 5,6 por 1.000 views engajadas.
@@ -127,7 +127,7 @@ Aprovado no projeto do Refine. Próximos 16 vídeos novos, 8 de cada final, alte
 - O botão padrão (pedido do dono do mesmo dia) fica nos 16, mudo e no mesmo lugar, para que só a última fala mude.
 - Pausado: teste do MOMENTO do pedido (misturaria os dois resultados).
 - manual/render.py: campo novo "botao_em" (e "botao_y") põe o botão numa cena do meio e tira da cena "fim". Sem o campo, nada muda.
-- Rodada de 29/12: produzir o par 1 (celular): nº 1 com final A em 31/12 e nº 2 com final B em 01/01.
+- Rodada de 29/12 (tipo corrigido em 29/12: casa, não celular; tema de casa conforme o topo do ESTADO.md): produzir o par 1: nº 1 com final A em 31/12 e nº 2 com final B em 01/01.
 
 ## 28/12/2026 (11h26) — vírus (wgvTEXZZjUk) aponta para o nº 4 (YacLA0nV5V0)
 Pedido do dono: sem verificação por telefone, então sem "Vídeo relacionado". Via Windsor, só a descrição mudou; título, tags, capa e vídeo iguais.
