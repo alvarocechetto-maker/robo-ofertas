@@ -1,0 +1,22 @@
+{
+ "quando": "2027-01-01T19:00",
+ "titulo": "Ralo com cheiro de esgoto? Pode ser só falta de água #shorts #dicasdecasa",
+ "voz": "pt-BR-AntonioNeural",
+ "teste": "pedido-final B",
+ "botao_em": 3,
+ "abre": ["RALO COM", "CHEIRO RUIM?", "SAI ASSIM"],
+ "selo": "SEM MISTURAR PRODUTO",
+ "categoria": "22",
+ "obs": "Teste SÓ PROBLEMA DE CASA nº 2 (par 1, final B; sem nenhuma palavra de inscrição). Capa/1º quadro = ralo soltando cheiro; a água cai e o cheiro para já na abertura. Trocado pelo admin: o nº 2 sugerido (chuveiro) mexe em chuveiro elétrico, e a regra da rodada evita risco elétrico.",
+ "cenas": [
+  ["abre", "", "Ralo com cheiro de esgoto? Pode ser só falta de água!"],
+  ["1", "Ralo pouco usado seca por dentro", "Ralo pouco usado seca por dentro, e o cheiro do esgoto sobe."],
+  ["2", "Jogue água: ela vira uma tampa", "Jogue água no ralo. Ela fica na curva, e vira uma tampa."],
+  ["3", "Ainda cheira? Tire a grelha e limpe o cesto", "Ainda cheira? Tire a grelha, e limpe o cestinho e o sifão."],
+  ["!", "Um produto por vez. Nunca misture", "Use um produto por vez. Misturar pode soltar gás tóxico."],
+  ["4", "Cheiro voltou com água? Chame o encanador", "Voltou mesmo com água? Aí é com o encanador."],
+  ["fim", "", "Salva esse vídeo, e manda pra quem tem ralo fedendo."]
+ ],
+ "desc": "Ralo com cheiro de esgoto, o que fazer? Muitas vezes é só o ralo seco: veja como resolver o mau cheiro do ralo do banheiro.\n\nPasso a passo:\n1. Ralo pouco usado perde a água que fica na curva do sifão (o fecho hídrico). Sem ela, o gás do esgoto sobe\n2. Jogue água no ralo. Ela fica na curva e funciona como uma tampa. Em ralo pouco usado, repita de tempos em tempos\n3. Ainda cheira? Tire a grelha, puxe o cestinho e limpe os resíduos. Se o sifão sai, limpe também\n4. Use um produto de limpeza por vez, conforme o rótulo, e enxágue com água entre um e outro\n\nNunca misture água sanitária com vinagre, amoníaco ou outros produtos: solta gás tóxico. Também não use água sanitária com água quente.\nSe o cheiro continua com o ralo cheio de água e limpo, o ralo pode não ter sifão ou ter a curva rasa demais: aí é com o encanador.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #dicasdecasa #ralo #limpeza",
+ "tags": ["ralo com cheiro de esgoto", "ralo com mau cheiro", "cheiro de esgoto no banheiro", "como tirar mau cheiro do ralo", "ralo fedendo", "fecho hídrico", "dicas de casa", "manual do dia a dia"]
+}
