@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 115,
+  "proximo_codigo": 116,
   "ofertas": [
+    {
+      "id": "16692338189",
+      "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
+      "preco": 12.79,
+      "preco_original": 29.74,
+      "desconto": 57,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
+      "link": "https://s.shopee.com.br/80FKjqfy9z",
+      "vendas": 55618,
+      "nota": 4.9,
+      "loja": "Casa_Completa_Enxovais",
+      "tema": "travesseiro",
+      "codigo": 115,
+      "data": "2026-12-29T19:05:50"
+    },
     {
       "id": "22494391164",
       "nome": "Percarbonato de Sódio 100% Puro Limpeza Em Geral Tira Manchas Roupas Brancas 500g/1kg /2kg",
