@@ -137,3 +137,7 @@ Pedido do dono: sem verificação por telefone, então sem "Vídeo relacionado".
 - Comentário: as ferramentas ligadas só respondem a comentários; publicar um novo e fixar é pelo YouTube.
 - Medir: views do nº 4 antes e depois de 28/12 11h26. A leitura da busca do vírus em 29/12 pega só um dia da descrição nova.
 - 28/12, 19h57: comentário do canal publicado no vírus: "Fez isso e o anúncio continua? Pode ser um site: veja o outro vídeo do canal, Celular aparecendo anúncio toda hora." (ID UgyNShyarPLjh8w5A7J4AaABAg). Não fixado: o YouTube pede verificação por telefone para fixar, e o dono não quer depender dela.
+
+## 29/12/2026 — teste "SÓ PROBLEMA DE CASA" (thread do Refine, aprovado pelo dono às 18h19)
+Mudou: nos nº 1 a 8 do teste do pedido, o tipo passa a ser sempre casa (antes 6 de celular e 2 de casa) e o horário fica metade 19:00, metade 12:00. Finais A/B iguais. Regras e motivo no topo do ESTADO.md. Nenhum vídeo publicado ou programado foi alterado.
+Para desfazer: apagar a seção do teste no ESTADO.md e voltar os tipos dos pares 1, 2 e 4 para celular, todos às 19:00.

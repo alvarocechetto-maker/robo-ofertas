@@ -2,31 +2,52 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## TESTE "SÓ PROBLEMA DE CASA" (aprovado pelo dono em 29/12/2026, 18h19) — vale acima de tudo sobre TEMA, TÍTULO e HORÁRIO dos próximos 8 vídeos novos
+São os nº 1 a 8 da tabela do TESTE DO PEDIDO, logo abaixo. É teste, não conclusão. Não mexer nos já programados (29/12 pgV6itZ544w e 30/12 _inzVGBtvJY).
+Por quê: o feed entregou 613 a 1.188 views aos vídeos de 17 a 21/12 e no máximo 377 aos de 22 a 26/12. Em 3 dias, problema de casa fez 275 a 1.228 (6 vídeos); celular e golpes, sem o do vírus, 33 a 211 (7 vídeos). Pista só: poucos vídeos, e o horário mudou junto.
+- **Tema:** só problema que a pessoa tem em casa agora. Nestes 8, nada de celular, truque escondido nem golpe. A regra 80/20 de celular, a série Android e a pauta de celular ficam suspensas até o nº 8.
+- **Título:** começa com o problema em pergunta, com as palavras que a pessoa digita ("Vaso entupido? ..."). A 1ª fala repete a mesma pergunta, em até 3 s, e o 1º quadro já mostra o estrago.
+- **Horário:** 4 às 19:00 e 4 às 12:00, conforme a tabela, igual dentro de cada par. Um vídeo por dia.
+- **Final A/B:** continua como na tabela. Nestes 8, o final A é sempre "Se inscreve para ver a próxima dica para casa."
+- **Temas sugeridos, nesta ordem** (o admin pode trocar um que não dê para explicar com segurança; não repetir tema já publicado):
+  1. Vaso entupido (desentupir vaso: 82 no Trends da tabela abaixo; o de 20/12 era vazamento, outro problema)
+  2. Chuveiro com pouca água (desligar o disjuntor antes)
+  3. Ar-condicionado pingando dentro de casa (desligar no disjuntor)
+  4. Máquina de lavar com mau cheiro (23 no Trends)
+  5. Ralo com mau cheiro
+  6. Torneira pingando (fechar o registro antes)
+  7. Descarga que não para de correr
+  8. Boca do fogão com chama fraca (gás fechado e fogão frio; cheiro de gás = não mexer, chamar técnico)
+  Reserva: porta rangendo, parede descascando. Do 5 ao 8 e na reserva não há número de busca.
+  Conferir cada passo em fonte confiável. Nunca misturar produtos de limpeza e nunca cortar o aviso de segurança.
+- **Leitura:** views dos 3 primeiros dias, no Refine. Valeu se 5 dos 8 passarem de 384 (o melhor dos sete de 22 a 28/12). Senão, o tema provavelmente não era a causa. Comparar também 12:00 com 19:00, sabendo que são só 4 de cada.
+- Depois do nº 8 voltam os tipos da tabela e o horário das 19:00, até o dono decidir.
+
 ## TESTE DO PEDIDO NA ÚLTIMA FALA (aprovado pelo dono em 27/12/2026, 18h13) — vale acima de tudo sobre a última fala e o momento do pedido
 Vale para os próximos 16 vídeos NOVOS (a partir de 31/12). Não refazer os já programados (27 a 30/12). É teste, não conclusão.
 Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engajadas do que terminar pedindo para salvar ou mandar para alguém?
 - **Final A (inscrição):** a última fala é "Se inscreve para ver a próxima dica para casa." Em vídeo de celular, "Se inscreve para ver a próxima dica de celular." (só o final da frase acompanha o tema).
 - **Final B (pedido atual):** a última fala é a de sempre: "Manda pra quem..." (celular) ou "Salva esse vídeo, e manda pra quem..." (casa).
 - Alternar A, B, A, B, na ordem da tabela. Cada rodada produz um PAR (A e B) do mesmo tipo de tema. Não trocar a ordem nem escolher o final pelo tema.
-- Tudo o mais igual nos dois: 19:00, um por dia, 27 a 31 s (até 2 s de diferença dentro do par), mesmo estilo dentro do par, descrição com o mesmo modelo.
+- Tudo o mais igual nos dois: mesmo horário dentro do par (19:00; nos nº 1 a 8, o da tabela), um por dia, 27 a 31 s (até 2 s de diferença dentro do par), mesmo estilo dentro do par, descrição com o mesmo modelo.
 - **Nenhuma outra fala pede inscrição.** Durante o teste sai a cena "Siga o canal: todo dia um truque do celular.", porque ela poria o pedido também nos vídeos B.
 - **Palavras proibidas em TODAS as falas dos vídeos B:** "inscreva-se", "se inscreve", qualquer "inscrev...", "siga" e "segue", mesmo com outro sentido ("siga os passos", "segue a dica"). O Refine lê a fala inteira e contaria o vídeo como pedido de inscrição. Procurar essas palavras no roteiro antes de gerar a voz. Nos vídeos A, só a última fala pode ter.
 - **Botão padrão (regra do dono de 27/12) continua nos 16 vídeos, MUDO e no mesmo lugar:** cerca de 2,5 s, logo depois da entrega principal, sem fala sobre ele. Celular: btnInscricao(t, at(k)+.3, y) sobre essa cena. Casa: campo "botao_em": número da cena (a primeira é 0) no roteiro; ele tira o botão da cena "fim". Escolher cena de pelo menos 2,8 s e conferir nos quadros que o botão não cobre o passo ("botao_y" muda a altura).
 - No roteiro, pôr "teste": "pedido-final A" ou "pedido-final B". Preencher a tabela no envio.
-- Este teste ocupa a vaga de teste do canal: não abrir outro (gancho, duração, horário, momento do pedido) até acabar.
+- Este teste ocupa a vaga de teste do canal (exceção aprovada pelo dono em 29/12: o teste "SÓ PROBLEMA DE CASA", acima): não abrir outro (gancho, duração, horário, momento do pedido) até acabar.
 - Se faltar um vídeo ou um sair errado, o próximo par recomeça em A e a falha fica anotada na tabela.
 - Leitura: só quando os 16 tiverem 7 dias no ar, por inscritos por 1.000 views engajadas, no Refine. O canal ganha poucos inscritos: só uma diferença grande vai aparecer. Antes disso, nenhum dos finais vira padrão. Depois dos 16, volta a regra do botão com pedido falado, até o dono decidir.
 
-| Nº | Par | Tipo | Final | Data (19:00) | Slug | ID |
+| Nº | Par | Tipo | Final | Data e hora | Slug | ID |
 |---|---|---|---|---|---|---|
-| 1 | 1 | celular | A | 31/12 | | |
-| 2 | 1 | celular | B | 01/01 | | |
-| 3 | 2 | celular | A |  | | |
-| 4 | 2 | celular | B |  | | |
-| 5 | 3 | casa | A |  | | |
-| 6 | 3 | casa | B |  | | |
-| 7 | 4 | celular | A |  | | |
-| 8 | 4 | celular | B |  | | |
+| 1 | 1 | casa | A | 31/12 19:00 | | |
+| 2 | 1 | casa | B | 01/01 19:00 | | |
+| 3 | 2 | casa | A | 02/01 12:00 | | |
+| 4 | 2 | casa | B | 03/01 12:00 | | |
+| 5 | 3 | casa | A | às 19:00 | | |
+| 6 | 3 | casa | B | às 19:00 | | |
+| 7 | 4 | casa | A | às 12:00 | | |
+| 8 | 4 | casa | B | às 12:00 | | |
 | 9 | 5 | celular | A |  | | |
 | 10 | 5 | celular | B |  | | |
 | 11 | 6 | casa | A |  | | |
