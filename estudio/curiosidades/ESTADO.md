@@ -2,6 +2,14 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## TESTE "DESAFIO DO CURIÓ" (dono em 29/12/2026: "Faça o que for melhor para o canal. Vamos testando formatos até acertar") — vale acima dos AJUSTES para ESTES TRÊS vídeos
+- Três Shorts desenhados em código, com personagem próprio (Curió), placar na tela e tarefa impossível. DIAS RESERVADOS, 18:00: 11/01, 13/01 e 15/01/2027. NESSES DIAS NÃO PRODUZIR OUTRO SHORT.
+- EXCEÇÃO DE DURAÇÃO: só estes três passam de 32 s (o dono aprovou). O limite continua valendo para todos os outros.
+- NÃO produzir o 4º até a leitura. Leitura com 3 dias de vida de cada um: continua se 2 dos 3 passarem de 1.500 views; para se nenhum passar de 770 (mediana do canal em 3 dias); no meio, o dono decide com a análise. Leitura final em 19/01/2027.
+- FORA da AVALIAÇÃO de 14/01 (frequência e inscritos por 1.000): não somar estes vídeos nela.
+- Não usar na tarefa do TikTok (o final mostra o botão de inscrição do YouTube).
+- Fontes do desenho, falas e som: estudio/e-se/curio/. Pesquisa e roteiros: feitos no projeto do Refine.
+
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Automático no YouTube, inclusive no quiz (render_short.py e escolha.py). TikTok continua com SEGUIR.
@@ -147,6 +155,9 @@ Vídeo WLoSW3PFrOA (champanhe versão 1) foi substituído e está PRIVADO: não 
 | 23/12/2026 18:00 | Preso no elevador (perigo do dia a dia; abertura com rosto; chamada "Comenta PORTA") — teste NÃO passou (45,5% x meta 55%) | https://youtube.com/shorts/g02edaNVcD8 |
 | **05/01/2027 18:00** | Buraco negro. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/q-f_24Z6JHw |
 | **09/01/2027 18:00** | TESTE estilo anime: E se a Lua caísse. NESSE DIA NÃO PRODUZIR OUTRO SHORT | https://youtube.com/shorts/_GOmLjj9Cew (nosso app) |
+| **11/01/2027 18:00** | TESTE Curió: uma escada até a Lua. NESSE DIA NÃO PRODUZIR OUTRO SHORT | @lua |
+| **13/01/2027 18:00** | TESTE Curió: 1 milhão ou 1 centavo. NESSE DIA NÃO PRODUZIR OUTRO SHORT | @centavo |
+| **15/01/2027 18:00** | TESTE Curió: uma bolha até o fundo do mar. NESSE DIA NÃO PRODUZIR OUTRO SHORT | @mar |
 
 RESULTADO DO ELEVADOR (lido em 27/12, conferido em 29/12): NÃO passou. Continuaram assistindo 45,5% (496 de 1.091, dia 0+1), contra 48,5% dos eps. 1 e 2 na mesma idade; meta 55%. Ninguém comentou "PORTA". Inscritos: +5 no dia 0+1, saldo +4 até 26/12 (melhor E SE, mas é pista: só 1 vídeo). Decisão: E SE só com curiosidade grande (Terra, espaço, corpo, natureza); nada de "perigo do dia a dia" nem chamada de uma palavra ("Comenta X"). Detalhes em estudio/e-se/ESTADO.md. (Os "53%" e "~39%/~37%" anotados antes não batem com a mesma métrica no app; base certa do app: 48,5%.)
 
