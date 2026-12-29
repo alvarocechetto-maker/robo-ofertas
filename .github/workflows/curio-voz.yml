@@ -7,14 +7,17 @@ permissions:
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix: {ep: [lua, centavo, mar]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q edge-tts
-      - run: for e in lua centavo mar; do python estudio/e-se/voz.py estudio/e-se/curio/$e; done
+      - run: pip install -q edge-tts && python -u estudio/e-se/curio/voz1.py estudio/e-se/curio/${{ matrix.ep }}
       - run: |
           git config user.name "robo-ofertas"
           git config user.email "robo@users.noreply.github.com"
-          git add estudio/e-se/curio && git commit -qm "Curio: narracao [skip ci]" && git push
+          git add estudio/e-se/curio && git commit -qm "Curio: narracao ${{ matrix.ep }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep $((i*3)); done; exit 1
