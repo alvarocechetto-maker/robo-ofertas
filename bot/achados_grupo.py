@@ -86,7 +86,7 @@ class VideoGrupo(reel.Video):
 
     def quadro(self, t):
         atual = [i for i in self.cenas if self.cenas[i]["ini"] <= t][-1]
-        if atual == "fim":
+        if atual in ("busca", "fim"):
             return super().quadro(t)
         p, s = t / self.total, t - self.cenas[atual]["ini"]
         x, y = int(80 * p), int(120 * (1 - p))
@@ -122,6 +122,7 @@ def roteiro(ofertas: list[dict], chamada: str) -> list[dict]:
     for n, o in enumerate(ofertas):
         nome = nome_curto(o["nome"], o.get("tema") or "")
         cenas.append({"id": f"item{n}", "partes": [(p, p) for p in nome.split()] + [("por", "por"), (reel.reais(o["preco"]), reais_falado(o["preco"]))]})
+    cenas += reel.cena_busca(chamada)
     cenas.append({"id": "fim", "partes": [(p, p) for p in ("Todo dia tem mais. " + reel.FIM[chamada]).split()]})
     return cenas
 
@@ -142,7 +143,7 @@ def legendas(ofertas: list[dict], cfg: dict) -> dict:
     site = cfg["pagina_links"].rstrip("/").replace("https://", "")
     pe = "⚠️ Preço pode mudar. #publi com link de afiliado."
     return {
-        "instagram": f"{len(ofertas)} achados da semana 👇\n\n{linhas}\n\n{robo.CONVITE_IG}\n🛒 Links das ofertas: {site}\n📌 Envie para quem vai gostar.\n"
+        "instagram": f"{len(ofertas)} achados da semana 👇\n\n{linhas}\n\n{robo.CONVITE_IG}\n{robo.convite_busca(cfg)}\n🛒 Links das ofertas: {site}\n📌 Envie para quem vai gostar.\n"
                      f"{pe}\n\n#achadosdogarimpo #achadinhos #achadosshopee #ofertas",
         "tiktok": f"{len(ofertas)} achados da semana 👇\n{linhas}\n\n{robo.convite_tiktok(cfg)}\n{pe} #achadinhos #achadosshopee #ofertas",
     }

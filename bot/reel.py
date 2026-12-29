@@ -1,8 +1,10 @@
 """Reels e stories do Achados do Garimpo, 1080x1920, com narração, legenda palavra por palavra e trilha.
 
 25/12/2026: refeito a pedido do dono ("mais profissionais, com legendas"). Antes era foto parada em fundo preto, sem voz.
-Cenas: gancho -> produto -> prova (nota e vendas) -> preço -> chamada. Tudo o que é dito vem dos dados da oferta:
+Cenas: gancho -> produto -> prova (nota e vendas) -> preço -> Buscar Produtos -> chamada. Tudo o que é dito vem dos dados da oferta:
 nada de depoimento, promessa ou preço inventado.
+
+29/12/2026: a cena "Buscar Produtos" (pedido do dono) entra nos vídeos do Facebook e do Instagram; o TikTok fica como era.
 
   gerar(...)       vídeo (chamada: "instagram" = PROMO no direct | "whatsapp" = grupo grátis, link na legenda |
                    "tiktok" = grupo grátis, endereço na tela | "grupo_ig" = GRUPO no direct | "story" = responda PROMO)
@@ -34,6 +36,7 @@ AMARELO, BRANCO, CINZA = (247, 197, 30), (255, 255, 255), (186, 205, 204)
 VERMELHO, ZAP = (222, 48, 48), (37, 211, 102)
 VOZ = "pt-BR-FranciscaNeural"   # a mesma dos vídeos de produto em uso
 SITE = "ofertas.achadosdogarimpo.com.br"
+SITE_BUSCA = SITE + "/busca"   # /busca abre o buscador e conta a origem como vídeo do Instagram
 SITE_ZAP = SITE + "/zap"   # /zap leva ao grupo e conta a origem como TikTok
 RITMO = "+3%"   # 26/12/2026: era +12%, rápido demais: a voz engolia o fim das palavras
 # área livre dos botões do Instagram/TikTok/Facebook: nada importante acima de 215 nem abaixo de 1530
@@ -203,6 +206,43 @@ FIM = {"whatsapp": "Entre no grupo grátis do WhatsApp. O link está na legenda.
        "story": "Responda este story com PROMO e receba o link."}
 
 
+# Cena "Buscar Produtos": buscas de exemplo (termos do catálogo em docs/buscar), uma por vídeo
+EXEMPLOS = ("air fryer", "mochila", "garrafa térmica", "jogo de panelas", "smartwatch", "organizador de gaveta", "ventilador",
+            "mop giratório", "potes herméticos", "umidificador")
+COM_BUSCA = {"whatsapp": "LINK NA LEGENDA", "instagram": SITE_BUSCA, "grupo_ig": SITE_BUSCA, "story": SITE_BUSCA}
+
+
+def cena_busca(chamada):
+    """Cena que mostra a ferramenta de busca do site. Vazia nas redes que não a usam."""
+    if chamada not in COM_BUSCA:
+        return []
+    fala = "Quer achar outro produto? Use o Buscar Produtos do nosso site. É grátis."
+    return [{"id": "busca", "partes": [(p, p) for p in fala.split()]}]
+
+
+def resultados_busca(codigo):
+    """(termo, [(foto, preço, nota)]) com até 3 produtos reais do catálogo. Só o que tem preço de hoje; sem isso, lista vazia."""
+    import json
+
+    from imagem import baixar_foto
+    termo = EXEMPLOS[codigo % len(EXEMPLOS)]
+    hoje = f"{datetime.now(timezone.utc) - timedelta(hours=3):%Y-%m-%d}"
+    achados = []
+    try:
+        itens = json.loads((RAIZ / "docs" / "buscar" / "produtos.json").read_text(encoding="utf-8"))["itens"]
+        itens = [x for x in itens if x["t"] == termo and x["s"] == hoje and x.get("r") and termo.split()[0] in x["n"].lower()]
+        for x in sorted(itens, key=lambda x: -(x.get("v") or 0))[:8]:
+            try:
+                achados.append((baixar_foto(x["i"]), x["p"], x["r"]))
+            except Exception as e:  # noqa
+                print(f"foto da busca falhou ({type(e).__name__})")
+            if len(achados) == 3:
+                break
+    except Exception as e:  # noqa  (a cena de busca nunca derruba o vídeo)
+        print(f"AVISO: sem resultados de exemplo na cena de busca: {e}")
+    return termo, sorted(achados, key=lambda a: a[1]) if len(achados) == 3 else []
+
+
 def roteiro(o, codigo, chamada):
     """Lista de cenas. "partes" = [(o que aparece na legenda, o que a voz diz)]."""
     nome = nome_curto(o["nome"], o.get("tema") or "")
@@ -232,6 +272,7 @@ def roteiro(o, codigo, chamada):
         preco += [("De", "De"), (reais(o["preco_original"]), reais_falado(o["preco_original"]))]
     preco += [("por" if preco else "Por", "por"), (reais(o["preco"]), reais_falado(o["preco"]))]
     cenas.append({"id": "preco", "partes": preco})
+    cenas += cena_busca(chamada)
     fim = FIM.get(chamada, "Mande PROMO no direct e receba o link.")
     cenas.append({"id": "fim", "partes": [(p, p) for p in fim.split()]})
     return nome, cenas
@@ -292,7 +333,7 @@ def narrar(cenas, tmp):
                 tempos.append((d * i0 / tot, d * pos / tot))
         c["ini"] = t - 0.10 if n else 0.0
         c["tempos"] = [(t + a, t + b) for a, b in tempos]
-        minimo = {"gancho": 1.5, "nome": 1.3, "prova": 1.8, "preco": 2.3, "fim": 3.2}.get(c["id"], 1.8)
+        minimo = {"gancho": 1.5, "nome": 1.3, "prova": 1.8, "preco": 2.3, "busca": 4.2, "fim": 3.2}.get(c["id"], 1.8)
         t += max(d + (0.55 if c["id"] == "preco" else 0.16), minimo)
     total = round(t + 0.7, 2)
     for a, b in zip(cenas, cenas[1:] + [{"ini": total}]):
@@ -315,6 +356,8 @@ class Video:
         self._prova()
         self._preco()
         self._fim(codigo, nome)
+        if "busca" in self.cenas and total:
+            self._busca(codigo)
         hoje = datetime.now(timezone.utc) - timedelta(hours=3)
         self.aviso = texto([f"Preço visto em {hoje:%d/%m}, pode mudar · link de afiliado"], fonte(26, "SemiBold"), CINZA)
         self.legendas = self._legendas(cenas)
@@ -381,6 +424,45 @@ class Video:
                 (1.8, 540, 1130, com_sombra(pilula(f"{SITE}/{codigo}", caber(f"{SITE}/{codigo}", 54, 860), ZAP, ESCURO, 40, 26), 18, 10, 120))]
         self.fim_t = texto(ti, fonte(84, "Black"))
 
+    def _busca(self, codigo):
+        """Peças da cena Buscar Produtos: título, campo de busca, três resultados reais e onde achar."""
+        self.termo, achados = resultados_busca(codigo)
+        self.busca_t = texto([[("BUSCAR ", BRANCO), ("PRODUTOS", AMARELO)], [("GRÁTIS NO NOSSO SITE", BRANCO)]], fonte(76, "Black"))
+        w, h = 900, 132
+        self.campo = placa(w, h, 40, BRANCO)
+        bot = placa(250, h - 24, 30, AMARELO)
+        ImageDraw.Draw(bot).text((125, (h - 24) / 2), "Buscar", font=fonte(48, "Black"), fill=ESCURO, anchor="mm")
+        self.campo.paste(bot, (w - 262, 12), bot)
+        d = ImageDraw.Draw(self.campo)  # lupa
+        d.ellipse((36, 38, 78, 80), outline=(12, 120, 110), width=8)
+        d.line((73, 75, 94, 96), fill=(12, 120, 110), width=10)
+        self.cards = []
+        for f, p, r in achados:
+            c = placa(284, 400, 34, BRANCO)
+            q = _dentro(f, 260)
+            c.paste(q, (12, 12), mascara(260, 260, 26))
+            d = ImageDraw.Draw(c)
+            d.text((142, 312), reais(p), font=caber(reais(p), 46, 250), fill=(12, 120, 70), anchor="mm")
+            d.text((142, 367), "nota " + f"{r:.1f}".replace(".", ","), font=fonte(32, "Bold"), fill=(70, 95, 95), anchor="mm")
+            self.cards.append(com_sombra(c, 16, 10, 120))
+        onde = COM_BUSCA[self.chamada]
+        self.busca_onde = com_sombra(pilula(onde, caber(onde, 60, 830), AMARELO, ESCURO, 44, 24), 18, 10, 120)
+
+    def _quadro_busca(self, img, s):
+        por(img, self.busca_t, W / 2, Y_TITULO + 110, 1, suave(s / 0.2), 30 * (1 - suave(s / 0.25)))
+        campo = self.campo.copy()
+        n = int(max(0, s - 0.5) / 0.9 * len(self.termo))  # o termo vai sendo digitado
+        d, f = ImageDraw.Draw(campo), caber(self.termo, 50, 490, "Bold")
+        d.text((122, 66), self.termo[:n], font=f, fill=ESCURO, anchor="lm")
+        if n < len(self.termo) and int(s * 4) % 2 == 0:
+            x = 126 + f.getlength(self.termo[:n])
+            d.line((x, 40, x, 92), fill=ESCURO, width=4)
+        por(img, campo, W / 2, 610, mola((s - 0.15) / 0.35), suave((s - 0.15) * 5))
+        for k, c in enumerate(self.cards):
+            por(img, c, W / 2 + (k - 1) * 306, 925, mola((s - 1.5 - k * 0.15) / 0.35), suave((s - 1.5 - k * 0.15) * 6))
+        k = (s - 2.2) / 0.35
+        por(img, self.busca_onde, W / 2, 1255 if self.cards else 860, mola(k) * (1 + 0.025 * math.sin(s * 5) if k > 1 else 1), suave(k * 2))
+
     def _legendas(self, cenas):
         """Blocos de até 3 palavras (26 letras); a palavra falada fica em destaque."""
         out = []
@@ -395,7 +477,7 @@ class Video:
                     bl.append(cur)
                     cur = []
                 cur.append((txt.strip(".").upper(), a, b))
-                if txt[-1] == ".":
+                if txt[-1] in ".?":
                     bl.append(cur)
                     cur = []
             if cur:
@@ -450,7 +532,7 @@ class Video:
         x, y = int(80 * p), int(120 * (1 - p))
         img = self.fundo.crop((x, y, x + W, y + H))
         por(img, self.marca, W / 2, Y_MARCA)
-        ids = [i for i in ("gancho", "nome", "prova", "preco", "fim") if i in self.cenas]
+        ids = [i for i in ("gancho", "nome", "prova", "preco", "busca", "fim") if i in self.cenas]
         atual = [i for i in ids if self.cenas[i]["ini"] <= t][-1]
         s = t - self.cenas[atual]["ini"]
         ty = Y_TITULO + 110
@@ -459,6 +541,8 @@ class Video:
             self.cartao(img, t, atual, 1, 0.94 + 0.06 * suave(s / 0.35))
             por(img, self.g1, W / 2, Y_TITULO + 32)
             por(img, self.g2, W / 2, Y_TITULO + 150, 0.88 + 0.12 * mola((s + 0.12) / 0.4))
+        elif atual == "busca":
+            self._quadro_busca(img, s)
         elif atual != "fim":
             self.cartao(img, t, atual, 1, 1 + 0.05 * (1 - suave(s / 0.22)))
             if atual == "nome":
@@ -501,7 +585,7 @@ def _montar(oferta, codigo, foto, chamada, tmp=None):
         for c in cenas:
             c["ini"], c["fim"], c["tempos"] = t, t + 3, [(t, t + 3)] * len(c["partes"])
             t += 3
-        total = t
+        total = 0  # sem a cena de busca, que baixaria fotos à toa
     return Video(oferta, codigo, foto.convert("RGB"), chamada, cenas, nome, total), vozes
 
 
@@ -562,6 +646,7 @@ def capa(oferta: dict, codigo: int, loja: str, destino: Path, foto: Image.Image)
     """Capa do Reels (JPEG): o gancho com o produto."""
     destino.parent.mkdir(parents=True, exist_ok=True)
     v, _ = _montar(oferta, codigo, foto, "instagram")
+    v.total = 15.0
     v.quadro(1.0).save(destino, quality=90)
 
 

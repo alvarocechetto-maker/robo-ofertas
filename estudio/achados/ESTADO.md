@@ -63,6 +63,8 @@
 - 28/12 (rodada do vídeo): 26 e 27/12 ficaram sem vídeo de produto em uso. Medição do #57 (gancho afirmação): TikTok 71 views, média 2,0 s (2,2 s no #51) = não melhorou; IG 9 views, 4,3 s. Cliques Afiliou 25-28/12: 2 (ofertas do grupo, nenhuma do vídeo). Grupo 304721: 34 membros (base 3; 30 em 25/12). 5 vídeos: TikTok sempre 70-120 views e 2,0-2,6 s de média, com qualquer gancho; IG 3-20 views. Conclusão: as mudanças de gancho/preço não moveram a retenção; o público sai nos 2 primeiros segundos.
 - 28/12 MUDANÇA NA FÓRMULA (uma só): vídeo mais CURTO, até 20 s (5 frases: gancho, preço, 1 detalhe, 1 cuidado, chamada), em vez de 24-26 s. Hipótese: no TikTok a % assistida pesa mais que o tempo absoluto. Medir % assistida (média/duração) contra ~8% (2,0/26,1 s).
 - 28/12 PRONÚNCIA: transcrição (vidIQ, 1 crédito) do #109 ouviu "na Shopee" escrito certo. Chamada: 28/12 GRUPO GRÁTIS NO PERFIL; os 2 próximos LINK NO PERFIL. Buffer: 4 de 10 (2 agendados + 2 rascunhos da fita #79) após este. Canva: 1 geração; as cenas mostram parte do rosto (queixo/boca) de um homem gerado, apesar do pedido de só mãos: aceito por ser anônimo e não enganoso; nas próximas, reforçar "câmera baixa, cabeça fora do quadro".
+- 29/12 (pedido do dono, vale para todo vídeo novo): RESSALTAR O BUSCAR PRODUTOS nos vídeos de Facebook e Instagram. No vídeo do produto em uso, a penúltima frase é "Quer outro produto? Use o Buscar Produtos do nosso site." com "legenda": "BUSCAR PRODUTOS GRÁTIS" (encurtar outra frase para continuar em até 20 s). Na legenda do Instagram: "🔎 Procurando outro produto? Use o Buscar Produtos, grátis: ofertas.achadosdogarimpo.com.br/busca". Na do Facebook: a mesma frase com https://ofertas.achadosdogarimpo.com.br/buscar/?fonte=facebook . O convite ao grupo continua.
+
 ## 19/12 16h30 — Amazon + ritmo do grupo
 - Amazon Associados criada: tag achadosdog00a-20 (salva no Afiliou via API, o botão do painel travava). Falta o dono preencher dados fiscais/recebimento na Central. Regra: 1º pedido em até 180 dias.
 - Buscador: produtos_amz.json (97 itens) + selo Amazon; tarefa trig_0119… agora atualiza ML e Amazon (5h07/15h07).
@@ -241,3 +243,9 @@
 - MUDANÇA: "tênis" (a busca mais feita: 7 vezes no total) virou tema genérico em Moda → página /buscar/tenis/. paginas_busca.py ganhou FORA_DO_TEMA para termos genéricos (tira saco/lava-tênis, caneta de pintura, palmilha etc. da página de tênis). Conferido: 24 produtos, todos tênis.
 - LEITURA FRANCA: entradas no grupo pararam (0 em 27 e 28/12) com o Impulso do AllGrupos (R$ 27, até 11/01) ainda ativo. Se até a medição de 10/01 seguir perto de zero, não renovar. O buscador sozinho não traz gente: depende de divulgação (story, Reels, Threads).
 - PRÓXIMO: medir se /buscar/tenis/ entra no Google; acompanhar entradas diárias no 304721 e aberturas de /grupo/; se continuar zerado por 3 dias, investigar a divulgação (Reels/Threads/post diário).
+
+## 29/12/2026 — Buscar Produtos em destaque nos vídeos (pedido do dono)
+- bot/reel.py: cena nova "busca" antes da chamada final, com narração, campo de busca sendo preenchido e 3 produtos reais do catálogo (só com preço do dia). Vale para Reels do Facebook, Reels e stories em vídeo do Instagram e o vídeo dos 3 achados no Instagram. O TikTok não mudou.
+- A chamada final para o grupo continua. Reels ficam uns 5 s mais longos: comparar o tempo assistido antes e depois.
+- Endereço curto /busca/ (mostrado no Instagram) abre o buscador com fonte=video_instagram; no Facebook o link é /buscar/?fonte=facebook. Ler em achados_eventos, tipo='visita', coluna fonte. Base: 0 visitas de 26 a 28/12 (até 10h).
+- Trocar os exemplos de busca: EXEMPLOS em bot/reel.py (termos do catálogo).

@@ -101,6 +101,11 @@ def hashtags(cfg, tema=None):
 CONVITE_IG = "📲 Quer achados assim todo dia? Mande GRUPO no direct: o grupo do WhatsApp é grátis."
 
 
+def convite_busca(cfg):
+    """29/12/2026, pedido do dono: destacar o Buscar Produtos. /busca abre o buscador e conta a origem."""
+    return f"🔎 Procurando outro produto? Use o Buscar Produtos, grátis: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/busca"
+
+
 def convite_tiktok(cfg):
     return f"📲 Grupo grátis de ofertas no WhatsApp: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/zap"
 
@@ -115,6 +120,7 @@ def legenda(o, cfg):
         f"⭐ Nota {o['nota']:.1f} · {o['vendas']}+ vendidos\n\n"
         f"💬 Mande PROMO no direct e receba o link na hora!\n"
         f"{CONVITE_IG}\n"
+        f"{convite_busca(cfg)}\n"
         f"🛒 Link direto: {cfg['pagina_links'].rstrip('/').replace('https://', '')}/{o['codigo']}\n"
         f"⚠️ Preço e estoque podem mudar a qualquer momento.\n\n"
         f"{hashtags(cfg, o.get('tema'))}"

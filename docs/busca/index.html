@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Achados do Garimpo — Buscar Produtos</title>
+<meta property="og:title" content="Achados do Garimpo — Buscar Produtos">
+<meta property="og:description" content="Digite o que você procura e veja só produtos bem avaliados. Grátis.">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="2; url=https://ofertas.achadosdogarimpo.com.br/buscar/?fonte=video_instagram">
+<link rel="icon" href="/links/logo.jpg">
+<style>
+  body{font-family:system-ui,-apple-system,sans-serif;background:#0f4c4a;color:#fff;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;margin:0}
+  a{display:inline-block;margin-top:18px;background:#f3c331;color:#0b2e17;font-weight:800;font-size:1.15rem;text-decoration:none;padding:16px 22px;border-radius:14px}
+  p{color:#cfe7e4}
+</style>
+</head>
+<body>
+  <h1>Abrindo o Buscar Produtos…</h1>
+  <p>Se não abrir sozinho, toque no botão:</p>
+  <a href="https://ofertas.achadosdogarimpo.com.br/buscar/?fonte=video_instagram">Abrir o Buscar Produtos</a>
+  <script>
+// endereço curto mostrado nos vídeos do Instagram (lá o link da legenda não é clicável): conta a origem e abre o buscador
+var u=new URLSearchParams(location.search);if(!u.get("fonte"))u.set("fonte","video_instagram");
+location.replace("https://ofertas.achadosdogarimpo.com.br/buscar/?"+u.toString());
+</script>
+</body>
+</html>
