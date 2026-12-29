@@ -152,3 +152,17 @@ Ordem anterior (18/12):
 ### 28/12 — capa da dança de 1518 (CXuQ471BEN8), a pedido do dono
 - A capa de 18/12 era um clipe de banco de uma balada moderna ("DANÇARAM SEM [PARAR]"), sem relação com 1518. O dono mandou o print do 1º quadro do vídeo (mulher em pânico na rua medieval, "EM 1518 ELES DANÇARAM SEM PARAR POR DIAS") e disse que essa devia ter sido a capa.
 - Capa refeita a partir do print (sem os botões do app, letreiro redesenhado) e trocada pela yt-ajuste. Título e vídeo não mudaram. lista.json guarda a receita antiga: não gerar de novo por ela.
+
+## 29/12/2026 13:10 — leitura dos dois quizzes "escolha 1, 2 ou 3" (26/12)
+Fonte: YouTube Analytics (Windsor e nosso app), dados até 26/12 no fuso do YouTube; contadores públicos de 29/12.
+| | Sapo (0SHFcNqJ8n8) | Camarão (jT1_rjz_gLQ, PARCIAL: 591 das 971 views) | 10 Shorts de 16 a 25/12 (média) |
+|---|---|---|---|
+| Continuaram assistindo | 56,5% (620 de 1.097) | 46,2% (273 de 591) | 44,8% |
+| % média assistida | 63% | 61% | 72% |
+| Chegaram ao fim | 22% | 23% | 34% |
+| Inscritos por 1.000 engajadas | 8,1 (5) | 3,7 (1) | canal: 10,0 |
+| Compartilhamentos e comentários | 0 e 0 | 0 e 0 | quase zero |
+- O sapo é o melhor "continuaram assistindo" do canal desde 10/12 (antes: 53,4%, pedra de gelo). O quiz segura no começo, mas perde mais gente no meio e no fim e não traz mais inscritos.
+- Tempo de escolha maior (camarão, resposta aos 12,5 s) não ajudou: aos 8 s restavam 76%, contra 87% no sapo.
+- Limites: 2 vídeos, três Shorts no mesmo dia, camarão abaixo do mínimo de ~1.000 views para concluir.
+- Decisão pela regra: um passou e o outro não = "no meio" = esperar o do camaleão (03/01). Nenhum vídeo alterado. Item 11 do ESTADO.md atualizado.

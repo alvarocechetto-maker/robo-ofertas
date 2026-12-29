@@ -29,7 +29,10 @@ Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com l
    Dado: 47% continuaram assistindo no período; o melhor foi 53% e o do Saara (paisagem), 32%.
 10. UM SHORT POR DIA, CONTANDO OS EXTRAS (reforça a regra geral de Frequência). Vídeo extra vai para o próximo dia livre, a não ser que o dono peça para sair na hora.
    Dado: em 26/12 saíram três; o dos mamutes (18:00) fez 295 views em 20 h. Pode ser também o tema "no passado": não está provado.
-11. QUIZ "ESCOLHA 1, 2 OU 3": NÃO PRODUZIR NOVO neste canal até a leitura de 29/12. O do camaleão (03/01) fica. Depois da leitura: 55% ou mais continuaram assistindo = 1 por semana na vaga do dia; abaixo de 47% = encerrar aqui; no meio = esperar o do camaleão. Se continuar, a resposta não pode ser a óbvia (a do camaleão é fácil demais). Quiz de escolha sem resposta certa é do canal Quiz Geleia, não deste.
+11. QUIZ "ESCOLHA 1, 2 OU 3": LEITURA DE 29/12 = NO MEIO. NÃO PRODUZIR NOVO neste canal até ler o do camaleão (03/01, que fica como está). O sapo passou (56,5% continuaram assistindo) e o camarão não (46,2%, dado parcial).
+   Leitura do camaleão a partir de 06/01 (o YouTube libera com ~2 a 3 dias): 55% ou mais = 1 por semana na vaga do dia; abaixo de 47% = encerrar aqui; entre os dois = encerrar também, a não ser que os inscritos por 1.000 views engajadas passem da média do canal (10,0).
+   Se continuar: resposta não óbvia (a do camaleão é fácil demais) e resposta até ~9 s. O camarão esperou 12,5 s e perdeu mais gente na espera (76% aos 8 s, contra 87% do sapo). É pista, não prova.
+   Quiz de escolha sem resposta certa é do canal Quiz Geleia, não deste.
 12. E SE / ZÉ PALITO: o canal do Zé Palito virou o Quiz Geleia (dono em 27/12/2026). Não produzir episódio novo do Zé Palito aqui sem pedido do dono. O do buraco negro (05/01), já agendado, fica como está. Dado: a série trouxe menos inscritos por 1.000 views engajadas (3,6 a 5,5, contra 9,2 do canal em 18/12).
 - Observação: 55% é meta NOSSA. O YouTube não divulga nota de corte, e nestes 17 Shorts nenhuma métrica sozinha explica as views.
 - Conferir em 10/01/2027: % no fim, % que continuaram assistindo e compartilhamentos dos Shorts feitos com os itens 7 a 9 contra os 17 de 10 a 23/12.
