@@ -68,8 +68,8 @@
  "clipes": [
   "mixkit:20743",
   {
-   "fonte": "pexels:7988262",
-   "ini": 0.5
+   "fonte": "pexels:6943532",
+   "ini": 22
   },
   "mixkit:3463",
   "mixkit:51689",
@@ -81,7 +81,7 @@
   "mixkit:4366"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
+ "status": "novo",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
  "sincronizar": "cine",
