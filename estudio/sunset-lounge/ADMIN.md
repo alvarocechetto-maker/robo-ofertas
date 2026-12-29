@@ -106,3 +106,44 @@ Analytics de 14 a 19/12 (6 dias; atraso de 2–3 dias). Comparação com 08 a 13
 Fonte: nosso app (diários até 24/12; totais de 27/12 09:17). 28 dias: 13 inscritos, 13,1 por 1.000 views engajadas; vídeos longos somam 138 h.
 - Sax reavaliado: "Sunset Duet" 37 views, 9,8 h, 16,7 min por view (em 22/12: 5 views, 22 s). "Sunset Jazz 2 Hours": 14 views, 19,2 min por view. Amostra pequena.
 - Ordem nova no ESTADO.md. Nenhum título alterado: o CTR das miniaturas de 19/12 está sendo medido por outra tarefa.
+
+## Semana 3 — 29/12/2026
+Analytics de 20 a 26/12 (7 dias; dados até 26/12). Comparação com 13 a 19/12 (7 dias).
+
+**Canal:** 1.877 views (antes 350, ×5,4), 6.082 min = 101 h (antes 3.365 = 56 h, +81%), +8 inscritos / 0 perdidos (antes +6/−2). As views subiram mais que os minutos porque metade veio de Shorts (feed 444, busca 752 quase toda em Shorts). Pico em 22/12 (2.313 min); 24–26/12 entre 335 e 644 min/dia.
+**Monetização (painel; o oficial é o do Studio):** vídeo longo soma ~153 h desde 08/12. Regra atual 4.000 h (3,8%); a partir de 01/02/2027 serão 8.000 h (1,9%). Semana: ~92 h de longo = 13 h/dia (meta 11 h/dia para 4.000 h ou 22 h/dia para 8.000 h). Inscritos: 13 líquidos no painel (meta 1.000).
+
+| Vídeo | Dur. | Views sem. | Min sem. | Min/view | CTR | Nota |
+|---|---|---|---|---|---|---|
+| PQ6UzDtUxBU Vocal Chillout Vol. 2 | 54 | 205 | 1.896 | 9,2 | 5% (1.309) | estável (1.819 antes); 2 inscritos |
+| 8kWVeNrSsTw Bossa Nova Lounge | 34 | 109 | 754 | 6,9 | 10% (461) | |
+| LPTjnfIKPRY Sunset Duet (sax+voz) | 64 | 44 | 682 | 15,5 | 5% (280) | 51% ainda vendo aos 10% |
+| KVt698ekmHE Calm Waves (balearic instr.) | 52 | 57 | 625 | 11,0 | 10% (280) | reviveu (42 min antes) |
+| KucFCJh5ekE Golden Hour Deep House | 88 | 38 | 275 | 7,2 | 7% | |
+| kPSBpSAsHBc Christmas Lounge (25/12) | 61 | 25 | 252 | 10,1 | — | novo; 1 inscrito; perde 48% nos 2% |
+| MBonzL-ke1I Sunset Jazz 2 h | 122 | 13 | 245 | 18,8 | 5% | |
+| nbfmFM8YWOE Sunset Bossa PT (22/12) | 62 | 34 | 205 | 6,0 | 5% | novo |
+| lCp5TJyBM4I Seaside Jazz 1 h | 58 | 8 | 174 | 21,8 | 3% | |
+| q2RJWkQy-zA Sunset Focus (24/12) | 53 | 39 | 132 | 3,4 | 3% | pior longo novo |
+| JrmYGp6BQ9M / uN49Mf8RyfM / t_JjMEPrJV0 | 35–44 | 14–23 | 52–110 | 2,7–7,3 | 3–5% | fracos |
+| WJF-J_-Gkpc Golden Pier (single 4 min) | 4 | 19 | 8 | 0,4 | 5% | single não serve no canal |
+
+**Vídeos novos:** sim. Públicos: Sunset Bossa PT (22/12), Golden Pier single (22/12), Sunset Focus (24/12), Christmas Lounge (25/12), Minha Praia É Você single (26/12), Vocal Chillout Lounge 1 Hour Female Vocals (28/12, sem dados ainda); Shorts quase diários. Privados/programados: New Year's Eve, Bossa in English 1 h, Blue Hour com sax (3/1), Minha Praia 1h20 (PT). ~16 singles de 3–4 min não listados (26/12).
+**Origem (views/min):** sugeridos 343/3.502 (58% dos min); busca 752/658; feed de Shorts 444/38; inscritos 181/451; canal 56/503. Quem nos manda sugeridos: yUD0W8sjCoI, 3AzZUPDGlQ8, U5cVREkMbKM, l-CMNnMfxZ4, JP9EU2FuLFM e o próprio PQ6. Busca real: "bossa nova", "lounge music", "bossa nova brazil", "putumayo brazilian lounge", "jazz lounge bar", "soft saxophone jazz" — quase tudo chegando por Shorts; os longos quase não têm busca.
+**Público (28 dias):** Brasil 12% das views e 13% dos minutos → inglês confirmado. TV 4.014 de ~10.100 min (40%), 11,5 min/view; celular 2,3; computador 4,7.
+**Semana passada funcionou?** Vocal chillout como linha principal: sim (o motor manteve 1.900 min). Pausa do sax: errada — o sax com voz é o que mais prende; o puro prende mas não recebe clique. Máx. 2 mixes/semana: não seguido (3 longos públicos + 2 singles). Título estilo primeiro: só no de 28/12. Abertura vocal em 5 s: Christmas perde 48% nos 2%, não seguido.
+**Concorrência:** a lista do painel segue inútil (maior ganho: remix EDM "Alan Walker style" do African Sunset Lounge, +115 views). Os vizinhos reais são os vídeos que nos mandam sugeridos (acima): trocar a lista de concorrentes por esses canais continua pendente (só o app do painel/dono).
+
+### Ações (29/12)
+1. ESTADO.md: AJUSTES DA SEMANA (29/12) — sax volta como 2ª linha sempre com voz (Sunset Duet 15,5 min/view); corta "focus/no vocals" (3,4 min/view) e singles no canal (Golden Pier 8 min); máx. 2 longos públicos/semana; título estilo primeiro também nos de sax; 55–75 min e voz em 5 s pensando na TV (40% dos minutos).
+2. ESTADO.md: próximo vídeo e ordem dos privados prontos.
+3. Tarefas de produção: não existe tarefa recorrente de produção do Sunset (só lembretes avulsos e o comentário fixado diário via Chrome). Nada a ajustar; o canal segue sem produção automática.
+4. Títulos/descrições: **nenhuma alteração**. O canal não está no vidIQ (só PuraMente) e o saldo é 0 (renova 17/01); PQ6UzDtUxBU e 8kWVeNrSsTw estão em teste de cartões até 15/01. Texto pronto para o dono colar, se quiser:
+   - LPTjnfIKPRY antes: "Sunset Duet 🎷 1 Hour Vocal Chillout with Saxophone | Beach Lounge Mix…" → depois: "Vocal Chillout with Saxophone 🎷 1 Hour Beach Sunset Lounge Music | Sunset Duet" (motivo: melhor retenção do canal, CTR 5%; estilo primeiro).
+   - q2RJWkQy-zA antes: "Sunset Focus 🌅 1 Hour Instrumental Beach Lounge (No Vocals) for Work…" → depois: "Balearic Chillout Instrumental 🌅 1 Hour Beach Sunset Lounge Music | Calm Waves Vol. 2" (motivo: CTR 3%, e o Calm Waves, mesmo estilo, fez 11 min/view e CTR 10%).
+
+### Conferir na semana 4 (05/01)
+- PQ6UzDtUxBU segue ≥ 1.500 min/semana? Saiu o Vol. 3 com nome de série?
+- "Vocal Chillout Lounge 1 Hour Female Vocals" (28/12) com 7 dias: min/view ≥ 9 e CTR ≥ 5%.
+- Blue Hour com sax (3/1): voz + sax confirma ≥ 12 min/view?
+- Ritmo de horas/dia contra 11 h (e 22 h a partir de 01/02/2027). Resultado do teste de cartões em 15/01.
