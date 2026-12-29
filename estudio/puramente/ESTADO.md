@@ -2,6 +2,10 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## VERSÕES "-claro" (29/12/2026) — PREPARADAS, NÃO ENVIAR sem o ok do dono
+O dono achou os Shorts truncados ("nada se entende"). Os 9 programados com a legenda antiga ganharam versão nova em roteiros/ e saida/ com o final "-claro": 29/12, 30/12 19h, 01, 02, 03, 04, 07, 09 e 10/01. Mesmos título, gancho e data; frases ligadas entre si, legenda por frase e uma cena por frase.
+Nada foi trocado no YouTube. NENHUMA tarefa envia estes arquivos nem cria outro Short por causa deles: a troca é feita na conversa com o dono.
+
 ## DATAS RESERVADAS: 31/12, 06/01 e 08/01 às 19:00 (ok do dono em 27/12/2026, 17h54) — NENHUMA tarefa cria outro Short nessas datas
 Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://claude.ai/artifact/YN5uUoUisQFNRzS8VuDM3Y):
 - QUI 31/12 19:00 "Você manda em tudo, menos em você" — PROGRAMADO: FutU-N1J_gI
