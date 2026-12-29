@@ -53,3 +53,24 @@
 **Conferir em 29/12**
 - Os vídeos voltaram a público? A tarefa foi religada? Saiu o vídeo de fogos até 29/12?
 - CTR e impressões depois da volta; retenção no minuto 1 e 4 de um vídeo novo de 3 h.
+
+## Semana de 29/12/2026
+**Os ajustes de 22/12 funcionaram?** Não houve teste: nenhum vídeo de música saiu. O tema de fogos perdeu o prazo (29/12) e foi pulado.
+
+**MUDANÇA DE RUMO DO CANAL:** o canal UCgCeBe40zCpcfkrS91FYQMw agora se chama Holdout Hours (@holdouthours, yt_channels 29/12 09:17 UTC) e publicou 2 episódios em inglês em 29/12: DrNMor3JhQ4 (13 min, 12 views) e ZGTnOdRlj44 (15,6 min, 1 view). Há tarefas de outra conversa do dono cuidando dele (análises de 31/12 e 04/01, Short em 30/12). Vídeos de música: 7vR6C_ncuh0 e 9T-bwxf3_gA PRIVADOS; cópia xyqxXzu97ZY ("[CÓPIA - não publicar]") não listada desde 26/12.
+
+**Números** (dados até 27/12)
+- Views do canal: 14–16/12: 11; 17–24/12: 0 (sem linha); 25/12: 21; 26/12: 11. Publicou na semana: só os episódios do Holdout Hours (29/12); nenhuma música.
+- Chuva 3h15 voltou a aparecer em 25/12: 301 impressões, CTR 2,7%, 21 views, 200 min (9,5 min/view). 26/12: 126 impressões, CTR 0,8%. 27/12: 9. Zen 1 h: 1 impressão/dia.
+- Concorrentes (21→29/12): "12 Horas de Música Relajante" +46.473; "Binaural... 8 Horas" +15.910; "Sueño Profundo 432Hz" +4.285; "12 Horas... Insomnio" +3.408; "¿NO PUEDES DORMIR?" (1 h) +3.348; "3 Horas — Sueño Profundo" +2.085. Os de 8–12 h seguem na frente.
+- vidIQ não usado (nada pago).
+
+**Ações**
+1. ESTADO.md: AJUSTES DA SEMANA (29/12) = parar produção de música neste canal (agora é Holdout Hours), tema de fogos pulado, fórmula de 22/12 arquivada para o caso de o Noite Serena voltar.
+2. Tarefas de produção: nenhuma alterada nem religada. A "Noite Serena na nuvem" (trig_01PLQ79kARra4oKw7T4PzxeD) continua desligada; religá-la publicaria música no canal Holdout Hours.
+3. Vídeos: nenhuma edição (músicas privadas; episódios do Holdout com menos de 48 h e geridos em outra conversa).
+
+**Para o dono decidir:** (a) se o Noite Serena acabou, esta rotina semanal pode ser desligada; (b) se quiser o nicho de música para dormir de volta, precisa de um canal próprio — a fórmula está pronta no ESTADO.md (3 h ou mais, tela preta, miniatura de 3 palavras). Os vídeos de música privados no canal Holdout Hours poderiam ir para esse canal novo.
+
+**Conferir em 05/01**
+- O canal continua Holdout Hours? Alguma tarefa tentou publicar música nele?
