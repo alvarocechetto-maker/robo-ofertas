@@ -1,0 +1,388 @@
+{
+ "modelo": "quiz-sumiu",
+ "status": "novo",
+ "titulo": "O QUE SUMIU? 🧠 Jogo da memória para crianças: 16 rodadas, do fácil ao difícil!",
+ "descricao": "Olhe bem para a prateleira, guarde tudo na memória e... a cortina fechou! Um brinquedo sumiu. Qual foi: 1, 2 ou 3?\n\nSão 16 rodadas. Começa fácil, com três objetos, e vai até seis, que ainda trocam de lugar! No caminho, a Geleia ensina truques para lembrar melhor e conta curiosidades de verdade. É uma brincadeira de atenção e memória para jogar com a família inteira na sala.\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Imagens criadas com ajuda de inteligência artificial.",
+ "tags": [
+  "jogo da memória",
+  "o que sumiu",
+  "quiz infantil",
+  "jogo da memória para crianças",
+  "desafio de memória",
+  "jogo de atenção",
+  "atividade educativa",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "o que está faltando",
+  "jogo para crianças",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "titulo": [
+   "O QUE",
+   "SUMIU?"
+  ],
+  "fala": "Oi! Eu sou a Geleia! Olhe bem para a prateleira, porque um brinquedo vai sumir! Será que você descobre qual foi? Vamos testar a sua memória!",
+  "objetos": [
+   "foguete",
+   "urso",
+   "pato",
+   "dragao-roxo"
+  ],
+  "falta": 2
+ },
+ "rodadas": [
+  {
+   "nome": "Patinho",
+   "fala": "Olhe bem para os três brinquedos e guarde na memória!",
+   "mesa": [
+    "foguete",
+    "pato",
+    "urso"
+   ],
+   "opcoes": [
+    "gato",
+    "pato",
+    "trem"
+   ],
+   "certa": 2,
+   "acerto": "Era o patinho! Número dois! Você acertou?",
+   "nivel": "FÁCIL",
+   "pergunta": "Fechou a cortina! Sumiu um! O que sumiu?"
+  },
+  {
+   "nome": "Morango",
+   "fala": "Agora, três frutas! Olhe bem!",
+   "mesa": [
+    "banana",
+    "abacaxi",
+    "morango"
+   ],
+   "opcoes": [
+    "cereja",
+    "pizza",
+    "morango"
+   ],
+   "certa": 3,
+   "acerto": "Foi o morango! Ele tem as sementinhas do lado de fora!",
+   "nivel": "FÁCIL"
+  },
+  {
+   "nome": "Ônibus",
+   "fala": "Quem está viajando hoje? Guarde na memória!",
+   "mesa": [
+    "onibus",
+    "aviao",
+    "trator"
+   ],
+   "opcoes": [
+    "onibus",
+    "helicoptero",
+    "trem"
+   ],
+   "certa": 1,
+   "acerto": "Era o ônibus! Número um!",
+   "nivel": "FÁCIL"
+  },
+  {
+   "nome": "Coelho",
+   "fala": "Agora são quatro bichinhos! Olhe um por um!",
+   "mesa": [
+    "gato",
+    "polvo",
+    "coelho",
+    "borboleta"
+   ],
+   "opcoes": [
+    "coelho",
+    "pato",
+    "urso"
+   ],
+   "certa": 1,
+   "acerto": "O coelhinho sumiu e voltou! E sabia que o polvo tem três corações?",
+   "nivel": "FÁCIL"
+  },
+  {
+   "nome": "Batatinha",
+   "fala": "Hora do lanche! O que tem na prateleira?",
+   "mesa": [
+    "sorvete",
+    "pizza",
+    "batata",
+    "bolinho"
+   ],
+   "opcoes": [
+    "morango",
+    "banana",
+    "batata"
+   ],
+   "certa": 3,
+   "acerto": "Era a batatinha! Número três!",
+   "nivel": "FÁCIL"
+  },
+  {
+   "nome": "Despertador",
+   "fala": "Uma dica: diga o nome de cada um em voz alta. Ajuda a lembrar!",
+   "mesa": [
+    "caneca",
+    "despertador",
+    "coroa",
+    "guarda-chuva"
+   ],
+   "opcoes": [
+    "bota",
+    "despertador",
+    "abajur"
+   ],
+   "certa": 2,
+   "acerto": "Trim, trim! Era o despertador!",
+   "nivel": "FÁCIL"
+  },
+  {
+   "nome": "Tubarão",
+   "fala": "Agora são cinco! Vamos para o fundo do mar!",
+   "mesa": [
+    "baleia",
+    "veleiro",
+    "tubarao",
+    "peixe",
+    "submarino"
+   ],
+   "opcoes": [
+    "tubarao",
+    "golfinho",
+    "navio"
+   ],
+   "certa": 1,
+   "acerto": "Era o tubarão! E sabia que a baleia não é peixe? Ela é mamífero, como a gente!",
+   "nivel": "MÉDIO"
+  },
+  {
+   "nome": "Dinossauro laranja",
+   "fala": "Cuidado, dinossauros na prateleira! Olhe a cor de cada um!",
+   "mesa": [
+    "dino-pescoco",
+    "foguete",
+    "dino-laranja",
+    "balao",
+    "dino-chifre"
+   ],
+   "opcoes": [
+    "dragao-azul",
+    "dragao-vermelho",
+    "dino-laranja"
+   ],
+   "certa": 3,
+   "acerto": "Era o dinossauro laranja! Número três!",
+   "nivel": "MÉDIO"
+  },
+  {
+   "nome": "Cavalinho",
+   "fala": "Hora de brincar! Guarde os cinco na memória!",
+   "mesa": [
+    "trem",
+    "guitarra",
+    "disco",
+    "cavalinho",
+    "pato"
+   ],
+   "opcoes": [
+    "urso",
+    "cavalinho",
+    "caminhao"
+   ],
+   "certa": 2,
+   "acerto": "Upa, cavalinho! Número dois!",
+   "nivel": "MÉDIO"
+  },
+  {
+   "nome": "Regador",
+   "fala": "Atenção! Desta vez, eles vão trocar de lugar!",
+   "mesa": [
+    "chave-coracao",
+    "regador",
+    "bule-redondo",
+    "cartola",
+    "abajur"
+   ],
+   "opcoes": [
+    "chave-flor",
+    "regador",
+    "bule-alto"
+   ],
+   "certa": 2,
+   "acerto": "Era o regador! Mesmo com tudo trocado de lugar!",
+   "nivel": "MÉDIO",
+   "mistura": [
+    3,
+    0,
+    4,
+    1,
+    2
+   ],
+   "pergunta": "Eles trocaram de lugar! O que sumiu?"
+  },
+  {
+   "nome": "Monstrinho laranja",
+   "fala": "Quantos amigos diferentes! Olhe os olhinhos e as anteninhas!",
+   "mesa": [
+    "monstro-antena",
+    "robo-quadrado",
+    "gato",
+    "monstro-peludo",
+    "coroa"
+   ],
+   "opcoes": [
+    "monstro-antena",
+    "monstro-asa",
+    "robo-redondo"
+   ],
+   "certa": 1,
+   "acerto": "Era o monstrinho laranja, de anteninhas! Número um!",
+   "nivel": "MÉDIO",
+   "mistura": [
+    2,
+    4,
+    1,
+    0,
+    3
+   ],
+   "pergunta": "Eles trocaram de lugar! Quem sumiu?"
+  },
+  {
+   "nome": "Helicóptero",
+   "fala": "Agora são seis! Uma dica: junte os que voam e os que andam no chão!",
+   "mesa": [
+    "caminhao",
+    "foguete",
+    "navio",
+    "helicoptero",
+    "trator",
+    "onibus"
+   ],
+   "opcoes": [
+    "aviao",
+    "disco",
+    "helicoptero"
+   ],
+   "certa": 3,
+   "acerto": "Era o helicóptero! Que memória boa!",
+   "nivel": "DIFÍCIL"
+  },
+  {
+   "nome": "Cereja",
+   "fala": "Seis delícias! Olhe uma por uma, sem pressa!",
+   "mesa": [
+    "pizza",
+    "cereja",
+    "banana",
+    "sorvete",
+    "abacaxi",
+    "bolinho"
+   ],
+   "opcoes": [
+    "cereja",
+    "morango",
+    "batata"
+   ],
+   "certa": 1,
+   "acerto": "Eram as cerejas! Elas nascem juntinhas, em árvores!",
+   "nivel": "DIFÍCIL"
+  },
+  {
+   "nome": "Dragão vermelho",
+   "fala": "Olhe os dragões e guarde a cor de cada um!",
+   "mesa": [
+    "dragao-roxo",
+    "borboleta",
+    "dragao-vermelho",
+    "coelho",
+    "polvo",
+    "robo-triangulo"
+   ],
+   "opcoes": [
+    "dragao-azul",
+    "dragao-vermelho",
+    "monstro-asa"
+   ],
+   "certa": 2,
+   "acerto": "Era o dragão vermelho! Número dois!",
+   "nivel": "DIFÍCIL",
+   "mistura": [
+    4,
+    2,
+    5,
+    0,
+    3,
+    1
+   ],
+   "pergunta": "Eles trocaram de lugar! Quem sumiu?"
+  },
+  {
+   "nome": "Chapéu de mago",
+   "fala": "Quase no fim! Invente uma história com os seis, para lembrar melhor!",
+   "mesa": [
+    "coroa",
+    "bota",
+    "chapeu-mago",
+    "caneca",
+    "despertador",
+    "guarda-chuva"
+   ],
+   "opcoes": [
+    "chapeu-vaqueiro",
+    "cartola",
+    "chapeu-mago"
+   ],
+   "certa": 3,
+   "acerto": "Abracadabra! Era o chapéu de mago!",
+   "nivel": "DIFÍCIL",
+   "mistura": [
+    5,
+    3,
+    1,
+    0,
+    2,
+    4
+   ],
+   "pergunta": "Eles trocaram de lugar! O que sumiu?"
+  },
+  {
+   "nome": "Baleia",
+   "fala": "Última rodada! Capriche! Olhe os seis bem devagar!",
+   "mesa": [
+    "urso",
+    "trem",
+    "morango",
+    "baleia",
+    "guitarra",
+    "foguete"
+   ],
+   "opcoes": [
+    "tubarao",
+    "baleia",
+    "golfinho"
+   ],
+   "certa": 2,
+   "acerto": "Era a baleia! Número dois! Você é craque da memória!",
+   "nivel": "DIFÍCIL",
+   "mistura": [
+    3,
+    5,
+    0,
+    2,
+    1,
+    4
+   ],
+   "pergunta": "Eles trocaram de lugar! Quem sumiu?"
+  }
+ ],
+ "final": {
+  "titulo": "QUE MEMÓRIA!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Acabou! Quantas você acertou? Agora esconda um brinquedo em casa e brinque com a sua família! Até o próximo quiz!"
+ }
+}
