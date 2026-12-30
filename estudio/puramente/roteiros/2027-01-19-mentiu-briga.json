@@ -67,16 +67,34 @@
   }
  },
  "clipes": [
-  {"fonte": "pexels:5698962", "ini": 0},
-  {"fonte": "pexels:8860236", "ini": 0},
-  {"fonte": "pexels:6943528", "ini": 0},
-  {"fonte": "pexels:8680229", "ini": 0},
-  {"fonte": "pexels:9902447", "ini": 0},
-  {"fonte": "pexels:4828608", "ini": 0},
+  {
+   "fonte": "pexels:5698962",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:8860236",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:6943528",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:8680229",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:9902447",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:4828608",
+   "ini": 0
+  },
   "busca:silhouette sunrise"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo",
+ "status": "renderizado",
  "ritmo": "+8%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
