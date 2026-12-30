@@ -33,10 +33,10 @@ EXCEÇÃO só destes três: não pedem inscrição (sem botão), terminam com "C
 Não contam como lado do teste "Quem faz X vira Y" nem do confissão x campeões sem anotar isso. O Refine mede em 12/01 e 25/01/2027.
 
 ## DATAS RESERVADAS: 16/01 (sáb 11:00), 17/01 (dom 18:00) e 18/01/2027 (seg 19:00) (ok do dono em 30/12/2026: "Sim") — NENHUMA tarefa cria outro Short nessas datas
-Três Shorts com voz (estilo dos campeões) na fórmula "situação com outra pessoa + não faça o óbvio", vista em virais estrangeiros (pesquisa e fontes: https://claude.ai/artifact/SB8uaQ5kFJbwGwiDUBxiWP). Em produção em 30/12:
-- SÁB 16/01 11:00 "Falaram mal de você. Não explique nada"
-- DOM 17/01 18:00 "Viu e não respondeu? Não insista"
-- SEG 18/01 19:00 "Gritaram com você? Baixe a voz"
+Três Shorts com voz (estilo dos campeões) na fórmula "situação com outra pessoa + não faça o óbvio", vista em virais estrangeiros (pesquisa e fontes: https://claude.ai/artifact/SB8uaQ5kFJbwGwiDUBxiWP). PROGRAMADOS no YouTube em 30/12 (narração não escutada; capas reaplicadas em 30/12):
+- SÁB 16/01 11:00 "Falaram mal de você. Não explique nada" QRvnI39Pe-I
+- DOM 17/01 18:00 "Viu e não respondeu? Não insista" 48bPciItxck
+- SEG 18/01 19:00 "Gritaram com você? Baixe a voz" XarizLzAwsU
 Próxima data livre: 19/01 (14/01 continua reservada ao Short de controle com voz).
 
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
@@ -197,6 +197,9 @@ Tarefa: seg 19:00, qui 19:00, sáb 11:00, dom 18:00 (BRT); desde 13/12 o MESMO v
 | 2027-01-08 (19:00, sex, série #8, receita dos campeões) | Inveja | A alegria do outro te incomoda \| Prisões invisíveis #8 #shorts #estoicismo | Sêneca, Sobre a ira 3.31 (paráfrase) | Provérbios 14:30 (ACF, trecho) | https://youtube.com/shorts/-v0FC4SGXWE (programado 19:00 -03:00, nosso app; 38,8 s; 4 cenas Pexels 4538212, 8860234, 30762720, 4441000; Assista também CHHTZdzP5O0; final "Comente", SEM inscrição; capa = 1º quadro, reaplicada; 1ª linha do livro na descrição) | — |
 | 2027-01-09 (11:00, sáb, refeito de 17/12) | Pressa (refeito) | Quem vive com pressa vira escravo do relógio #shorts #estoicismo | Sêneca, Sobre a brevidade da vida 7 (paráfrase) | Isaías 28:16 (ARC) | https://youtube.com/shorts/t5xYHDwHuX8 (versão -claro de 29/12; antigo baMje2tBuUE) (programado; 27,5 s; 1º clipe = corredeira; chamada WhatsApp) — REFEITO 26/12 com abertura "Quem faz X vira Y" (teste); antigo _UTk70nlmIY privado e empurrado p/ 31/12/2030 (não publicar) | — |
 | 2027-01-10 (18:00, dom, refeito de 20/12) | Descanso (refeito) | Você tirou folga. Sua cabeça, não #shorts #estoicismo | Sêneca, Tranquilidade da alma 17 (paráfrase) · Pensador: Pascal, Pensamentos B139/L136 (tradução livre) | Marcos 6:31 (ACF) | https://youtube.com/shorts/Tb9fmAfExiA (versão -claro de 29/12; antigo Ht9yjx0P7oc) (programado; 31,6 s; 1º clipe = ondas quebrando; chamada WhatsApp) | — |
+| 2027-01-16 (11:00, sáb, fórmula dos virais estrangeiros) | Fofoca / não se explicar | Falaram mal de você. Não explique nada #shorts #estoicismo | Epicteto, Manual 33 (paráfrase) | Provérbios 26:20 (ACF) | https://youtube.com/shorts/QRvnI39Pe-I (programado; enviado pelo nosso app em 30/12; 32,9 s; 7 clipes Pexels; 1º clipe = fósforo acendendo; chamada inscrição; Assista também RMBotb4ldZc; capa reaplicada) | não publicado: @puramenteee sem conexão; _tiktok.mp4 pronto em saida/ |
+| 2027-01-17 (18:00, dom, fórmula dos virais estrangeiros) | Mensagem não respondida | Viu e não respondeu? Não insista #shorts #estoicismo | Marco Aurélio, Meditações 3.4 (paráfrase) | Mateus 10:14 (ACF, trecho) | https://youtube.com/shorts/48bPciItxck (programado; enviado pelo nosso app em 30/12; 31,6 s; 7 clipes Pexels; 1º clipe = conversa no celular; chamada inscrição; Assista também CHHTZdzP5O0; capa reaplicada) | não publicado: @puramenteee sem conexão; _tiktok.mp4 pronto em saida/ |
+| 2027-01-18 (19:00, seg, fórmula dos virais estrangeiros) | Grito / responder com calma | Gritaram com você? Baixe a voz #shorts #estoicismo | Sêneca, Sobre a ira 2.29 (paráfrase) | Provérbios 26:4 (ACF) | https://youtube.com/shorts/XarizLzAwsU (programado; enviado pelo nosso app em 30/12; 32,7 s; 7 clipes Pexels; 1º clipe = onda batendo na pedra; chamada inscrição; Assista também RMBotb4ldZc; capa reaplicada) | não publicado: @puramenteee sem conexão; _tiktok.mp4 pronto em saida/ |
 
 Temas já presentes no canal antes deste pipeline (evitar repetir): procrastinação/adiar ("O preço de adiar sua vida"), dizer não/limites, cruz que ninguém vê (Lucas 9:23), Salmos 23:1, Provérbios 4:23, disciplina (pasta Etapa10), solidão ("A solidão nem sempre é castigo", TikTok 14/11), vida simples, guardar o coração (outro post agendado no TikTok p/ 08/12 19:00, fora deste pipeline).
 
