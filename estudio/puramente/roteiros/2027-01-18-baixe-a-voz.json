@@ -79,7 +79,7 @@
    "ini": 1.5
   },
   {
-   "fonte": "pexels:5562657",
+   "fonte": "pexels:30084927",
    "ini": 0
   },
   {
@@ -100,7 +100,7 @@
   }
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
+ "status": "novo",
  "ritmo": "+8%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",

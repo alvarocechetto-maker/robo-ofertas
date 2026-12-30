@@ -69,8 +69,8 @@
  },
  "clipes": [
   {
-   "fonte": "pexels:7821643",
-   "ini": 0
+   "fonte": "pexels:7279035",
+   "ini": 4
   },
   {
    "fonte": "pexels:6943530",
@@ -98,7 +98,7 @@
   }
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
+ "status": "novo",
  "ritmo": "+8%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
