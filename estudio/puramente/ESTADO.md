@@ -5,7 +5,7 @@
 ## AJUSTES DA SEMANA (29/12) — as tarefas seguem esta seção ACIMA das outras instruções (abaixo só das seções PEDIDO DO DONO, que vencem)
 (Quem escreve esta seção é só a tarefa "Admin sênior — PuraMente", às terças. Outros relatórios: não substituir; anotar sugestões em ADMIN.md.)
 Situação (dados até 26/12): semana 20–26/12 = 3.493 views, 1.042 engajadas (30%), +10 inscritos, 0 compartilhamentos, contra 2.872 / 810 / +20 / 6 em 13–19/12. Mais views, menos inscritos por 1.000 engajadas (9,6 contra 24,7).
-Vale para os Shorts NOVOS (a próxima data livre é 16/01). Os já programados ficam como estão; nenhum teste novo até 12/01 (ORDEM do administrador geral).
+Vale para os Shorts NOVOS (a próxima data livre é 19/01). Os já programados ficam como estão; nenhum teste novo até 12/01 (ORDEM do administrador geral).
 1. GANCHO = SITUAÇÃO CONCRETA COM UMA COISA OU PESSOA QUE DÁ PARA VER (substitui o "verbo de domínio" de 22/12, que o dono já tinha proibido como fórmula em 24/12). A 1ª frase tem um objeto, dinheiro, pessoa ou parte do corpo e uma contradição: "Você trabalha pra pagar o que nem usa", "Ele já esqueceu. Você ainda não". A fórmula "<substantivo> manda em você" continua proibida (dono, 24/12), mesmo com substantivo concreto.
    PROIBIDO: emoção ou ideia abstrata como sujeito ("O medo já disse não por você", "Sua culpa ainda domina você", "Seu celular manda em você", "Sua pressa decide por você") e frases só com dois verbos, sem objeto ("Você reage. Depois se arrepende").
    Dado (engajadas ÷ views com 48 h): concretos 31% ("trabalha pra pagar", 4 inscritos em 587 views) e 32% ("língua", 3 inscritos); "Ele já esqueceu" fez 983 views em ~2 dias, o melhor começo da semana. Abstratos: culpa 17%, medo 18%, celular 15%, reage 19%, passado 19%, pressa 21% (0 ou 1 inscrito cada).
@@ -31,6 +31,13 @@ Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://cl
 - SEX 08/01 19:00 "A alegria do outro te incomoda | Prisões invisíveis #8" (INVEJA) — PROGRAMADO: -v0FC4SGXWE. A próxima da série é a #9, A MENTIRA (anunciada só na descrição, não no vídeo). Próxima data livre: 14/01 (reservada ao Short de controle com voz).
 EXCEÇÃO só destes três: não pedem inscrição (sem botão), terminam com "Comente: ..." grande na tela, e usam 4 cenas longas em vez de uma por frase (campo novo "cenas_em" no roteiro: a cena troca junto com a fala, sem AVISO; e "tam" e "\n" no cta, para o texto final grande). As duas regras continuam valendo para todos os outros Shorts.
 Não contam como lado do teste "Quem faz X vira Y" nem do confissão x campeões sem anotar isso. O Refine mede em 12/01 e 25/01/2027.
+
+## DATAS RESERVADAS: 16/01 (sáb 11:00), 17/01 (dom 18:00) e 18/01/2027 (seg 19:00) (ok do dono em 30/12/2026: "Sim") — NENHUMA tarefa cria outro Short nessas datas
+Três Shorts com voz (estilo dos campeões) na fórmula "situação com outra pessoa + não faça o óbvio", vista em virais estrangeiros (pesquisa e fontes: https://claude.ai/artifact/SB8uaQ5kFJbwGwiDUBxiWP). Em produção em 30/12:
+- SÁB 16/01 11:00 "Falaram mal de você. Não explique nada"
+- DOM 17/01 18:00 "Viu e não respondeu? Não insista"
+- SEG 18/01 19:00 "Gritaram com você? Baixe a voz"
+Próxima data livre: 19/01 (14/01 continua reservada ao Short de controle com voz).
 
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
