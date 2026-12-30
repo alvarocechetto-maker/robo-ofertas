@@ -2,3 +2,4 @@ arte-fontes/duelos/camera-intelbras-im3c-black.webp https://http2.mlstatic.com/D
 arte-fontes/duelos/mixer-philco-pmx1000.jpg https://cf.shopee.com.br/file/sg-11134201-82599-muwc1iu6rkshee
 arte-fontes/duelos/aparador-philips-oneblade-qp2724.jpg https://cf.shopee.com.br/file/sg-11134201-82595-mqngwf39aia37a
 arte-fontes/duelos/mouse-logitech-m170.webp https://http2.mlstatic.com/D_NQ_NP_956180-MLA99964568593_112025-O.webp
+arte-fontes/duelos/chaleira-mondial-ce06.webp https://http2.mlstatic.com/D_NQ_NP_905081-MLA99948842381_112025-O.webp
