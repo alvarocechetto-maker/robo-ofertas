@@ -1,16 +1,36 @@
 {
  "modelo": "quiz-opiniao",
- "status": "novo",
+ "status": "renderizado",
  "titulo": "O QUE VOCÊ ACHA? 🤔 14 perguntas divertidas para crianças darem sua opinião!",
  "descricao": "Aqui não tem resposta errada: quem manda é a sua opinião! São 14 perguntas sobre superpoderes, amizade, família, escola, bichos e sentimentos. Olhe as três ideias, escolha a sua e conte o porquê para quem está do seu lado.\n\nPais e professores: depois de cada escolha a Geleia deixa um tempinho para a criança falar. Se a conversa ficar boa, é só pausar o vídeo! Funciona em casa, na sala de aula e em viagem.\n\nQuiz Geleia: brincadeiras para crianças, para jogar na TV. Imagens criadas com ajuda de inteligência artificial.",
- "tags": ["perguntas para crianças", "quiz infantil", "quiz de opinião", "perguntas divertidas", "o que você prefere", "o que você acha", "perguntas para conversar em família", "roda de conversa", "educação infantil", "emoções para crianças", "brincadeira para crianças", "quiz geleia"],
+ "tags": [
+  "perguntas para crianças",
+  "quiz infantil",
+  "quiz de opinião",
+  "perguntas divertidas",
+  "o que você prefere",
+  "o que você acha",
+  "perguntas para conversar em família",
+  "roda de conversa",
+  "educação infantil",
+  "emoções para crianças",
+  "brincadeira para crianças",
+  "quiz geleia"
+ ],
  "voz": "pt-BR-FranciscaNeural",
  "ritmo": "+6%",
  "tom": "+18Hz",
  "abertura": {
-  "titulo": ["O QUE", "VOCÊ ACHA?"],
+  "titulo": [
+   "O QUE",
+   "VOCÊ ACHA?"
+  ],
   "fala": "Oi! Eu sou a Geleia! Hoje eu quero saber a sua opinião! Aqui não existe resposta errada. Escolha a sua ideia e conte o porquê!",
-  "cartas": ["op-poder-1", "op-triste-1", "op-bicho-1"]
+  "cartas": [
+   "op-poder-1",
+   "op-triste-1",
+   "op-bicho-1"
+  ]
  },
  "final": {
   "titulo": "ADOREI AS SUAS IDEIAS!",
@@ -18,47 +38,327 @@
   "fala": "Adorei as suas ideias! Agora faça uma dessas perguntas para alguém da sua família e escute a resposta. Será que vocês pensam igual? Até o próximo quiz. Tchau!"
  },
  "rodadas": [
-  {"tema": "IMAGINAÇÃO", "pergunta": ["Se você tivesse um", "superpoder, qual seria?"], "fala": "Se você tivesse um superpoder, qual seria?",
-   "cartas": [["op-poder-1", "VOAR"], ["op-poder-2", "FICAR\nINVISÍVEL"], ["op-poder-3", "FALAR COM\nOS BICHOS"]],
-   "porque": "E o que você faria primeiro com esse poder? Conte!"},
-  {"tema": "AMIZADE", "pergunta": ["Seu amigo está triste.", "O que você faria?"], "fala": "Seu amigo está triste. O que você faria?",
-   "cartas": [["op-triste-1", "DAR UM ABRAÇO"], ["op-triste-2", "CHAMAR PARA\nBRINCAR"], ["op-triste-3", "FICAR PERTO\nE ESCUTAR"]],
-   "porque": "E você, do que gosta quando está triste? Conte!"},
-  {"tema": "BICHOS", "pergunta": ["Qual bicho seria", "o melhor amigo?"], "fala": "Qual bicho seria o melhor amigo?",
-   "cartas": [["op-amigo-1", "CACHORRO"], ["op-amigo-2", "ELEFANTE"], ["op-amigo-3", "GOLFINHO"]],
-   "porque": "E que nome você daria para ele? Conte!"},
-  {"tema": "FAMÍLIA", "pergunta": ["Qual é o melhor programa", "para o domingo?"], "fala": "Qual é o melhor programa para o domingo?",
-   "cartas": [["op-domingo-1", "PIQUENIQUE"], ["op-domingo-2", "FILME COM\nPIPOCA"], ["op-domingo-3", "COZINHAR\nJUNTOS"]],
-   "porque": "E quem você chamaria para ir junto? Conte!"},
-  {"tema": "ESCOLA", "pergunta": ["Se você desse aula por", "um dia, o que faria?"], "fala": "Se você desse aula por um dia, o que faria?",
-   "cartas": [["op-escola-1", "AULA DEBAIXO\nDA ÁRVORE"], ["op-escola-2", "UM RECREIO\nBEM GRANDE"], ["op-escola-3", "AULA DE\nINVENÇÕES"]],
-   "porque": "E o que você ensinaria para a turma? Conte!"},
-  {"tema": "SENTIMENTOS", "pergunta": ["O que mais ajuda", "quando dá medo?"], "fala": "Todo mundo sente medo às vezes. O que mais ajuda?",
-   "cartas": [["op-medo-1", "UM ABRAÇO\nBEM FORTE"], ["op-medo-2", "UMA LUZINHA\nACESA"], ["op-medo-3", "RESPIRAR\nBEM FUNDO"]],
-   "porque": "Por que essa ideia ajuda? Conte!"},
-  {"tema": "IMAGINAÇÃO", "pergunta": ["Se os brinquedos acordassem", "à noite, o que fariam?"], "fala": "Se os brinquedos acordassem à noite, o que eles fariam?",
-   "cartas": [["op-brinquedo-1", "UMA FESTA"], ["op-brinquedo-2", "ARRUMAR\nO QUARTO"], ["op-brinquedo-3", "VIAJAR\nDE BARCO"]],
-   "porque": "E qual brinquedo seu acordaria primeiro? Conte!"},
-  {"tema": "AMIZADE", "pergunta": ["O que um amigo", "de verdade faz?"], "fala": "O que um amigo de verdade faz?",
-   "cartas": [["op-verdade-1", "DIVIDE\nO LANCHE"], ["op-verdade-2", "COMEMORA\nCOM VOCÊ"], ["op-verdade-3", "BRINCA JUNTO"]],
-   "porque": "E quem é assim com você? Conte!"},
-  {"tema": "FAMÍLIA", "pergunta": ["Qual ajuda em casa", "é mais divertida?"], "fala": "Qual ajuda em casa é mais divertida?",
-   "cartas": [["op-casa-1", "REGAR\nAS PLANTAS"], ["op-casa-2", "LAVAR\nA LOUÇA"], ["op-casa-3", "GUARDAR OS\nBRINQUEDOS"]],
-   "porque": "E como dá para ficar ainda mais divertido? Conte!"},
-  {"tema": "ESCOLA", "pergunta": ["O que é mais gostoso", "de aprender?"], "fala": "O que é mais gostoso de aprender?",
-   "cartas": [["op-aprender-1", "PINTAR"], ["op-aprender-2", "OS PLANETAS"], ["op-aprender-3", "TOCAR\nBATERIA"]],
-   "porque": "E o que você ainda quer aprender? Conte!"},
-  {"tema": "BICHOS", "pergunta": ["Se o cachorro falasse,", "o que ele diria?"], "fala": "Se o cachorro falasse, o que ele diria?",
-   "cartas": [["op-bicho-1", "VAMOS\nBRINCAR?"], ["op-bicho-2", "QUERO UM\nLANCHINHO!"], ["op-bicho-3", "EU AMO\nVOCÊS!"]],
-   "porque": "Agora faça a voz dele! Como seria?"},
-  {"tema": "SENTIMENTOS", "pergunta": ["Quando bate a raiva,", "o que ajuda a acalmar?"], "fala": "Quando bate a raiva, o que ajuda a acalmar?",
-   "cartas": [["op-raiva-1", "BEBER ÁGUA"], ["op-raiva-2", "DESENHAR"], ["op-raiva-3", "ABRAÇAR O\nTRAVESSEIRO"]],
-   "porque": "Por que você escolheu essa? Conte!"},
-  {"tema": "AMIZADE", "pergunta": ["Chegou gente nova na", "turma. O que você faria?"], "fala": "Chegou gente nova na turma. O que você faria?",
-   "cartas": [["op-colega-1", "DAR UM OI\nBEM ALEGRE"], ["op-colega-2", "SENTAR JUNTO"], ["op-colega-3", "MOSTRAR A\nBIBLIOTECA"]],
-   "porque": "E o que você perguntaria primeiro? Conte!"},
-  {"tema": "IMAGINAÇÃO", "pergunta": ["Se você inventasse uma", "máquina, o que ela faria?"], "fala": "Última pergunta! Se você inventasse uma máquina, o que ela faria?",
-   "cartas": [["op-maquina-1", "CHOVER DOCES"], ["op-maquina-2", "PARAR\nO TEMPO"], ["op-maquina-3", "ARRUMAR\nO QUARTO"]],
-   "porque": "E que nome a sua máquina teria? Conte!"}
+  {
+   "tema": "IMAGINAÇÃO",
+   "pergunta": [
+    "Se você tivesse um",
+    "superpoder, qual seria?"
+   ],
+   "fala": "Se você tivesse um superpoder, qual seria?",
+   "cartas": [
+    [
+     "op-poder-1",
+     "VOAR"
+    ],
+    [
+     "op-poder-2",
+     "FICAR\nINVISÍVEL"
+    ],
+    [
+     "op-poder-3",
+     "FALAR COM\nOS BICHOS"
+    ]
+   ],
+   "porque": "E o que você faria primeiro com esse poder? Conte!"
+  },
+  {
+   "tema": "AMIZADE",
+   "pergunta": [
+    "Seu amigo está triste.",
+    "O que você faria?"
+   ],
+   "fala": "Seu amigo está triste. O que você faria?",
+   "cartas": [
+    [
+     "op-triste-1",
+     "DAR UM ABRAÇO"
+    ],
+    [
+     "op-triste-2",
+     "CHAMAR PARA\nBRINCAR"
+    ],
+    [
+     "op-triste-3",
+     "FICAR PERTO\nE ESCUTAR"
+    ]
+   ],
+   "porque": "E você, do que gosta quando está triste? Conte!"
+  },
+  {
+   "tema": "BICHOS",
+   "pergunta": [
+    "Qual bicho seria",
+    "o melhor amigo?"
+   ],
+   "fala": "Qual bicho seria o melhor amigo?",
+   "cartas": [
+    [
+     "op-amigo-1",
+     "CACHORRO"
+    ],
+    [
+     "op-amigo-2",
+     "ELEFANTE"
+    ],
+    [
+     "op-amigo-3",
+     "GOLFINHO"
+    ]
+   ],
+   "porque": "E que nome você daria para ele? Conte!"
+  },
+  {
+   "tema": "FAMÍLIA",
+   "pergunta": [
+    "Qual é o melhor programa",
+    "para o domingo?"
+   ],
+   "fala": "Qual é o melhor programa para o domingo?",
+   "cartas": [
+    [
+     "op-domingo-1",
+     "PIQUENIQUE"
+    ],
+    [
+     "op-domingo-2",
+     "FILME COM\nPIPOCA"
+    ],
+    [
+     "op-domingo-3",
+     "COZINHAR\nJUNTOS"
+    ]
+   ],
+   "porque": "E quem você chamaria para ir junto? Conte!"
+  },
+  {
+   "tema": "ESCOLA",
+   "pergunta": [
+    "Se você desse aula por",
+    "um dia, o que faria?"
+   ],
+   "fala": "Se você desse aula por um dia, o que faria?",
+   "cartas": [
+    [
+     "op-escola-1",
+     "AULA DEBAIXO\nDA ÁRVORE"
+    ],
+    [
+     "op-escola-2",
+     "UM RECREIO\nBEM GRANDE"
+    ],
+    [
+     "op-escola-3",
+     "AULA DE\nINVENÇÕES"
+    ]
+   ],
+   "porque": "E o que você ensinaria para a turma? Conte!"
+  },
+  {
+   "tema": "SENTIMENTOS",
+   "pergunta": [
+    "O que mais ajuda",
+    "quando dá medo?"
+   ],
+   "fala": "Todo mundo sente medo às vezes. O que mais ajuda?",
+   "cartas": [
+    [
+     "op-medo-1",
+     "UM ABRAÇO\nBEM FORTE"
+    ],
+    [
+     "op-medo-2",
+     "UMA LUZINHA\nACESA"
+    ],
+    [
+     "op-medo-3",
+     "RESPIRAR\nBEM FUNDO"
+    ]
+   ],
+   "porque": "Por que essa ideia ajuda? Conte!"
+  },
+  {
+   "tema": "IMAGINAÇÃO",
+   "pergunta": [
+    "Se os brinquedos acordassem",
+    "à noite, o que fariam?"
+   ],
+   "fala": "Se os brinquedos acordassem à noite, o que eles fariam?",
+   "cartas": [
+    [
+     "op-brinquedo-1",
+     "UMA FESTA"
+    ],
+    [
+     "op-brinquedo-2",
+     "ARRUMAR\nO QUARTO"
+    ],
+    [
+     "op-brinquedo-3",
+     "VIAJAR\nDE BARCO"
+    ]
+   ],
+   "porque": "E qual brinquedo seu acordaria primeiro? Conte!"
+  },
+  {
+   "tema": "AMIZADE",
+   "pergunta": [
+    "O que um amigo",
+    "de verdade faz?"
+   ],
+   "fala": "O que um amigo de verdade faz?",
+   "cartas": [
+    [
+     "op-verdade-1",
+     "DIVIDE\nO LANCHE"
+    ],
+    [
+     "op-verdade-2",
+     "COMEMORA\nCOM VOCÊ"
+    ],
+    [
+     "op-verdade-3",
+     "BRINCA JUNTO"
+    ]
+   ],
+   "porque": "E quem é assim com você? Conte!"
+  },
+  {
+   "tema": "FAMÍLIA",
+   "pergunta": [
+    "Qual ajuda em casa",
+    "é mais divertida?"
+   ],
+   "fala": "Qual ajuda em casa é mais divertida?",
+   "cartas": [
+    [
+     "op-casa-1",
+     "REGAR\nAS PLANTAS"
+    ],
+    [
+     "op-casa-2",
+     "LAVAR\nA LOUÇA"
+    ],
+    [
+     "op-casa-3",
+     "GUARDAR OS\nBRINQUEDOS"
+    ]
+   ],
+   "porque": "E como dá para ficar ainda mais divertido? Conte!"
+  },
+  {
+   "tema": "ESCOLA",
+   "pergunta": [
+    "O que é mais gostoso",
+    "de aprender?"
+   ],
+   "fala": "O que é mais gostoso de aprender?",
+   "cartas": [
+    [
+     "op-aprender-1",
+     "PINTAR"
+    ],
+    [
+     "op-aprender-2",
+     "OS PLANETAS"
+    ],
+    [
+     "op-aprender-3",
+     "TOCAR\nBATERIA"
+    ]
+   ],
+   "porque": "E o que você ainda quer aprender? Conte!"
+  },
+  {
+   "tema": "BICHOS",
+   "pergunta": [
+    "Se o cachorro falasse,",
+    "o que ele diria?"
+   ],
+   "fala": "Se o cachorro falasse, o que ele diria?",
+   "cartas": [
+    [
+     "op-bicho-1",
+     "VAMOS\nBRINCAR?"
+    ],
+    [
+     "op-bicho-2",
+     "QUERO UM\nLANCHINHO!"
+    ],
+    [
+     "op-bicho-3",
+     "EU AMO\nVOCÊS!"
+    ]
+   ],
+   "porque": "Agora faça a voz dele! Como seria?"
+  },
+  {
+   "tema": "SENTIMENTOS",
+   "pergunta": [
+    "Quando bate a raiva,",
+    "o que ajuda a acalmar?"
+   ],
+   "fala": "Quando bate a raiva, o que ajuda a acalmar?",
+   "cartas": [
+    [
+     "op-raiva-1",
+     "BEBER ÁGUA"
+    ],
+    [
+     "op-raiva-2",
+     "DESENHAR"
+    ],
+    [
+     "op-raiva-3",
+     "ABRAÇAR O\nTRAVESSEIRO"
+    ]
+   ],
+   "porque": "Por que você escolheu essa? Conte!"
+  },
+  {
+   "tema": "AMIZADE",
+   "pergunta": [
+    "Chegou gente nova na",
+    "turma. O que você faria?"
+   ],
+   "fala": "Chegou gente nova na turma. O que você faria?",
+   "cartas": [
+    [
+     "op-colega-1",
+     "DAR UM OI\nBEM ALEGRE"
+    ],
+    [
+     "op-colega-2",
+     "SENTAR JUNTO"
+    ],
+    [
+     "op-colega-3",
+     "MOSTRAR A\nBIBLIOTECA"
+    ]
+   ],
+   "porque": "E o que você perguntaria primeiro? Conte!"
+  },
+  {
+   "tema": "IMAGINAÇÃO",
+   "pergunta": [
+    "Se você inventasse uma",
+    "máquina, o que ela faria?"
+   ],
+   "fala": "Última pergunta! Se você inventasse uma máquina, o que ela faria?",
+   "cartas": [
+    [
+     "op-maquina-1",
+     "CHOVER DOCES"
+    ],
+    [
+     "op-maquina-2",
+     "PARAR\nO TEMPO"
+    ],
+    [
+     "op-maquina-3",
+     "ARRUMAR\nO QUARTO"
+    ]
+   ],
+   "porque": "E que nome a sua máquina teria? Conte!"
+  }
  ]
 }
