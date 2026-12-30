@@ -64,3 +64,12 @@ Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 - Objetos em `sombras/<nome>.png`, fundo transparente. Feitos no Suno Visuals (Fast, 16:9): 3 objetos separados, contorno roxo grosso, fundo verde claro liso;
   o verde é recortado e a sombra sai do próprio desenho. Nas rodadas difíceis os 3 são da mesma família (chaves, bules, dragões).
 - Verde na tela é só para a resposta certa. `erra` faz o objeto tentar uma sombra errada antes; usar em poucas rodadas.
+
+## Quiz "O que você acha?" (pedido do dono em 29/12/2026, 23h: perguntas tipo o Refúgio de Louvor, para as crianças opinarem)
+- Formato: folha de caderno e caneta do Refúgio, em versão infantil. Pergunta escrita e falada, 3 ideias desenhadas, a caneta marca as TRÊS ("Todas valem!")
+  e a Geleia pergunta o porquê, com 5 s livres para a criança falar. Gerador `estudio/quiz_opiniao.py`, `"modelo": "quiz-opiniao"`.
+- Temas aprovados pelo dono: imaginação, amizade, família, escola, bichos e sentimentos (imaginação e amizade com mais perguntas).
+- Nenhuma opção pode ser errada, perigosa ou triste; nada de "guardar segredo". O "porque" muda em cada pergunta e nunca pede comentário.
+- 1º episódio: 14 perguntas, slug `quiz-geleia/2027-01-03-o-que-voce-acha`, para domingo 03/01/2027 10:00 (id em yt_uploads). Não repetir as perguntas.
+- Desenhos `cartas/op-*`: folha 16:9 com 6 cenas (3 x 2) no Suno Fast = 2 perguntas por 1 crédito, até 800 caracteres. Personagem fixo: raposinha laranja.
+  Pedido: "Sheet of exactly six separate scenes in a grid, 3 columns and 2 rows, equal sizes, thick pure white gaps...". Em 29/12 restavam 40 créditos de imagem.
