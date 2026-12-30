@@ -2,6 +2,9 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## ENCERRADO (29/12/2026)
+O dono encerrou o Noite Serena ("esquece o noite serena"). A rotina semanal de administração foi desligada. Nenhuma tarefa deve produzir, publicar ou administrar nada com base neste arquivo. Ele fica só como histórico.
+
 ## AJUSTES DA SEMANA (29/12) — vale ACIMA de tudo abaixo
 **O canal UCgCeBe40zCpcfkrS91FYQMw NÃO é mais o Noite Serena.** Em 29/12 (yt_channels, sync 09:17 UTC) ele se chama **Holdout Hours (@holdouthours)** e publica episódios em inglês de sobrevivência ("I Survived 1 Year of Eternal Winter Inside a Bridge Tower", DrNMor3JhQ4; "...Global Flood Inside a Wind Turbine", ZGTnOdRlj44), administrados em outra conversa do dono. Os 2 vídeos de música (7vR6C_ncuh0 e 9T-bwxf3_gA) estão PRIVADOS; a cópia xyqxXzu97ZY está não listada.
 1. NÃO produzir nem publicar música para dormir neste canal. Qualquer tarefa "Noite Serena" que rodar deve parar aqui e avisar o dono. (Publicar música relaxante em PT no meio de episódios em inglês confundiria a recomendação do canal novo.)
