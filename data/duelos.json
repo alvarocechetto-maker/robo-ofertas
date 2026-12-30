@@ -70,5 +70,23 @@
    "docs/duelos/mouse-logitech-m170-20261228_story.jpg",
    "docs/duelos/mouse-logitech-m170-20261228_feed.jpg"
   ]
+ },
+ {
+  "data": "2026-12-30",
+  "id": "chaleira-mondial-ce06-20261230",
+  "produto": "Chaleira Elétrica Mondial Pratic 1200W CE-06",
+  "shopee": 91.9,
+  "ml": 85.0,
+  "vencedor": "mercadolivre",
+  "diferenca": 6.9,
+  "links": {
+   "shopee": "https://shopee.com.br/product/898761179/18762345830",
+   "ml": "https://www.mercadolivre.com.br/p/MLB15269564?pdp_filters=item_id:MLB5731330062",
+   "afiliado_vencedor": "https://www.mercadolivre.com.br/p/MLB15269564?pdp_filters=item_id%3AMLB5731330062&matt_tool=83763357&matt_word=achadosdogarimpo&forceInApp=true"
+  },
+  "imagens": [
+   "docs/duelos/chaleira-mondial-ce06-20261230_story.jpg",
+   "docs/duelos/chaleira-mondial-ce06-20261230_feed.jpg"
+  ]
  }
 ]
