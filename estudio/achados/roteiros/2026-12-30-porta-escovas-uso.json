@@ -23,7 +23,7 @@
  },
  "frases": [
   {
-   "fala": "Porta-escovas com tampa, para a pia."
+   "fala": "Porta-escovas com tampa."
   },
   {
    "fala": "A partir de vinte e nove e noventa na Shopee.",
@@ -38,7 +38,7 @@
    "legenda": "BUSCAR PRODUTOS GRÁTIS"
   },
   {
-   "fala": "Oferta cento e onze. O link está no perfil.",
+   "fala": "Oferta cento e onze. Link no perfil.",
    "cta": true
   }
  ],
@@ -72,7 +72,7 @@
  ],
  "tons": "claro",
  "voz": "edge:pt-BR-FranciscaNeural",
- "status": "renderizado",
+ "status": "novo",
  "aviso": "cenas ilustrativas feitas com IA",
  "sincronizar": true,
  "ritmo": "+3%",
