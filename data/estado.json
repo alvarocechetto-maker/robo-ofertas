@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 117,
+  "proximo_codigo": 118,
   "ofertas": [
+    {
+      "id": "23392681148",
+      "nome": "Palmilha Ortopédica Em Gel PU Anatômica Promoção Envio Imediato",
+      "preco": 12.89,
+      "preco_original": 33.92,
+      "desconto": 62,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mp7a5ik69wqr3d",
+      "link": "https://s.shopee.com.br/gSpWSBDOQ",
+      "vendas": 47774,
+      "nota": 4.9,
+      "loja": "Luxo Real",
+      "tema": "palmilha ortopédica",
+      "codigo": 117,
+      "data": "2026-12-30T19:33:18"
+    },
     {
       "id": "58256810554",
       "nome": "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na Parede",
