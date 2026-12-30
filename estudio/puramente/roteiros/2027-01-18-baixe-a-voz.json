@@ -1,0 +1,108 @@
+{
+ "titulo": "Gritaram com você? Baixe a voz #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nGritaram com você? Baixe a voz.\nNo estoicismo, quem espera um pouco antes de responder não vira igual a quem gritou.\n\nO maior remédio para a raiva é a demora. — Sêneca, Sobre a ira 2.29 (paráfrase)\n\n\"Não respondas ao tolo segundo a sua estultícia; para que também não te faças semelhante a ele.\" — Provérbios 26:4 (Almeida Corrigida Fiel)\n\nPrática para hoje: conte até dez antes de responder.\n\n🔔 Inscreva-se no PuraMente: isso incentiva o canal a trazer mais reflexões como esta.\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "tags": [
+  "raiva",
+  "discussão",
+  "Sêneca",
+  "Provérbios 26:4",
+  "estoicismo",
+  "autocontrole",
+  "paz interior",
+  "fé",
+  "mentalidade",
+  "PuraMente"
+ ],
+ "marca": "PURAMENTE",
+ "gancho": [
+  "GRITARAM",
+  "COM VOCÊ?",
+  "BAIXE A VOZ"
+ ],
+ "cores": {
+  "vermelho": [
+   "gritaram",
+   "baixe",
+   "grita",
+   "grito",
+   "raiva",
+   "tolo"
+  ],
+  "dourado": [
+   "demora",
+   "dez",
+   "espera"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "Gritaram com você? Baixe a voz."
+  },
+  {
+   "fala": "Quem grita está esperando o seu grito."
+  },
+  {
+   "fala": "Mas Sêneca ensina: o maior remédio para a raiva é a demora.",
+   "rotulo": "— SÊNECA"
+  },
+  {
+   "fala": "A Bíblia avisa: não respondas ao tolo segundo a sua estultícia; para que também não te faças semelhante a ele.",
+   "rotulo": "PROVÉRBIOS 26:4"
+  },
+  {
+   "fala": "Por isso, hoje, conte até dez antes de responder."
+  },
+  {
+   "fala": "Quem espera não precisa se desculpar depois."
+  },
+  {
+   "fala": "Se inscreve: tem reflexão nova quase todo dia.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "INSCREVA-SE",
+  "tiktok": "SIGA O PERFIL",
+  "sub": "e incentive mais conteúdo",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
+ },
+ "clipes": [
+  {
+   "fonte": "pexels:14142806",
+   "ini": 12.5
+  },
+  {
+   "fonte": "pexels:13372728",
+   "ini": 1.5
+  },
+  {
+   "fonte": "pexels:5562657",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:6866758",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:7724736",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:32509235",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:4512203",
+   "ini": 0
+  }
+ ],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo",
+ "ritmo": "+8%",
+ "gancho_tam": 118,
+ "legenda_estilo": "frase",
+ "sincronizar": "cine"
+}
