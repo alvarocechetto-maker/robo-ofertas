@@ -1,0 +1,81 @@
+{
+ "titulo": "Porta-escovas com tampa a partir de R$29,90",
+ "descricao": "Porta-escovas e creme dental com tampa, oferta #111 do Achados do Garimpo.",
+ "legenda_tiktok": "Porta-escovas com tampa 🪥",
+ "tags": [],
+ "marca": "ACHADOS DO GARIMPO",
+ "gancho": [
+  "ESCOVAS",
+  "COM TAMPA"
+ ],
+ "cores": {
+  "vermelho": [
+   "secar",
+   "fechar"
+  ],
+  "dourado": [
+   "tampa",
+   "escovas",
+   "buscar",
+   "produtos",
+   "perfil"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "Porta-escovas com tampa, para a pia."
+  },
+  {
+   "fala": "A partir de vinte e nove e noventa na Shopee.",
+   "legenda": "A PARTIR DE R$29,90"
+  },
+  {
+   "fala": "Deixe a escova secar antes de fechar.",
+   "legenda": "SEQUE ANTES DE FECHAR"
+  },
+  {
+   "fala": "Quer outro produto? Use o Buscar Produtos do nosso site.",
+   "legenda": "BUSCAR PRODUTOS GRÁTIS"
+  },
+  {
+   "fala": "Oferta cento e onze. O link está no perfil.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "",
+  "tiktok": "LINK NO PERFIL",
+  "sub": "oferta 111 · link de afiliado"
+ },
+ "clipes": [
+  {
+   "fonte": "https://media.canva.com/v2/download/name:Porta+escovas+com+tampa+em+uso.mp4/uri:ifs%3A%2F%2FV%2FM85n33ZjFggCudHehHMw3VwZ5IXEPd_tnP8d6ys8DhM.?csig=AAAAAAAAAAAAAAAAAAAAAPixLGIOoId1tun7fWfvE0TsCpaHVzKHdYOmWvTIS6g2&exp=1798641987&signer=video-rpc&token=AAIAAVYALE04NW4zM1pqRmdnQ3VkSGVoSE13M1Z3WjVJWEVQZF90blA4ZDZ5czhEaE0uAAAAAAGiyA98_Mw2GzO95SJZO9zFzROkdSJykc519wKBwx2HWUv42z2-",
+   "ini": 0.1,
+   "fim": 2.95
+  },
+  {
+   "fonte": "https://media.canva.com/v2/download/name:Porta+escovas+com+tampa+em+uso.mp4/uri:ifs%3A%2F%2FV%2FM85n33ZjFggCudHehHMw3VwZ5IXEPd_tnP8d6ys8DhM.?csig=AAAAAAAAAAAAAAAAAAAAAPixLGIOoId1tun7fWfvE0TsCpaHVzKHdYOmWvTIS6g2&exp=1798641987&signer=video-rpc&token=AAIAAVYALE04NW4zM1pqRmdnQ3VkSGVoSE13M1Z3WjVJWEVQZF90blA4ZDZ5czhEaE0uAAAAAAGiyA98_Mw2GzO95SJZO9zFzROkdSJykc519wKBwx2HWUv42z2-",
+   "ini": 3.05,
+   "fim": 7.95
+  },
+  {
+   "fonte": "https://media.canva.com/v2/download/name:Porta+escovas+com+tampa+em+uso.mp4/uri:ifs%3A%2F%2FV%2FM85n33ZjFggCudHehHMw3VwZ5IXEPd_tnP8d6ys8DhM.?csig=AAAAAAAAAAAAAAAAAAAAAPixLGIOoId1tun7fWfvE0TsCpaHVzKHdYOmWvTIS6g2&exp=1798641987&signer=video-rpc&token=AAIAAVYALE04NW4zM1pqRmdnQ3VkSGVoSE13M1Z3WjVJWEVQZF90blA4ZDZ5czhEaE0uAAAAAAGiyA98_Mw2GzO95SJZO9zFzROkdSJykc519wKBwx2HWUv42z2-",
+   "ini": 8.05,
+   "fim": 11.95
+  },
+  {
+   "fonte": "https://media.canva.com/v2/download/name:Porta+escovas+com+tampa+em+uso.mp4/uri:ifs%3A%2F%2FV%2FM85n33ZjFggCudHehHMw3VwZ5IXEPd_tnP8d6ys8DhM.?csig=AAAAAAAAAAAAAAAAAAAAAPixLGIOoId1tun7fWfvE0TsCpaHVzKHdYOmWvTIS6g2&exp=1798641987&signer=video-rpc&token=AAIAAVYALE04NW4zM1pqRmdnQ3VkSGVoSE13M1Z3WjVJWEVQZF90blA4ZDZ5czhEaE0uAAAAAAGiyA98_Mw2GzO95SJZO9zFzROkdSJykc519wKBwx2HWUv42z2-",
+   "ini": 12.05,
+   "fim": 14.95
+  },
+  "foto:https://cf.shopee.com.br/file/br-11134207-820lh-mutzvwvmkg0242"
+ ],
+ "tons": "claro",
+ "voz": "edge:pt-BR-FranciscaNeural",
+ "status": "novo",
+ "aviso": "cenas ilustrativas feitas com IA",
+ "sincronizar": true,
+ "ritmo": "+3%",
+ "pausa": 0.25,
+ "legenda_estilo": "destaque"
+}
