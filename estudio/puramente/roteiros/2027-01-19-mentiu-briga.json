@@ -36,7 +36,7 @@
    "fala": "Você mentiu só pra evitar a briga."
   },
   {
-   "fala": "Mas a briga só mudou de lugar: foi pra dentro de você."
+   "fala": "Mas a briga mudou de lugar: foi pra dentro de você."
   },
   {
    "fala": "Por isso você deita e repassa cada palavra."
@@ -46,7 +46,7 @@
    "rotulo": "— MARCO AURÉLIO"
   },
   {
-   "fala": "E Jesus promete, em João oito, trinta e dois: conhecereis a verdade, e a verdade vos libertará.",
+   "fala": "E Jesus promete: conhecereis a verdade, e a verdade vos libertará.",
    "rotulo": "JOÃO 8:32"
   },
   {
@@ -68,7 +68,7 @@
  },
  "clipes": [
   {
-   "fonte": "pexels:5698962",
+   "fonte": "pexels:8557555",
    "ini": 0
   },
   {
@@ -80,7 +80,7 @@
    "ini": 0
   },
   {
-   "fonte": "pexels:8680229",
+   "fonte": "pexels:3335880",
    "ini": 0
   },
   {
@@ -94,7 +94,7 @@
   "busca:silhouette sunrise"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
+ "status": "novo",
  "ritmo": "+8%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
