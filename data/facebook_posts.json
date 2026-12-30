@@ -83,6 +83,27 @@
           "preco": 219.99
         }
       ]
+    },
+    {
+      "data": "2026-12-30",
+      "post_id": "1512725348585364_122115215925569328",
+      "produtos": [
+        {
+          "nome": "Cafeteira elétrica Electrolux inox 15 xícaras ECM10",
+          "url": "https://www.mercadolivre.com.br/p/MLB18927373?pdp_filters=item_id:MLB4020673619",
+          "preco": 119.0
+        },
+        {
+          "nome": "Kit 5 suportes adesivos para vassoura, rodo e mop",
+          "url": "https://shopee.com.br/product/1007375842/22397353238",
+          "preco": 13.98
+        },
+        {
+          "nome": "Mordedor para cachorro em formato de osso",
+          "url": "https://shopee.com.br/product/1372008216/22397996290",
+          "preco": 17.98
+        }
+      ]
     }
   ]
 }
