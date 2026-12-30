@@ -68,7 +68,7 @@
  },
  "clipes": [
   {
-   "fonte": "pexels:8557555",
+   "fonte": "pexels:4298602",
    "ini": 0
   },
   {
@@ -94,7 +94,7 @@
   "busca:silhouette sunrise"
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
+ "status": "novo",
  "ritmo": "+8%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
