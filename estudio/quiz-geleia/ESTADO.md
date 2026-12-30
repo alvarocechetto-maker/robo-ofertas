@@ -73,3 +73,12 @@ Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 - 1º episódio: 14 perguntas, slug `quiz-geleia/2027-01-03-o-que-voce-acha`, para domingo 03/01/2027 10:00 (id em yt_uploads). Não repetir as perguntas.
 - Desenhos `cartas/op-*`: folha 16:9 com 6 cenas (3 x 2) no Suno Fast = 2 perguntas por 1 crédito, até 800 caracteres. Personagem fixo: raposinha laranja.
   Pedido: "Sheet of exactly six separate scenes in a grid, 3 columns and 2 rows, equal sizes, thick pure white gaps...". Em 29/12 restavam 40 créditos de imagem.
+
+## Quiz "O que sumiu?" (jogo da memória, criado em 30/12/2026)
+- 3 a 6 objetos na prateleira, a cortina fecha, um some, a criança escolhe 1, 2 ou 3. Tem resposta certa. Gerador `estudio/quiz_sumiu.py`, `"modelo": "quiz-sumiu"`.
+- Não gasta crédito: usa os objetos de `sombras/`. Foi feito numa quarta no lugar do "escolha" porque os créditos de imagem do Suno estavam em 40 (o piso) e o Canva
+  só fez 1 imagem antes de entrar em espera. Para a leitura de 24/01, contar como formato com acerto, junto da sombra.
+- `mistura`: os que ficam trocam de lugar atrás da cortina (rodadas difíceis). As duas opções erradas nunca podem estar na prateleira.
+- 1º episódio: 16 rodadas, slug `quiz-geleia/2026-12-31-o-que-sumiu`, para 31/12/2026 10:00 (id em yt_uploads).
+- Enquanto os créditos não renovarem: sombra e "O que sumiu?" com combinações novas dos 60 objetos; não repetir as mesmas rodadas.
+- Capas conferidas em 30/12: L8pv0QRM3pA, dxpZ5zWlBBU e 2hFY2glSZuQ ficaram boas (quadro de rodada).
