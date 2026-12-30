@@ -51,3 +51,10 @@ Ações (2):
 Sem mudança: prompt da produção (já lê o ESTADO.md), títulos e descrições (nenhum número que justifique).
 Tendências (busca na web): nada concreto e grátis sobre Shorts 2D de humor/aventura para público geral; vidIQ não usado para não gastar créditos.
 Observar: quarta 30/12 — fechar o flash com o ep. 4; conferir se o ep. 5 tem a ponte dos 5 s e o Bigode. Domingo 03/01 — curva do ep. 5 aos 5–6 s.
+
+## 30/12/2026 (quarta) — checagem curta
+Operação: ep. 5 (0ChQ1TkXPFc, Mundo Gigante/Bigode) programado para hoje 18:00 (yt_uploads "enviado"; yt_videos "private" na leitura das 09:17, normal antes da hora). Ep. 6 (02/01) é produzido amanhã 31/12 14:23; produção rodou 28/12 sem falha e o prompt lê o ESTADO.md inteiro. Jogo no ar e idêntico ao index.html do main (sha256 48aa2d51…, conferido pelo Vercel).
+Dados (diários até 27/12): ep. 4 no dia 1: 1.207 views, 427 engajadas = 35,4% continuaram assistindo (o pior da série), 65,7% média assistida (o melhor), 1 inscrito, 0 compartilhamentos. Curva do ep. 4: de novo a maior queda depois do 1º segundo é a 1ª troca de cena (14–20% do vídeo, 1,20→1,03 = -0,17).
+TESTE DO FLASH DO CLÍMAX FECHADO: PERDEU. Dia da estreia, continuaram assistindo: ep. 3 41,8% e ep. 4 35,4% (com flash) contra ep. 1 46,7% e ep. 2 48,7% (sem). Média assistida um pouco maior com flash, mas o que manda no feed é passar do 1º segundo. Já estava fora do ep. 5; anotado em AJUSTES para não voltar.
+Ações: (1) item 1 dos AJUSTES da semana com o resultado do flash. Sem outra mudança: a "ponte dos 5 s" do ep. 5 só pode ser lida no domingo 03/01.
+Observar: domingo 03/01 — curva do ep. 5 aos 5–6 s (meta: queda de -0,10 ou menos) e inscritos do Bigode.
