@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 116,
+  "proximo_codigo": 117,
   "ofertas": [
+    {
+      "id": "58256810554",
+      "nome": "1 ou 2 Suporte Banheiro Plástico Para Adesivo Sem Furo Organizador Multiuso Na Parede",
+      "preco": 11.49,
+      "preco_original": 31.92,
+      "desconto": 64,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mlqmel3hubrb47",
+      "link": "https://s.shopee.com.br/qmACBoEFw",
+      "vendas": 8039,
+      "nota": 4.7,
+      "loja": "bo.store",
+      "tema": "suporte banheiro",
+      "codigo": 116,
+      "data": "2026-12-30T01:10:23"
+    },
     {
       "id": "16692338189",
       "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
@@ -1814,5 +1829,5 @@
       "data": "2026-11-30T23:32:41"
     }
   ],
-  "ultimo_carrossel": "2026-12-28"
+  "ultimo_carrossel": "2026-12-29"
 }
