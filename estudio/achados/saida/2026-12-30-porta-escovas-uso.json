@@ -2,7 +2,7 @@
  "titulo": "Porta-escovas com tampa a partir de R$29,90",
  "descricao": "Porta-escovas e creme dental com tampa, oferta #111 do Achados do Garimpo.",
  "tags": [],
- "duracao": 20.51,
+ "duracao": 19.75,
  "clipes": [
   "https://media.canva.com/v2/download/name:Porta+escovas+com+tampa+em+uso.mp4/uri:ifs%3A%2F%2FV%2FM85n33ZjFggCudHehHMw3VwZ5IXEPd_tnP8d6ys8DhM.",
   "foto:https://cf.shopee.com.br/file/br-11134207-820lh-mutzvwvmkg0242"
@@ -11,23 +11,23 @@
  "tempos": [
   [
    0.25,
-   3.13
+   2.65
   ],
   [
-   3.38,
-   6.74
+   2.9,
+   6.26
   ],
   [
-   6.99,
-   10.06
+   6.51,
+   9.58
   ],
   [
-   10.31,
-   14.85
+   9.83,
+   14.37
   ],
   [
-   15.1,
-   18.91
+   14.62,
+   18.15
   ]
  ],
  "palavras": [
@@ -37,167 +37,147 @@
   ],
   [
    "com",
-   1.13
+   1.15
   ],
   [
    "tampa",
-   1.33
-  ],
-  [
-   "para",
-   1.71
-  ],
-  [
-   "a",
-   1.88
-  ],
-  [
-   "pia",
-   1.94
+   1.36
   ],
   [
    "A",
-   3.48
+   3.0
   ],
   [
    "partir",
-   3.59
+   3.11
   ],
   [
    "de",
-   3.99
+   3.51
   ],
   [
    "vinte",
-   4.13
+   3.65
   ],
   [
    "e",
-   4.41
+   3.93
   ],
   [
    "nove",
-   4.45
+   3.97
   ],
   [
    "e",
-   4.78
+   4.3
   ],
   [
    "noventa",
-   4.83
+   4.35
   ],
   [
    "na",
-   5.27
+   4.79
   ],
   [
    "Shopee",
-   5.38
+   4.9
   ],
   [
    "Deixe",
-   7.09
+   6.61
   ],
   [
    "a",
-   7.44
+   6.96
   ],
   [
    "escova",
-   7.49
+   7.01
   ],
   [
    "secar",
-   7.9
+   7.42
   ],
   [
    "antes",
-   8.3
+   7.82
   ],
   [
    "de",
-   8.63
+   8.15
   ],
   [
    "fechar",
-   8.73
+   8.25
   ],
   [
    "Quer",
-   10.41
+   9.93
   ],
   [
    "outro",
-   10.62
+   10.14
   ],
   [
    "produto",
-   10.88
+   10.4
   ],
   [
    "Use",
-   11.72
+   11.24
   ],
   [
    "o",
-   12.02
+   11.54
   ],
   [
    "Buscar",
-   12.08
+   11.6
   ],
   [
    "Produtos",
-   12.48
+   12.0
   ],
   [
    "do",
-   13.04
+   12.56
   ],
   [
    "nosso",
-   13.15
+   12.67
   ],
   [
    "site",
-   13.44
+   12.96
   ],
   [
    "Oferta",
-   15.2
+   14.72
   ],
   [
    "cento",
-   15.77
+   15.29
   ],
   [
    "e",
-   16.12
+   15.64
   ],
   [
    "onze",
-   16.2
+   15.72
   ],
   [
-   "O",
-   16.82
-  ],
-  [
-   "link",
-   16.92
-  ],
-  [
-   "está",
-   17.23
+   "Link",
+   16.34
   ],
   [
    "no",
-   17.45
+   16.68
   ],
   [
    "perfil",
-   17.57
+   16.79
   ]
  ]
 }
