@@ -104,6 +104,27 @@
           "preco": 17.98
         }
       ]
+    },
+    {
+      "data": "2026-12-31",
+      "post_id": "1512725348585364_122115595629569328",
+      "produtos": [
+        {
+          "nome": "Chaleira elétrica Mondial Pratic 1200W",
+          "url": "https://www.mercadolivre.com.br/p/MLB15269564?pdp_filters=item_id:MLB5731330062",
+          "preco": 85.0
+        },
+        {
+          "nome": "Smart TV AOC 32\" Roku",
+          "url": "https://produto.mercadolivre.com.br/MLB-4595124967",
+          "preco": 966.66
+        },
+        {
+          "nome": "Kit toalhas de banho e rosto, 2 peças",
+          "url": "https://shopee.com.br/product/542974007/23799366701",
+          "preco": 36.0
+        }
+      ]
     }
   ]
 }
