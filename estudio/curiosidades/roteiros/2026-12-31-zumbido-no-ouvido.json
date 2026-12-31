@@ -2,31 +2,90 @@
  "titulo": "Esse apito no ouvido vem do seu cérebro 🔊👂 #shorts #curiosidades",
  "descricao": "Sabe aquele apito depois de um show ou de música alta? Ele não vem de fora: quem cria esse som é o seu cérebro. 👂\n\nComo acontece:\n1. Dentro do ouvido, células com um tufinho de pelos balançam com o som e mandam o sinal ao cérebro.\n2. Som alto demais danifica esses tufinhos, e chega menos sinal.\n3. A explicação mais aceita: o cérebro compensa aumentando a própria sensibilidade, como quem aumenta o volume de um microfone, e passa a perceber um chiado que nasce dentro dele.\n\nA audição pode voltar ao normal em um ou dois dias, mas nos humanos esses tufinhos não se consertam nem nascem de novo. Se o zumbido não passar, procure um médico.\n\nFontes:\nNIDCD, Institutos Nacionais de Saúde dos EUA: https://www.nidcd.nih.gov/health/how-does-noise-damage-your-hearing e https://www.nidcd.nih.gov/health/tinnitus\nUCSF EARS, Universidade da Califórnia em São Francisco, 2026: https://ears.ucsf.edu/en/understanding/tinnitus-science\n\nImagens ilustrativas.\n\n#shorts #curiosidades #corpohumano #ouvido #zumbido #vocesabia",
  "legenda_tiktok": "Esse apito no ouvido vem do seu cérebro 🔊👂 #curiosidades #fatos #vocesabia #corpohumano #zumbido",
- "tags": ["curiosidades", "zumbido no ouvido", "ouvido apitando", "música alta", "corpo humano", "você sabia", "fatos curiosos"],
+ "tags": [
+  "curiosidades",
+  "zumbido no ouvido",
+  "ouvido apitando",
+  "música alta",
+  "corpo humano",
+  "você sabia",
+  "fatos curiosos"
+ ],
  "marca": "CURIOSIDADES CURIOSAS",
- "gancho": ["ESSE APITO", "VEM DO SEU", "CÉREBRO"],
- "capa": ["ESSE APITO VEM", "DO SEU", "[CÉREBRO]"],
+ "gancho": [
+  "ESSE APITO",
+  "VEM DO SEU",
+  "CÉREBRO"
+ ],
+ "capa": [
+  "ESSE APITO VEM",
+  "DO SEU",
+  "[CÉREBRO]"
+ ],
  "cores": {
-  "vermelho": ["apito", "machucou", "estraga", "chiado", "alto"],
-  "dourado": ["cérebro", "pelinhos", "volume", "microfone", "sinal", "nasce"]
+  "vermelho": [
+   "apito",
+   "machucou",
+   "estraga",
+   "chiado",
+   "alto"
+  ],
+  "dourado": [
+   "cérebro",
+   "pelinhos",
+   "volume",
+   "microfone",
+   "sinal",
+   "nasce"
+  ]
  },
  "frases": [
-  {"fala": "Esse apito depois da música alta vem do seu cérebro."},
-  {"fala": "E é sinal de que o ouvido se machucou.", "legenda": "O OUVIDO SE MACHUCOU!"},
-  {"fala": "Um: lá dentro, células com pelinhos balançam com o som.", "legenda": "1. PELINHOS BALANÇAM"},
-  {"fala": "Dois: som alto demais estraga esses pelinhos, e chega menos sinal.", "legenda": "2. SOM ALTO ESTRAGA"},
-  {"fala": "Três: a explicação mais aceita é que o cérebro aumenta o volume e ouve um chiado de dentro.", "legenda": "3. O CÉREBRO AUMENTA O VOLUME"},
-  {"fala": "O apito pode sumir em um ou dois dias, mas pelinho estragado não nasce de novo."},
-  {"fala": "Todo dia às 18h tem um fato desses. Se inscreve.", "cta": true}
+  {
+   "fala": "Esse apito depois da música alta vem do seu cérebro."
+  },
+  {
+   "fala": "E é sinal de que o ouvido se machucou.",
+   "legenda": "O OUVIDO SE MACHUCOU!"
+  },
+  {
+   "fala": "Um: lá dentro, células com pelinhos balançam com o som.",
+   "legenda": "1. PELINHOS BALANÇAM"
+  },
+  {
+   "fala": "Dois: som alto demais estraga esses pelinhos, e chega menos sinal.",
+   "legenda": "2. SOM ALTO ESTRAGA"
+  },
+  {
+   "fala": "Três: a explicação mais aceita é que o cérebro aumenta o volume e ouve um chiado de dentro.",
+   "legenda": "3. O CÉREBRO AUMENTA O VOLUME"
+  },
+  {
+   "fala": "O apito pode sumir em um ou dois dias, mas pelinho estragado não nasce de novo."
+  },
+  {
+   "fala": "Todo dia às 18h tem um fato desses. Se inscreve.",
+   "cta": true
+  }
  ],
  "cta": {
   "youtube": "SE INSCREVE",
   "tiktok": "SEGUE O PERFIL",
   "sub": "todo dia um fato desses",
-  "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
  },
  "sincronizar": "sim",
- "clipes": ["mixkit:12899", "mixkit:48510", "mixkit:33138", "mixkit:14084", "mixkit:5839", "mixkit:43390", "mixkit:12899"],
+ "clipes": [
+  "mixkit:12899",
+  "mixkit:48510",
+  "mixkit:33138",
+  "mixkit:14084",
+  "mixkit:5839",
+  "mixkit:43390",
+  "mixkit:12899"
+ ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
