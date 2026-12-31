@@ -29,6 +29,9 @@ O dono escolheu "Os mais recentes" (31/12). A conexão é só no Buffer (canal 6
 31/12 19h 2026-12-30-domina-2027-claro · 01/01 19h 2026-12-30-pedido-desculpa · 02/01 11h 2027-01-02-deus-perdoou-claro · 03/01 18h 2027-01-07-ainda-repete-claro · 04/01 19h 2027-01-16-falaram-mal · 05/01 19h 2027-01-17-viu-nao-respondeu · 06/01 19h 2027-01-18-baixe-a-voz (todos os _tiktok.mp4, final SIGA O PERFIL).
 Fora: série Prisões invisíveis (só YouTube) e os Shorts com final "Comente" ou "Manda pra alguém" (não pedem para seguir).
 
+## SÓ TIKTOK: arquivos "AAAA-MM-DD-tiktok-*" (ok do dono em 31/12/2026: "Sim") — NENHUMA tarefa envia estes vídeos ao YouTube nem os reenvia ao TikTok
+Semana de 07 a 13/01 no TikTok, pelo Buffer: Shorts do canal com a fala e a tela final trocadas para "Siga o perfil". As datas do YouTube não mudam e continuam livres/ocupadas como antes.
+
 ## DATAS RESERVADAS: 31/12, 06/01 e 08/01 às 19:00 (ok do dono em 27/12/2026, 17h54) — NENHUMA tarefa cria outro Short nessas datas
 Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://claude.ai/artifact/YN5uUoUisQFNRzS8VuDM3Y):
 - QUI 31/12 19:00 "Você manda em tudo, menos em você" — PROGRAMADO: FutU-N1J_gI
