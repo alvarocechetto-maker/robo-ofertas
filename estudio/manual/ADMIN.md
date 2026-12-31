@@ -162,3 +162,7 @@ Para desfazer: apagar a seção do teste no ESTADO.md e voltar os tipos dos pare
 Nenhum vídeo publicado editado nesta rodada (sem texto atual em mãos para antes/depois seguro).
 
 **Conferir em 01/01 (sexta):** vaso (31/12) nas primeiras horas; mofo (30/12) e DNS (29/12); produzir o par 2 (nº 3 A e nº 4 B, 02/01 e 03/01 às 12:00; ar-condicionado pingando só sem abrir a parte elétrica, senão a reserva).
+
+## 31/12/2026 — Short extra de celular (aprovado pelo dono às 14h50, thread do Refine)
+"Como tirar anúncios do celular que aparecem do nada" (xLwnsF2lO6k), programado para 04/01/2027 19:00. Assunto ainda sem vídeo no canal: a permissão de sobrepor a outros apps (vírus = desinstalar; nº 4 = site no Chrome; nº 6 = DNS). Passos conferidos em Malwarebytes (jul/2026) e Xataka Brasil. Fora dos testes do pedido e só casa.
+Para desfazer: antes de 04/01 19:00, deixar o vídeo privado no Studio e tirar o agendamento.
