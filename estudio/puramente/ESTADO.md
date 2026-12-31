@@ -31,6 +31,8 @@ Fora: série Prisões invisíveis (só YouTube) e os Shorts com final "Comente" 
 
 ## SÓ TIKTOK: arquivos "AAAA-MM-DD-tiktok-*" (ok do dono em 31/12/2026: "Sim") — NENHUMA tarefa envia estes vídeos ao YouTube nem os reenvia ao TikTok
 Semana de 07 a 13/01 no TikTok, pelo Buffer: Shorts do canal com a fala e a tela final trocadas para "Siga o perfil". As datas do YouTube não mudam e continuam livres/ocupadas como antes.
+PROGRAMADOS no Buffer (31/12): 07/01 19h manda-em-tudo · 08/01 19h antes-de-orar · 09/01 11h dinheiro.
+RENDERIZADOS, AINDA NÃO PROGRAMADOS (limite de 10 na fila do plano grátis): 10/01 18h folga-cabeca · 11/01 19h escravo-relogio · 12/01 19h ofensa-porta · 13/01 19h refem-raiva. Legendas e IDs em tiktok_pendentes.md; a conversa do TikTok programa até 03/01, conforme abrir vaga. Narração não escutada.
 
 ## DATAS RESERVADAS: 31/12, 06/01 e 08/01 às 19:00 (ok do dono em 27/12/2026, 17h54) — NENHUMA tarefa cria outro Short nessas datas
 Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://claude.ai/artifact/YN5uUoUisQFNRzS8VuDM3Y):
