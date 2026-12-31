@@ -24,6 +24,9 @@ Por quê: o feed entregou 613 a 1.188 views aos vídeos de 17 a 21/12 e no máxi
 - **Leitura:** views dos 3 primeiros dias, no Refine. Valeu se 5 dos 8 passarem de 384 (o melhor dos sete de 22 a 28/12). Senão, o tema provavelmente não era a causa. Comparar também 12:00 com 19:00, sabendo que são só 4 de cada.
 - Depois do nº 8 voltam os tipos da tabela e o horário das 19:00, até o dono decidir.
 
+## SHORT EXTRA DE CELULAR EM 04/01/2027, 19:00 (aprovado pelo dono em 31/12/2026, 14h50)
+"Como tirar anúncios do celular que aparecem do nada" (manual/roteiros/2027-01-04-anuncio-do-nada). Exceção única à regra "nada de celular": fica FORA dos 8 de casa e FORA dos 16 do pedido; não entra na tabela nem muda a ordem A/B. Feito e enviado pela thread do Refine: a rodada do admin NÃO deve refazê-lo, nem pôr outro vídeo em 04/01. Os nº 3 e 4 seguem em 02 e 03/01 às 12:00 e os nº 5 e 6 a partir de 06/01.
+
 ## TESTE DO PEDIDO NA ÚLTIMA FALA (aprovado pelo dono em 27/12/2026, 18h13) — vale acima de tudo sobre a última fala e o momento do pedido
 Vale para os próximos 16 vídeos NOVOS (a partir de 31/12). Não refazer os já programados (27 a 30/12). É teste, não conclusão.
 Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engajadas do que terminar pedindo para salvar ou mandar para alguém?
