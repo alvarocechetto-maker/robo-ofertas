@@ -24,6 +24,11 @@ Antigos: os 9 estão PRIVADOS, com data 31/12/2030 e título [SUBSTITUÍDO] (29/
 Os 3 do teste de abertura que ainda não saíram (01, 03 e 09/01) mudaram também no roteiro e na legenda: a medição de 12/01 deixa de isolar só a abertura.
 ROTEIRO, regra nova para todo Short com voz: cada frase leva à seguinte (então, mas, por isso); dizer quem fala antes da citação ("Epicteto explica:", "A Bíblia avisa:"); uma citação de filósofo e uma da Bíblia, sem três seguidas; não cortar o versículo antes da conclusão; terminar com a prática que nasce do argumento. Teste: ler só as falas em voz alta; se uma frase puder sair do lugar sem ninguém notar, refazer.
 
+## TIKTOK @puramenteee — CONECTADO AO BUFFER (31/12/2026); 7 Shorts programados até 06/01
+O dono escolheu "Os mais recentes" (31/12). A conexão é só no Buffer (canal 6b35d1f3ff36e1dda250f342, conta "My organization"); vidIQ e Windsor continuam sem o TikTok. NENHUMA tarefa reenvia estes vídeos ao TikTok, por nenhum caminho. O YouTube não mudou.
+31/12 19h 2026-12-30-domina-2027-claro · 01/01 19h 2026-12-30-pedido-desculpa · 02/01 11h 2027-01-02-deus-perdoou-claro · 03/01 18h 2027-01-07-ainda-repete-claro · 04/01 19h 2027-01-16-falaram-mal · 05/01 19h 2027-01-17-viu-nao-respondeu · 06/01 19h 2027-01-18-baixe-a-voz (todos os _tiktok.mp4, final SIGA O PERFIL).
+Fora: série Prisões invisíveis (só YouTube) e os Shorts com final "Comente" ou "Manda pra alguém" (não pedem para seguir).
+
 ## DATAS RESERVADAS: 31/12, 06/01 e 08/01 às 19:00 (ok do dono em 27/12/2026, 17h54) — NENHUMA tarefa cria outro Short nessas datas
 Três Shorts na receita dos campeões, com final "Comente" (roteiros: https://claude.ai/artifact/YN5uUoUisQFNRzS8VuDM3Y):
 - QUI 31/12 19:00 "Você manda em tudo, menos em você" — PROGRAMADO: FutU-N1J_gI
