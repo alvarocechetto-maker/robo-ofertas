@@ -267,3 +267,8 @@
 - LEITURA FRANCA: o grupo cresce (+19 em 3 dias) e é o que dá clique; o buscador segue sem tráfego (12 visitas/semana, 0 cliques). O Mercado Livre ocupa ~58% das mensagens e não registrou clique na semana: ou o Afiliou não conta clique de link ML, ou ninguém clica. Vale testar mais Shopee na mistura (decisão do dono, a regra atual é "maior desconto").
 - PRÓXIMO: conferir se a rodada manual do buscador terminou bem; medir em 10/01 entradas no 304721 e decidir sobre o Impulso AllGrupos; ver se a cena "busca" dos Reels traz visitas.
 - DECISÃO DO DONO (31/12, resposta à revisão): manter a mistura de ofertas como está (só os maiores descontos, sem favorecer a Shopee). Não propor de novo esse teste nas próximas revisões, a menos que os números mudem muito.
+
+## 31/12/2026: buscador com produtos premium
+- Pedido do Alvaro: "Perfume armano si" não achava nada. Lista nova docs/buscar/produtos_premium.json (bot/premium.py; marcas, preço mínimo e exclusões em MARCAS e FORA), só Mercado Livre e Amazon. A Shopee ficou de fora por causa de imitações.
+- Atualização: PARTE C da tarefa "Achados: Mercado Livre e Amazon no buscador (nuvem)", 5h07 e 15h07.
+- A busca aceita pequenos erros de digitação e, sem resultado, mostra botões para a busca do Mercado Livre e da Amazon com a identificação de afiliado. Cliques em achados_eventos com loja ml_busca e amz_busca. Comissão por link de página de busca NÃO confirmada: conferir nos painéis das lojas.

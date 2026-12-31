@@ -16,7 +16,7 @@ Deno.serve(async (req) => {
   if (!C.cron_token || req.headers.get("x-cron-token") !== C.cron_token) return new Response("nao autorizado", { status: 401 });
   webpush.setVapidDetails("mailto:alvarocechetto@gmail.com", C.vapid_public, C.vapid_private);
 
-  const listas = await Promise.all(["produtos.json", "produtos_amz.json", "produtos_ml.json"].map(f =>
+  const listas = await Promise.all(["produtos.json", "produtos_amz.json", "produtos_ml.json", "produtos_premium.json"].map(f =>
     fetch(SITE + f).then(r => r.ok ? r.json() : { itens: [] }).catch(() => ({ itens: [] }))));
   const itens = listas.flatMap((l: any) => l.itens || []).map((x: any) => ({ ...x, _n: " " + norm(x.n) + " " }));
 
