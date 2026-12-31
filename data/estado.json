@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 119,
+  "proximo_codigo": 120,
   "ofertas": [
+    {
+      "id": "23794938691",
+      "nome": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
+      "preco": 15.99,
+      "preco_original": 19.99,
+      "desconto": 20,
+      "imagem": "https://cf.shopee.com.br/file/sg-11134201-820on-mnekgkzm0ow47b",
+      "link": "https://s.shopee.com.br/5AvG5bAyZg",
+      "vendas": 17807,
+      "nota": 4.8,
+      "loja": "Vencedora ",
+      "tema": "mini mop",
+      "codigo": 119,
+      "data": "2026-12-31T19:52:07"
+    },
     {
       "id": "58216407854",
       "nome": "X55 Fones De Ouvido TWS Sleep Sem Fio Bluetooth Display Led HIFI Som Estéreo Fone À Prova D'água Com Cancelame-tc",
