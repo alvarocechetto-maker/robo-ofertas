@@ -84,9 +84,3 @@ pexels:34724251
 pexels:35266543
 pexels:8856782
 pexels:34385404
-mixkit:12899
-mixkit:48510
-mixkit:33138
-mixkit:14084
-mixkit:5839
-mixkit:43390
