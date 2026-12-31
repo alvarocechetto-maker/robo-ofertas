@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 118,
+  "proximo_codigo": 119,
   "ofertas": [
+    {
+      "id": "58216407854",
+      "nome": "X55 Fones De Ouvido TWS Sleep Sem Fio Bluetooth Display Led HIFI Som Estéreo Fone À Prova D'água Com Cancelame-tc",
+      "preco": 24.88,
+      "preco_original": 59.24,
+      "desconto": 58,
+      "imagem": "https://cf.shopee.com.br/file/br-11134201-820m8-ms0qu8ij25mu97",
+      "link": "https://s.shopee.com.br/115gdMn268",
+      "vendas": 8438,
+      "nota": 4.7,
+      "loja": "WDJ TECH LTDA",
+      "tema": "fone bluetooth",
+      "codigo": 118,
+      "data": "2026-12-31T06:18:04"
+    },
     {
       "id": "23392681148",
       "nome": "Palmilha Ortopédica Em Gel PU Anatômica Promoção Envio Imediato",
