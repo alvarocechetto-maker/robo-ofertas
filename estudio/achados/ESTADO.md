@@ -266,3 +266,4 @@
 - Termos: só "tênis" teve 2+ buscas e já tem página; creatina e whey-protein já têm página. Nada a mudar em TEMAS.
 - LEITURA FRANCA: o grupo cresce (+19 em 3 dias) e é o que dá clique; o buscador segue sem tráfego (12 visitas/semana, 0 cliques). O Mercado Livre ocupa ~58% das mensagens e não registrou clique na semana: ou o Afiliou não conta clique de link ML, ou ninguém clica. Vale testar mais Shopee na mistura (decisão do dono, a regra atual é "maior desconto").
 - PRÓXIMO: conferir se a rodada manual do buscador terminou bem; medir em 10/01 entradas no 304721 e decidir sobre o Impulso AllGrupos; ver se a cena "busca" dos Reels traz visitas.
+- DECISÃO DO DONO (31/12, resposta à revisão): manter a mistura de ofertas como está (só os maiores descontos, sem favorecer a Shopee). Não propor de novo esse teste nas próximas revisões, a menos que os números mudem muito.
