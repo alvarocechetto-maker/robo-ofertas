@@ -254,3 +254,15 @@
 - A chamada final para o grupo continua. Reels ficam uns 5 s mais longos: comparar o tempo assistido antes e depois.
 - Endereço curto /busca/ (mostrado no Instagram) abre o buscador com fonte=video_instagram; no Facebook o link é /buscar/?fonte=facebook. Ler em achados_eventos, tipo='visita', coluna fonte. Base: 0 visitas de 26 a 28/12 (até 10h).
 - Trocar os exemplos de busca: EXEMPLOS em bot/reel.py (termos do catálogo).
+
+## 31/12/2026 — revisão do gestor
+(comparação com a revisão de 28/12)
+- Buscador (Supabase, 7 dias): 12 visitas (igual; direto 4, whatsapp 3, app 2, convite 1, video_instagram 1, facebook 1), 6 buscas (tênis 2, creatina, whey, celular, abridor), 0 cliques em loja, 0 instalações, 0 alertas (nenhum alerta criado desde o início), 0 pedidos. Desde o início: 44 visitas, 22 buscas, 2 cliques. A cena "busca" nos Reels (29/12) trouxe só 1 visita (video_instagram) e 1 (facebook) até agora.
+- /grupo/ (aberturas): 93 em 7 dias (era 129). 28/12 20, 29/12 14, 30/12 13. Origem: direto 27, threads 18, facebook 17, meta 8, facebook_post 7, puramente 7.
+- Grupo 304721 (24–31/12): 53 membros (era 34), +29 / −4 (churn 16,7%). Entradas voltaram: 28/12 +7, 29/12 +7, 30/12 +8 (saíram 3 em 30/12). Link de entrada (conjunto 63) ativo, 332 cliques no total; conjunto 96 com link desativado. Só o 304721 recebe envios.
+- Ofertas no 304721: 57–59 por dia (24–30/12); hoje 11 enviadas + 49 na fila = 60; amanhã já 23. Fila abastecida, não completei. Falhas: 4 em 30/12, todas cupom VESTIDOSMELI vencido em ofertas antigas do ML; nenhuma oferta com esse cupom na fila agora.
+- Cliques nas ofertas: 4 em 426 mensagens = 0,94 por 100 (era 0,67). Todos na Shopee (4 cliques em 96); Mercado Livre 0 em 248; Amazon 0 em 71.
+- Workflow buscador.yml: rodadas até 30/12 18h com sucesso, mas a das 7h40 UTC de 31/12 não disparou (atraso do GitHub). Disparei manualmente (workflow_dispatch). Catálogo: Shopee 6.936, ML 1.442, Amazon 826.
+- Termos: só "tênis" teve 2+ buscas e já tem página; creatina e whey-protein já têm página. Nada a mudar em TEMAS.
+- LEITURA FRANCA: o grupo cresce (+19 em 3 dias) e é o que dá clique; o buscador segue sem tráfego (12 visitas/semana, 0 cliques). O Mercado Livre ocupa ~58% das mensagens e não registrou clique na semana: ou o Afiliou não conta clique de link ML, ou ninguém clica. Vale testar mais Shopee na mistura (decisão do dono, a regra atual é "maior desconto").
+- PRÓXIMO: conferir se a rodada manual do buscador terminou bem; medir em 10/01 entradas no 304721 e decidir sobre o Impulso AllGrupos; ver se a cena "busca" dos Reels traz visitas.
