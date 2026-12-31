@@ -114,6 +114,13 @@ O histórico de roteiros e os scripts de produção ainda estão no computador d
    Se falhar em um item, refazer antes de programar.
 10. FINAL DO VÍDEO (dono em 18/12). a) A fala NUNCA diz "fatos que ninguém te contou" (é o nome do perfil do TikTok, não deste canal); se citar o canal, dizer "Curiosidades Curiosas". Como o mesmo áudio vai para o YouTube e o TikTok, o mais seguro é a fala final não citar nome de canal. b) Todo roteiro leva o botão de inscrição animado no final: no campo "cta", "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"} (aparece, leva um toque e vira "INSCRITO"/"SEGUINDO"). Conferir nos quadros finais antes de programar.
 
+11. ANTECIPAR A MELHORIA (dono em 31/12/2026: "quero que você se antecipe nessas ideias, fazendo sempre que os vídeos fiquem cada vez melhores"). Antes de programar, assistir à folha de quadros como espectador e corrigir por conta própria o ponto mais fraco, sem esperar o dono pedir.
+   a) MOSTRAR O QUE A FALA DIZ: se a fala cita algo que a câmera não mostra (dentro do corpo, célula, mecanismo, escala, cidade sem clipe livre), DESENHAR em animação. Clipe genérico (plateia, computador, laboratório) não serve de explicação.
+   b) O desenho entra no trecho dos segundos 6 a 12, em close e em movimento, com causa e efeito visível (funciona -> estraga -> consequência).
+   c) Elementos fora da faixa da legenda (y 830 a 1090) e da marca (y 120 a 180). Conferir nos quadros.
+   d) Desenho fiel à fonte; se for simplificado, não afirmar mais do que a fonte diz.
+   Modelo: extras/pelinhos.html (animação em canvas, sincronizada com "tempos" e "palavras" do JSON de saida/), extras/pelinhos_anima.py (gera os quadros no Chromium) e extras/pelinhos_monta.py (troca só o trecho e refaz a legenda).
+
 ### Fila de temas
 | Tema | Situação | Fonte |
 |---|---|---|
