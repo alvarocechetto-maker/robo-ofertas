@@ -1,19 +1,6 @@
 # TikTok @puramenteee: vídeos prontos esperando vaga no Buffer
 
-O plano grátis aceita 10 posts programados. Estes 4 já estão enviados ao Buffer como arquivo (asset), mas ainda NÃO programados. Conferir list_posts antes, para não duplicar. Canal 6b35d1f3ff36e1dda250f342, schedulingType automatic, thumbnailOffset 800.
-
-## 2027-01-10 18:00 -03:00 · asset 6b35db50e91b07b2f6310d54 · 2027-01-10-tiktok-folga-cabeca
-Você tirou folga. Sua cabeça, não.
-
-A mente que descansa volta mais forte. Sêneca, Sobre a tranquilidade da alma 17 (paráfrase)
-
-"Vinde vós, aqui à parte, a um lugar deserto, e repousai um pouco." Marcos 6:31
-
-Prática para hoje: pare dez minutos, sem tela. Só você e Deus.
-
-Siga o perfil para mais reflexões.
-
-#estoicismo #descanso #fe #mentalidade #puramente
+O plano grátis aceita 10 posts programados. Estes 3 já estão enviados ao Buffer como arquivo (asset), mas ainda NÃO programados. Conferir list_posts antes, para não duplicar. Canal 6b35d1f3ff36e1dda250f342, schedulingType automatic, thumbnailOffset 800.
 
 ## 2027-01-11 19:00 -03:00 · asset 6b35db52d4a4df948b057226 · 2027-01-11-tiktok-escravo-relogio
 Quem vive com pressa vira escravo do relógio.
