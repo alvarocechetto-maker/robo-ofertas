@@ -1,0 +1,81 @@
+{
+ "titulo": "Esse peixe faz cocô que vira areia de praia 🐟🏖️ #shorts #curiosidades",
+ "descricao": "Sabe aquela areia branquinha de praia tropical? Parte dela saiu de dentro de um peixe. 🐟\n\nO peixe-papagaio raspa algas de pedras e corais com um bico feito de dentes. Outros dentes, na garganta, moem o que veio junto, e o resto sai como areia branca. Segundo a NOAA, um peixe-papagaio grande (o cabeçudo, Bolbometopon muricatum) pode produzir centenas de libras de areia por ano, ou seja, mais de 90 kg.\n\nNo Caribe e no Havaí, a estimativa é que até 70% da areia das praias tenha passado pela barriga desses peixes (Museu de História Natural de Londres). Não vale para toda praia: muitas têm areia de rocha.\n\nFontes:\nNOAA: https://oceanservice.noaa.gov/facts/sand.html\nNatural History Museum, Londres: https://www.nhm.ac.uk/discover/parrotfish-and-sand.html\n\nImagens ilustrativas.\n\n#shorts #curiosidades #peixe #praia #vocesabia",
+ "legenda_tiktok": "Esse peixe faz cocô que vira areia de praia 🐟🏖️ Segue o perfil pra ver mais. #curiosidades #fatos #vocesabia #praia",
+ "tags": [
+  "curiosidades",
+  "peixe papagaio",
+  "areia da praia",
+  "praia",
+  "peixe",
+  "animais",
+  "você sabia",
+  "fatos curiosos"
+ ],
+ "gancho": [
+  "O COCÔ DELE",
+  "VIRA AREIA",
+  "DE PRAIA"
+ ],
+ "capa": [
+  "O COCÔ DELE É",
+  "[AREIA DE PRAIA]"
+ ],
+ "cores": {
+  "vermelho": [
+   "cocô",
+   "morde",
+   "bico",
+   "moem",
+   "dentes"
+  ],
+  "dourado": [
+   "areia",
+   "praia",
+   "branca",
+   "pedra",
+   "coral"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "Esse peixe faz cocô que vira areia de praia."
+  },
+  {
+   "fala": "Ele morde pedra e coral com esse bico.",
+   "legenda": "ELE MORDE PEDRA!"
+  },
+  {
+   "fala": "Na garganta, mais dentes moem tudo em grãozinhos."
+  },
+  {
+   "fala": "E sai areia branca: mais de noventa quilos por ano, num peixe grande.",
+   "legenda": "MAIS DE 90 KG POR ANO"
+  },
+  {
+   "fala": "No Caribe e no Havaí, até setenta por cento da areia das praias pode ter saído deles.",
+   "legenda": "ATÉ 70% DA AREIA"
+  },
+  {
+   "fala": "Todo dia às 18h tem um fato desses. Se inscreve.",
+   "cta": true
+  }
+ ],
+ "clipes": [
+  "pexels:10604884"
+ ],
+ "marca": "CURIOSIDADES CURIOSAS",
+ "cta": {
+  "youtube": "SE INSCREVE",
+  "tiktok": "SEGUE O PERFIL",
+  "sub": "todo dia um fato desses",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
+ },
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo",
+ "ritmo": "+7%",
+ "pausa": 0.3
+}

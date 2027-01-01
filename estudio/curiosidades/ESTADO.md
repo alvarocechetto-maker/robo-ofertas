@@ -11,6 +11,11 @@
 - VERSÃO 2 (dono, 29/12: "Deixe as mensagens do vídeo mais claros quanto ao tema"): faixa fixa com o tema, primeira fala direta, placar com a meta. As versões 1 (M2anI4v6F3g, wXXT0WxxAjI, R4NDk072_fU) ficaram privadas e sem data: NÃO publicar.
 - Fontes do desenho, falas e som: estudio/e-se/curio/. Pesquisa e roteiros: feitos no projeto do Refine.
 
+## TESTE "CONTINUAÇÃO DOS CAMPEÕES" (dono em 31/12/2026, aprovado no projeto do Refine)
+- Dois Shorts que continuam os que mais deram inscritos (tubarão de 400 anos e cocô em cubo). DIAS RESERVADOS, 18:00: 06/01/2027 (molusco de 507 anos que morreu no congelador) e 08/01/2027 (peixe cujo cocô vira areia de praia). NESSES DIAS NÃO PRODUZIR OUTRO SHORT nem repetir esses dois fatos.
+- Passa se os dois somarem 13 inscritos ou mais em 5 dias. Leitura em 16/01/2027, pelo projeto do Refine.
+- Produção em andamento na conversa do Refine: o arquivo que o workflow gera é só a narração; o vídeo final entra por cima. NÃO PUBLICAR o que estiver em saida/ antes de haver link aqui.
+
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Automático no YouTube, inclusive no quiz (render_short.py e escolha.py). TikTok continua com SEGUIR.
