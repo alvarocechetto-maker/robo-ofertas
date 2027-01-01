@@ -1,0 +1,16 @@
+duracao 53.34
+0.0 Verdade ou mentira sobre Jesus?
+2.4 A Bíblia diz que Jesus nasceu em 25 de dezembro.
+6.0 Mentira, ela não diz o dia.
+10.9 Jesus dormiu no meio de uma tempestade.
+13.7 Verdade, dentro do barco.
+18.5 Lázaro estava morto havia três dias.
+21.1 Mentira, eram quatro dias.
+26.2 Pedro também andou sobre as águas.
+28.6 Verdade, depois ele teve medo.
+33.7 Jesus lavou os pés dos discípulos.
+36.3 Verdade.
+40.9 Jesus foi crucificado sozinho.
+45.5 Mentira, havia um de cada lado.
+48.4 Quantas você acertou?
+49.8 Se inscreve agora, amanhã tem os reis da Bíblia.
