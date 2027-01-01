@@ -88,5 +88,23 @@
    "docs/duelos/chaleira-mondial-ce06-20261230_story.jpg",
    "docs/duelos/chaleira-mondial-ce06-20261230_feed.jpg"
   ]
+ },
+ {
+  "data": "2027-01-01",
+  "id": "ventilador-mondial-nvt40-20270101",
+  "produto": "Ventilador de Mesa Mondial Turbo 40cm NVT-40-8P-B",
+  "shopee": 161.91,
+  "ml": 189.9,
+  "vencedor": "shopee",
+  "diferenca": 27.99,
+  "links": {
+   "shopee": "https://shopee.com.br/product/1050213612/23298215816",
+   "ml": "https://produto.mercadolivre.com.br/MLB-7521068430",
+   "afiliado_vencedor": "https://afiliou.pro/produto/8JcXJ8bgw0"
+  },
+  "imagens": [
+   "docs/duelos/ventilador-mondial-nvt40-20270101_story.jpg",
+   "docs/duelos/ventilador-mondial-nvt40-20270101_feed.jpg"
+  ]
  }
 ]

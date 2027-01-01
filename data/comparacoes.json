@@ -157,6 +157,27 @@
         "busca": "PAF11B",
         "nome_produto": "PAF11B"
       }
+    },
+    {
+      "id": "ferro-vapor-philco-pfv70",
+      "segmento": "casa",
+      "titulo": [
+        "Ferro a Vapor Philco",
+        "320ml PFV70"
+      ],
+      "nota": "Mesmo modelo: Ferro a Vapor Philco 320ml PFV70",
+      "hashtags": "#ferrodepassar #philco #casa #utilidadesdomesticas #shopee #ofertas #achadosdogarimpo #promocao",
+      "shopee": {
+        "shop_id": 1083800536,
+        "item_id": 23094942121
+      },
+      "loja": {
+        "nome": "Site oficial",
+        "dominio": "philco.com.br",
+        "base": "https://www.philco.com.br",
+        "busca": "PFV70",
+        "nome_produto": "PFV70"
+      }
     }
   ],
   "historico": [
@@ -199,6 +220,10 @@
     {
       "data": "2026-12-25",
       "acao": "Busca de candidatos novos (sexta): nenhum acrescentado. Conferidos nos sites oficiais: aspirador Britânia BAS1200C (site R$ 189,90; Shopee R$ 219,90), ventilador Philco PVT402 (R$ 149,90 nos dois), ventilador Britânia BVT301 (R$ 149,90 nos dois), aspirador Philco PAS1450C (site R$ 149,90; diferença abaixo de R$ 15), robô Philco PASE10 (site R$ 379,90; Shopee R$ 375,90). Ferro Britânia BFS30: página do site não abriu."
+    },
+    {
+      "data": "2027-01-01",
+      "acao": "Busca de candidatos novos (sexta): acrescentado ferro-vapor-philco-pfv70 (site R$ 199,90 na lista de ferros; Shopee R$ 132,89 Casas Bahia Oficial). Conferidos sem acréscimo: ferro Philco PFV40 (site R$ 149,90; Shopee confiável só perto disso), climatizador Philco PCL06A (não achado na Shopee)."
     }
   ]
 }
