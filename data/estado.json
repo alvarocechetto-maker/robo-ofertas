@@ -14,7 +14,8 @@
       "loja": "Nosso Lar Enxovais",
       "tema": "jogo de lençol",
       "codigo": 120,
-      "data": "2027-01-01T06:52:34"
+      "data": "2027-01-01T06:52:34",
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23794938691",
@@ -30,7 +31,7 @@
       "tema": "mini mop",
       "codigo": 119,
       "data": "2026-12-31T19:52:07",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58216407854",
@@ -46,7 +47,7 @@
       "tema": "fone bluetooth",
       "codigo": 118,
       "data": "2026-12-31T06:18:04",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23392681148",
@@ -62,7 +63,8 @@
       "tema": "palmilha ortopédica",
       "codigo": 117,
       "data": "2026-12-30T19:33:18",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T02:12:11",
+      "fora": "indisponivel"
     },
     {
       "id": "58256810554",
@@ -78,23 +80,23 @@
       "tema": "suporte banheiro",
       "codigo": 116,
       "data": "2026-12-30T01:10:23",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "16692338189",
       "nome": "Jogo de Lençol 400 Fios Micropercal Com Fronha em Ponto Palito",
-      "preco": 12.79,
-      "preco_original": 29.74,
-      "desconto": 57,
+      "preco": 15.9,
+      "preco_original": 30.0,
+      "desconto": 47,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mo7pypmcmww19c",
-      "link": "https://s.shopee.com.br/80FKjqfy9z",
-      "vendas": 55618,
+      "link": "https://s.shopee.com.br/40jJq8n8TC",
+      "vendas": 57116,
       "nota": 4.9,
       "loja": "Casa_Completa_Enxovais",
       "tema": "travesseiro",
       "codigo": 115,
       "data": "2026-12-29T19:05:50",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22494391164",
@@ -110,7 +112,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 114,
       "data": "2026-12-29T13:07:02",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "48668048663",
@@ -126,7 +128,7 @@
       "tema": "ventilador",
       "codigo": 113,
       "data": "2026-12-29T01:58:38",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58256439593",
@@ -142,7 +144,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 112,
       "data": "2026-12-28T19:02:40",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22594194702",
@@ -158,7 +160,7 @@
       "tema": "suporte banheiro",
       "codigo": 111,
       "data": "2026-12-28T13:14:18",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23097665129",
@@ -174,7 +176,7 @@
       "tema": "cortina de luz led",
       "codigo": 110,
       "data": "2026-12-28T01:21:46",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22893738408",
@@ -190,7 +192,7 @@
       "tema": "travesseiro",
       "codigo": 109,
       "data": "2026-12-27T18:54:57",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "20098319782",
@@ -206,7 +208,7 @@
       "tema": "guarda chuva automático",
       "codigo": 108,
       "data": "2026-12-27T12:59:43",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58254975111",
@@ -222,7 +224,7 @@
       "tema": "kit maquiagem",
       "codigo": 107,
       "data": "2026-12-27T01:10:53",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "41557489268",
@@ -238,7 +240,7 @@
       "tema": "óleo capilar",
       "codigo": 106,
       "data": "2026-12-26T18:54:28",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22898980977",
@@ -254,7 +256,7 @@
       "tema": "principia",
       "codigo": 105,
       "data": "2026-12-26T12:56:51",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "9355255471",
@@ -270,7 +272,7 @@
       "tema": "travesseiro",
       "codigo": 104,
       "data": "2026-12-26T01:09:50",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23498780349",
@@ -286,7 +288,7 @@
       "tema": "ventilador",
       "codigo": 103,
       "data": "2026-12-25T18:56:29",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "53108597653",
@@ -302,7 +304,7 @@
       "tema": "suporte banheiro",
       "codigo": 102,
       "data": "2026-12-25T13:00:17",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58251018431",
@@ -318,7 +320,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 101,
       "data": "2026-12-25T01:13:30",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58256456097",
@@ -334,7 +336,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 100,
       "data": "2026-12-24T18:57:54",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22092998564",
@@ -350,7 +352,7 @@
       "tema": "creatina",
       "codigo": 99,
       "data": "2026-12-24T13:08:53",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58254975674",
@@ -366,7 +368,7 @@
       "tema": "kit maquiagem",
       "codigo": 98,
       "data": "2026-12-24T01:11:56",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58220064120",
@@ -382,23 +384,23 @@
       "tema": "pisca pisca natal",
       "codigo": 97,
       "data": "2026-12-23T19:02:02",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22094238842",
       "nome": "BODY SPLASH FEMININO ARABE AYRA 100ML - PRIMACIAL PERFUME FLORAL",
-      "preco": 25.9,
-      "preco_original": 39.85,
-      "desconto": 35,
+      "preco": 19.9,
+      "preco_original": 39.8,
+      "desconto": 50,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m1-mukoqlfdn280c5",
-      "link": "https://s.shopee.com.br/4fylu50lwm",
-      "vendas": 12724,
+      "link": "https://s.shopee.com.br/8fV9iqfb9j",
+      "vendas": 10913,
       "nota": 4.8,
       "loja": "Primacial",
       "tema": "perfume",
       "codigo": 96,
       "data": "2026-12-23T13:08:16",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23899354882",
@@ -414,7 +416,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 95,
       "data": "2026-12-23T01:13:50",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22398461149",
@@ -430,7 +432,7 @@
       "tema": "fita dupla face",
       "codigo": 94,
       "data": "2026-12-22T19:04:52",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23809869000",
@@ -446,7 +448,7 @@
       "tema": "cortina de luz led",
       "codigo": 93,
       "data": "2026-12-22T13:06:55",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "19199382343",
@@ -479,7 +481,7 @@
       "tema": "fita dupla face",
       "codigo": 91,
       "data": "2026-12-21T18:59:06",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58210632044",
@@ -495,7 +497,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 90,
       "data": "2026-12-21T13:10:31",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58216689260",
@@ -511,7 +513,7 @@
       "tema": "cerave",
       "codigo": 89,
       "data": "2026-12-21T01:37:41",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "49912454334",
@@ -527,7 +529,7 @@
       "tema": "ventilador",
       "codigo": 88,
       "data": "2026-12-20T18:57:05",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58205941719",
@@ -543,7 +545,7 @@
       "tema": "mini mop",
       "codigo": 87,
       "data": "2026-12-20T12:57:26",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "21198286873",
@@ -559,7 +561,7 @@
       "tema": "cortina de luz led",
       "codigo": 86,
       "data": "2026-12-20T01:03:36",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58207663151",
@@ -592,7 +594,7 @@
       "tema": "kit maquiagem",
       "codigo": 84,
       "data": "2026-12-19T12:54:53",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "21798200941",
@@ -608,7 +610,7 @@
       "tema": "fone bluetooth",
       "codigo": 83,
       "data": "2026-12-19T01:04:51",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "19499664683",
@@ -624,7 +626,7 @@
       "tema": "óleo capilar",
       "codigo": 82,
       "data": "2026-12-18T18:56:55",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58220901761",
@@ -656,7 +658,7 @@
       "tema": "ventilador",
       "codigo": 80,
       "data": "2026-12-18T01:05:54",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "21899049199",
@@ -672,39 +674,39 @@
       "tema": "fita dupla face",
       "codigo": 79,
       "data": "2026-12-17T18:54:56",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "17240531291",
       "nome": "Jogo De Cama Extra Macio Lençol Elástico Com Fronhas 400 fios Micropercal",
-      "preco": 12.79,
-      "preco_original": 27.8,
-      "desconto": 54,
+      "preco": 15.9,
+      "preco_original": 27.89,
+      "desconto": 43,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-820m7-mor2n6gfsdtv86",
-      "link": "https://s.shopee.com.br/3qPW7gOeaz",
-      "vendas": 9821,
+      "link": "https://s.shopee.com.br/BWbH61jFb",
+      "vendas": 8712,
       "nota": 4.9,
       "loja": "Casa_Completa_Enxovais",
       "tema": "jogo de lençol",
       "codigo": 78,
       "data": "2026-12-17T12:59:43",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "20699758504",
       "nome": "Guarda Chuva Automático Abre e Fecha Grande Reforçado Contra Vento Com Proteção Solar Blackout Haste Dupla Cabe na Bolsa",
-      "preco": 29.99,
-      "preco_original": 50.83,
-      "desconto": 41,
+      "preco": 32.99,
+      "preco_original": 52.37,
+      "desconto": 37,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7ratq-ma319xguvrkp75",
-      "link": "https://s.shopee.com.br/7VJ4FjDr48",
-      "vendas": 5352,
+      "link": "https://s.shopee.com.br/5qAyLehaqE",
+      "vendas": 4534,
       "nota": 4.9,
       "loja": "i8fplmev53",
       "tema": "guarda chuva automático",
       "codigo": 77,
       "data": "2026-12-17T01:24:38",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23299372913",
@@ -720,7 +722,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 76,
       "data": "2026-12-16T22:53:59",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58264179277",
@@ -753,7 +755,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 74,
       "data": "2026-12-16T19:06:33",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22394412338",
@@ -769,7 +771,7 @@
       "tema": "fita dupla face",
       "codigo": 73,
       "data": "2026-12-16T17:01:43",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58219153968",
@@ -785,7 +787,7 @@
       "tema": "pisca pisca natal",
       "codigo": 72,
       "data": "2026-12-16T15:07:54",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58210338832",
@@ -801,23 +803,23 @@
       "tema": "papel de parede adesivo",
       "codigo": 71,
       "data": "2026-12-16T13:22:28",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "19472058506",
       "nome": "Kit Lencol Jogo de Cama Berço Solteiro Casal Queen King 400 fios Toque Macio com Ponto Palito",
-      "preco": 12.79,
-      "preco_original": 29.74,
-      "desconto": 57,
+      "preco": 17.9,
+      "preco_original": 29.83,
+      "desconto": 40,
       "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rbn2-lmxhsa24dgyr30",
-      "link": "https://s.shopee.com.br/3g65vNPHvw",
-      "vendas": 16755,
+      "link": "https://s.shopee.com.br/1DB4n2MaY",
+      "vendas": 19887,
       "nota": 4.8,
       "loja": "Casa_Completa_Enxovais",
       "tema": "travesseiro",
       "codigo": 70,
       "data": "2026-12-16T01:32:17",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22392662498",
@@ -833,7 +835,7 @@
       "tema": "palmilha ortopédica",
       "codigo": 69,
       "data": "2026-12-15T23:39:39",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23898692172",
@@ -849,7 +851,7 @@
       "tema": "ventilador",
       "codigo": 68,
       "data": "2026-12-15T21:32:57",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23398127241",
@@ -865,7 +867,7 @@
       "tema": "papel de parede adesivo",
       "codigo": 67,
       "data": "2026-12-15T19:51:46",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58209701577",
@@ -881,7 +883,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 66,
       "data": "2026-12-15T17:48:14",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23794938691",
@@ -914,7 +916,7 @@
       "tema": "fita dupla face",
       "codigo": 64,
       "data": "2026-12-15T14:08:35",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "25946709329",
@@ -930,7 +932,7 @@
       "tema": "óleo capilar",
       "codigo": 63,
       "data": "2026-12-15T02:04:03",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58268174348",
@@ -946,7 +948,7 @@
       "tema": "cortina de luz led",
       "codigo": 62,
       "data": "2026-12-14T23:41:59",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "23592590684",
@@ -962,7 +964,7 @@
       "tema": "umidificador",
       "codigo": 61,
       "data": "2026-12-14T21:28:24",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "22492675357",
@@ -978,7 +980,7 @@
       "tema": "guarda chuva automático",
       "codigo": 60,
       "data": "2026-12-14T19:48:22",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "27794250681",
@@ -994,7 +996,7 @@
       "tema": "jogo de lençol",
       "codigo": 59,
       "data": "2026-12-14T17:55:00",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58219171745",
@@ -1010,7 +1012,7 @@
       "tema": "pisca pisca natal",
       "codigo": 58,
       "data": "2026-12-14T16:27:35",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58256810554",
@@ -1026,7 +1028,7 @@
       "tema": "suporte banheiro",
       "codigo": 57,
       "data": "2026-12-14T14:19:21",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58209705072",
@@ -1042,7 +1044,7 @@
       "tema": "percarbonato tira manchas",
       "codigo": 56,
       "data": "2026-12-14T02:09:54",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "20099498532",
@@ -1063,18 +1065,18 @@
     {
       "id": "58200253216",
       "nome": "Kit C/2 e KitC/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm",
-      "preco": 30.99,
-      "preco_original": 91.15,
+      "preco": 30.9,
+      "preco_original": 90.88,
       "desconto": 66,
       "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgjve1j1ueww5a",
-      "link": "https://s.shopee.com.br/80FRJtGIwN",
-      "vendas": 29854,
+      "link": "https://s.shopee.com.br/5LEhkkj5nD",
+      "vendas": 29999,
       "nota": 4.5,
       "loja": "Debela Home",
       "tema": "travesseiro",
       "codigo": 54,
       "data": "2026-12-13T21:24:23",
-      "conferido": "2027-01-01T02:12:11"
+      "conferido": "2027-01-01T11:45:22"
     },
     {
       "id": "58212716558",
