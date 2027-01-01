@@ -1,0 +1,83 @@
+{
+ "titulo": "Esse furinho faz a bomba de gasolina parar sozinha ⛽😳 #shorts #curiosidades",
+ "descricao": "A bomba de gasolina para sozinha por causa de um furinho na ponta do bico. Nenhum sensor eletrônico ali: é só ar e pressão. ⛽\n\nComo funciona: o combustível que passa dentro do bico cria uma sucção (efeito Venturi), e o furinho fica puxando ar. Quando o tanque enche, o combustível tapa o furo. Sem ar, o vácuo aumenta, puxa uma membrana e ela solta o gatilho: clique!\n\nPor isso não vale completar depois do clique: o combustível líquido pode encharcar o cânister, o filtro que segura os vapores do tanque.\n\nDesenho simplificado do mecanismo. O modelo do bico pode variar.\n\nFontes:\nHowStuffWorks: https://auto.howstuffworks.com/question25.htm\nABC News: https://abcnews.go.com/Technology/story?id=119483\nCanaltech (cânister): https://canaltech.com.br/carros/pode-encher-o-tanque-ate-a-boca-entenda-os-problemas-da-pratica-198223/\n\nTodo dia às 18h tem um fato desses. Se inscreve no canal!\n\n#shorts #curiosidades #gasolina #comofunciona #vocesabia",
+ "legenda_tiktok": "Esse furinho faz a bomba de gasolina parar sozinha ⛽ Segue o perfil para mais fatos assim! #curiosidades #comofunciona #vocesabia #gasolina",
+ "tags": [
+  "curiosidades",
+  "bomba de gasolina",
+  "como funciona a bomba de gasolina",
+  "por que a bomba para sozinha",
+  "como funciona",
+  "posto de gasolina",
+  "efeito venturi",
+  "você sabia",
+  "fatos curiosos"
+ ],
+ "marca": "CURIOSIDADES CURIOSAS",
+ "gancho": [
+  "ESSE FURINHO",
+  "PARA A BOMBA",
+  "SOZINHO"
+ ],
+ "gancho_tam": 112,
+ "cores": {
+  "vermelho": [
+   "tapa",
+   "clique",
+   "vácuo",
+   "forçar",
+   "encharcar",
+   "sozinho"
+  ],
+  "dourado": [
+   "furinho",
+   "ar",
+   "membrana",
+   "gatilho",
+   "filtro",
+   "furo"
+  ]
+ },
+ "ritmo": "+8%",
+ "pausa": 0.28,
+ "frases": [
+  {
+   "fala": "Esse furinho faz a bomba de gasolina parar sozinha."
+  },
+  {
+   "fala": "E ali não tem nenhum sensor eletrônico!",
+   "legenda": "NENHUM SENSOR ELETRÔNICO!"
+  },
+  {
+   "fala": "Enquanto o tanque enche, o furinho chupa ar."
+  },
+  {
+   "fala": "O combustível sobe, tapa o furo, e clique!"
+  },
+  {
+   "fala": "Sem ar, o vácuo aumenta, puxa uma membrana, e ela solta o gatilho."
+  },
+  {
+   "fala": "Se forçar depois disso, pode encharcar o filtro de vapor do carro."
+  },
+  {
+   "fala": "Todo dia às dezoito horas tem um fato desses. Se inscreve.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "SE INSCREVE",
+  "tiktok": "SEGUE O PERFIL",
+  "sub": "todo dia tem um fato desses",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
+ },
+ "clipes": [
+  "https://raw.githubusercontent.com/alvarocechetto-maker/robo-ofertas/main/estudio/curiosidades/extras/champ3-filme.mp4"
+ ],
+ "obs": "Pedido do dono em 01/01/2027. O clipe acima só serve para gerar voz e tempos: a imagem final é desenhada por extras/bomba.py e substitui o arquivo de saida/.",
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo"
+}
