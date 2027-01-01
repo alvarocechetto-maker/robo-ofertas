@@ -125,6 +125,27 @@
           "preco": 36.0
         }
       ]
+    },
+    {
+      "data": "2027-01-01",
+      "post_id": "1512725348585364_122115907143569328",
+      "produtos": [
+        {
+          "nome": "Fone Bluetooth JBL Tune 530BT",
+          "url": "https://www.mercadolivre.com.br/p/MLB65553357?pdp_filters=item_id:MLB5342447651",
+          "preco": 188.99
+        },
+        {
+          "nome": "Kit 12 potes para marmita 800ml com trava",
+          "url": "https://shopee.com.br/product/507645665/23194055670",
+          "preco": 40.0
+        },
+        {
+          "nome": "Chinelo Havaianas Top",
+          "url": "https://produto.mercadolivre.com.br/MLB-5826606776",
+          "preco": 35.99
+        }
+      ]
     }
   ]
 }
