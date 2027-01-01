@@ -1,0 +1,16 @@
+duracao 51.49
+0.0 Essa frase está na Bíblia ou não?
+2.0 Deus ajuda quem cedo madruga.
+4.0 Não está. É ditado popular.
+9.1 Faz a tua parte que eu te ajudarei.
+11.1 Também não está.
+15.3 Olho por olho, dente por dente.
+18.3 Está. Na lei de Moisés.
+22.5 Nem só de pão viverá o homem.
+24.5 Está. Jesus disse isso no deserto.
+29.7 Diga-me com quem andas, e eu te direi quem és.
+32.7 Não está. Mas provérbios têm uma parecida.
+38.9 Os últimos serão os primeiros.
+40.9 Está. É de Jesus.
+45.1 Quantas você acertou?
+47.1 Se inscreve agora, amanhã tem versículo para completar.
