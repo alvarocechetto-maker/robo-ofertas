@@ -82,3 +82,12 @@ Cartas já usadas não voltam no mesmo mês. Gerador: `estudio/quiz_escolha.py`.
 - 1º episódio: 16 rodadas, slug `quiz-geleia/2026-12-31-o-que-sumiu`, para 31/12/2026 10:00 (id em yt_uploads).
 - Enquanto os créditos não renovarem: sombra e "O que sumiu?" com combinações novas dos 60 objetos; não repetir as mesmas rodadas.
 - Capas conferidas em 30/12: L8pv0QRM3pA, dxpZ5zWlBBU e 2hFY2glSZuQ ficaram boas (quadro de rodada).
+
+## Quiz "De quem é a sombra?" (01/01/2027): a sombra ao contrário
+- Uma sombra em cima, 3 objetos coloridos embaixo; o certo voa e encaixa. Mesmo gerador da sombra, com `"inverso": true` no roteiro e na `abertura`. Não gasta crédito.
+- 1º episódio: 20 rodadas, slug `quiz-geleia/2027-01-02-de-quem-e-a-sombra`, para 02/01/2027 10:00 (id em yt_uploads). Respostas todas diferentes das do episódio de 30/12.
+- Já foram resposta em alguma das duas sombras 40 dos 60 objetos. Faltam: abajur, batata, bule-redondo, caneca, cereja, chapeu-vaqueiro, chave-coracao, dino-laranja, disco,
+  dragao-vermelho, gato, monstro-antena, navio, onibus, pizza, regador, robo-quadrado, trator, tubarao, baleia.
+- Créditos de imagem do Suno em 01/01/2027: 15 (outro uso gastou 25). Abaixo de 40: não gastar; próxima produção também sem imagem nova.
+- 1º vídeo com a linha "🔔 Inscreva-se agora" na descrição (regra do dono de 01/01/2027); a fala do pedido continua a mesma.
+- Capas conferidas em 01/01: Z6B4c7vc7Dk e guEOVu5GaNc boas (quadro de rodada).
