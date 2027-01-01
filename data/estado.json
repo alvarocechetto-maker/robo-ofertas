@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 120,
+  "proximo_codigo": 121,
   "ofertas": [
+    {
+      "id": "27794250681",
+      "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
+      "preco": 17.23,
+      "preco_original": 33.13,
+      "desconto": 48,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkce515eat4w1c",
+      "link": "https://s.shopee.com.br/5AvHEHih6T",
+      "vendas": 25626,
+      "nota": 4.8,
+      "loja": "Nosso Lar Enxovais",
+      "tema": "jogo de lençol",
+      "codigo": 120,
+      "data": "2027-01-01T06:52:34"
+    },
     {
       "id": "23794938691",
       "nome": "Mini Mop Dobrável de PVA para Mesa e Uso Interno com Esponja Absorvente para Limpeza Úmida e Seca",
