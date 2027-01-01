@@ -1,5 +1,25 @@
 # Refúgio de Louvor — diário do administrador
 
+## Rodada de 01/01/2027 (1ª leitura do quiz)
+Totais lidos em 01/01, 6h17; dados analíticos (engajadas, % assistida, inscritos) só até 29/12. Os quizzes 4 e 5 ainda não têm esses dados.
+
+| Nº | Formato | Idade | Views | Views no 1º dia (analytics) | Engajadas ÷ views (1º dia) | % assistida (total) | Inscritos | por mil engajadas | Curtidas | Coment. |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 pegadinhas | verdade ou mentira | 4,9 d | 1.254 | 1.150 | 52,3% | 72,2% | 2 | 3,1 | 24 | 0 |
+| 2 Jesus | múltipla | 3,9 d | 1.268 | 1.138 | 41,2% | 70,9% | 3 | 5,8 | 27 | 0 |
+| 3 animais | múltipla | 2,9 d | 1.208 | 1.112 | 43,8% | 57,2% | 0 | 0 | 16 | 0 |
+| 4 complete | complete | 1,9 d | 1.194 | sem dado | sem dado | sem dado | sem dado | sem dado | 33 | 2 |
+| 5 imagem | pela imagem | 0,9 d | 865 | sem dado | sem dado | sem dado | sem dado | sem dado | 18 | 1 |
+
+Canal: 1 inscrito em 27/12, 9 em 01/01. Views do canal: 49 para 4.826.
+- **Leitura:** cada vídeo ganha ~1.100 views no 1º dia e para em ~1.200: a distribuição inicial não se renova. Inscritos ainda fracos perto dos outros canais (5,6 a 14,3 por mil engajadas). Não se sabe ainda a causa.
+- **Pistas, não conclusão** (600 engajadas por vídeo; o mínimo é ~1.000 views de cada lado para gancho e 4 vídeos para inscritos): verdade ou mentira segura mais gente no começo; "complete" teve mais curtidas e os primeiros comentários com a nota; "animais" perdeu gente no fim (7,8% chegam ao final, contra 18% e 19%).
+
+### Decisão para o lote 2 (03 a 09/01)
+- **Teste da vez (o mesmo, ordem de 27/12):** formato da pergunta. 5 de 7 nos dois que foram melhor: verdade ou mentira (8, 10, 12) e complete (9, 13). 2 de 7 nos outros: múltipla (11, Dia de Reis) e pela imagem (14). Nunca dois iguais seguidos. Decisão em 15/01.
+- **Mudança obrigatória, não é teste nosso (REGRA DO DONO de 01/01):** pedido "Se inscreve agora: amanhã tem ..." com o botão vermelho. Primeiro vídeo com ele: nº 8. Comparar inscritos por mil engajadas, 1 a 7 contra 8 em diante. Atenção: formato e pedido mudam juntos, então a comparação de formatos por inscritos só vale dentro do lote 2; gancho e % assistida comparam os dois lotes.
+- **Próxima rodada (08/01):** medir 1 a 5 com 7 dias e 6 a 11 com 48 a 72 h.
+
 ## Semana de 16/12/2026 (1ª análise; não havia ajustes anteriores)
 **Dados até 13/12** (painel sincronizado em 16/12).
 

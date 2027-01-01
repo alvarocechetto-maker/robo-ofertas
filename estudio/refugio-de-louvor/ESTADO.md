@@ -20,10 +20,11 @@ Pedido do Alvaro (26/12/2026): canal escolhido, criado e administrado 100% pelo 
 - As 5 músicas gospel continuam públicas, sem produção nova.
 - As regras de música abaixo ficam guardadas, não valem para o quiz.
 
-### ONDE PAROU (26/12/2026, 22h de Brasília) — ler primeiro
-Quizzes 1 a 7 enviados e programados (tabela abaixo). Administração: projeto "Refugio de Louvor Quiz". Trabalho no ramo `claude/project-thread-xgpqqe`; não produzir quiz deste canal pelo main.
+### ONDE PAROU (01/01/2027) — ler primeiro
+Quizzes 1 a 14 enviados e programados até 09/01 (tabela abaixo). Administração: projeto "Refugio de Louvor Quiz". Trabalho no ramo `claude/project-thread-xgpqqe`; não produzir quiz deste canal pelo main.
 **Rodada semanal automática:** sextas, 15h43 (números + 7 quizzes seguintes).
-**Próximo:** lote 2 (nº 8 em diante, a partir de 03/01/2027), escrito depois dos primeiros números. Medir cada vídeo com 48 a 72 h e com 7 dias: engaged_views ÷ views, % assistida, inscritos por mil views, comentários.
+**Próximo:** lote 3 (nº 15 em diante, a partir de 10/01/2027), na rodada de 08/01. Números e decisões no ADMIN.md.
+**Pedido de inscrição (REGRA DO DONO, 01/01/2027, REGRAS_GERAIS no main):** a fala começa por "Se inscreve agora: amanhã tem ...", sem pedir comentário junto; descrição com "🔔 Inscreva-se agora: ...". "Amanhã" só com vídeo programado; no último do lote, "no próximo vídeo". Primeiro com o pedido novo: nº 8.
 **Não dá para trocar** a descrição do canal (falta permissão). Capa própria: a função aceitou no envio.
 
 ### Produção
@@ -31,7 +32,7 @@ Quizzes 1 a 7 enviados e programados (tabela abaixo). Administração: projeto "
 2. Push no ramo dispara o workflow refugio.yml (~4 min): renderiza, transcreve a voz (saida/<slug>.txt) e salva no mesmo ramo.
 3. Conferir quadros, transcrição e duração (40 a 54 s).
 4. Enviar com yt-upload (COMO_FUNCIONA.md, 3A) usando a URL do raw com o SHA do commit; categoria 27, made_for_kids false. Antes, ver em yt_uploads o que já foi. Reaplicar a capa com yt-ajuste depois.
-**Gravuras** prontas em gravuras/ (fontes em FONTES.txt; catálogo do Antigo Testamento em _folhas/01-dore*, nomes do Novo em _folhas/05-busca-categorias.txt). Baixar mais: roteiro com "status": "candidatos" e "baixar". Não usar diluvio nem davi (nudez, cabeça cortada). Ajuste de corte: "foco" [x, y] por pergunta.
+**Gravuras** prontas em gravuras/ (fontes em FONTES.txt; conferir texto: Almeida em JSON no GitHub, thiagobodruk/bible; catálogo do Antigo Testamento em _folhas/01-dore*, nomes do Novo em _folhas/05-busca-categorias.txt). Baixar mais: roteiro com "status": "candidatos" e "baixar". Não usar diluvio nem davi (nudez, cabeça cortada). Ajuste de corte: "foco" [x, y] por pergunta.
 
 ### Quizzes (nunca repetir pergunta)
 | Nº | Sai em (19h) | Tema | Formato | Vídeo |
@@ -43,6 +44,13 @@ Quizzes 1 a 7 enviados e programados (tabela abaixo). Administração: projeto "
 | 5 | 31/12/2026 | imagem | pela imagem | QeTzmcomhkQ |
 | 6 | 01/01/2027 | numeros | múltipla escolha | aHrMsJzGzx8 |
 | 7 | 02/01/2027 | mulheres | múltipla escolha | VPn0WdUCLjM |
+| 8 | 03/01/2027 | está na Bíblia ou não | verdade ou mentira | ID8_ |
+| 9 | 04/01/2027 | versículos 2 | complete | ID9_ |
+| 10 | 05/01/2027 | Jesus, pegadinhas | verdade ou mentira | ID10_ |
+| 11 | 06/01/2027 | reis da Bíblia | múltipla escolha | ID11_ |
+| 12 | 07/01/2027 | Antigo Testamento, pegadinhas | verdade ou mentira | ID12_ |
+| 13 | 08/01/2027 | falas de Jesus | complete | ID13_ |
+| 14 | 09/01/2027 | cenas 2 | pela imagem | ID14_ |
 
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
