@@ -1,0 +1,126 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 8,
+ "titulo": "Essa frase está na Bíblia ou não? A 1ª engana 😳 Quiz Bíblico 8 #quiz #biblia #shorts",
+ "descricao": "Seis frases que todo mundo repete: quais estão na Bíblia e quais são só ditado popular?\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, tem seis versículos para você completar. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Êxodo 21:24 · Mateus 4:4 · Mateus 20:16 · Josué 1:9 · Provérbios 13:20\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "ESTÁ NA BÍBLIA",
+  "[OU NÃO?]"
+ ],
+ "abertura": "Essa frase está na Bíblia ou não?",
+ "perguntas": [
+  {
+   "p": "“Deus ajuda quem cedo madruga”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 1,
+   "resposta": "Não está! É ditado popular.",
+   "nota": [
+    "não está na Bíblia",
+    "é ditado popular"
+   ],
+   "img": "luz"
+  },
+  {
+   "p": "“Faz a tua parte, que eu te ajudarei”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 1,
+   "resposta": "Também não está!",
+   "nota": [
+    "não está na Bíblia",
+    "Josué 1:9 diz: “esforça-te”"
+   ],
+   "img": "josue-sol"
+  },
+  {
+   "p": "“Olho por olho, dente por dente”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 0,
+   "resposta": "Está! Na lei de Moisés.",
+   "nota": [
+    "Êxodo 21:24",
+    "na lei dada a Moisés"
+   ],
+   "img": "moises",
+   "foco": [
+    0.5,
+    0.15
+   ]
+  },
+  {
+   "p": "“Nem só de pão viverá o homem”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 0,
+   "resposta": "Está! Jesus disse isso no deserto.",
+   "nota": [
+    "Mateus 4:4",
+    "Jesus, tentado no deserto"
+   ],
+   "img": "multidao"
+  },
+  {
+   "p": "“Diga-me com quem andas, e eu te direi quem és”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 1,
+   "resposta": "Não está! Mas Provérbios tem uma parecida.",
+   "nota": [
+    "não está assim na Bíblia",
+    "parecida: Provérbios 13:20"
+   ],
+   "img": "prodigo"
+  },
+  {
+   "p": "“Os últimos serão os primeiros”",
+   "op": [
+    "ESTÁ",
+    "NÃO ESTÁ"
+   ],
+   "c": 0,
+   "resposta": "Está! É de Jesus.",
+   "nota": [
+    "Mateus 20:16",
+    "palavras de Jesus"
+   ],
+   "img": "sermao"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: complete o versículo"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã tem versículo para completar."
+ }
+}

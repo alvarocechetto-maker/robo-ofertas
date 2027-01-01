@@ -1,0 +1,128 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 11,
+ "titulo": "Dia de Reis: onde os magos acharam Jesus? 👑 Quiz Bíblico 11 #quiz #biblia #shorts",
+ "descricao": "Especial do Dia de Reis: os magos e os reis da Bíblia.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, tem pegadinhas da arca de Noé e do Antigo Testamento. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Mateus 2:11 · Mateus 2:13 · 1 Samuel 10:24 · Daniel 5:1-5 · Daniel 4:33 · 1 Reis 10:1\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "OS REIS",
+  "[DA BÍBLIA]"
+ ],
+ "abertura": "Dia de Reis! A primeira é diferente do presépio.",
+ "perguntas": [
+  {
+   "p": "Onde os magos encontraram o menino Jesus?",
+   "op": [
+    "Estrebaria",
+    "Casa",
+    "Gruta"
+   ],
+   "c": 1,
+   "resposta": "Em uma casa!",
+   "nota": [
+    "Mateus 2:11",
+    "“entrando na casa”"
+   ],
+   "img": "magos"
+  },
+  {
+   "p": "Que rei queria matar o menino Jesus?",
+   "op": [
+    "Herodes",
+    "César",
+    "Pilatos"
+   ],
+   "c": 0,
+   "resposta": "Herodes!",
+   "nota": [
+    "Mateus 2:13",
+    "a família fugiu para o Egito"
+   ],
+   "img": "templo-menino"
+  },
+  {
+   "p": "Quem foi o primeiro rei de Israel?",
+   "op": [
+    "Davi",
+    "Salomão",
+    "Saul"
+   ],
+   "c": 2,
+   "resposta": "Saul!",
+   "nota": [
+    "1 Samuel 10:24",
+    "o povo gritou: viva o rei!"
+   ],
+   "img": "saul"
+  },
+  {
+   "p": "Que rei viu uma mão escrever na parede?",
+   "op": [
+    "Belsazar",
+    "Ciro",
+    "Acabe"
+   ],
+   "c": 0,
+   "resposta": "Belsazar!",
+   "nota": [
+    "Daniel 5:1-5",
+    "no meio de um banquete"
+   ],
+   "img": "parede"
+  },
+  {
+   "p": "Que rei comeu capim como os bois?",
+   "op": [
+    "Faraó",
+    "Nabucodonosor",
+    "Assuero"
+   ],
+   "c": 1,
+   "resposta": "Nabucodonosor!",
+   "nota": [
+    "Daniel 4:33",
+    "até reconhecer a Deus"
+   ],
+   "img": "daniel-exilio"
+  },
+  {
+   "p": "De onde era a rainha que visitou Salomão?",
+   "op": [
+    "Egito",
+    "Pérsia",
+    "Sabá"
+   ],
+   "c": 2,
+   "resposta": "De Sabá!",
+   "nota": [
+    "1 Reis 10:1",
+    "veio testar a sabedoria dele"
+   ],
+   "img": "saba"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: a arca de Noé e mais"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã tem pegadinha da arca de Noé."
+ }
+}

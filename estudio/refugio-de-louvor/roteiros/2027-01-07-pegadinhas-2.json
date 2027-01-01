@@ -1,0 +1,131 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 12,
+ "titulo": "Noé levou só 2 de cada animal? 6 pegadinhas 🐘 Quiz Bíblico 12 #quiz #biblia #shorts",
+ "descricao": "Seis pegadinhas do Antigo Testamento: verdade ou mentira?\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, você completa seis falas de Jesus. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Gênesis 7:2 · 2 Reis 2:11 · Deuteronômio 34:4-5 · Gênesis 5:5 · Êxodo 7:10 · Jonas 1:17\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "CUIDADO:",
+  "[PEGADINHA]"
+ ],
+ "abertura": "Seis pegadinhas. Verdade ou mentira?",
+ "perguntas": [
+  {
+   "p": "Noé levou só dois de cada animal",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Dos animais limpos, foram mais.",
+   "nota": [
+    "Gênesis 7:2",
+    "dos limpos, “sete e sete”"
+   ],
+   "img": "pomba",
+   "foco": [
+    0.5,
+    0
+   ]
+  },
+  {
+   "p": "Elias subiu ao céu em um redemoinho",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! O carro de fogo separou os dois.",
+   "nota": [
+    "2 Reis 2:11",
+    "o carro de fogo separou os dois"
+   ],
+   "img": "carro-fogo",
+   "foco": [
+    0.5,
+    0.05
+   ]
+  },
+  {
+   "p": "Moisés entrou na terra prometida",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Ele só viu de longe.",
+   "nota": [
+    "Deuteronômio 34:4-5",
+    "ele só a viu de longe"
+   ],
+   "img": "rocha"
+  },
+  {
+   "p": "Adão viveu mais de 900 anos",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Novecentos e trinta.",
+   "nota": [
+    "Gênesis 5:5",
+    "viveu 930 anos"
+   ],
+   "img": "eva",
+   "fala": "Adão viveu mais de novecentos anos"
+  },
+  {
+   "p": "Uma vara já virou serpente",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Diante de Faraó.",
+   "nota": [
+    "Êxodo 7:10",
+    "a vara de Arão, diante de Faraó"
+   ],
+   "img": "vara"
+  },
+  {
+   "p": "O livro de Jonas fala em baleia",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Fala em um grande peixe.",
+   "nota": [
+    "Jonas 1:17",
+    "fala em “um grande peixe”"
+   ],
+   "img": "jonas"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: complete a fala de Jesus"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã você completa as falas de Jesus."
+ }
+}

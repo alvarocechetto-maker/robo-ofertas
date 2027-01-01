@@ -1,0 +1,140 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 9,
+ "titulo": "Você sabe de cor estes 6 versículos? Complete 📖 Quiz Bíblico 9 #quiz #biblia #shorts",
+ "descricao": "Seis versículos conhecidos com uma palavra faltando. Complete sem olhar na Bíblia.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, tem pegadinhas sobre a vida de Jesus. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Filipenses 4:13 · Salmo 27:1 · João 14:6 · Salmo 30:5 · Mateus 6:33 · Salmo 91:7\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "QUAL PALAVRA",
+  "[FALTA?]"
+ ],
+ "abertura": "Falta uma palavra em cada versículo. Você sabe qual?",
+ "perguntas": [
+  {
+   "p": "“Tudo posso naquele que me ____”",
+   "op": [
+    "protege",
+    "fortalece",
+    "ensina"
+   ],
+   "c": 1,
+   "resposta": "Fortalece!",
+   "nota": [
+    "Filipenses 4:13"
+   ],
+   "img": "pedro-prisao",
+   "fala": "Tudo posso naquele que me o quê?"
+  },
+  {
+   "p": "“O Senhor é a minha luz e a minha ____”",
+   "op": [
+    "salvação",
+    "paz",
+    "força"
+   ],
+   "c": 0,
+   "resposta": "Salvação!",
+   "nota": [
+    "Salmo 27:1",
+    "“a quem temerei?”"
+   ],
+   "img": "transfiguracao",
+   "fala": "O Senhor é a minha luz e a minha o quê?",
+   "foco": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "p": "“Eu sou o caminho, a verdade e a ____”",
+   "op": [
+    "luz",
+    "porta",
+    "vida"
+   ],
+   "c": 2,
+   "resposta": "A vida!",
+   "nota": [
+    "João 14:6",
+    "palavras de Jesus"
+   ],
+   "img": "ressurreicao",
+   "fala": "Eu sou o caminho, a verdade e a o quê?",
+   "foco": [
+    0.5,
+    0.1
+   ]
+  },
+  {
+   "p": "“O choro pode durar uma noite, mas a ____ vem pela manhã”",
+   "op": [
+    "vitória",
+    "alegria",
+    "resposta"
+   ],
+   "c": 1,
+   "resposta": "A alegria!",
+   "nota": [
+    "Salmo 30:5"
+   ],
+   "img": "isaias",
+   "fala": "O choro pode durar uma noite, mas o quê vem pela manhã?"
+  },
+  {
+   "p": "“Buscai primeiro o ____ de Deus”",
+   "op": [
+    "reino",
+    "rosto",
+    "amor"
+   ],
+   "c": 0,
+   "resposta": "O reino!",
+   "nota": [
+    "Mateus 6:33",
+    "“e a sua justiça”"
+   ],
+   "img": "sermao",
+   "fala": "Buscai primeiro o quê de Deus?"
+  },
+  {
+   "p": "“Mil cairão ao teu lado, e ____ mil à tua direita”",
+   "op": [
+    "cinco",
+    "sete",
+    "dez"
+   ],
+   "c": 2,
+   "resposta": "Dez mil!",
+   "nota": [
+    "Salmo 91:7",
+    "“mas não chegará a ti”"
+   ],
+   "img": "josue-sol",
+   "fala": "Mil cairão ao teu lado, e quantos mil à tua direita?"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: pegadinhas sobre Jesus"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã tem pegadinha sobre Jesus."
+ }
+}

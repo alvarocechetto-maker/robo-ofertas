@@ -1,0 +1,130 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 14,
+ "titulo": "Você reconhece estas 5 cenas da Bíblia? 👀 Quiz Bíblico 14 #quiz #biblia #shorts",
+ "descricao": "Olhe a gravura e diga que história da Bíblia é esta.\n\nQuantas você acertou? Comente o número: de 0 a 5.\n\n🔔 Inscreva-se agora: no próximo vídeo tem perguntas novas. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Êxodo 2:5-10 · Josué 6:20 · Lucas 1:26 · João 4:6 · Lucas 15:11-20\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "QUE CENA",
+  "[É ESTA?]"
+ ],
+ "abertura": "Olhe a cena. Você reconhece?",
+ "perguntas": [
+  {
+   "p": "Quem é o bebê tirado do rio?",
+   "op": [
+    "Samuel",
+    "Moisés",
+    "Isaque"
+   ],
+   "c": 1,
+   "resposta": "Moisés!",
+   "nota": [
+    "Êxodo 2:5-10",
+    "achado pela filha de Faraó"
+   ],
+   "img": "moises-nilo",
+   "grande": true,
+   "foco": [
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "p": "De que cidade são estes muros?",
+   "op": [
+    "Jericó",
+    "Sodoma",
+    "Nínive"
+   ],
+   "c": 0,
+   "resposta": "Jericó! Os muros caíram.",
+   "nota": [
+    "Josué 6:20",
+    "trombetas, grito, e o muro caiu"
+   ],
+   "img": "jerico",
+   "grande": true
+  },
+  {
+   "p": "Que anjo falou com Maria?",
+   "op": [
+    "Miguel",
+    "Rafael",
+    "Gabriel"
+   ],
+   "c": 2,
+   "resposta": "O anjo Gabriel!",
+   "nota": [
+    "Lucas 1:26",
+    "enviado a Nazaré"
+   ],
+   "img": "anunciacao",
+   "grande": true,
+   "foco": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "p": "De que região era esta mulher?",
+   "op": [
+    "Samaria",
+    "Galileia",
+    "Judeia"
+   ],
+   "c": 0,
+   "resposta": "Da Samaria!",
+   "nota": [
+    "João 4:6-7",
+    "junto ao poço de Jacó"
+   ],
+   "img": "samaritana",
+   "grande": true,
+   "foco": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "p": "De que parábola é esta cena?",
+   "op": [
+    "O semeador",
+    "O filho pródigo",
+    "As dez virgens"
+   ],
+   "c": 1,
+   "resposta": "O filho pródigo!",
+   "nota": [
+    "Lucas 15:11-20",
+    "ele volta para casa"
+   ],
+   "img": "prodigo",
+   "grande": true
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 5",
+   "no próximo: novas perguntas"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: no próximo vídeo tem perguntas novas."
+ }
+}

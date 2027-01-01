@@ -1,0 +1,131 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 13,
+ "titulo": "Jesus disse: “Eu sou a luz do…” Complete as 6 ✝️ Quiz Bíblico 13 #quiz #biblia #shorts",
+ "descricao": "Seis falas de Jesus com uma palavra faltando. Você completa todas?\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, você descobre a história pela imagem. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: João 8:12 · Mateus 11:28 · Mateus 5:13 · Mateus 19:24 · Mateus 5:44 · Mateus 6:21\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "COMPLETE A",
+  "[FALA DE JESUS]"
+ ],
+ "abertura": "Jesus disse. Você completa.",
+ "perguntas": [
+  {
+   "p": "“Eu sou a luz do ____”",
+   "op": [
+    "céu",
+    "mundo",
+    "povo"
+   ],
+   "c": 1,
+   "resposta": "Do mundo!",
+   "nota": [
+    "João 8:12"
+   ],
+   "img": "templo-menino",
+   "fala": "Eu sou a luz do quê?"
+  },
+  {
+   "p": "“Vinde a mim, todos os que estais ____ e oprimidos”",
+   "op": [
+    "cansados",
+    "sozinhos",
+    "perdidos"
+   ],
+   "c": 0,
+   "resposta": "Cansados!",
+   "nota": [
+    "Mateus 11:28",
+    "“e eu vos aliviarei”"
+   ],
+   "img": "samaritana",
+   "fala": "Vinde a mim, todos os que estais como, e oprimidos?"
+  },
+  {
+   "p": "“Vós sois o ____ da terra”",
+   "op": [
+    "fruto",
+    "povo",
+    "sal"
+   ],
+   "c": 2,
+   "resposta": "O sal!",
+   "nota": [
+    "Mateus 5:13"
+   ],
+   "img": "peixes",
+   "fala": "Vós sois o quê da terra?"
+  },
+  {
+   "p": "“É mais fácil passar um ____ pelo fundo de uma agulha”",
+   "op": [
+    "camelo",
+    "boi",
+    "homem"
+   ],
+   "c": 0,
+   "resposta": "Um camelo!",
+   "nota": [
+    "Mateus 19:24",
+    "do que entrar um rico no reino"
+   ],
+   "img": "entrada",
+   "fala": "É mais fácil passar o quê pelo fundo de uma agulha?"
+  },
+  {
+   "p": "“Amai a vossos ____”",
+   "op": [
+    "irmãos",
+    "pais",
+    "inimigos"
+   ],
+   "c": 2,
+   "resposta": "Inimigos!",
+   "nota": [
+    "Mateus 5:44",
+    "“orai pelos que vos perseguem”"
+   ],
+   "img": "adultera",
+   "fala": "Mateus cinco, quarenta e quatro: amai a vossos o quê?"
+  },
+  {
+   "p": "“Onde estiver o vosso tesouro, ali estará também o vosso ____”",
+   "op": [
+    "reino",
+    "coração",
+    "olhar"
+   ],
+   "c": 1,
+   "resposta": "O coração!",
+   "nota": [
+    "Mateus 6:21"
+   ],
+   "img": "sermao",
+   "fala": "Onde estiver o vosso tesouro, ali estará também o vosso o quê?"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: descubra pela imagem"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã você descobre a história pela imagem."
+ }
+}

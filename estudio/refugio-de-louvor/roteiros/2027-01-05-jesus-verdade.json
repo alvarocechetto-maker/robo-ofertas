@@ -1,0 +1,127 @@
+{
+ "modelo": "quiz-biblia",
+ "status": "novo",
+ "numero": 10,
+ "titulo": "Jesus nasceu em 25 de dezembro? 6 pegadinhas 🤔 Quiz Bíblico 10 #quiz #biblia #shorts",
+ "descricao": "Verdade ou mentira: o que a Bíblia conta, e o que ela não conta, sobre a vida de Jesus.\n\nQuantas você acertou? Comente o número: de 0 a 6.\n\n🔔 Inscreva-se agora: amanhã, às 19h, tem quiz dos reis da Bíblia. https://www.youtube.com/@RefugioDeLouvorMusic?sub_confirmation=1\n\nRespostas para conferir na sua Bíblia: Lucas 2:7 · Marcos 4:38 · João 11:39 · Mateus 14:29 · João 13:5 · Lucas 23:33\n\nGravuras: Gustave Doré (domínio público). Narração com voz digital.\n\n#quizbiblico #biblia #perguntasbiblicas",
+ "tags": [
+  "quiz bíblico",
+  "perguntas bíblicas",
+  "perguntas e respostas da bíblia",
+  "quiz da bíblia",
+  "bíblia",
+  "curiosidades bíblicas",
+  "teste bíblico",
+  "quiz evangélico",
+  "jesus",
+  "cristão",
+  "conhecimento bíblico"
+ ],
+ "folha": [
+  "SOBRE JESUS:",
+  "[VERDADE?]"
+ ],
+ "abertura": "Verdade ou mentira sobre Jesus?",
+ "perguntas": [
+  {
+   "p": "A Bíblia diz que Jesus nasceu em 25 de dezembro",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Ela não diz o dia.",
+   "nota": [
+    "Lucas 2:7",
+    "a Bíblia não diz o dia"
+   ],
+   "img": "magos",
+   "fala": "A Bíblia diz que Jesus nasceu em vinte e cinco de dezembro"
+  },
+  {
+   "p": "Jesus dormiu no meio de uma tempestade",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Dentro do barco.",
+   "nota": [
+    "Marcos 4:38",
+    "dormindo na popa do barco"
+   ],
+   "img": "tempestade"
+  },
+  {
+   "p": "Lázaro estava morto havia três dias",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Eram quatro dias.",
+   "nota": [
+    "João 11:39",
+    "eram quatro dias"
+   ],
+   "img": "marta-maria"
+  },
+  {
+   "p": "Pedro também andou sobre as águas",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade! Depois ele teve medo.",
+   "nota": [
+    "Mateus 14:29",
+    "depois teve medo e afundava"
+   ],
+   "img": "mar",
+   "foco": [
+    0.85,
+    0.4
+   ]
+  },
+  {
+   "p": "Jesus lavou os pés dos discípulos",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 0,
+   "resposta": "Verdade!",
+   "nota": [
+    "João 13:5",
+    "e enxugou com a toalha"
+   ],
+   "img": "ceia"
+  },
+  {
+   "p": "Jesus foi crucificado sozinho",
+   "op": [
+    "VERDADE",
+    "MENTIRA"
+   ],
+   "c": 1,
+   "resposta": "Mentira! Havia um de cada lado.",
+   "nota": [
+    "Lucas 23:33",
+    "um à direita e outro à esquerda"
+   ],
+   "img": "cruz"
+  }
+ ],
+ "fim": {
+  "folha": [
+   "QUANTAS VOCÊ",
+   "ACERTOU?"
+  ],
+  "mao": [
+   "comente: ___ de 6",
+   "amanhã: reis da Bíblia"
+  ],
+  "fala": "Quantas você acertou? Se inscreve agora: amanhã tem os reis da Bíblia."
+ }
+}
