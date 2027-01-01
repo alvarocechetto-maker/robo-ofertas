@@ -17,7 +17,7 @@
  "gancho": [
   "ESSE FURINHO",
   "PARA A BOMBA",
-  "SOZINHO"
+  "DE GASOLINA"
  ],
  "gancho_tam": 112,
  "cores": {
@@ -35,7 +35,8 @@
    "membrana",
    "gatilho",
    "filtro",
-   "furo"
+   "furo",
+   "gasolina"
   ]
  },
  "ritmo": "+8%",
