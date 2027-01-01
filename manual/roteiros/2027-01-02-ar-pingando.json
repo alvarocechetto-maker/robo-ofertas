@@ -1,0 +1,111 @@
+{
+ "quando": "2027-01-02T12:00",
+ "titulo": "Ar-condicionado pingando dentro de casa? Olhe o filtro #shorts #dicasdecasa",
+ "voz": "pt-BR-AntonioNeural",
+ "teste": "pedido-final A",
+ "visual": 3,
+ "desenho": "ar_pingando",
+ "botao_em": 3,
+ "botao_y": 470,
+ "abre": [
+  "AR PINGANDO",
+  "DENTRO DE CASA?",
+  "OLHE O FILTRO"
+ ],
+ "selo": "SEM ABRIR A PARTE ELÉTRICA",
+ "cenario": "sala",
+ "categoria": "22",
+ "obs": "Teste SÓ PROBLEMA DE CASA nº 3 (par 2, final A). Visual realista 3D (Pexels bloqueado na nuvem). Capa/1º quadro = split pingando na poça; o filtro sujo (a causa) aparece aos ~5 s. Só filtro e mangueira visível; nada da parte elétrica. Fonte: midea.com.br/blog/climatizacao/ar-condicionado-pingando-causas-e-como-agir-com-seguranca",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Ar-condicionado pingando dentro de casa? Olhe o filtro!"
+  ],
+  [
+   "1",
+   "Desligue. Perto da tomada? Disjuntor",
+   "Desligue o ar. Pingando perto da tomada? Desligue o disjuntor também."
+  ],
+  [
+   "2",
+   "Abra a tampa e puxe o filtro",
+   "Abra a tampa da frente e puxe o filtro. Sujo assim, faz pingar."
+  ],
+  [
+   "3",
+   "Água e sabão neutro. Seque na sombra",
+   "Lave com água e sabão neutro, e deixe secar na sombra."
+  ],
+  [
+   "4",
+   "Mangueira dobrada? Não puxe",
+   "Veja se a mangueira não está dobrada. Não puxe nem solte."
+  ],
+  [
+   "!",
+   "Continuou? Chame o técnico",
+   "Continuou pingando? Dreno e nível são com o técnico."
+  ],
+  [
+   "fim",
+   "",
+   "Se inscreve para ver a próxima dica para casa."
+  ]
+ ],
+ "desc": "Ar-condicionado pingando dentro de casa, o que fazer? Um dos motivos mais comuns é o filtro sujo: veja como conferir sem abrir a parte elétrica.\n\nPasso a passo:\n1. Desligue o ar pelo controle. Se a água cai perto de tomada ou fio, desligue também o disjuntor (só com o quadro seco e longe da água). Ponha um balde ou pano embaixo\n2. Abra a tampa da frente e puxe o filtro, sem desmontar outras peças\n3. Lave o filtro com água corrente e sabão neutro, deixe secar à sombra e recoloque seco, na posição certa\n4. Confira os trechos visíveis da mangueira de dreno, perto do aparelho e do lado de fora: ela não pode estar dobrada ou amassada. Não puxe nem desconecte\n\nNão coloque objetos nem produtos no dreno e não mexa na parte elétrica nem na unidade de fora.\nContinuou pingando, tem gelo no aparelho ou começou depois da instalação? Dreno entupido, falta de gás e desnível são com o técnico.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #dicasdecasa #arcondicionado #limpeza",
+ "tags": [
+  "ar condicionado pingando",
+  "ar condicionado pingando dentro de casa",
+  "ar condicionado pingando água",
+  "como limpar filtro do ar condicionado",
+  "ar split pingando",
+  "dreno ar condicionado",
+  "dicas de casa",
+  "manual do dia a dia"
+ ],
+ "planos": {
+  "0": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "1": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "3": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "5": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "6": [
+   [
+    1,
+    "3d"
+   ]
+  ]
+ }
+}

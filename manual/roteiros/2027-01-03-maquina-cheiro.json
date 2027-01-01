@@ -1,0 +1,122 @@
+{
+ "quando": "2027-01-03T12:00",
+ "titulo": "Máquina de lavar com mau cheiro? Limpe estes 2 lugares #shorts #dicasdecasa",
+ "voz": "pt-BR-AntonioNeural",
+ "teste": "pedido-final B",
+ "visual": 3,
+ "desenho": "maquina_cheiro",
+ "botao_em": 3,
+ "botao_y": 470,
+ "abre": [
+  "MÁQUINA DE LAVAR",
+  "COM MAU CHEIRO?",
+  "O MOFO ESTÁ AQUI"
+ ],
+ "selo": "SEM MISTURAR PRODUTO",
+ "cenario": "lavanderia",
+ "categoria": "22",
+ "obs": "Teste SÓ PROBLEMA DE CASA nº 4 (par 2, final B; sem nenhuma palavra de inscrição). Visual realista 3D. Capa/1º quadro = borracha da porta com mofo preto, limpa aos ~3 s. Fonte: midea.com.br/blog/lavanderia/como-limpar-maquina-de-lavar-e-evitar-o-mau-cheiro",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Máquina de lavar com mau cheiro? O mofo está aqui!"
+  ],
+  [
+   "1",
+   "Tire da tomada e feche a torneira",
+   "Antes de tudo, tire da tomada e feche a torneira."
+  ],
+  [
+   "2",
+   "Pano na borracha, abrindo as dobras",
+   "Passe um pano na borracha da porta, abrindo as dobras."
+  ],
+  [
+   "3",
+   "Tire a gaveta e escove as crostas",
+   "Tire a gaveta do sabão e escove as crostas na água."
+  ],
+  [
+   "4",
+   "Vazia: limpeza do tambor",
+   "Ligue de novo e rode a limpeza do tambor, com ela vazia."
+  ],
+  [
+   "!",
+   "Nunca misture água sanitária e vinagre",
+   "Nunca misture água sanitária com vinagre. Solta gás tóxico."
+  ],
+  [
+   "5",
+   "Depois de lavar, porta aberta",
+   "Depois de cada lavagem, deixe a porta aberta."
+  ],
+  [
+   "fim",
+   "",
+   "Salva esse vídeo, e manda pra quem tem máquina com cheiro ruim."
+  ]
+ ],
+ "desc": "Máquina de lavar com mau cheiro, o que fazer? O cheiro costuma vir de resíduo de sabão e mofo na borracha da porta e na gaveta do sabão. Veja como limpar a máquina de lavar.\n\nPasso a passo:\n1. Tire a máquina da tomada e feche a torneira antes de limpar\n2. Passe um pano macio em toda a borracha da porta, afastando as dobras, e tire fiapos e cabelos\n3. Puxe a gaveta do sabão e escove as crostas em água corrente. Limpe também o encaixe dela\n4. Ligue de novo e rode o ciclo de limpeza do tambor (ou do cesto) com a máquina vazia, como manda o manual do seu modelo\n5. Depois de cada lavagem, tire a roupa logo e deixe a porta aberta por alguns minutos. Use a dose de sabão da embalagem: o excesso vira crosta\n\nNunca misture água sanitária com vinagre, amônia ou álcool: solta gás tóxico. Use um produto por vez, conforme o manual.\nMáquina de abrir por cima: limpe o filtro de fiapos, o dispenser e as bordas da tampa.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #dicasdecasa #maquinadelavar #limpeza",
+ "tags": [
+  "máquina de lavar com mau cheiro",
+  "como tirar mau cheiro da máquina de lavar",
+  "como limpar máquina de lavar",
+  "borracha da máquina de lavar com mofo",
+  "limpeza do tambor",
+  "máquina de lavar fedendo",
+  "dicas de casa",
+  "manual do dia a dia"
+ ],
+ "planos": {
+  "0": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "1": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "3": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "5": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "6": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "7": [
+   [
+    1,
+    "3d"
+   ]
+  ]
+ }
+}
