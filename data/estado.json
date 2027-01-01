@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 121,
+  "proximo_codigo": 122,
   "ofertas": [
+    {
+      "id": "58219972030",
+      "nome": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
+      "preco": 69.9,
+      "preco_original": 114.59,
+      "desconto": 39,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-820ly-mw64h30g6cchb9",
+      "link": "https://s.shopee.com.br/40jKhoKNm3",
+      "vendas": 16280,
+      "nota": 5.0,
+      "loja": "L'Oréal Paris - Loja Oficial",
+      "tema": "óleo capilar",
+      "codigo": 121,
+      "data": "2027-01-01T19:54:14"
+    },
     {
       "id": "27794250681",
       "nome": "Jogo de Lençol 400 Fios ponto palito Tecido Leve Suave Berço Solteiro Casal Queen King 02 e 03 Peças",
