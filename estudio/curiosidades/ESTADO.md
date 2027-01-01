@@ -16,6 +16,11 @@
 - Passa se os dois somarem 13 inscritos ou mais em 5 dias. Leitura em 16/01/2027, pelo projeto do Refine.
 - PROGRAMADOS em 31/12/2026: https://youtube.com/shorts/6E-keugMOew (06/01) e https://youtube.com/shorts/2qfG75i6Gsw (08/01). Não reenviar. Cenas animadas em extras/continuacao-campeoes/ (anima.py desenha, monta.py põe legenda e narração). Imagens do Pexels: fotos 9004436, 29143375 e 17975652; vídeos 34897381, 30070764 e 10200318.
 
+## QUATRO DIAS VAZIOS DE JANEIRO (dono em 01/01/2027, aprovado no projeto do Refine)
+- DIAS RESERVADOS, 18:00, 1 Short em cada, NESSES DIAS NÃO PRODUZIR OUTRO SHORT: 07/01 (trem que passa por dentro de um prédio), 10/01 (tubarão que brilha no escuro), 12/01 (poeira do Saara que aduba a Amazônia), 14/01 (peixe-bruxa e a gosma). Não repetir esses fatos.
+- Formato de sempre, 20 a 32 s. Produção na conversa do Refine: NÃO PUBLICAR o que estiver em saida/ antes de haver link aqui.
+- Ficam FORA da conta dos 13 inscritos do teste de 06 e 08/01.
+
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Automático no YouTube, inclusive no quiz (render_short.py e escolha.py). TikTok continua com SEGUIR.
