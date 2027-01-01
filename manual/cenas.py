@@ -500,12 +500,13 @@ def _regua(c,t,mark,y=900):
     return X
 def etanol_gasolina(c,k,t,d):
     if k=="abre":
-        v=120+180*ease(t,0,d*.8);_bomba(c,300,520,ETA,"ETANOL","4,15",1.08);_bomba(c,770,520,GAS,"GASOLINA",f"{v:.0f},00",1.08,VM if int(t*6)%2==0 else AM)
-        for i in range(6):
-            q=(t*.45+i/6)%1;_nota(c,770+(i-2.5)*95+30*sin(t*3+i),640-q*330,.5*sin(t*2+i*1.7),.9*(1-.4*q))
-        pill(c,"QUAL PESA MENOS NO BOLSO?",540,1325,VM,BR,42)
+        for i in range(5):
+            q=(t*.3+i/5)%1;_nota(c,60+q*960,565+22*sin(t*4+i*2),.25*sin(t*3+i*1.7),.78)
+        _bomba(c,285,640,ETA,"ETANOL","4,15",.94);_bomba(c,770,640,GAS,"GASOLINA","6,00",.94,AM if int(t*5)%2==0 else VM)
+        txt(c,"?",540,1010+10*sin(t*5),230,AM,"c")
+        pill(c,"QUAL PESA MENOS NO BOLSO?",540,1340,VM,BR,42)
     elif k=="1":
-        p=t/d;_calc(c,"6,00" if p<.45 else "6,00 ×" if p<.62 else "6,00 × 0,7","")
+        p=t/d;_calc(c,"6,00" if p<.45 else "6,00 ×" if p<.62 else "6,00 × 0,7","= ?" if p>.8 else "")
         _tecla(c,2,1,1-ease(t,.3,.9));
         if .45<p<.62: _tecla(c,3,1,1)
         if p>=.62: _tecla(c,0,0,1-ease(p,.8,1))
