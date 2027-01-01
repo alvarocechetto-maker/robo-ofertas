@@ -3,6 +3,8 @@
 Pedido do dono em 15/12/2026: trocar as próximas postagens de iPhone por situações de manual prático "faça você mesmo".
 Os 5 Shorts de iPhone programados (copiar texto, botão secreto, trena, tirar fundo, lupa) viraram PRIVADOS (não apagados); "Senha do Wi-Fi" cancelado.
 
+**Visual novo a partir de 02/01/2027 (pedido do dono):** preencher `cenario` e `fundo` no roteiro; regras na seção VISUAL NOVO de `estudio/manual/ESTADO.md`.
+
 Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (narracao)" grava manual/voz -> `python3 manual/render.py <slug>` (pip pycairo, fonte Poppins; `--quadros` gera prévia) -> manual/saida/<slug>.mp4. Desenhos por tema em manual/cenas.py.
 
 | Data | Tema | Situação |

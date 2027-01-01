@@ -166,3 +166,8 @@ Nenhum vídeo publicado editado nesta rodada (sem texto atual em mãos para ante
 ## 31/12/2026 — Short extra de celular (aprovado pelo dono às 14h50, thread do Refine)
 "Como tirar anúncios do celular que aparecem do nada" (xLwnsF2lO6k), programado para 04/01/2027 19:00. Assunto ainda sem vídeo no canal: a permissão de sobrepor a outros apps (vírus = desinstalar; nº 4 = site no Chrome; nº 6 = DNS). Passos conferidos em Malwarebytes (jul/2026) e Xataka Brasil. Fora dos testes do pedido e só casa.
 Para desfazer: antes de 04/01 19:00, deixar o vídeo privado no Studio e tirar o agendamento.
+
+## 01/01/2027 — visual novo (pedido do dono às 10h59)
+Diagnóstico: fundo azul igual em todos, desenho chapado e solto, cena quase parada, etiqueta e legenda pequenas. Criado manual/visual.py e ligado no render para slugs a partir de 02/01/2027. Regras de uso em ESTADO.md, seção VISUAL NOVO.
+Testado: vídeo inteiro do vaso entupido refeito só como exemplo (1080x1920, 28 s, com som; não publicado) e quadros dos 5 cenários. Vaso e mofo no visual antigo saíram idênticos aos de antes.
+Corrigido junto: duas funções `_corte` com o mesmo nome em cenas.py faziam o "tapar furo" sair com desenho de ralo se fosse refeito (o vídeo publicado é anterior ao erro). A da parede agora é `_corte_parede`.

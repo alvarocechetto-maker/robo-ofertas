@@ -5,7 +5,17 @@ BR=(1,1,1);AM=hx("FFC93C");ESC=hx("0A2E3D");VM=hx("F0524B");VD=hx("3CCB7F");AZ=h
 def cor(c,k): c.set_source_rgba(*k) if len(k)==4 else c.set_source_rgb(*k)
 def ease(t,a,b): 
     x=max(0,min(1,(t-a)/(b-a))); return x*x*(3-2*x)
+V2={"on":False,"pill":None}  # visual 2 (01/01/2027): ligado pelo render.py; volume nos desenhos e etiquetas grandes por cima
+def _tom(k,q): return tuple(max(0,min(1,v+(1-v)*q if q>0 else v*(1+q))) for v in k[:3])
 def pinta(c,f=None,s=None,lw=6):
+    if f and V2["on"] and (len(f)==3 or f[3]>.97):
+        x1,y1,x2,y2=c.path_extents()
+        if min(x2-x1,y2-y1)>34:  # luz de cima à esquerda, sombra embaixo à direita e um fio de brilho na borda
+            g=cairo.LinearGradient(x1,y1,x1+(x2-x1)*.55,y2);g.add_color_stop_rgb(0,*_tom(f,.28));g.add_color_stop_rgb(.45,*f[:3]);g.add_color_stop_rgb(1,*_tom(f,-.24))
+            P=c.copy_path();c.set_source(g);c.fill_preserve()
+            c.save();c.clip();c.translate(lw*.9,lw*1.1);c.append_path(P);c.set_source_rgba(1,1,1,.34);c.set_line_width(lw*1.5);c.stroke();c.restore();c.append_path(P)
+            if s: cor(c,s);c.set_line_width(lw);c.set_line_join(cairo.LINE_JOIN_ROUND);c.stroke()
+            c.new_path();return
     if f: cor(c,f); c.fill_preserve() if s else c.fill()
     if s: cor(c,s);c.set_line_width(lw);c.set_line_join(cairo.LINE_JOIN_ROUND);c.stroke()
     c.new_path()
@@ -37,6 +47,7 @@ def quebra(c,s,z,m):
         else: cur=(cur+" "+w).strip()
     return L+[cur]
 def pill(c,s,x,y,k=AM,tk=ESC,z=40):
+    if V2["on"] and V2["pill"] is not None and y>=1230: V2["pill"].append((s,k,tk));return
     w=larg(c,s,z)+50;rr(c,x-w/2,y-z*.95,w,z*1.9,z,k);txt(c,s,x,y+z*.36,z,tk,"c")
 def certo(c,x,y,r=70,p=1):
     if p<=0:return

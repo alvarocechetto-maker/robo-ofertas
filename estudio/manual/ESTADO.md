@@ -2,6 +2,19 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## VISUAL NOVO (pedido do dono em 01/01/2027, 10h59: "Melhore os gráficos do perfil nos próximos vídeos") — vale para todo vídeo ilustrado com data a partir de 02/01/2027
+Liga sozinho em `python3 manual/render.py <slug>` pela data do slug (código em manual/visual.py). Vídeos já publicados ou programados NÃO são refeitos; slugs antigos continuam saindo iguais. Para voltar ao visual antigo num vídeo: `"visual": 1` no roteiro.
+O que muda: cômodo de verdade atrás do desenho, volume, luz e sombra nos desenhos, câmera que anda, cartão de passo com número grande e barra de progresso, etiqueta grande, legenda grande que acende na palavra falada. Voz, tempos, botão e música iguais.
+No roteiro de cada vídeo:
+- `"cenario"`: banheiro | cozinha | lavanderia | sala | garagem. Escolher o cômodo do problema (sem o campo sai banheiro). Ar-condicionado = sala; máquina de lavar = lavanderia; fogão = cozinha.
+- `"fundo"`: [[r,g,b],[r,g,b]] de 0 a 1. A primeira cor tinge parede e armários. Trocar a cada vídeo para não parecerem o mesmo.
+- `"foco"`: {"2":[x,y,1.4]} aproxima a câmera do ponto (coordenadas do desenho) na cena 2. Usar em 1 ou 2 cenas, no detalhe que importa. Nessa cena, conferir se nada importante sai da tela.
+- Passo (faixa): uma ou duas frases curtas, até uns 45 letras. A 2ª frase sai em amarelo.
+- `pill(...)` com y de 1230 para baixo vira etiqueta grande automática no pé do desenho; uma por cena, no máximo duas. As de cima continuam pequenas, presas ao desenho.
+Desenhos novos em manual/cenas.py: usar as peças de kit.py (ganham volume sozinhas), ocupar x 110 a 970 e y 440 a 1330, e ter algo se mexendo durante a cena toda. Na cena "abre", o estrago tem de ser grande e claro.
+Conferir sempre antes de programar: `--quadros --dest=/tmp` e olhar: nada atrás do cartão do passo, botão não cobre o que importa, legenda legível.
+**Cuidado na leitura dos testes:** nº 1 e 2 saíram no visual antigo e nº 3 a 8 no novo. O A/B do pedido continua justo (os dois de cada par têm o mesmo visual). No teste "só problema de casa", se os nº 3 a 8 forem melhores, não dá para separar tema de visual: dizer isso ao dono.
+
 ## TESTE "SÓ PROBLEMA DE CASA" (aprovado pelo dono em 29/12/2026, 18h19) — vale acima de tudo sobre TEMA, TÍTULO e HORÁRIO dos próximos 8 vídeos novos
 São os nº 1 a 8 da tabela do TESTE DO PEDIDO, logo abaixo. É teste, não conclusão. Não mexer nos já programados (29/12 pgV6itZ544w e 30/12 _inzVGBtvJY).
 Por quê: o feed entregou 613 a 1.188 views aos vídeos de 17 a 21/12 e no máximo 377 aos de 22 a 26/12. Em 3 dias, problema de casa fez 275 a 1.228 (6 vídeos); celular e golpes, sem o do vírus, 33 a 211 (7 vídeos). Pista só: poucos vídeos, e o horário mudou junto.

@@ -241,7 +241,7 @@ def geladeira_papel(c,k,t,d):
         x,y=P[n];rr(c,x-(110 if x<400 else 0)-(50 if x==540 else 0),y-(100 if x==540 else 45),110,100,4,BR,AM,8)
     elif k=="fim": _gel(c);rr(c,750,900,170,130,4,BR,CZ2,5);pill(c,"SEGUROU",200,1120,VD,BR,44);pill(c,"CAIU",200,1230,VM,BR,44)
 # ------------------------------------------------ TAPAR FURO
-def _corte(c,massa=0,afunda=0,anc=None):
+def _corte_parede(c,massa=0,afunda=0,anc=None):
     _parede(c,480,440,500,820,furo=300,fy=880,fh=100)
     if anc is not None: _bucha(c,480-anc,880,270,92)
     if massa>0: c.new_path();c.rectangle(468+300*(1-massa)+0,830,300*massa,100);pinta(c,BR); 
@@ -254,15 +254,15 @@ def tapar_furo(c,k,t,d):
         c.save();c.translate(p*330,p*300);c.rotate(p*.25);rr(c,330,620,420,320,10,MR,ESC,8);rr(c,370,660,340,240,4,AZ);poli(c,[(370,900),(480,760),(560,840),(620,780),(710,900)],VD);circ(c,640,720,28,AM);c.restore()
         if p>=1: circ(c,540,760,110+8*sin(t*6),None,VM,11)
     elif k=="1":
-        p=ease(t,.4,d*.75);_corte(c,0,0,p*270);x=480-p*270
+        p=ease(t,.4,d*.75);_corte_parede(c,0,0,p*270);x=480-p*270
         c.save();c.translate(x-10,880);[ (c.save(),c.scale(1,q),poli(c,[(10,10),(-60,6),(-120,46),(-290,110),(-280,150),(-100,90),(10,40)],VM,ESC,7),c.restore()) for q in(1,-1)];circ(c,-90,0,22,CZ2,ESC,6);c.restore()
         if p>.3: [circ(c,420-((t*90+i*47)%200),960+((t*120+i*71)%260),8+i%3*4,(*PAR,.8)) for i in range(9)]
         seta(c,430,700,240,700)
     elif k=="2":
-        p=ease(t,.3,d*.75);_corte(c,max(.01,p));x=440;y=700+p*300
+        p=ease(t,.3,d*.75);_corte_parede(c,max(.01,p));x=440;y=700+p*300
         c.save();c.translate(x,y);c.rotate(-.35);poli(c,[(34,-70),(34,70),(-120,40),(-120,-40)],CZ,ESC,7);rr(c,-330,-34,220,68,26,TJ,ESC,7);c.restore();rr(c,120,1120,260,200,20,BR,ESC,8);txt(c,"MASSA",250,1205,54,ESC,"c");txt(c,"CORRIDA",250,1260,48,ESC,"c")
     elif k=="3":
-        a=ease(t,.3,d*.4);b=ease(t,d*.6,d*.85);_corte(c,1,a*(1-b));relogio(c,270,700,150,min(1,t/(d*.45)));pill(c,"AFUNDOU?" if b<.5 else "2ª CAMADA",270,1050,VM if b<.5 else VD,BR,44)
+        a=ease(t,.3,d*.4);b=ease(t,d*.6,d*.85);_corte_parede(c,1,a*(1-b));relogio(c,270,700,150,min(1,t/(d*.45)));pill(c,"AFUNDOU?" if b<.5 else "2ª CAMADA",270,1050,VM if b<.5 else VD,BR,44)
         if t>d*.4: seta(c,270,950,430,885)
     elif k=="4":
         w();p=ease(t,0,d*.9);circ(c,540,860,120-40*p,(1,1,1,1-.6*p));x=540+95*cos(t*6);y=860+95*sin(t*6);rr(c,x-130,y-80,260,160,16,MR,ESC,7);rr(c,x-130,y+50,260,36,8,hx("E0A050"),ESC,5);txt(c,"LIXA FINA",x,y+14,40,BR,"c")
