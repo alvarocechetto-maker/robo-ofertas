@@ -22,7 +22,7 @@
  },
  "frases": [
   {
-   "fala": "Mini mop que puxa a água da bancada."
+   "fala": "Mini mop que puxa a água."
   },
   {
    "fala": "A partir de quinze e noventa e nove na Shopee.",
@@ -71,7 +71,7 @@
  ],
  "tons": "claro",
  "voz": "edge:pt-BR-FranciscaNeural",
- "status": "renderizado",
+ "status": "novo",
  "aviso": "cenas ilustrativas feitas com IA",
  "sincronizar": true,
  "ritmo": "+3%",
