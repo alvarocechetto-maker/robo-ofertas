@@ -26,6 +26,7 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 | 30/12 12:00 | Como tirar mofo da parede (2026-12-30-tirar-mofo), faça você mesmo abrindo no estrago | programado em 25/12 pelo app, ID _inzVGBtvJY (capa recusada) |
 | 31/12 19:00 | Vaso entupido (2026-12-31-vaso-entupido), teste nº 1, final A | programado em 29/12 pelo app, ID zga3RwpYKCc (capa recusada; 1º quadro = capa) |
 | 01/01 19:00 | Ralo com cheiro de esgoto (2027-01-01-ralo-mau-cheiro), teste nº 2, final B | programado em 29/12 pelo app, ID USPDndsvyp0 (capa recusada; 1º quadro = capa) |
+| 01/01 manhã | EXTRA: etanol ou gasolina (2027-01-01-etanol-gasolina), pedido do dono, fora dos testes | publicado na hora pelo app, ID jayBeKmzRFM (sem capa enviada; 1º quadro = capa) |
 | 04/01 19:00 | EXTRA: anúncio que aparece do nada, permissão de sobreposição (2027-01-04-anuncio-do-nada, estilo celular), fora dos testes | programado em 31/12 pelo app, ID xLwnsF2lO6k (sem capa enviada; 1º quadro = capa) |
 
 **De 31/12 em diante: 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA** (finais A e B alternados; os 8 primeiros são só problema de casa, metade 19:00 e metade 12:00, teste aprovado em 29/12; regras e tabela no topo de `estudio/manual/ESTADO.md`).

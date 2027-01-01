@@ -27,6 +27,10 @@ Por quê: o feed entregou 613 a 1.188 views aos vídeos de 17 a 21/12 e no máxi
 ## SHORT EXTRA DE CELULAR EM 04/01/2027, 19:00 (aprovado pelo dono em 31/12/2026, 14h50)
 "Como tirar anúncios do celular que aparecem do nada" (manual/roteiros/2027-01-04-anuncio-do-nada). Exceção única à regra "nada de celular": fica FORA dos 8 de casa e FORA dos 16 do pedido; não entra na tabela nem muda a ordem A/B. PROGRAMADO, ID xLwnsF2lO6k (30,4 s, botão mudo, final "Manda pra quem"). Leitura em 19/01: views da BUSCA nos 14 primeiros dias contra as do YacLA0nV5V0 na mesma idade. Feito e enviado pela thread do Refine: a rodada do admin NÃO deve refazê-lo, nem pôr outro vídeo em 04/01. Os nº 3 e 4 seguem em 02 e 03/01 às 12:00 e os nº 5 e 6 a partir de 06/01.
 
+## SHORT EXTRA EM 01/01/2027, PUBLICADO NA HORA (pedido do dono em 01/01/2027, 8h43)
+"Etanol ou gasolina? A conta de 5 segundos no posto" (manual/roteiros/2027-01-01-etanol-gasolina), ID jayBeKmzRFM, 32,5 s, fundo roxo, botão mudo, final "Manda pra quem". FORA dos 8 de casa e dos 16 do pedido; não muda a ordem A/B nem a tabela. ATENÇÃO na leitura do teste de casa: saiu no mesmo dia do nº 2 (ralo, 19:00), então as views do nº 2 podem ter sido afetadas; anotar isso ao julgar. A rodada do admin NÃO deve refazê-lo. Leitura sugerida: views da BUSCA em 14 dias (15/01), contra YacLA0nV5V0 na mesma idade.
+Fatos conferidos em 01/01/2027: gasolina comum E32 desde 01/08/2026; média do Inmetro nos flex = 70%, faixa de cerca de 65% a 73%; 73% a 75% é estimativa de especialistas, não dado oficial.
+
 ## TESTE DO PEDIDO NA ÚLTIMA FALA (aprovado pelo dono em 27/12/2026, 18h13) — vale acima de tudo sobre a última fala e o momento do pedido
 Vale para os próximos 16 vídeos NOVOS (a partir de 31/12). Não refazer os já programados (27 a 30/12). É teste, não conclusão.
 Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engajadas do que terminar pedindo para salvar ou mandar para alguém?
