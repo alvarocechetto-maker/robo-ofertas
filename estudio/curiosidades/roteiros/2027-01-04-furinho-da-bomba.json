@@ -79,5 +79,5 @@
  ],
  "obs": "Pedido do dono em 01/01/2027. O clipe acima só serve para gerar voz e tempos: a imagem final é desenhada por extras/bomba.py e substitui o arquivo de saida/.",
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
