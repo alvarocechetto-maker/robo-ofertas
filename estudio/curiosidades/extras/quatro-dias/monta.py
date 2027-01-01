@@ -12,7 +12,7 @@ open(f'l_{n}.txt','w').write(''.join(f"file 'p_{n}_{i}.mp4'\n" for i in range(4)
 d=subprocess.Popen(['ffmpeg','-loglevel','error','-f','concat','-i',f'l_{n}.txt',*pr,'-'],stdout=subprocess.PIPE)
 enc={}
 for k,(suf,t,bt,ft) in {'y':('',ct['youtube'],ct['botao']['youtube'],'INSCRITO'),'t':('_tiktok',ct['tiktok'],ct['botao']['tiktok'],'SEGUINDO')}.items():
-    enc[k]=({'texto':t,'sub':ct['sub'],'tam':90,'botao':{'texto':bt,'feito':ft}},subprocess.Popen(['ffmpeg','-y','-loglevel','error',*pr,'-s','1080x1920','-r','30','-i','-','-i',f'a_{n}.mp4','-map','0:v','-map','1:a','-c:v','libx264','-preset','fast','-crf','24' if n=='saara' else '20','-pix_fmt','yuv420p','-c:a','copy','-t',str(m['duracao']),'-movflags','+faststart',f'/tmp/q/{slug}{suf}.mp4'],stdin=subprocess.PIPE))
+    enc[k]=({'texto':t,'sub':ct['sub'],'tam':90,'botao':{'texto':bt,'feito':ft}},subprocess.Popen(['ffmpeg','-y','-loglevel','error',*pr,'-s','1080x1920','-r','30','-i','-','-i',f'a_{n}.mp4','-map','0:v','-map','1:a','-c:v','libx264','-preset','fast','-crf','24' if n.startswith('saara') else '20','-pix_fmt','yuv420p','-c:a','copy','-t',str(m['duracao']),'-movflags','+faststart',f'/tmp/q/{slug}{suf}.mp4'],stdin=subprocess.PIPE))
 for k in range(N):
     raw=d.stdout.read(fs)
     if len(raw)<fs:print('curto',k,N);break
