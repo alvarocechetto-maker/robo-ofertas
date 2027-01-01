@@ -44,13 +44,13 @@ Quizzes 1 a 14 enviados e programados até 09/01 (tabela abaixo). Administraçã
 | 5 | 31/12/2026 | imagem | pela imagem | QeTzmcomhkQ |
 | 6 | 01/01/2027 | numeros | múltipla escolha | aHrMsJzGzx8 |
 | 7 | 02/01/2027 | mulheres | múltipla escolha | VPn0WdUCLjM |
-| 8 | 03/01/2027 | está na Bíblia ou não | verdade ou mentira | ID8_ |
-| 9 | 04/01/2027 | versículos 2 | complete | ID9_ |
-| 10 | 05/01/2027 | Jesus, pegadinhas | verdade ou mentira | ID10_ |
-| 11 | 06/01/2027 | reis da Bíblia | múltipla escolha | ID11_ |
-| 12 | 07/01/2027 | Antigo Testamento, pegadinhas | verdade ou mentira | ID12_ |
-| 13 | 08/01/2027 | falas de Jesus | complete | ID13_ |
-| 14 | 09/01/2027 | cenas 2 | pela imagem | ID14_ |
+| 8 | 03/01/2027 | está na Bíblia ou não | verdade ou mentira | TxjUjF4wrzU |
+| 9 | 04/01/2027 | versículos 2 | complete | Oqj-a7WbXvU |
+| 10 | 05/01/2027 | Jesus, pegadinhas | verdade ou mentira | LqYpsIFZYy8 |
+| 11 | 06/01/2027 | reis da Bíblia | múltipla escolha | ljjVmGZx9og |
+| 12 | 07/01/2027 | Antigo Testamento, pegadinhas | verdade ou mentira | qML-6nyz1Jg |
+| 13 | 08/01/2027 | falas de Jesus | complete | 7jv_msElU28 |
+| 14 | 09/01/2027 | cenas 2 | pela imagem | ehraHgRUw04 |
 
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
