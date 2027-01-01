@@ -10,11 +10,14 @@ Objetos em quiz-geleia/sombras/<nome>.png (fundo transparente). A sombra sai do 
 Campos do roteiro (além de titulo, descricao, tags, voz, ritmo, tom):
   abertura {fala, titulo:[branco, amarelo], objeto, sombras:[nome x3]}, final {fala, titulo, sub}
   rodadas [{nome, fala, sombras:[nome x3], certa:1|2|3, acerto, nivel, tempo?, erra?:1|2|3}]
+  "inverso": true no roteiro = "De quem é a sombra?": uma sombra em cima e 3 objetos coloridos embaixo; o certo voa até a sombra.
     acerto: fala da resposta. erra: antes de acertar, o objeto tenta esta sombra e não cabe.
 """
+import json
 import math
 import sys
 from functools import lru_cache
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
@@ -222,14 +225,90 @@ class Rodada:
             colar(q, contagem(k), 1838, 985, 1 + .35 * max(0, falta - k + 1 - .7) / .3)
 
 
+def carta_cor(nome, n, cor=None):
+    """Carta do modo inverso: o objeto colorido, no lugar da sombra."""
+    w, h = CARTA
+    im = Image.new("RGBA", (w + 2 * PAD, h + 2 * PAD), (0, 0, 0, 0))
+    m = Image.new("L", im.size, 0)
+    ImageDraw.Draw(m).rounded_rectangle((PAD, PAD + 12, PAD + w, PAD + h + 12), 48, fill=120)
+    im.paste((20, 0, 50, 255), (0, 0), m.filter(ImageFilter.GaussianBlur(10)))
+    im.paste((*(cor or NUM_CORES[n - 1]), 255), (PAD, PAD), _mascara(w, h, 48))
+    im.paste((255, 250, 236, 255), (PAD + 14, PAD + 14), _mascara(w - 28, h - 28, 36))
+    o = objeto(nome)
+    im.alpha_composite(o, ((im.width - o.width) // 2, (im.height - o.height) // 2))
+    im.alpha_composite(bola(n, cor or NUM_CORES[n - 1], 116), (4, 4))
+    return im
+
+
+class RodadaInversa(Rodada):
+    """A sombra fica em cima; o objeto certo sai da carta, voa e encaixa nela."""
+
+    def __init__(self, r, n, t):
+        super().__init__(r, n, t)
+        self.tit = [letreiro([("DE QUEM É", "white")], 500, 92), letreiro([("A SOMBRA?", (255, 225, 40))], 540, 108)]
+        self.buraco = encaixe(self.nome)
+        self.cartas = [carta_cor(s, i + 1) for i, s in enumerate(r["sombras"])]
+        self.boa = carta_cor(self.nome, r["certa"], VERDE)
+        self.objs = [objeto(s) for s in r["sombras"]]
+        self.rotulo = letreiro([(r["nome"].upper() + "!", (255, 225, 40))], 1100, 120)
+
+    def quadro(self, t):
+        q, T = self.base.copy(), self.t
+        colar(q, self.num, 104, 104, elastico(t / .5))
+        colar(q, self.tit[0], 436, 100, elastico((t - .1) / .5))
+        colar(q, self.tit[1], 420, 220, elastico((t - .2) / .5))
+        colar(q, self.nivel, 420, 340, elastico((t - .35) / .5))
+        pouso, (ax, ay) = t - T["pousa"], ALVO
+        pulo = .09 * math.exp(-pouso * 5) * math.cos(pouso * 16) if pouso >= 0 else 0
+        colar(q, self.buraco, ax, ay, elastico((t - .3) / .5) + pulo)
+        for i, c in enumerate(self.cartas):
+            e, (cx, cy) = elastico((t - T["cartas"][i]) / .45), centro(i)
+            if t < T["fim"]:
+                cy += math.sin(t * 2.2 + i * 1.3) * 4 * max(0, min(1, (T["fim"] - t) * 3))
+            elif pouso >= 0:
+                if i == self.certa:
+                    c, e = self.boa, 1 + pulo
+                else:
+                    e = 1 - .22 * suave(pouso / .3)
+            colar(q, c, cx, cy, e)
+        self.barra(q, t)
+        voos = [(T["fim"], self.r["erra"] - 1, True)] if T.get("erra") else []
+        for ini, i, volta in voos + [(T["voa"], self.certa, False)]:
+            u, (cx, cy) = t - ini, centro(i)
+            if u < 0 or (volta and u >= VOO + .7 + RECUO) or (not volta and pouso >= 0):
+                continue
+            g = 0
+            if u < VOO:
+                s = suave(u / VOO)
+                x, y, k, g = cx + (ax - cx) * s, cy + (ay - cy) * s, 1 + .14 * math.sin(s * math.pi), math.sin(s * math.pi * 2) * 9
+            elif u < VOO + .7:  # bate, treme e não entra
+                v = u - VOO
+                x, y, k, g = ax + math.sin(v * 42) * 16 * (1 - v / .7), ay, 1, math.sin(v * 30) * 7
+            else:
+                s = suave((u - VOO - .7) / RECUO)
+                x, y, k = ax + (cx - ax) * s, ay + (cy - ay) * s, 1
+            im = self.objs[i].rotate(g, Image.BICUBIC, expand=True) if abs(g) > .2 else self.objs[i]
+            colar(q, im, x, y, k)
+        if pouso >= 0:
+            if pouso < 1.1:
+                E.brilho(q, ax, ay, pouso / 1.1)
+            colar(q, self.obj1, ax, ay, 1 + pulo)
+            cx, cy = centro(self.certa)
+            colar(q, self.ok, cx + CARTA[0] / 2 - 26, cy - CARTA[1] / 2 + 22, elastico((pouso - .15) / .45))
+            colar(q, self.rotulo, 960, 1010, elastico((pouso - .2) / .5))
+            confete(q, pouso, self.n)
+        return transicao(q, self.ant, t)
+
+
 class Abertura:
     def __init__(self, r, t):
         self.base = fundo((255, 176, 0))
         tit = [letreiro([(r["titulo"][0], "white")], 1000, 150), letreiro([(r["titulo"][1], (255, 240, 70))], 1000, 190)]
         for im, y in zip(tit, (130, 310)):
             self.base.paste(im, (540 - im.width // 2, y - im.height // 2), im)
-        self.cartas = [carta(s, i + 1) for i, s in enumerate(r["sombras"])]
-        self.obj = objeto(r["objeto"], 1.3)
+        inv = r.get("inverso")
+        self.cartas = [(carta_cor if inv else carta)(s, i + 1) for i, s in enumerate(r["sombras"])]
+        self.obj = encaixe(r["objeto"]) if inv else objeto(r["objeto"], 1.3)
         self.m = mascote(2, 250)
 
     def quadro(self, t):  # o 1º quadro já sai completo
@@ -283,7 +362,7 @@ def planejar(r, tmp):
             T["erra"] = True
             T["voa"] = T["fim"] + VOO + .7 + RECUO
             efs += [(t0 + T["fim"] + VOO, "boing"), (t0 + T["voa"], "vum")]
-            vozes.append((t0 + T["fim"] + VOO + .05, falar("Ih, aqui não coube!", tmp, r)))
+            vozes.append((t0 + T["fim"] + VOO + .05, falar("Ih, não é essa!" if r.get("inverso") else "Ih, aqui não coube!", tmp, r)))
         T["pousa"] = T["voa"] + VOO
         efs += [(t0 + T["pousa"], "pop"), (t0 + T["pousa"] + .05, "tcharam")]
         v = falar(rd["acerto"], tmp, r)
@@ -303,7 +382,8 @@ def planejar(r, tmp):
 
 def renderizar(arq, saida=None):
     """Usa a montagem do quiz_escolha com as cenas e os tempos deste arquivo, e devolve tudo como estava no fim."""
-    troca = {"planejar": planejar, "Rodada": Rodada, "Abertura": Abertura}
+    inv = json.loads(Path(arq).read_text(encoding="utf-8")).get("inverso")
+    troca = {"planejar": planejar, "Rodada": RodadaInversa if inv else Rodada, "Abertura": Abertura}
     antes = {k: getattr(E, k) for k in troca}
     try:
         for k, f in troca.items():

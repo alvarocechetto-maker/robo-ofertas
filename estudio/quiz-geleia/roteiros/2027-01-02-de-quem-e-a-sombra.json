@@ -1,0 +1,311 @@
+{
+ "modelo": "quiz-sombra",
+ "inverso": true,
+ "status": "novo",
+ "titulo": "DE QUEM É A SOMBRA? 🔍 20 sombras misteriosas: 1, 2 ou 3? Do fácil ao difícil!",
+ "descricao": "Apareceu uma sombra misteriosa! De quem será? Olhe os três desenhos, escolha 1, 2 ou 3 antes do tempo acabar e veja o dono da sombra voar e encaixar no lugar certo.\n\nSão 20 rodadas, do fácil ao difícil, com dicas para observar melhor: as orelhas, a cauda, a forma. Uma brincadeira de atenção para jogar com a família inteira na sala. Conte os seus acertos!\n\n🔔 Inscreva-se agora: o próximo quiz é \"O que você acha?\", com perguntas divertidas para dar a sua opinião.\n\nQuiz Geleia: brincadeiras de escolher para crianças, para jogar na TV. Imagens criadas com ajuda de inteligência artificial.",
+ "tags": [
+  "de quem é a sombra",
+  "jogo da sombra",
+  "quiz infantil",
+  "sombras misteriosas",
+  "adivinhe a sombra",
+  "descubra a sombra",
+  "jogo de atenção",
+  "atividade educativa",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "desafio das sombras",
+  "quiz geleia"
+ ],
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+6%",
+ "tom": "+18Hz",
+ "abertura": {
+  "inverso": true,
+  "titulo": [
+   "DE QUEM É",
+   "A SOMBRA?"
+  ],
+  "fala": "Oi! Eu sou a Geleia! Apareceram vinte sombras misteriosas, e cada uma tem um dono! Você me ajuda a descobrir de quem elas são?",
+  "objeto": "dragao-vermelho",
+  "sombras": [
+   "helicoptero",
+   "dragao-vermelho",
+   "polvo"
+  ]
+ },
+ "rodadas": [
+  {
+   "nome": "Cavalinho",
+   "fala": "De quem é esta sombra? Um, dois ou três?",
+   "sombras": [
+    "gato",
+    "cavalinho",
+    "abajur"
+   ],
+   "certa": 2,
+   "acerto": "É do cavalinho! Número dois!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Banana",
+   "fala": "Esta sombra é comprida e curvada! De quem é?",
+   "sombras": [
+    "banana",
+    "caneca",
+    "onibus"
+   ],
+   "certa": 1,
+   "acerto": "Da banana! Você acertou?",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Guitarra",
+   "fala": "De quem é esta sombra? Tem um braço bem comprido!",
+   "sombras": [
+    "pizza",
+    "urso",
+    "guitarra"
+   ],
+   "certa": 3,
+   "acerto": "É da guitarra! Número três!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Polvo",
+   "fala": "Quantas perninhas! De quem é esta sombra?",
+   "sombras": [
+    "regador",
+    "polvo",
+    "aviao"
+   ],
+   "certa": 2,
+   "acerto": "É do polvo! Ele tem oito braços!",
+   "nivel": "FÁCIL",
+   "tempo": 5,
+   "erra": 1
+  },
+  {
+   "nome": "Despertador",
+   "fala": "Esta sombra é redonda! De quem é?",
+   "sombras": [
+    "despertador",
+    "bota",
+    "peixe"
+   ],
+   "certa": 1,
+   "acerto": "Trim, trim! É do despertador!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Avião",
+   "fala": "Esta sombra tem asas! De quem é?",
+   "sombras": [
+    "batata",
+    "abacaxi",
+    "aviao"
+   ],
+   "certa": 3,
+   "acerto": "Lá vai o avião! Número três!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Bota",
+   "fala": "De quem é esta sombra? Serve para pular na poça!",
+   "sombras": [
+    "cereja",
+    "bota",
+    "robo-quadrado"
+   ],
+   "certa": 2,
+   "acerto": "É da bota! Perfeitinho!",
+   "nivel": "FÁCIL",
+   "tempo": 5
+  },
+  {
+   "nome": "Ursinho",
+   "fala": "Agora ficou mais difícil! Olhe bem as orelhas! De quem é?",
+   "sombras": [
+    "gato",
+    "coelho",
+    "urso"
+   ],
+   "certa": 3,
+   "acerto": "Orelhas redondinhas! É do ursinho!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Helicóptero",
+   "fala": "Os três sabem voar! De quem é esta sombra?",
+   "sombras": [
+    "helicoptero",
+    "disco",
+    "aviao"
+   ],
+   "certa": 1,
+   "acerto": "É do helicóptero! A hélice fica em cima!",
+   "nivel": "MÉDIO",
+   "tempo": 5,
+   "erra": 3
+  },
+  {
+   "nome": "Caminhão",
+   "fala": "Os três têm rodas! De quem é esta sombra?",
+   "sombras": [
+    "trator",
+    "caminhao",
+    "trem"
+   ],
+   "certa": 2,
+   "acerto": "É do caminhão! Número dois!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Abacaxi",
+   "fala": "Olhe a coroa de folhas! De quem é esta sombra?",
+   "sombras": [
+    "pizza",
+    "morango",
+    "abacaxi"
+   ],
+   "certa": 3,
+   "acerto": "É do abacaxi! Coube direitinho!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Submarino",
+   "fala": "Os três ficam na água! De quem é esta sombra?",
+   "sombras": [
+    "submarino",
+    "navio",
+    "veleiro"
+   ],
+   "certa": 1,
+   "acerto": "É do submarino! Ele navega debaixo da água!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Dinossauro de chifres",
+   "fala": "Olhe a cabeça! De quem é esta sombra?",
+   "sombras": [
+    "dino-laranja",
+    "dino-chifre",
+    "dino-pescoco"
+   ],
+   "certa": 2,
+   "acerto": "É do dinossauro de chifres! Número dois!",
+   "nivel": "MÉDIO",
+   "tempo": 5
+  },
+  {
+   "nome": "Peixe",
+   "fala": "Olhe bem a cauda! De quem é esta sombra?",
+   "sombras": [
+    "baleia",
+    "golfinho",
+    "peixe"
+   ],
+   "certa": 3,
+   "acerto": "É do peixe! A cauda dele fica em pé, e a da baleia fica deitada!",
+   "nivel": "MÉDIO",
+   "tempo": 5,
+   "erra": 1
+  },
+  {
+   "nome": "Chapéu de mago",
+   "fala": "Nível difícil! De quem é esta sombra?",
+   "sombras": [
+    "chapeu-mago",
+    "cartola",
+    "chapeu-vaqueiro"
+   ],
+   "certa": 1,
+   "acerto": "Abracadabra! É do chapéu de mago!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Bule alto",
+   "fala": "Três bules! Qual deles tem esta sombra?",
+   "sombras": [
+    "bule-redondo",
+    "bule-quadrado",
+    "bule-alto"
+   ],
+   "certa": 3,
+   "acerto": "É do bule alto! Número três!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Chave de flor",
+   "fala": "Três chaves! Olhe bem a pontinha de cima! De quem é?",
+   "sombras": [
+    "chave-estrela",
+    "chave-flor",
+    "chave-coracao"
+   ],
+   "certa": 2,
+   "acerto": "É da chave de flor! Que olho bom!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 1
+  },
+  {
+   "nome": "Robô triângulo",
+   "fala": "Qual é a forma deste robô? De quem é a sombra?",
+   "sombras": [
+    "robo-triangulo",
+    "robo-redondo",
+    "robo-quadrado"
+   ],
+   "certa": 1,
+   "acerto": "É um triângulo! É do robô amarelo!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6
+  },
+  {
+   "nome": "Monstrinho de asas",
+   "fala": "Cuidado! Dois deles têm asas! De quem é esta sombra?",
+   "sombras": [
+    "monstro-antena",
+    "dragao-roxo",
+    "monstro-asa"
+   ],
+   "certa": 3,
+   "acerto": "É do monstrinho azul! Número três!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 2
+  },
+  {
+   "nome": "Dragão azul",
+   "fala": "Última! Olhe a cauda enroladinha! De quem é esta sombra?",
+   "sombras": [
+    "dragao-vermelho",
+    "dragao-azul",
+    "dino-pescoco"
+   ],
+   "certa": 2,
+   "acerto": "É do dragão azul! Você é craque!",
+   "nivel": "DIFÍCIL",
+   "tempo": 6,
+   "erra": 3
+  }
+ ],
+ "final": {
+  "titulo": "MISTÉRIO RESOLVIDO!",
+  "sub": "ATÉ O PRÓXIMO QUIZ!",
+  "fala": "Todas as sombras acharam o dono! Quantas você acertou? Agora procure a sua própria sombra em casa! Até o próximo quiz!"
+ }
+}
