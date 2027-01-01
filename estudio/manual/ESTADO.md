@@ -58,6 +58,7 @@ Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engaj
 - Este teste ocupa a vaga de teste do canal (exceção aprovada pelo dono em 29/12: o teste "SÓ PROBLEMA DE CASA", acima): não abrir outro (gancho, duração, horário, momento do pedido) até acabar.
 - Se faltar um vídeo ou um sair errado, o próximo par recomeça em A e a falha fica anotada na tabela.
 - Leitura: só quando os 16 tiverem 7 dias no ar, por inscritos por 1.000 views engajadas, no Refine. O canal ganha poucos inscritos: só uma diferença grande vai aparecer. Antes disso, nenhum dos finais vira padrão. Depois dos 16, volta a regra do botão com pedido falado, até o dono decidir.
+- PEDIDO INCISIVO (regra do dono de 01/01/2027, em REGRAS_GERAIS.md): NÃO muda as falas destes 16, para o teste continuar válido. Vale a partir do vídeo seguinte ao nº 16 e em qualquer extra fora do teste que peça inscrição.
 
 | Nº | Par | Tipo | Final | Data e hora | Slug | ID |
 |---|---|---|---|---|---|---|
@@ -81,7 +82,7 @@ Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engaj
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Estilo celular: na cena do pedido, incluir manual/celular/botao_inscricao.js no HTML e usar btnInscricao(t, início, y), no lugar do botão antigo desenhado à mão. Copiar o .js para a pasta do render.
-- Faça você mesmo: automático na cena "fim" (manual/render.py). A última fala passa a pedir inscrição, com o motivo ("Se inscreve: todo dia uma dica dessas"), no lugar de "salva esse vídeo". (Suspenso nos 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA, acima.)
+- Faça você mesmo: automático na cena "fim" (manual/render.py). A última fala passa a pedir inscrição, com o motivo ("Se inscreve agora, antes do próximo problema aparecer"), no lugar de "salva esse vídeo". (Suspenso nos 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA, acima.)
 
 Canal YouTube UCsPHHlizVxRgLQ2_Ycv912w. Este arquivo guarda a FÓRMULA (o que fazer e por quê).
 Produção, calendário e IDs ficam em `manual/ESTADO.md` (pasta `manual/`: roteiros, voz, render). Leia os dois.

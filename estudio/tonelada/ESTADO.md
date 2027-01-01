@@ -64,6 +64,7 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 - O caminhão leva uma carga FRÁGIL misteriosa. O final revela a carga, fofa e inesperada, e explica o perigo quando der (ep. 2: a tubarão gigante era a mãe do bebê).
 - O caminhão nunca pode estar numa situação que não faz sentido no cenário (o dono achou esquisito ele com as rodas dentro d'água em 16/12/2026). Se o lugar não é estrada, dê um jeito visível e engraçado: na água ele anda sobre `barco()` (boia gigante com motor).
 - 3 patinhos escondidos por episódio (exatamente 3, em cenas diferentes, visíveis) e a pergunta "Achou os 3 patinhos escondidos?".
+- PEDIDO INCISIVO (dono em 01/01/2027, a partir do ep. 7): a legenda logo antes da última cena chama direto, com a continuação: "Inscreva-se agora!" / "Sábado tem mais!" (trocar o dia pelo do próximo episódio). No Mundo Gigante: "Inscreva-se agora" / "e veja o Bigode voltar!". Tom de aventura, sem pressionar a criança.
 - Última legenda: "Jogue grátis!" / "Link no perfil". Só escreva "Fase nova no jogo" se a fase já estiver no ar.
 - Pedido do dono (20/12/2026): a ÚLTIMA CENA de todo episódio é fimInscricao(u) (base.js): Tonelada erguendo o caminhão, com "INSCREVA-SE NO CANAL!" no baú. No resto do episódio o baú continua com "FRÁGIL". Usa a paleta do episódio. Conferir nos quadros: texto do baú legível, rosto visível, mãos escondidas atrás do caminhão.
 - Cada episódio tem paleta própria (ver PS e P0 em base.js) e pelo menos uma cena em plano fechado do herói.

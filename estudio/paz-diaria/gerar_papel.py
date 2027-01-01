@@ -83,7 +83,7 @@ def card(ds,ref,ver,apl,sub):
         q.text((X0,y+82),'e receba a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
         assert y+132<=1480,(ds,y)
     else:
-        q.text((X0,y+122),'e receba a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
+        q.text((X0,y+122),'Não perca a palavra de amanhã',font=F(40,700),fill=TINTA+(255,))
     assert y+172<=1560,(ds,y);print(ds,'topo',topo,'fim',y+172,'fonte',tv,flush=True)
     return im,k,by
 def main():

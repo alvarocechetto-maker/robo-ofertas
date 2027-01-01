@@ -4,7 +4,7 @@
 
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
-- Papel claro: automático (gerar_papel.py). O botão entra em 8,3 s, com "e receba a palavra de amanhã"; saiu a linha do comentário, para ficar um pedido só.
+- Papel claro: automático (gerar_papel.py). O botão entra em 8,3 s, com "Não perca a palavra de amanhã" (pedido incisivo, dono em 01/01/2027; até 31/01 os já programados saem com "e receba a palavra de amanhã"); saiu a linha do comentário, para ficar um pedido só.
 - Card escuro com contagem: rodar com YT=1 para a versão do YouTube (com o botão) e sem YT para o TikTok (com "Siga"). São dois arquivos: não enviar o do YouTube ao TikTok.
 
 - YouTube: programado até 31/01/2027, 06:00 (conferido no Studio em 16/12).

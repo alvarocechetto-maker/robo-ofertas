@@ -16,9 +16,9 @@ Roteiro (estudio/<canal>/roteiros/AAAA-MM-DD-slug.json):
      {"fala": "Quem te irrita, te controla."},
      {"fala": "Epicteto ensinou: ...", "rotulo": "— EPICTETO"},
      {"fala": "Provérbios dezesseis, trinta e dois:", "legenda": "PROVÉRBIOS 16:32"},
-     {"fala": "Inscreva-se ...", "cta": true}
+     {"fala": "Se inscreve agora: ...", "cta": true}
   ],
-  "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo",
+  "cta": {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "agora, antes do próximo vídeo",
           "botao": {"youtube": "INSCREVER-SE", "tiktok": "SEGUIR"}},   # botao: opcional; botão animado com "clique"
   "clipes": ["pexels:18089046", "pexels:15365458", "mixkit:40657", "https://.../x.mp4"],
   "legenda_estilo": "frase" = frase inteira na tela, com pontuação; "sincronizar": "cine" = uma cena por frase, no tom escuro

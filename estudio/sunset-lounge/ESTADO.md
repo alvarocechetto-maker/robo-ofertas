@@ -5,6 +5,7 @@
 ## BOTÃO DE INSCRIÇÃO PADRÃO (pedido do dono, 27/12/2026) — vale acima de tudo sobre o visual do pedido
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Em INGLÊS (SUBSCRIBE), porque 80% do público é de fora.
+- PEDIDO INCISIVO (dono em 01/01/2027): 1ª linha da descrição de todo vídeo novo = "🔔 Subscribe now, before the next sunset." + link com ?sub_confirmation=1. Regra completa em REGRAS_GERAIS.md.
 - Mix longo: automático no canto de baixo, na 1ª tomada e depois a cada ~30 min (mix_longo.py; "inscricao": false desliga).
 - Shorts e mixes montados por fora (CapCut ou outra conversa): usar estudio/botao-inscricao/botao_en.mov nos últimos 4 s do Short, ou entre 3 e 8 s do mix.
 

@@ -24,11 +24,30 @@ Todo vídeo novo do YouTube mostra o pedido de inscrição típico, nas cores tr
 - BANNER do canal: o mesmo pedido, em botão vermelho com sininho, texto e seta para baixo (modelo: o do Sunset Lounge). Prontos em estudio/banners/ (os de antes em estudio/banners/antes/). Quem refizer um banner mantém o botão dentro da área central de 1546 x 423.
 - Canal pausado: vale quando voltar. Vídeo já publicado ou programado não é refeito por causa disso.
 
+## REGRA DO DONO (01/01/2027), vale para TODOS os canais: PEDIDO DE INSCRIÇÃO INCISIVO. Não remover nem enfraquecer na revisão de domingo
+Palavras dele: "Seja mais incisivo nos pedidos de inscrição nos próximos". Vale para todo vídeo produzido a partir de agora. Publicado ou já programado não é refeito.
+1. A ORDEM VEM PRIMEIRO E É DIRETA: a fala do pedido começa por "Se inscreve agora" (ou "Inscreva-se agora"), e só depois vem o motivo: o que a pessoa perde se não se inscrever, concreto e verdadeiro.
+2. PROIBIDO pedido tímido ou no fim da frase: "se quiser", "se puder", "considere", "isso incentiva o canal", "Todo dia tem um fato desses. Se inscreve."
+3. Uns 3 s de fala, junto com o botão vermelho. Um pedido só: não somar curtir, comentar ou mandar na mesma fala.
+4. NA DESCRIÇÃO, a linha do pedido também é direta: "🔔 Inscreva-se agora: <o que vem a seguir>." (canal estrangeiro: "🔔 Subscribe now: <what comes next>.").
+5. Variar as palavras de um vídeo para o outro. Modelos:
+   - Curiosidades Curiosas: "Se inscreve agora: amanhã às 18h tem outro."
+   - PuraMente: "Se inscreve agora, antes que você volte pro automático." · Série: "Se inscreve agora. A próxima prisão é <tema>."
+   - Manual do Dia a Dia (só depois do teste, ver abaixo): "Se inscreve agora, antes do próximo problema aparecer."
+   - Paz Diária: "Inscreva-se agora: não perca a palavra de amanhã."
+   - Refúgio de Louvor: "Se inscreve agora: amanhã tem <tema do próximo quiz>."
+   - Sunset Lounge (inglês): "Subscribe now, before the next sunset."
+6. SÓ PROMETER O QUE VAI SAIR: "amanhã" e horário só com vídeo programado para esse dia; senão, "no próximo vídeo". Sem ameaça, culpa, castigo de Deus, falso prazo, sorteio ou troca de inscrição.
+7. INFANTIL (Tonelada, Quiz Geleia, Pipo, Capy Tico, Zé Palito): convite animado e claro, sem pressão, medo ou chantagem com a criança. O Quiz Geleia já pede assim ("Aperta, aperta, aperta!"): manter.
+8. TESTES JÁ APROVADOS PELO DONO CONTINUAM COMO ESTÃO até acabar (ex.: os 16 vídeos do TESTE DO PEDIDO do Manual do Dia a Dia). Depois deles, vale esta regra.
+9. TikTok e Instagram: a mesma força, com "Segue agora".
+10. Medir: anotar no ESTADO.md do canal o primeiro vídeo com o pedido novo e comparar inscritos por 1.000 views engajadas com os anteriores (mínimo: 4 vídeos e ~2.000 views engajadas de cada lado).
+
 ## Prioridade nº 1 agora: inscritos
 - Meta de cada canal: inscritos por 1.000 views engajadas. Repita o que os 3 vídeos que mais converteram têm em comum.
 - Dado de 27/12 (28 dias até 24/12), inscritos por 1.000 views engajadas: PuraMente 14,3 (50 inscritos), Sunset Lounge 13,1 (13), Curiosidades Curiosas 10,0 (86, com 24 perdidos), Paz Diária 7,5 (40), Manual do Dia a Dia 5,6 (10), Tonelada 2,2 (4). Refúgio de Louvor e Quiz Geleia recomeçaram agora: sem dado.
 - Quem vê um Short raramente se inscreve; quem quer a continuação, sim. Prefira série numerada, personagem ou quadro fixo, e anuncie o próximo ("Amanhã: ...").
-- Peça a inscrição com o motivo ("todo dia um fato desses"), logo depois da entrega principal, não só no último segundo.
+- Peça a inscrição de forma direta e com o motivo (REGRA DO DONO de 01/01/2027, acima), logo depois da entrega principal, não só no último segundo.
 - Ligue cada Short a um vídeo do canal (vídeo relacionado) ou à playlist da série, quando a ferramenta de envio permitir.
 - Comentário fixado com uma pergunta fácil.
 

@@ -105,9 +105,9 @@ Modelo aprovado por ele: "Você reage. Depois se arrepende." (uED0TFDvWBY).
 ## PEDIDO DO DONO (25/12) — PEDIR INSCRIÇÃO EM TODOS OS VÍDEOS (vale ACIMA de AJUSTES DA SEMANA e dos contadores "a cada 3")
 Pedido: "Começar a solicitar inscrição no canal em todos os perfis".
 1. TODO Short novo (tarefa seg/qui/sáb/dom e série "Prisões invisíveis"), no YouTube e no TikTok, termina pedindo inscrição. Os contadores "a cada 3" estão SUSPENSOS.
-2. Fala final (uma só chamada, variando as palavras): pedido de inscrição + motivo. Ex.: "Inscreva-se no PuraMente: isso incentiva o canal a trazer mais reflexões como esta." · "Se inscreve: tem reflexão nova quase todo dia." Na série: "Próxima prisão: <tema>. Se inscreve pra não perder."
-3. Tela final: cta {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "e incentive mais conteúdo"}.
-4. Não pedir também comentário ou compartilhamento na fala (um único pedido no final). O "Manda no WhatsApp pra quem precisa ouvir isso" fica só como linha da descrição, depois da linha "🔔 Inscreva-se no PuraMente: isso incentiva o canal a trazer mais reflexões como esta."
+2. Fala final (uma só chamada, variando as palavras), INCISIVA desde 01/01/2027 (dono: "Seja mais incisivo nos pedidos de inscrição nos próximos"): a ordem primeiro, o motivo depois. Ex.: "Se inscreve agora, antes que você volte pro automático." · "Inscreva-se agora: a próxima reflexão pode ser a sua." Na série: "Se inscreve agora. A próxima prisão é <tema>." Não usar mais "isso incentiva o canal...". Regra completa em REGRAS_GERAIS.md.
+3. Tela final: cta {"youtube": "INSCREVA-SE", "tiktok": "SIGA O PERFIL", "sub": "agora, antes do próximo vídeo"}.
+4. Não pedir também comentário ou compartilhamento na fala (um único pedido no final). O "Manda no WhatsApp pra quem precisa ouvir isso" fica só como linha da descrição, depois da linha "🔔 Inscreva-se agora no PuraMente e não perca a próxima reflexão."
 5. Vídeo longo: o fechamento (P6) já pede inscrição; manter.
 6. Os 14 Shorts já programados de 24/12 a 10/01 ficam como estão (3 já pedem inscrição: 26/12, 30/12 e um de janeiro). A regra vale a partir do próximo Short produzido.
 7. Medir em 18/01/2027: inscritos por 1.000 views engajadas dos Shorts com inscrição em todos x a média de 24/12–10/01.
