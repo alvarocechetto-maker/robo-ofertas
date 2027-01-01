@@ -16,6 +16,11 @@
 - Passa se os dois somarem 13 inscritos ou mais em 5 dias. Leitura em 16/01/2027, pelo projeto do Refine.
 - PROGRAMADOS em 31/12/2026: https://youtube.com/shorts/6E-keugMOew (06/01) e https://youtube.com/shorts/2qfG75i6Gsw (08/01). Não reenviar. Cenas animadas em extras/continuacao-campeoes/ (anima.py desenha, monta.py põe legenda e narração). Imagens do Pexels: fotos 9004436, 29143375 e 17975652; vídeos 34897381, 30070764 e 10200318.
 
+## HISTÓRIAS MAIS DETALHADAS (dono em 01/01/2027: "Os videos fixaram bons, mas a histórias poderiam ser mais detalhadas")
+- Nos próximos roteiros: contar o porquê e o como (quem fez, qual era o problema, como resolveram), com fato conferido, e não só empilhar números. Visual aprovado: manter.
+- O limite de 20 a 32 s continua até o dono dizer outra coisa (47 a 57 s foram mal em dezembro). Abrir espaço com falas curtas e pedido de inscrição curto. O detalhe entra depois do segundo 12 (item 15).
+- Rascunhos dos quatro de 7 a 14/01: extras/quatro-dias/roteiros-detalhados-rascunho.md. NÃO trocar os vídeos já programados sem o dono escolher.
+
 ## QUATRO DIAS VAZIOS DE JANEIRO (dono em 01/01/2027, aprovado no projeto do Refine)
 - DIAS RESERVADOS, 18:00, 1 Short em cada, NESSES DIAS NÃO PRODUZIR OUTRO SHORT: 07/01 (trem que passa por dentro de um prédio), 10/01 (tubarão que brilha no escuro), 12/01 (poeira do Saara que aduba a Amazônia), 14/01 (peixe-bruxa e a gosma). Não repetir esses fatos.
 - Formato de sempre, 20 a 32 s. Produção na conversa do Refine: NÃO PUBLICAR o que estiver em saida/ antes de haver link aqui.
