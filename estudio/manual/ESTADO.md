@@ -2,6 +2,20 @@
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
 
+## VISUAL REALISTA (pedido do dono em 01/01/2027, 11h15: "algo mais condizente com a realidade") — é o padrão dos próximos vídeos de casa, acima do VISUAL NOVO logo abaixo
+Substitui a decisão de 13/12 de manter tudo ilustrado. No lugar do desenho: **filmagem real** (Pexels, grátis) onde existir e **cena 3D com cara de foto** onde não existir. Exemplo pronto: vaso entupido (manual/cenas3d/vaso_entupido.py). Não gasta crédito.
+Preparar a máquina: `pip install bpy pycairo` (bpy é o Blender, 430 MB, Python 3.13) e fonte Poppins ExtraBold, SemiBold e Medium em ~/.fonts.
+No roteiro:
+- `"visual": 3`
+- `"planos"`: para cada cena (0 = abertura), lista de [até que fração da cena, fonte]. Fonte `"3d"` ou `{"pexels": ID, "ini": segundo, "x": corte lateral 0 a 1, "y": 0 a 1, "zoom": 1.0, "vel": 1.0}`.
+  Vaso entupido: {"0":[[1,"3d"]],"1":[[0.45,"3d"],[1,{"pexels":4238551,"ini":7,"x":0.5}]],"2":[[1,"3d"]],"3":[[1,"3d"]],"4":[[1,"3d"]],"5":[[0.5,"3d"],[1,{"pexels":7584762,"ini":1,"x":0.45}]],"6":[[1,{"pexels":4238551,"ini":13.3,"x":0.62}]]}
+- Achar filmagem: WebSearch com allowed_domains pexels.com; o ID é o número no fim do link. Ver quadros do clipe antes de usar. Clipe deitado vira em pé cortando os lados, então o que importa precisa caber em um terço da largura. Nada de rosto reconhecível nem de marca. Clipe que não mostra o que a fala diz fica de fora: fazer em 3D.
+- Cena 3D do tema: criar manual/cenas3d/<nome do slug sem data, com _>.py com montar(), pose(o,k,t,d) e etiqueta(k,t,d), copiando o modelo do vaso. Peças prontas em manual/pecas3d.py: privada, detergente, jarra, desentupidor, planta, banheiro_real, **ar_split (painel abre, filtro sai), gotas, balde, poça, lavadora (porta, gaveta, tambor, mofo na borracha), vinagre, pano**. Ver manual/cenas3d/mostruario.py.
+- Ordem de trabalho: `--quadros --dest=/tmp` (prévia, 1 a 2 min), corrigir, e só então o vídeo inteiro (cerca de 7 s por quadro 3D a 15 quadros por segundo: 20 s de 3D levam uns 40 min; rodar em segundo plano; se parar, rodar de novo continua de onde estava).
+- Objeto principal no meio da tela, entre o cartão do passo e a etiqueta. Cores neutras, sem cara de brinquedo.
+- Se não der tempo na rodada, publicar com o VISUAL NOVO (sem o campo `visual`) em vez de deixar o dia vazio, e anotar.
+- YouTube: as cenas 3D têm aparência real. Marcar "conteúdo alterado ou sintético" no envio quando o aplicativo permitir e não dizer que é gravação de verdade. Clipes do Pexels não exigem crédito.
+
 ## VISUAL NOVO (pedido do dono em 01/01/2027, 10h59: "Melhore os gráficos do perfil nos próximos vídeos") — vale para todo vídeo ilustrado com data a partir de 02/01/2027
 Liga sozinho em `python3 manual/render.py <slug>` pela data do slug (código em manual/visual.py). Vídeos já publicados ou programados NÃO são refeitos; slugs antigos continuam saindo iguais. Para voltar ao visual antigo num vídeo: `"visual": 1` no roteiro.
 O que muda: cômodo de verdade atrás do desenho, volume, luz e sombra nos desenhos, câmera que anda, cartão de passo com número grande e barra de progresso, etiqueta grande, legenda grande que acende na palavra falada. Voz, tempos, botão e música iguais.

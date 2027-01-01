@@ -4,7 +4,7 @@ import sys, json, math, subprocess, wave
 from pathlib import Path
 import cairo, numpy as np
 A=Path(__file__).resolve().parent; sys.path.insert(0,str(A))
-from kit import *; import cenas, visual
+from kit import *; import cenas, visual, real
 sys.path.insert(0,str(A.parent/"estudio")); import botao_inscricao
 def inscrever(c,cx,cy,idade,larg=520):
     """botão padrão do YouTube (dono, 27/12/2026)"""
@@ -49,6 +49,9 @@ def quadro2(c,r,S,t,fundo):
     c.push_group();getattr(cenas,s["fn"])(c,tipo,lt,d);g=c.pop_group();m=g.get_matrix()
     for o in (10,18,26): c.save();c.translate(o,o);c.set_source_rgba(0,0,0,.11);c.mask(g);c.restore()
     c.set_source(g);c.paint();ps=V2["pill"];V2["pill"]=None;V2["on"]=False;c.restore()
+    textos(c,r,S,i,lt,d,ps,t)
+def textos(c,r,S,i,lt,d,ps,t):
+    V=visual;s=S[i];tipo,faixa=s["tipo"],s["faixa"]
     if tipo=="abre":
         a1,a2,a3=r["abre"]
         for tx,y,mx,col in ((a1,300,132,BR),(a2,440,146,BR)): V.contorno(c,tx,540,y,ajusta(c,tx,mx,960),col)
@@ -65,6 +68,11 @@ def quadro2(c,r,S,t,fundo):
     if r.get("botao_em")==i: inscrever(c,540,r.get("botao_y",610),lt-.3)
     for ch in s["leg"]:
         if ch["a"]<=t<ch["b"]: V.legenda(c,ch,t)
+def quadro3(c,r,S,t,im,etq):
+    """visual realista: filmagem ou cena 3D no quadro inteiro, com os mesmos textos do visual 2"""
+    V=visual;i=max(k for k,s in enumerate(S) if t>=s["a"] or k==0);s=S[i];lt=t-s["a"];d=s["d"];tipo,faixa=s["tipo"],s["faixa"]
+    f,_o=real.superficie(im);c.set_source_surface(f,0,0);c.paint();e=etq(tipo,lt,d)
+    textos(c,r,S,i,lt,d,[(e[0],*{"vm":(VM,BR),"vd":(VD,BR),"am":(AM,ESC)}[e[1]])] if e else [],t)
 def quadro(c,r,S,t,fundo):
     if r["_v2"]: return quadro2(c,r,S,t,fundo)
     c.set_source_surface(fundo,0,0);c.paint()
@@ -99,7 +107,7 @@ def quadro(c,r,S,t,fundo):
 def render(slug,so=None):
     r=json.loads((A/"roteiros"/f"{slug}.json").read_text()); v=json.loads((A/"voz"/f"{slug}.json").read_text())
     S=[];t=.15;fn=r.get("desenho") or slug[11:].replace("-","_")
-    r["_v2"]=r.get("visual",2 if slug[:10]>="2027-01-02" else 1)==2  # vídeos antigos continuam iguais se forem refeitos
+    r["_v2"]=r.get("visual",2 if slug[:10]>="2027-01-02" else 1)>=2  # vídeos antigos continuam iguais se forem refeitos
     for i,(tipo,faixa,fala) in enumerate(r["cenas"]):
         m=A/"voz"/f"{slug}-{i:02d}.mp3"; pal=v["palavras"][i]; fim=pal[-1][1]; a=0 if i==0 else t; 
         toks=fala.split(); P=[[p[0],p[1],p[2]] for p in pal]
@@ -112,8 +120,20 @@ def render(slug,so=None):
     for i,s in enumerate(S): s["d"]=(S[i+1]["a"] if i+1<len(S) else D)-s["a"]
     print(slug,"duração",D)
     fundo=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);fc=cairo.Context(fundo);g=cairo.LinearGradient(0,0,0,H);f1,f2=r.get("fundo",[[.067,.37,.49],[.03,.18,.25]]);g.add_color_stop_rgb(0,*f1);g.add_color_stop_rgb(1,*f2);fc.set_source(g);fc.paint();circ(fc,960,260,260,(1,1,1,.045));circ(fc,90,1500,330,(1,1,1,.04))
-    if r["_v2"]: fundo=visual.fundo(r.get("cenario","banheiro"),f1,sum(map(ord,slug)))
+    v3=r.get("visual")==3
+    if v3:
+        sys.path.insert(0,str(A/"cenas3d"));etq=real.etiquetas(r.get("desenho") or fn);import hashlib;ps=Path("/tmp")/("real-"+slug+"-"+hashlib.md5(b"".join((A/f).read_bytes() for f in (f"cenas3d/{r.get('desenho') or fn}.py","pecas3d.py","kit3d.py","render3d.py"))+json.dumps([r["planos"],[x["a"] for x in S]]).encode()).hexdigest()[:8])
+    elif r["_v2"]: fundo=visual.fundo(r.get("cenario","banheiro"),f1,sum(map(ord,slug)))
     sf=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);c=cairo.Context(sf)
+    if so and v3:
+        ts=[s["a"]+s["d"]*q for s in S for q in (.25,.85)];P,q=real.prepara(r,S,r.get('desenho') or fn,str(ps)+"-previa",6,ts);ims=[]
+        for t in ts:
+            a,b,f=next(p for p in P if p[0]<=t<p[1])
+            if f=="3d": im=real._le(q/f"{int(t*15):05d}.png");im=np.asarray(real.Image.fromarray(im).resize((W,H)))
+            else: F=real.Fonte([[a,b,f]],q,ps,D);im=F.pega(t)
+            quadro3(c,r,S,t,im,etq);sf.flush();ims.append(np.ndarray((H,W,4),np.uint8,sf.get_data())[::4,::4,2::-1].copy())
+        while len(ims)%8: ims.append(np.zeros_like(ims[0]))
+        real.Image.fromarray(np.vstack([np.hstack(ims[k:k+8]) for k in range(0,len(ims),8)])).save(f"{so}/{slug}.png");return
     if so:
         ims=[]
         for s in S:
@@ -126,8 +146,12 @@ def render(slug,so=None):
     out=A/"saida"/f"{slug}.mp4"; ins=[];fl=""
     for k,s in enumerate(S): ins+=["-i",str(s["mp3"])];ms=int(s["voz"]*1000);fl+=f"[{k+1}:a]aresample=44100,adelay={ms}|{ms}[a{k}];"
     n=len(S);fl+="".join(f"[a{k}]" for k in range(n))+f"amix=inputs={n}:normalize=0[v];[{n+1}:a]volume=0.10[mu];[v][mu]amix=inputs=2:normalize=0,apad,atrim=0:{D},loudnorm=I=-14:TP=-1.5:LRA=11[o]"
-    p=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","bgr0","-s",f"{W}x{H}","-r","30","-i","-",*ins,"-i",str(tmp/"m.wav"),"-filter_complex",fl,"-map","0:v","-map","[o]","-c:v","libx264","-preset","veryfast","-crf","21","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-ar","44100","-movflags","+faststart","-t",str(D),str(out)],stdin=subprocess.PIPE)
-    for k in range(int(D*30)): quadro(c,r,S,k/30,fundo);sf.flush();p.stdin.write(sf.get_data())
+    p=subprocess.Popen(["ffmpeg","-y","-loglevel","error","-f","rawvideo","-pix_fmt","bgr0","-s",f"{W}x{H}","-r","30","-i","-",*ins,"-i",str(tmp/"m.wav"),"-filter_complex",fl,"-map","0:v","-map","[o]","-c:v","libx264","-preset","veryfast","-crf","24" if v3 else "21","-pix_fmt","yuv420p","-c:a","aac","-b:a","128k","-ar","44100","-movflags","+faststart","-t",str(D),str(out)],stdin=subprocess.PIPE)
+    if v3: P,q=real.prepara(r,S,r.get('desenho') or fn,ps);F=real.Fonte(P,q,ps,D)
+    for k in range(int(D*30)):
+        if v3: quadro3(c,r,S,k/30,F.pega(k/30),etq)
+        else: quadro(c,r,S,k/30,fundo)
+        sf.flush();p.stdin.write(sf.get_data())
     p.stdin.close();assert p.wait()==0
 if __name__=="__main__":
     a=[x for x in sys.argv[1:] if not x.startswith("--")]; so=next((x[7:] for x in sys.argv if x.startswith("--dest=")),"/home/claude/work") if "--quadros" in sys.argv else None

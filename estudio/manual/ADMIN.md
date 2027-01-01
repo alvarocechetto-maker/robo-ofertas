@@ -171,3 +171,6 @@ Para desfazer: antes de 04/01 19:00, deixar o vídeo privado no Studio e tirar o
 Diagnóstico: fundo azul igual em todos, desenho chapado e solto, cena quase parada, etiqueta e legenda pequenas. Criado manual/visual.py e ligado no render para slugs a partir de 02/01/2027. Regras de uso em ESTADO.md, seção VISUAL NOVO.
 Testado: vídeo inteiro do vaso entupido refeito só como exemplo (1080x1920, 28 s, com som; não publicado) e quadros dos 5 cenários. Vaso e mofo no visual antigo saíram idênticos aos de antes.
 Corrigido junto: duas funções `_corte` com o mesmo nome em cenas.py faziam o "tapar furo" sair com desenho de ralo se fosse refeito (o vídeo publicado é anterior ao erro). A da parede agora é `_corte_parede`.
+
+### 01/01/2027, 11h15 — visual realista
+O dono viu o visual novo desenhado, pediu "melhorar mais" e depois "algo mais condizente com a realidade". Criados manual/real.py, render3d.py, kit3d.py, pecas3d.py e cenas3d/ (campo `"visual": 3`). Vaso entupido refeito inteiro só como exemplo, não publicado. Deixei prontas as peças 3D dos nº 3 e 4 (split e máquina de lavar). Não há no Pexels filmagem de vaso cheio nem de desentupidor (procurado em 01/01).
