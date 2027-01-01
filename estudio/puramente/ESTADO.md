@@ -20,7 +20,7 @@ Vale para os Shorts NOVOS (a próxima data livre é 19/01). Os já programados f
 ## VERSÕES "-inscreva" (01/01/2027) — pedido do dono: "Solicitar inscrição no canal ao final dos videos"
 Os 18 Shorts programados foram conferidos pelo quadro final: 12 já pedem inscrição; 03, 04, 09 e 10/01 terminavam em "Manda no WhatsApp" e 06 e 08/01 em "Comente". Versões novas em roteiros/2027-01-*-inscreva.json: só mudam a fala e a tela finais (Se inscreve agora + botão) e a linha da descrição. NENHUMA tarefa envia estes arquivos nem cria outro Short nessas datas: a conversa do pedido faz a troca.
 - 03, 04, 09 e 10/01: troca em andamento (mesmo dia, hora e título).
-- 06 e 08/01 (teste "Comente"): só preparados. NÃO trocar sem a resposta do dono.
+- 06 e 08/01: troca AUTORIZADA pelo dono ("sim", 01/01 14h39), em andamento. O teste "Comente" fica só com o de 31/12 (FutU-N1J_gI); o Refine não mede mais os três juntos.
 
 ## VERSÕES "-claro" (29/12/2026) — TROCA AUTORIZADA PELO DONO ("sim", 28/12 21h48), CONCLUÍDA
 O dono achou os Shorts truncados ("nada se entende"). Os 9 programados com a legenda antiga foram trocados por versões "-claro": 29/12, 30/12 19h, 01, 02, 03, 04, 07, 09 e 10/01. Mesmos título, gancho, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
