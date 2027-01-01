@@ -92,3 +92,6 @@ mixkit:5839
 mixkit:48507
 pexels:9984068
 pexels:10604884
+pexels:34897381
+pexels:30070764
+pexels:10200318
