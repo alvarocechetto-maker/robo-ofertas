@@ -1,0 +1,109 @@
+{
+ "titulo": "A ofensa só entra se você abrir a porta #shorts #estoicismo",
+ "descricao": "📖 Livro O Império da Mente: link no perfil do canal → o-imperio-da-mente.vercel.app\n\nA ofensa só entra se você abrir a porta.\nUma palavra, e o seu dia acaba. Você dorme com ela e acorda com ela.\n\nNão é quem te insulta que te ofende, é o que você pensa sobre o insulto. — Epicteto, Manual 20 (paráfrase)\n\n\"[...] é glória sua o passar por cima da transgressão.\" — Provérbios 19:11 (Almeida Corrigida Fiel, trecho)\n\nPrática para hoje: ouça e não responda.\n\n🔔 Inscreva-se agora no PuraMente e não perca a próxima reflexão.\nManda no WhatsApp pra quem precisa ouvir isso.\n\nAssista também: Quem te irrita, te controla https://youtu.be/RMBotb4ldZc\n\n#shorts #estoicismo #fe #biblia #mentalidade #puramente",
+ "tags": [
+  "ofensa",
+  "paz interior",
+  "autocontrole",
+  "Epicteto",
+  "Provérbios 19:11",
+  "estoicismo",
+  "fé",
+  "mentalidade",
+  "PuraMente"
+ ],
+ "marca": "PURAMENTE",
+ "gancho": [
+  "A OFENSA SÓ",
+  "ENTRA SE VOCÊ",
+  "ABRIR A PORTA"
+ ],
+ "cores": {
+  "vermelho": [
+   "ofensa",
+   "porta",
+   "ofende",
+   "acaba",
+   "insulto"
+  ],
+  "dourado": [
+   "paz",
+   "glória",
+   "dentro"
+  ]
+ },
+ "frases": [
+  {
+   "fala": "A ofensa só entra se você abrir a porta."
+  },
+  {
+   "fala": "Uma palavra, e o seu dia acaba."
+  },
+  {
+   "fala": "Você dorme com ela e acorda com ela."
+  },
+  {
+   "fala": "Epicteto ensinou: não é quem te insulta que te ofende, é o que você pensa sobre o insulto.",
+   "rotulo": "— EPICTETO"
+  },
+  {
+   "fala": "E a Bíblia diz, em Provérbios dezenove, onze:",
+   "legenda": "PROVÉRBIOS 19:11"
+  },
+  {
+   "fala": "é glória sua o passar por cima da transgressão.",
+   "rotulo": "PROVÉRBIOS 19:11"
+  },
+  {
+   "fala": "Hoje, ouça e não responda."
+  },
+  {
+   "fala": "A sua paz mora do lado de dentro."
+  },
+  {
+   "fala": "Se inscreve agora, antes que a próxima ofensa bata na porta.",
+   "cta": true
+  }
+ ],
+ "cta": {
+  "youtube": "INSCREVA-SE",
+  "tiktok": "SIGA O PERFIL",
+  "sub": "agora, antes do próximo vídeo",
+  "botao": {
+   "youtube": "INSCREVER-SE",
+   "tiktok": "SEGUIR"
+  }
+ },
+ "clipes": [
+  {
+   "fonte": "pexels:5102418",
+   "ini": 12.9,
+   "fim": 21.3
+  },
+  {
+   "fonte": "pexels:15461512",
+   "ini": 0.8
+  },
+  {
+   "fonte": "pexels:5562787",
+   "ini": 0
+  },
+  {
+   "fonte": "pexels:18089050",
+   "ini": 1
+  }
+ ],
+ "cenas_em": [
+  0,
+  2,
+  4,
+  6
+ ],
+ "voz": "edge:pt-BR-AntonioNeural",
+ "status": "novo",
+ "ritmo": "+5%",
+ "gancho_tam": 118,
+ "legenda_estilo": "frase",
+ "sincronizar": "cine",
+ "refeito_de": "2027-01-06-ofensa-porta"
+}

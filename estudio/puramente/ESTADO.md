@@ -17,6 +17,11 @@ Vale para os Shorts NOVOS (a próxima data livre é 19/01). Os já programados f
 7. BUSCA: só 84 de 3.483 views (2,4%) vieram da busca; os termos do próprio nicho são "estoicismo" (40 na semana) e "o que é estoicismo". Manter "estoicismo" no título e usar a palavra também na 1ª frase normal da descrição (depois da linha do livro).
 8. COMPARTILHAMENTOS: zero de 17 a 26/12 (eram 30 em 07–13/12). Não acrescentar pedido falado (regra do dono: um pedido só). Só observar; se o zero continuar, o próximo administrador decide.
 
+## VERSÕES "-inscreva" (01/01/2027) — pedido do dono: "Solicitar inscrição no canal ao final dos videos"
+Os 18 Shorts programados foram conferidos pelo quadro final: 12 já pedem inscrição; 03, 04, 09 e 10/01 terminavam em "Manda no WhatsApp" e 06 e 08/01 em "Comente". Versões novas em roteiros/2027-01-*-inscreva.json: só mudam a fala e a tela finais (Se inscreve agora + botão) e a linha da descrição. NENHUMA tarefa envia estes arquivos nem cria outro Short nessas datas: a conversa do pedido faz a troca.
+- 03, 04, 09 e 10/01: troca em andamento (mesmo dia, hora e título).
+- 06 e 08/01 (teste "Comente"): só preparados. NÃO trocar sem a resposta do dono.
+
 ## VERSÕES "-claro" (29/12/2026) — TROCA AUTORIZADA PELO DONO ("sim", 28/12 21h48), CONCLUÍDA
 O dono achou os Shorts truncados ("nada se entende"). Os 9 programados com a legenda antiga foram trocados por versões "-claro": 29/12, 30/12 19h, 01, 02, 03, 04, 07, 09 e 10/01. Mesmos título, gancho, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
 Situação: os 9 novos ENVIADOS e programados. Novo (antigo): 29/12 19h T93QNfxt-54 (juOin-1rMeU) · 30/12 19h jHz1zxXexuc (vWba3j6Xa_8) · 01/01 19h 5qTacgxjhlI (01p-6nBmoTY) · 02/01 11h 8sAigqrfMS4 (TlkWmjy9e98) · 03/01 18h AhbnQ3QUvZQ (2v_ZJWF3jm8) · 04/01 19h H6ut6ceIgH4 (Bw6eJ6Mz6xw) · 07/01 19h tDUeC5bdhwU (sCJfwPGno6s) · 09/01 11h t5xYHDwHuX8 (baMje2tBuUE) · 10/01 18h Tb9fmAfExiA (Ht9yjx0P7oc).
