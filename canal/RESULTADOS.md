@@ -2,6 +2,8 @@
 
 > **CANAL PAUSADO pelo dono em 27/12/2026.** Nada apagado; a tarefa diária está desligada. Balanço até 26/12: 10 inscritos em 4.757 views engajadas (2,1 por 1.000). Não produzir sem pedido dele.
 
+> **01/01/2027, decisão do dono: aguardar.** O formato novo (mecanismo desenhado por dentro) está em teste no Curiosidades Curiosas: furinho da bomba, hFHmfJHZFmI, 04/01 18h. Leitura em 10/01. Reativar só se passar de 1.500 views em 3 dias E fizer 10+ inscritos por 1.000 views engajadas; abaixo de 770 views, continua pausado; no meio, testar a fechadura antes. A reativação depende do sim do dono.
+
 Canal: https://www.youtube.com/@portrasdascoisas_br (ID UC5Ov7ouFh6vxEXyQw_y73tw) (conta ajcncontas, criado em 14/12/2026)
 Ideia central (copiada por métricas do Caçador de Nichos): Shorts "Por que X é assim?" — a engenharia escondida
 dos objetos do dia a dia. Referências: Dino Desmonta (43 dias, mediana 276 mil), Obra Torta (50 dias, 327 mil),
