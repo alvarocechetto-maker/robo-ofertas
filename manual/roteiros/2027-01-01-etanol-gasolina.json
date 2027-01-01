@@ -1,0 +1,82 @@
+{
+ "quando": "2027-01-01, publicação imediata",
+ "titulo": "Etanol ou gasolina? A conta de 5 segundos no posto #shorts #economia",
+ "voz": "pt-BR-AntonioNeural",
+ "teste": "extra, fora dos testes",
+ "botao_em": 3,
+ "botao_y": 470,
+ "fundo": [
+  [
+   0.3,
+   0.17,
+   0.48
+  ],
+  [
+   0.11,
+   0.06,
+   0.22
+  ]
+ ],
+ "abre": [
+  "ETANOL OU",
+  "GASOLINA?",
+  "FAÇA ESTA CONTA"
+ ],
+ "selo": "SÓ PARA CARRO FLEX",
+ "categoria": "22",
+ "obs": "EXTRA pedido pelo dono em 01/01/2027 (teste, publicar na hora). Fora dos 8 de casa e dos 16 do pedido; mesmo molde do extra de 04/01: botão mudo, final de compartilhar.",
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Etanol ou gasolina? Faz esta conta antes de encher o tanque!"
+  ],
+  [
+   "1",
+   "Preço da gasolina vezes 0,7",
+   "Multiplica o preço da gasolina por zero vírgula sete."
+  ],
+  [
+   "2",
+   "Gasolina a R$ 6,00? O limite é R$ 4,20",
+   "Gasolina a seis reais? O limite é quatro e vinte."
+  ],
+  [
+   "3",
+   "Abaixo do limite: etanol. Acima: gasolina",
+   "Etanol mais barato que isso? Vai de etanol. Mais caro? Gasolina."
+  ],
+  [
+   "!",
+   "A gasolina comum agora tem 32% de etanol",
+   "Só que a gasolina comum mudou: agora tem trinta e dois por cento de etanol."
+  ],
+  [
+   "4",
+   "Em alguns carros, compensa até 0,73",
+   "E, em alguns carros, o etanol compensa até zero vírgula setenta e três."
+  ],
+  [
+   "5",
+   "O número do seu está na tabela do Inmetro",
+   "O número do seu está na tabela do Inmetro."
+  ],
+  [
+   "fim",
+   "",
+   "Salva esse vídeo, e manda pra quem abastece no chute."
+  ]
+ ],
+ "desc": "Etanol ou gasolina: qual compensa? Como calcular se vale a pena abastecer com etanol ou gasolina no carro flex.\n\nPasso a passo:\n1. Multiplique o preço da gasolina por 0,7. O resultado é o limite\n2. Etanol abaixo do limite: vá de etanol. Acima: gasolina\n3. Exemplo: gasolina a R$ 6,00 x 0,7 = R$ 4,20. Os preços do vídeo são só exemplo\n\nPor que 0,7? Na tabela de consumo do Inmetro, os carros flex rodam com etanol, em média, cerca de 70% do que rodam com gasolina. Varia conforme o modelo: em alguns chega a 73%.\nDesde agosto de 2026 a gasolina comum tem 32% de etanol (E32), e especialistas dizem que o limite pode subir um pouco em alguns carros.\n\nPara saber o do seu carro: pegue os km por litro com etanol e divida pelos km por litro com gasolina (tabela PBE Veicular, do Inmetro). Exemplo: 9 ÷ 12,5 = 0,72. Use esse número no lugar do 0,7.\n\nSó vale para carro flex. Carro só a gasolina não pode receber etanol puro.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #economia #etanol #gasolina",
+ "tags": [
+  "etanol ou gasolina",
+  "álcool ou gasolina",
+  "como calcular etanol ou gasolina",
+  "etanol ou gasolina qual compensa",
+  "regra dos 70",
+  "gasolina e32",
+  "carro flex",
+  "economizar combustível",
+  "manual do dia a dia"
+ ]
+}

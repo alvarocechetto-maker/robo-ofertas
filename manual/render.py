@@ -73,7 +73,7 @@ def render(slug,so=None):
     D=round(t,2)
     for i,s in enumerate(S): s["d"]=(S[i+1]["a"] if i+1<len(S) else D)-s["a"]
     print(slug,"duração",D)
-    fundo=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);fc=cairo.Context(fundo);g=cairo.LinearGradient(0,0,0,H);g.add_color_stop_rgb(0,.067,.37,.49);g.add_color_stop_rgb(1,.03,.18,.25);fc.set_source(g);fc.paint();circ(fc,960,260,260,(1,1,1,.045));circ(fc,90,1500,330,(1,1,1,.04))
+    fundo=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);fc=cairo.Context(fundo);g=cairo.LinearGradient(0,0,0,H);f1,f2=r.get("fundo",[[.067,.37,.49],[.03,.18,.25]]);g.add_color_stop_rgb(0,*f1);g.add_color_stop_rgb(1,*f2);fc.set_source(g);fc.paint();circ(fc,960,260,260,(1,1,1,.045));circ(fc,90,1500,330,(1,1,1,.04))
     sf=cairo.ImageSurface(cairo.FORMAT_RGB24,W,H);c=cairo.Context(sf)
     if so:
         ims=[]

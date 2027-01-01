@@ -465,3 +465,75 @@ def ralo_mau_cheiro(c,k,t,d):
         pill(c,"ENCANADOR",620,1250,AM,ESC,44)
     elif k=="fim":
         _ralo_topo(c,t,0);[brilho(c,x,y,52,t) for x,y in((300,650),(800,650),(820,1150),(260,1150))];certo(c,540,1200,80)
+# ------------------------------------------------ ETANOL OU GASOLINA (extra de 01/01/2027)
+GAS=hx("FF9F1C");ETA=hx("2FB86E");PRE=hx("14202A")
+def _rs(v): return "R$ "+f"{v:.2f}".replace(".",",")
+def _bomba(c,x,y,k,nome,preco,s=1,cp=AM):
+    c.save();c.translate(x,y);c.scale(s,s)
+    linha(c,[(165,120),(225,150),(235,430),(215,560),(180,520)],ESC,26)
+    rr(c,-170,0,340,640,40,k,ESC,10);rr(c,-205,620,410,60,16,CZ3,ESC,8)
+    rr(c,-140,40,280,170,18,PRE,ESC,8);txt(c,preco,0,148,ajusta(c,preco,76,250),cp,"c")
+    rr(c,-140,250,280,90,20,BR);txt(c,nome,0,316,ajusta(c,nome,52,250),ESC,"c")
+    gota(c,0,500,62,(1,1,1,.9))
+    rr(c,145,60,50,120,14,GR,ESC,6);linha(c,[(170,70),(215,40)],GR,24)
+    c.restore()
+def _nota(c,x,y,a,s=1):
+    c.save();c.translate(x,y);c.rotate(a);c.scale(s,s);rr(c,-95,-50,190,100,12,hx("8BD3A0"),hx("2C7A4B"),7);circ(c,0,0,30,hx("2C7A4B"));txt(c,"R$",0,13,34,BR,"c");c.restore()
+def _calc(c,l1,l2):
+    rr(c,230,520,620,800,50,GR,ESC,10);rr(c,275,565,530,220,24,hx("DDEFD8"),ESC,6)
+    txt(c,l1,540,650,ajusta(c,l1,70,490),ESC,"c")
+    if l2: txt(c,l2,540,755,ajusta(c,l2,92,490),hx("1B7F46"),"c")
+    for i in range(4):
+        for j in range(4): rr(c,280+j*135,825+i*118,112,94,20,GAS if j==3 else CZ)
+    for i,l in enumerate(("789÷","456×","123-","0,=+")):
+        for j,g in enumerate(l): txt(c,g,336+j*135,890+i*118,54,BR if j==3 else ESC,"c")
+def _tecla(c,j,i,a):
+    if a>0: rr(c,276+j*135,821+i*118,120,102,22,None,(*AM,a),12)
+def _carro(c,x,y,k=AZ2):
+    poli(c,[(x-210,y-110),(x-130,y-230),(x+120,y-230),(x+215,y-110)],k,ESC,10)
+    poli(c,[(x-165,y-118),(x-110,y-202),(x-15,y-202),(x-15,y-118)],hx("CFEFFF"));poli(c,[(x+12,y-118),(x+12,y-202),(x+105,y-202),(x+165,y-118)],hx("CFEFFF"))
+    rr(c,x-340,y-120,680,150,50,k,ESC,10);rr(c,x+285,y-85,50,40,14,AM);rr(c,x-335,y-85,40,40,12,VM)
+    for q in(-200,200): circ(c,x+q,y+30,72,GR,ESC,8);circ(c,x+q,y+30,34,CZ)
+def _regua(c,t,mark,y=900):
+    X=lambda v:150+(v-.6)/.2*780
+    rr(c,150,y,X(.7)-150,90,20,ETA);rr(c,X(.7),y,930-X(.7),90,20,GAS);c.new_path()
+    return X
+def etanol_gasolina(c,k,t,d):
+    if k=="abre":
+        v=120+180*ease(t,0,d*.8);_bomba(c,300,520,ETA,"ETANOL","4,15",1.08);_bomba(c,770,520,GAS,"GASOLINA",f"{v:.0f},00",1.08,VM if int(t*6)%2==0 else AM)
+        for i in range(6):
+            q=(t*.45+i/6)%1;_nota(c,770+(i-2.5)*95+30*sin(t*3+i),640-q*330,.5*sin(t*2+i*1.7),.9*(1-.4*q))
+        pill(c,"QUAL PESA MENOS NO BOLSO?",540,1325,VM,BR,42)
+    elif k=="1":
+        p=t/d;_calc(c,"6,00" if p<.45 else "6,00 ×" if p<.62 else "6,00 × 0,7","")
+        _tecla(c,2,1,1-ease(t,.3,.9));
+        if .45<p<.62: _tecla(c,3,1,1)
+        if p>=.62: _tecla(c,0,0,1-ease(p,.8,1))
+    elif k=="2":
+        p=ease(t,d*.38,d*.6);_bomba(c,270,560,GAS,"GASOLINA","6,00",1.0)
+        seta(c,530,880,530+110*max(p,.05),880,BR,22)
+        if p>0:
+            c.save();c.translate(805,880);c.scale(p,p);rr(c,-155,-170,310,340,40,BR,ETA,14);txt(c,"LIMITE",0,-70,58,ESC,"c");txt(c,"R$",0,10,54,hx("1B7F46"),"c");txt(c,"4,20",0,120,110,hx("1B7F46"),"c");c.restore()
+    elif k=="3":
+        m=d*.56;et=t<m;_bomba(c,290,600,ETA if et else hx("5B6B64"),"ETANOL","3,99" if et else "4,49",.98);_bomba(c,770,600,hx("7A6A55") if et else GAS,"GASOLINA","6,00",.98)
+        x=290 if et else 770;q=ease(t,d*.3,d*.42) if et else ease(t,m+.35,m+.6);certo(c,x,1085,92,q)
+        txt(c,"limite: R$ 4,20",540,1335,54,AM,"c")
+    elif k=="!":
+        p=ease(t,d*.35,d*.75);rr(c,330,520,420,780,50,(1,1,1,.16),BR,12)
+        h=730;e=.32*p;rr(c,352,545,376,h,34,GAS)
+        if p>0: rr(c,352,545+h*(1-e),376,h*e,34,ETA)
+        txt(c,"GASOLINA",540,760,58,ESC,"c")
+        if p>.5: txt(c,"32%",540,1165,104,BR,"c");txt(c,"ETANOL",540,1235,54,BR,"c")
+    elif k=="4":
+        X=_regua(c,t,0);p=ease(t,d*.45,d*.72)
+        if p>0: c.rectangle(X(.7)-4,900,(X(.73)-X(.7))*p+4,90);cor(c,ETA);c.fill()
+        txt(c,"ETANOL",325,962,50,BR,"c");txt(c,"GASOLINA",785,962,46,ESC,"c")
+        linha(c,[(X(.7),860),(X(.7),1030)],BR,12);txt(c,"0,70",X(.7)-20,1100,72,BR,"c");txt(c,"média",X(.7)-20,1160,44,BR,"c")
+        if p>0: xx=X(.7+.03*p);seta(c,xx,690,xx,880,AM,20);txt(c,"0,73",xx,660,110,AM,"c");txt(c,"alguns carros",xx,545,50,AM,"c")
+    elif k=="5":
+        rr(c,140,520,800,500,36,BR,ESC,10);rr(c,140,520,800,100,36,AZ2);txt(c,"CONSUMO DO SEU CARRO",540,588,46,BR,"c")
+        for i,(n,v,kk) in enumerate((("Etanol","9,0 km/l",ETA),("Gasolina","12,5 km/l",GAS))): circ(c,215,705+i*105,28,kk);txt(c,n,265,725+i*105,54,ESC);txt(c,v,890-larg(c,v,54),725+i*105,54,ESC)
+        txt(c,"9 ÷ 12,5 = 0,72",540,960,76,hx("1B7F46"),"c");_carro(c,540,1270)
+    elif k=="fim":
+        _carro(c,540,1180);certo(c,540,760,110);[brilho(c,x,y,52,t) for x,y in((230,760),(850,760),(880,980),(200,980))]
+        for i in range(3): _nota(c,310+i*230,600+18*sin(t*3+i),.15*sin(t*2+i))
