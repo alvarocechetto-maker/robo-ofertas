@@ -179,8 +179,8 @@ class sopro:
         for o,a,d,f,y in s.f:
             u=(t*.95+f)%1
             def pt(v):
-                v=max(0,min(1,v));k=(1-v)**1.35;h=a+.5*v*(1 if a<0 else -.6);return s.a+V((y*d*k*cos(h)*1.0,-.10*k-.55*k*abs(sin(f*9))+.06*(v>.97),d*k*sin(h)*.95))
-            e=p*min(1,u*5);o.data.bevel_depth=max(.0005,.017*e);tubo_pts(o,[pt(u+q) for q in (0,.045,.09,.13)] if e>.02 and u<.97 else [(0,0,LONGE)]*4)
+                v=max(0,min(.90,v));k=(1-v)**1.35;h=a+.5*v*(1 if a<0 else -.6);return s.a+V((y*d*k*cos(h)*1.0,-.10*k-.55*k*abs(sin(f*9))+.06*(v>.97),d*k*sin(h)*.95))
+            e=p*min(1,u*5)*max(0,min(1,(.84-u)*5));o.data.bevel_depth=max(.0005,.017*e);tubo_pts(o,[pt(u+q) for q in (0,.045,.09,.13)] if e>.02 and u<.84 else [(0,0,LONGE)]*4)
 def luzes(tipo):
     if tipo=="tq": luz((-4.5,-5,2.5),(0,0,-2.8),420,2.2,(1,.96,.90));luz((4.5,-3.5,-1),(0,0,-3),170,2.0,(.70,.85,1));luz((0,1.2,-2.5),(0,.6,-6),150,1.6,(1,.86,.62));luz((2.5,.9,1.5),(0,0,-1.5),160,1.,(1,1,1));l=luz((0,-1.0,-8.2),(0,1.7,-4.2),260,2.0,(1,.90,.72));l.visible_camera=l.visible_transmission=l.visible_glossy=False
     else: luz((-4,-6,6),(-1,0,0),620,2.4,(1,.96,.90));luz((5,-4,1),(0,0,0),260,2.4,(.66,.83,1));luz((-3,4,5),(-1,0,1),520,2.0,(.75,.88,1));luz((2.5,3.5,-1),(0,0,-1),260,1.6,(1,.72,.42))
@@ -190,7 +190,7 @@ def nova(w,h,am):
     S.render.image_settings.file_format="PNG";S.render.image_settings.color_mode="RGB";S.render.image_settings.compression=30;return S,mats()
 def monta(k,w,h,am):
     S,m=nova(w,h,am);o={"m":m}
-    if k in (0,3,6): o["b"]=bico(m);o["t"]=tanque(m);o["s"]=sopro(m,o["b"].g,(0,-.42,FURO[2]));luzes("tq")
+    if k in (0,3,6): o["b"]=bico(m);o["t"]=tanque(m);o["s"]=sopro(m,o["b"].g,(0,-.42,FURO[2]));luzes("tq");o["l1"]=[x for x in bpy.data.objects if x.type=="LIGHT"][0]
     elif k==2: o["b"]=bico(m,True);o["t"]=tanque(m);o["s"]=sopro(m,o["b"].g,(.05,-.36,FURO[2]));luzes("tq");luz((-4,-6,5),(-1,0,1.5),420,2.4)
     elif k==4: o["b"]=bico(m,True);o["t"]=tanque(m);o["s"]=sopro(m,o["b"].g,(.05,-.36,FURO[2]));luzes("ar")
     elif k==1:
@@ -262,13 +262,14 @@ def junta(a,b,k): return mix(a[0],b[0],k),mix(a[1],b[1],k),a[2]+(b[2]-a[2])*k,mi
 def quadro(o,k,t):
     lt=t-T[k] if k else t;d=(T[k+1]-T[k]) if k else T[1];u=max(0,min(1,lt/d));pts={"furo":(0,-.42,FURO[2])};n0=TIP-.62
     if k in (0,6):
-        b,tq=o["b"],o["t"];niv=n0-.10+(.20*u if k==0 else .10*u);b.pose(t);tq.pose(niv,t);o["s"].pose(t)
+        o["l1"].visible_glossy=True;b,tq=o["b"],o["t"];niv=n0-.10+(.20*u if k==0 else .10*u);b.pose(t);tq.pose(niv,t);o["s"].pose(t)
         A=((.95,-5.6,-2.45),)+PERTO[1:];c=junta(A,PERTO,ease(lt,0,d)) if k==0 else junta(PERTO,A,ease(lt,0,d))
     elif k==1:
         o["b"].pose(t);c=(mix((9.6,-11.2,3.2),(8.7,-11.6,2.6),u),(-.1,-2.3,.35),.0,(0,-2,0));q=o["c"];p=P.mola(lt-.05,.45);q.location=(1.0,-3.4,3.05+.05*sin(t*2.4));q.rotation_euler=(.06*sin(t*1.7),.05*sin(t*1.3),.62+.10*sin(t*1.5));q.scale=(max(.01,p*1.02),)*3;pts["chip"]=tuple(q.location)
     elif k==2:
         q=ease(lt,d*.22,d*.72);o["b"].pose(t);o["t"].pose(TIP-2.3+1.35*u,t);o["s"].pose(t);c=junta(CORTE,((.9,-7.2,-1.9),(.02,0,-2.35),.06,(0,-.3,-2.9)),q)
     elif k==3:
+        o['l1'].visible_glossy=False  # sem reflexo branco correndo na gasolina
         sobe=ease(t,T[3],TAPA+.22);niv=(TIP-.50)+(.50+.42+.30)*sobe;fl=t<CL;r=max(0,t-CL);tr=.05*math.exp(-r*8)*sin(r*75) if not fl else 0
         o["b"].pose(t,fl,1,0,0 if fl else 1);o["t"].pose(niv,t,1 if fl else max(0,1-r*9),1 if fl else max(0,1-r*2.2)*.6);o["s"].pose(t,1-ease(t,TAPA-.15,TAPA+.12));c=junta(MACRO,((.2,-5.0,-2.55),)+MACRO[1:],u);o["b"].g.location=(tr,0,0)
     elif k==4:
@@ -282,6 +283,8 @@ def cena_de(t): return max(0,min(6,bisect.bisect_right(T,t+.06)-1))
 if __name__=="__main__":
     pasta=Path(sys.argv[1]);pasta.mkdir(parents=True,exist_ok=True);a=dict(x[2:].split("=") for x in sys.argv[2:]);w,h,am=int(a.get("w",1080)),int(a.get("h",1920)),int(a.get("am",24));ult=int(D*30)
     ks=[int(float(x)*30) for x in a["t"].split(",")] if "t" in a else range(int(a.get("de",0)),min(ult,int(a.get("ate",ult))))
+    if "faixas" in a:
+        ks=[k for f in a["faixas"].split(",") for k in range(int(f.split("-")[0]),min(ult,int(f.split("-")[1])))];i,n=map(int,a["parte"].split("/"));q=-(-len(ks)//n);ks=ks[i*q:i*q+q]
     at=None;import time
     for n in ks:
         f=pasta/f"{n:05d}.png"

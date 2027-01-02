@@ -1,1 +1,3 @@
-2026: pedido 1
+# faixas de quadros a renderizar; base = execução de onde vêm os outros quadros (vazio = nenhuma)
+faixas=0-118,315-437,729-896
+base=53298532780

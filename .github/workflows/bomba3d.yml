@@ -36,7 +36,7 @@ jobs:
           python-version: "3.13"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxxf86vm1 libxfixes3
       - run: pip install -q bpy==5.3.1
-      - run: python estudio/curiosidades/extras/bomba3d.py /tmp/q --de=$(( ${{ matrix.parte }} * 30 )) --ate=$(( ${{ matrix.parte }} * 30 + 30 )) --w=864 --h=1536 --am=16 2>&1 | grep -v "render  \|cycles"
+      - run: . estudio/curiosidades/extras/bomba3d.pedido; mkdir -p /tmp/q; python estudio/curiosidades/extras/bomba3d.py /tmp/q --faixas=$faixas --parte=${{ matrix.parte }}/30 --w=864 --h=1536 --am=16 2>&1 | grep -v "render  \|cycles"
       - uses: actions/upload-artifact@v4
         with:
           name: q-${{ matrix.parte }}
@@ -57,6 +57,16 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q requests Pillow numpy edge-tts
+      - id: base
+        run: . estudio/curiosidades/extras/bomba3d.pedido; echo "run=$base" >> $GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        if: ${{ steps.base.outputs.run && !inputs.quadros_de }}
+        with:
+          pattern: q-*
+          path: /tmp/q
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.base.outputs.run }}
       - uses: actions/download-artifact@v4
         with:
           pattern: q-*
