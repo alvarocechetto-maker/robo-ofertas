@@ -80,5 +80,5 @@
  ],
  "obs": "Versão 2 (pedido do dono em 02/01/2027: melhorar a qualidade). O clipe acima só serve para gerar voz e tempos: a imagem final é a animação 3D de extras/bomba3d.py e substitui o arquivo de saida/.",
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "novo"
+ "status": "renderizado"
 }
