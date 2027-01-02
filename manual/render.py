@@ -60,6 +60,7 @@ def textos(c,r,S,i,lt,d,ps,t):
     elif tipo=="fim":
         ls=["COMENTA","AÍ EMBAIXO"] if "me conta" in r["cenas"][-1][2] else ["SALVA ESSE","VÍDEO"]
         if "inscre" in r["cenas"][-1][2].lower(): ls=["SE INSCREVE","NO CANAL"]
+        ls=r.get("fim") or ls  # texto próprio do final (ex.: continuação que aponta para outro vídeo)
         p=.85+.15*V.mola(lt,.3);V.contorno(c,ls[0],540,300,112*p,BR);V.contorno(c,ls[1],540,440,138*p,AM);V.contorno(c,"Manual do Dia a Dia",540,522,50,BR,f="Poppins SemiBold",lw=.15)
         if "botao_em" not in r: inscrever(c,540,630,lt-.3)
     if faixa:

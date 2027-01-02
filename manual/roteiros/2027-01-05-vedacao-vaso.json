@@ -1,0 +1,116 @@
+{
+ "quando": "2027-01-05T19:00",
+ "titulo": "Cheiro de esgoto no banheiro? Pode ser a vedação do vaso #shorts #dicasdecasa",
+ "voz": "pt-BR-AntonioNeural",
+ "teste": "extra, fora dos testes",
+ "visual": 3,
+ "desenho": "vedacao_vaso",
+ "botao_em": 3,
+ "botao_y": 470,
+ "abre": [
+  "CHEIRO DE ESGOTO",
+  "NO BANHEIRO?",
+  "PODE SER O VASO"
+ ],
+ "selo": "2 TESTES SEM FERRAMENTA",
+ "fim": [
+  "VEJA TAMBÉM",
+  "O DO RALO"
+ ],
+ "cenario": "banheiro",
+ "categoria": "22",
+ "obs": "EXTRA aprovado pelo dono em 01/01/2027, 22h36 (data 05/01 escolhida por ele às 22h38): continuação do ralo (USPDndsvyp0). Fora dos 16 do pedido e dos 8 de casa. Fontes: ficha técnica Wavin/Amanco do anel de vedação; em.com.br 07/2025; homeserve.com. Nenhuma fala pede inscrição.",
+ "planos": {
+  "0": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "1": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "3": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "5": [
+   [
+    1,
+    "3d"
+   ]
+  ],
+  "6": [
+   [
+    1,
+    "3d"
+   ]
+  ]
+ },
+ "cenas": [
+  [
+   "abre",
+   "",
+   "Cheiro de esgoto no banheiro? Pode ser a vedação do vaso!"
+  ],
+  [
+   "1",
+   "Um anel embaixo do vaso segura o gás",
+   "Embaixo do vaso tem um anel. Ele segura o gás do esgoto."
+  ],
+  [
+   "2",
+   "Empurre de leve. O vaso balança?",
+   "Empurre o vaso, bem de leve. Ele balança?"
+  ],
+  [
+   "3",
+   "Dê descarga e olhe a base. Saiu água?",
+   "Agora dê descarga, e olhe a base. Apareceu água no chão?"
+  ],
+  [
+   "4",
+   "Balançou ou vazou? Pode ser o anel",
+   "Balançou, ou vazou? O anel pode estar gasto, ou fora do lugar."
+  ],
+  [
+   "!",
+   "Vaso é pesado e quebra. Chame o encanador",
+   "O vaso é pesado, e quebra. Chame o encanador, e peça um anel novo."
+  ],
+  [
+   "fim",
+   "",
+   "E se o cheiro vem do ralo? Veja o vídeo do ralo, aqui no canal."
+  ]
+ ],
+ "desc": "Cheiro de esgoto no banheiro mesmo depois de limpar? Pode ser a vedação do vaso sanitário: veja dois testes rápidos, sem ferramenta.\n\n1. Embaixo do vaso tem um anel de vedação. Ele veda a saída para o esgoto e impede a volta do mau cheiro\n2. Empurre o vaso bem de leve, com as mãos. Ele não deve balançar\n3. Dê descarga e olhe a base. Não deve aparecer água no chão\n4. Balançou ou vazou? O anel pode estar gasto ou fora do lugar. Também pode ser parafuso solto\n\nO vaso é pesado e a louça quebra: para tirar e trocar o anel, chame um encanador. Quando o vaso sai do lugar, o anel tem de ser novo, porque o usado já se deformou.\nO cheiro pode escapar pela base mesmo sem água no chão. Se nada disso aparecer e o cheiro continuar, o encanador também precisa olhar a tubulação.\n\nAntes de chamar alguém, confira o ralo: veja \"Ralo com cheiro de esgoto? Pode ser só falta de água\", aqui no canal.\nAs imagens do vídeo são ilustrações em 3D.\n\n🛒 Gosta de economizar? Grupo grátis no WhatsApp com achados e promoções conferidas da Shopee: https://afiliou.pro/g/achadosdogarimpo (contém links de afiliado)\n\n#shorts #dicasdecasa #banheiro",
+ "tags": [
+  "cheiro de esgoto no banheiro",
+  "vaso sanitário com cheiro de esgoto",
+  "vedação do vaso",
+  "anel de vedação vaso sanitário",
+  "vaso balançando",
+  "mau cheiro no banheiro",
+  "vaso vazando na base",
+  "dicas de casa",
+  "manual do dia a dia"
+ ]
+}
