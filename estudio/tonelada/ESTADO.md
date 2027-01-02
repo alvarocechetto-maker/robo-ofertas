@@ -89,6 +89,11 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 | 4 | 26/12/2026 18:00 (no ar) | Um BONECO DE NEVE gigante na estrada?! ⛄ | https://youtube.com/shorts/lH98_Z-b2oo | pinheiro (8 t), caminhão escorregando no gelo até o precipício (18 t), avalanche + boneco de neve erguido (50 t); abertura FLASH DO CLÍMAX | coelhinho (comeu a cenoura-nariz do boneco; devolve no fim) |
 | 5 | 30/12/2026 18:00 (programado) | Um GATO GIGANTE quer o caminhão?! 🐱 | https://youtube.com/shorts/0ChQ1TkXPFc | MUNDO GIGANTE (quintal): formiga gigante (3 t), mangueira dobrada no braço (8 t), pata do gato Bigode (50 t, prova aos 11 s) e o Bigode de pernas pro ar; ponte dos 5 s (gota cai com a formiga ainda erguida, câmera desliza sem corte até 9,6 s); sem flash; gancho "Inscreva-se pra ver o Bigode de novo!"; 31,8 s | joaninha bebê (o Bigode queria brincar com ela; volta pra mamãe) |
 | 6 | 02/01/2027 18:00 (programado) | Um ROBÔ GIGANTE na cidade?! 🤖 | https://youtube.com/shorts/0vDIR8zxz0E | CIDADE: viga derrubada pelo robô (5 t), mão de 80 t descendo no caminhão (prova aos 5,8 s, close no rosto), robô inteiro derrubado (300 t); ponte dos 5 s (a mão entra com a viga ainda erguida, câmera desliza, sem corte até 9,6 s); sem flash; 31,2 s | robô bebê (o gigante só queria o filhote de volta) |
+| Musical 1 (EXTRA, fora da numeração) | 04/01/2027 18:00 (programado) | TUBARÃO, tornado e robô gigante?! 🎶 A música do Tonelada | LINK_MUSICA | TESTE DE SHORT MUSICAL (pedido do dono, 02/01): 36 s, legenda de karaokê, melhores cenas dos eps. 2, 3, 4 e 6 + cena nova dos patinhos pulando no baú; melodia tradicional "Here We Go Round the Mulberry Bush" (domínio público, impressa em 1842), arranjo e letra nossos, sem voz. Fazer: `bash fazer_musica.sh` | 4 patinhos |
+
+## TESTE DO SHORT MUSICAL (02/01/2027)
+- Pergunta do teste: música com letra na tela segura mais gente que o episódio normal? Ler em 11/01 (7 dias): % que continuou assistindo (base 44% a 49%) e média assistida (base 64%). Repetir, no máximo 1 a cada 2 semanas, só se ganhar nas DUAS; se perder em uma, não repetir.
+- Não conta como episódio, não muda a fila nem os dias (qua e sáb). Só usar melodia tradicional em domínio público com arranjo nosso; letra sempre nossa.
 
 ## FILA DE TEMAS
 7. Deserto com areia movediça (06/01)
