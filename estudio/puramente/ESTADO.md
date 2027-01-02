@@ -70,7 +70,7 @@ Próxima data livre: 19/01 (14/01 continua reservada ao Short de controle com vo
 ## DATAS RESERVADAS: 23/01 (sáb 11:00), 24/01 (dom 18:00) e 25/01/2027 (seg 19:00) — TESTE "CARTA" (para ser enviado a alguém)
 Pedido do dono em 02/01/2027 ("Esse modelo de vídeo as pessoas compartilham com mais facilidade"; aprovou os três vídeos: "Achei muito bom"). NENHUMA tarefa cria outro Short nessas três datas. Próxima data livre: 26/01.
 - Formato: papel claro, só texto (sem voz), completo desde o 1º quadro, marca-texto numa frase, versículo, "Mande para..." e o botão padrão; 17 s. Gerador: estudio/puramente/carta/carta.py. O dono viu e aprovou os dois pedidos juntos (mandar + botão), só neste teste.
-- SÁB 23/01 "Para quem anda cansado" (Mateus 11:28) · DOM 24/01 "Para um amigo de verdade" (Provérbios 17:17) · SEG 25/01 "Segunda, 25 de janeiro" (Mateus 6:34; o único com data)
+- PROGRAMADOS pelo nosso app em 02/01: SÁB 23/01 "Para quem anda cansado" (Mateus 11:28) OKewu8LwTZU · DOM 24/01 "Para um amigo de verdade" (Provérbios 17:17) FEK6fjiHlVE · SEG 25/01 "Você não precisa resolver o ano nesta semana" (Mateus 6:34; o único com data na tela) x6AZPcuPKEY
 - Hipótese: texto que acolhe é mais enviado que texto que acusa. Medida: compartilhamentos por 1.000 views dos três somados, 7 dias cada um. Base: 58 em 9.633 views até 13/12 (6,0) e 2 em 6.387 de 14 a 30/12 (0,3). Acima de 6 = vaga fixa; abaixo de 2 = descartar; no meio = mais três. Ler em 04/02/2027. Não contar no teste confissão x campeões.
 
 ## DATAS RESERVADAS: 20/01 (qua 19:00), 21/01 (qui 19:00) e 22/01/2027 (sex 19:00) — PROGRAMADOS (ok do dono em 02/01/2027: "Programar os três") — NENHUMA tarefa cria outro Short nessas datas
