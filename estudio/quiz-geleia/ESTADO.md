@@ -18,6 +18,12 @@ Programação nova (até a leitura de 24/01/2027):
 - Medir em cada um: impressões e clique nas primeiras 48 h (yt_reach_daily), % média assistida (yt_video_daily, demora uns 2 a 3 dias), inscritos.
 - Clique de 1,5% é baixo: abertura e rodadas do próximo devem funcionar melhor como capa (menos itens, maiores, e o "?" bem grande).
 
+## SHORTS DO JOGO DA MEMÓRIA (02/01/2027, pedido do dono: "Faça todas as recomendações")
+Teste: 3 Shorts verticais do "O que sumiu?", 3 rodadas cada (3, 4 ou 5, e 5 ou 6 objetos), 44 a 49 s, nos dias sem vídeo longo, 18:00. PROGRAMADOS, NÃO reenviar:
+- SEG 04/01 "Sumiu um BRINQUEDO!" https://youtube.com/shorts/wsStK_li3_M · QUA 06/01 "Comeram UMA!" https://youtube.com/shorts/aYEa9KgHpgQ · SEX 08/01 "Sumiu um DRAGÃO!" https://youtube.com/shorts/cap1Egt4Doc
+- Modelo "quiz-sumiu-short" (estudio/quiz_sumiu_short.py). As rodadas estão nos roteiros 2027-01-0*-sumiu-*.json: não repetir essas combinações nos episódios longos.
+- Para que serve: ver se o Short traz público que o longo não está achando. Ler em 15/01: views em 72 h de cada um, % que continuou assistindo, inscritos. Continuar (3 por semana) só se 2 dos 3 passarem de 300 views; se nenhum passar de 100, parar. Capa própria não entra (canal sem verificação de telefone); vale o 1º quadro.
+
 ## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
 Números: canal novo; 1º quiz no ar desde 27/12 10:00. Ainda não há o que medir.
 1. PADRÃO: ainda não existe. Até haver dado, seguir o formato pedido pelo dono ("Escolha seu...", 3 cartas).
