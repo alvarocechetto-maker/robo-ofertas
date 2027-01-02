@@ -644,6 +644,9 @@ def renderizar(arq):
     if r.get("modelo") == "quiz-biblia":  # Shorts do Refúgio de Louvor: tudo em estudio/quiz_biblia.py
         import quiz_biblia
         return quiz_biblia.gravuras(arq) if r.get("status") == "candidatos" else quiz_biblia.renderizar(arq)
+    if r.get("modelo") == "quiz-biblia-longo":  # vídeo de TV do Refúgio de Louvor: tudo em estudio/quiz_biblia_longo.py
+        import quiz_biblia_longo
+        return quiz_biblia_longo.renderizar(arq)
     canal = arq.parent.parent
     if canal.name == "achados":
         r.setdefault("legenda_estilo", "destaque")
