@@ -67,6 +67,12 @@ Três Shorts com voz (estilo dos campeões) na fórmula "situação com outra pe
 - SEG 18/01 19:00 "Gritaram com você? Baixe a voz" XarizLzAwsU
 Próxima data livre: 19/01 (14/01 continua reservada ao Short de controle com voz).
 
+## DATAS SUGERIDAS: 20/01 (qua 19:00), 21/01 (qui 19:00) e 22/01/2027 (sex 19:00) — EM PRODUÇÃO, AGUARDANDO O OK DO DONO PARA PROGRAMAR
+Pedido do dono em 02/01/2027 ("faça um compilado entre eles e produza novos vídeos" e "Vamos fazer"): três Shorts que juntam inteligência emocional, fé cristã e estoicismo, com ganchos vistos em virais estrangeiros. NENHUMA tarefa envia estes arquivos nem cria outro Short nessas três datas até o dono responder. Próxima data livre: 23/01.
+- QUA 20/01 "Cuspiram no rosto dele. Ele não gritou" (Sêneca, Sobre a ira 3.38 + 1 Pedro 2:23)
+- QUI 21/01 "O defeito dele também é seu?" (Marco Aurélio 10.30 + Mateus 7:5)
+- SEX 22/01 "Você já falou mil vezes. Nada mudou" (Epicteto, Manual 1 + 1 Coríntios 3:6)
+
 ## SÉRIE #9 A MENTIRA — TER 19/01/2027 19:00, PROGRAMADO (execução agendada da série, 30/12 08:53)
 "Você mentiu só pra evitar a briga | Prisões invisíveis #9" — ePSWLBSbCb0 (nosso app; 32,2 s; conferido: private, publishAt 19/01 22:00Z; capa reaplicada ok; capa = 1º quadro, silhueta do casal com o homem estendendo a mão para a mulher que vai embora). Anuncia "Próxima prisão: a aparência" (#10, comprar/mostrar; tema de dinheiro e consumo do item 4 dos AJUSTES). Próxima data livre: 20/01 (qua). No Short de 20/01 não usar "mentiu" nem "briga" no título.
 
