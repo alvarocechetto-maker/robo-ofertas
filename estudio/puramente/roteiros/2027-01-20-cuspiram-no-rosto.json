@@ -48,7 +48,7 @@
   },
   {
    "fala": "Em Jesus também cuspiram. E a Bíblia diz: quando o injuriavam, não injuriava.",
-   "rotulo": "1 PEDRO 2:23 (TRECHO)"
+   "rotulo": "MATEUS 26:67 · 1 PEDRO 2:23"
   },
   {
    "fala": "Então, na próxima ofensa, pergunte: isso merece a minha raiva?"
@@ -98,8 +98,8 @@
   }
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
- "ritmo": "+8%",
+ "status": "novo",
+ "ritmo": "+13%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
  "sincronizar": "cine"

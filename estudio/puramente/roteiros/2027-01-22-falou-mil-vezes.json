@@ -24,7 +24,7 @@
    "mil",
    "nada",
    "alto",
-   "fria",
+   "esfria",
    "não"
   ],
   "dourado": [
@@ -38,7 +38,7 @@
    "fala": "Você já falou mil vezes. Nada mudou."
   },
   {
-   "fala": "Aí você fala mais alto, e a casa fica mais fria."
+   "fala": "Aí você fala mais alto, e a casa esfria."
   },
   {
    "fala": "Epicteto explica: algumas coisas dependem de você, outras não.",
@@ -91,7 +91,7 @@
   },
   {
    "fonte": "pexels:6650786",
-   "ini": 0
+   "ini": 3
   },
   {
    "fonte": "pexels:3207960",
@@ -99,8 +99,8 @@
   }
  ],
  "voz": "edge:pt-BR-AntonioNeural",
- "status": "renderizado",
- "ritmo": "+8%",
+ "status": "novo",
+ "ritmo": "+13%",
  "gancho_tam": 118,
  "legenda_estilo": "frase",
  "sincronizar": "cine"
