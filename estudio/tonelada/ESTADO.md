@@ -95,6 +95,8 @@ Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views eng
 - Pergunta do teste: música com letra na tela segura mais gente que o episódio normal? Ler em 11/01 (7 dias): % que continuou assistindo (base 44% a 49%) e média assistida (base 64%). Repetir, no máximo 1 a cada 2 semanas, só se ganhar nas DUAS; se perder em uma, não repetir.
 - Não conta como episódio, não muda a fila nem os dias (qua e sáb). Só usar melodia tradicional em domínio público com arranjo nosso; letra sempre nossa.
 
+- VERSÃO CANTADA (02/01, o dono estranhou a falta de voz): música pronta no Suno, exportada pelo Studio (id c81e79b1-a534-48e8-b01b-81e5c704b1ad), letra igual, melodia ORIGINAL (não é a tradicional). Clipe refeito com os tempos reais (fazer_voz.sh, 42,2 s); FALTA só o arquivo de áudio. Quando sair: tornar privado o UNLjXHsBJno (instrumental) e programar a cantada no mesmo horário, com a descrição sem a linha da melodia tradicional.
+
 ## FILA DE TEMAS
 7. Deserto com areia movediça (06/01)
 8. Fundo do mar com um polvo gigante, caminhão no barco() (09/01)
