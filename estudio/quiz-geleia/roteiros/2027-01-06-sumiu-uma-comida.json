@@ -1,0 +1,100 @@
+{
+ "modelo": "quiz-sumiu-short",
+ "status": "novo",
+ "titulo": "Comeram UMA! 🍓 Qual comida sumiu? Jogo da memória #shorts",
+ "descricao": "Tinha fruta, pizza e sorvete na prateleira. A cortina fechou e uma delícia sumiu! Qual foi: 1, 2 ou 3? Começa com três e termina com seis!\n\n🔔 Inscreva-se agora: tem jogo da memória completo, com 16 rodadas, no canal. https://www.youtube.com/@quizgeleia?sub_confirmation=1\n\nJogo completo na TV: https://youtu.be/Z6B4c7vc7Dk\n\nImagens criadas com ajuda de inteligência artificial.\n\n#jogodamemoria #quizinfantil #criancas",
+ "tags": [
+  "jogo da memória",
+  "o que sumiu",
+  "quiz infantil",
+  "jogo da memória para crianças",
+  "desafio de memória",
+  "jogo de atenção",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "quiz geleia",
+  "jogo das frutas"
+ ],
+ "abertura": {
+  "titulo": [
+   "QUAL COMIDA",
+   "SUMIU?"
+  ],
+  "sub": [
+   "SÃO 3 RODADAS",
+   "VALENDO!"
+  ],
+  "objetos": [
+   "pizza",
+   "sorvete",
+   "morango",
+   "bolinho"
+  ],
+  "falta": 2,
+  "fala": "Hum! Uma comida vai sumir! Será que você percebe?"
+ },
+ "rodadas": [
+  {
+   "nome": "Morango",
+   "mesa": [
+    "banana",
+    "abacaxi",
+    "morango"
+   ],
+   "opcoes": [
+    "cereja",
+    "pizza",
+    "morango"
+   ],
+   "certa": 3,
+   "fala": "Três frutas! Guarde na memória!",
+   "acerto": "Foi o morango!",
+   "memoria": 3,
+   "tempo": 3
+  },
+  {
+   "nome": "Batatinha",
+   "mesa": [
+    "sorvete",
+    "pizza",
+    "batata",
+    "bolinho"
+   ],
+   "opcoes": [
+    "morango",
+    "banana",
+    "batata"
+   ],
+   "certa": 3,
+   "fala": "Hora do lanche! Agora são quatro!",
+   "acerto": "Era a batatinha!",
+   "memoria": 4,
+   "tempo": 3
+  },
+  {
+   "nome": "Cereja",
+   "mesa": [
+    "pizza",
+    "cereja",
+    "banana",
+    "sorvete",
+    "abacaxi",
+    "bolinho"
+   ],
+   "opcoes": [
+    "cereja",
+    "morango",
+    "batata"
+   ],
+   "certa": 1,
+   "fala": "Seis delícias! Olhe uma por uma!",
+   "acerto": "Eram as cerejas!",
+   "memoria": 6,
+   "tempo": 3
+  }
+ ],
+ "pedido": "Acertou as três? Então se inscreve no Quiz Geleia! Aperta, aperta, aperta!",
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+12%",
+ "tom": "+18Hz"
+}

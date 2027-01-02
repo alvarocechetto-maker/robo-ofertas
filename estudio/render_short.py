@@ -655,6 +655,9 @@ def renderizar(arq):
     if r.get("modelo") == "quiz-sumiu":  # "O que sumiu?" (jogo da memória) do Quiz Geleia: tudo em estudio/quiz_sumiu.py
         import quiz_sumiu
         return quiz_sumiu.renderizar(arq)
+    if r.get("modelo") == "quiz-sumiu-short":  # Short vertical do jogo da memória: tudo em estudio/quiz_sumiu_short.py
+        import quiz_sumiu_short
+        return quiz_sumiu_short.renderizar(arq)
     if r.get("modelo") == "quiz-opiniao":  # perguntas de opinião do Quiz Geleia: tudo em estudio/quiz_opiniao.py
         import quiz_opiniao
         return quiz_opiniao.renderizar(arq)

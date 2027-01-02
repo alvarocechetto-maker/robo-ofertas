@@ -1,0 +1,110 @@
+{
+ "modelo": "quiz-sumiu-short",
+ "status": "novo",
+ "titulo": "Sumiu um DRAGÃO! 🐉 Eles trocam de lugar! Jogo da memória #shorts",
+ "descricao": "Dinossauros, dragões e um ônibus! A cortina fecha, um deles some e, na última rodada, todos trocam de lugar. Você descobre quem sumiu: 1, 2 ou 3?\n\n🔔 Inscreva-se agora: tem jogo da memória completo, com 16 rodadas, no canal. https://www.youtube.com/@quizgeleia?sub_confirmation=1\n\nJogo completo na TV: https://youtu.be/Z6B4c7vc7Dk\n\nImagens criadas com ajuda de inteligência artificial.\n\n#jogodamemoria #quizinfantil #criancas",
+ "tags": [
+  "jogo da memória",
+  "o que sumiu",
+  "quiz infantil",
+  "jogo da memória para crianças",
+  "desafio de memória",
+  "jogo de atenção",
+  "brincadeira para crianças",
+  "quiz para crianças",
+  "quiz geleia",
+  "dinossauro",
+  "dragão"
+ ],
+ "abertura": {
+  "titulo": [
+   "SUMIU UM",
+   "DRAGÃO!"
+  ],
+  "sub": [
+   "ELES TROCAM",
+   "DE LUGAR!"
+  ],
+  "objetos": [
+   "dragao-roxo",
+   "dino-pescoco",
+   "dragao-vermelho",
+   "dino-chifre"
+  ],
+  "falta": 2,
+  "fala": "Um dragão vai sumir, e eles trocam de lugar! Você consegue?"
+ },
+ "rodadas": [
+  {
+   "nome": "Ônibus",
+   "mesa": [
+    "onibus",
+    "aviao",
+    "trator"
+   ],
+   "opcoes": [
+    "onibus",
+    "helicoptero",
+    "trem"
+   ],
+   "certa": 1,
+   "fala": "Aquecimento: olhe os três!",
+   "acerto": "Era o ônibus!",
+   "memoria": 3,
+   "tempo": 3
+  },
+  {
+   "nome": "Dinossauro laranja",
+   "mesa": [
+    "dino-pescoco",
+    "foguete",
+    "dino-laranja",
+    "balao",
+    "dino-chifre"
+   ],
+   "opcoes": [
+    "dragao-azul",
+    "dragao-vermelho",
+    "dino-laranja"
+   ],
+   "certa": 3,
+   "fala": "Dinossauros! Repare na cor de cada um!",
+   "acerto": "Era o dinossauro laranja!",
+   "memoria": 5,
+   "tempo": 3
+  },
+  {
+   "nome": "Dragão vermelho",
+   "mesa": [
+    "dragao-roxo",
+    "borboleta",
+    "dragao-vermelho",
+    "coelho",
+    "polvo",
+    "robo-triangulo"
+   ],
+   "opcoes": [
+    "dragao-azul",
+    "dragao-vermelho",
+    "monstro-asa"
+   ],
+   "certa": 2,
+   "mistura": [
+    4,
+    2,
+    5,
+    0,
+    3,
+    1
+   ],
+   "fala": "Agora são seis, e eles vão trocar de lugar!",
+   "acerto": "Era o dragão vermelho!",
+   "memoria": 6,
+   "tempo": 3
+  }
+ ],
+ "pedido": "Acertou as três? Então se inscreve no Quiz Geleia! Aperta, aperta, aperta!",
+ "voz": "pt-BR-FranciscaNeural",
+ "ritmo": "+12%",
+ "tom": "+18Hz"
+}
