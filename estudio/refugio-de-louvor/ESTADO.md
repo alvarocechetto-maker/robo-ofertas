@@ -27,6 +27,12 @@ Quizzes 1 a 14 enviados e programados até 09/01 (tabela abaixo). Administraçã
 **Pedido de inscrição (REGRA DO DONO, 01/01/2027, REGRAS_GERAIS no main):** a fala começa por "Se inscreve agora: amanhã tem ...", sem pedir comentário junto; descrição com "🔔 Inscreva-se agora: ...". "Amanhã" só com vídeo programado; no último do lote, "no próximo vídeo". Primeiro com o pedido novo: nº 8.
 **Não dá para trocar** a descrição do canal (falta permissão). Capa própria: a função aceitou no envio.
 
+### QUIZÃO LONGO (02/01/2027, pedido do dono: "Faça todas as recomendações")
+- "82 perguntas da Bíblia" https://youtu.be/oEAQ2qBHLPk, PROGRAMADO para DOM 10/01/2027 15:00 (16:9, 14min34, 4 rodadas, voz digital conferida pela transcrição). Junta as perguntas dos quizzes 1 a 14; não cria pergunta nova. Não muda o Short das 19h desse dia.
+- Como foi feito: modelo "quiz-biblia-longo" (estudio/quiz_biblia_longo.py), roteiro roteiros/2027-01-10-quizao-82.json.
+- Depois que os Shorts tiverem ido ao ar: pôr o quizão como vídeo relacionado nos quizzes 1 a 14.
+- Ler em 24/01 (14 dias): horas assistidas e % assistida. Repetir (nova leva de 80, só com perguntas dos lotes 3 em diante) se der 4 min ou mais por view OU se as horas dele passarem da soma dos 14 Shorts. Senão, só Shorts.
+
 ### Produção
 1. Roteiro em roteiros/AAAA-MM-DD-slug.json ("modelo": "quiz-biblia", "status": "novo"), mesmos campos dos existentes. Cada resposta conferida no texto bíblico. "fim.mao" = ["comente: ___ de 6", "amanhã: tema"].
 2. Push no ramo dispara o workflow refugio.yml (~4 min): renderiza, transcreve a voz (saida/<slug>.txt) e salva no mesmo ramo.
