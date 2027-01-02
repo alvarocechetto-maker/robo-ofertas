@@ -20,8 +20,7 @@ Vale para os Shorts NOVOS (a próxima data livre é 19/01). Os já programados f
 ## VERSÕES "-inscreva" (01/01/2027) — pedido do dono: "Solicitar inscrição no canal ao final dos videos"
 Os 18 Shorts programados (01 a 19/01) foram conferidos pelo quadro final: 12 já pediam inscrição; 03, 04, 09 e 10/01 terminavam em "Manda no WhatsApp" e 06 e 08/01 em "Comente" (troca destes dois: "sim" do dono, 01/01 14h39). Os 6 foram refeitos: só mudam a fala e a tela finais ("Se inscreve agora..." + botão) e a linha da descrição; o de 08/01 também ficou com a fala um pouco mais rápida, para não passar de 40 s. Mesmo título, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
 Novo (antigo): 03/01 18h hr17xxuDerA (AhbnQ3QUvZQ) · 04/01 19h EhtwSqtzTbw (H6ut6ceIgH4) · 06/01 19h J5toTRPbP90 (d-Q3fcXg8Hw) · 08/01 19h 0MMRMHJNKd0 (-v0FC4SGXWE) · 09/01 11h -eHC2sg-py8 (t5xYHDwHuX8) · 10/01 18h EyalkRVmv1I (Tb9fmAfExiA).
-Antigos já em 31/12/2030, privados e [SUBSTITUÍDO]: os de 03, 04 e 06/01.
-PENDENTE: os antigos de 08, 09 e 10/01 (-v0FC4SGXWE, t5xYHDwHuX8, Tb9fmAfExiA) AINDA estão na agenda com a mesma data dos novos, porque o Windsor bateu o limite de 10 alterações por dia. Mover em 02/01 depois das 5h (Windsor youtube_update_video_details, conta 202840). Se em 07/01 ainda estiverem aqui, mover antes de qualquer outra coisa.
+Os 6 antigos estão em 31/12/2030, privados e [SUBSTITUÍDO] (os de 08, 09 e 10/01 movidos em 02/01, 5h15). Nenhuma tarefa deve publicá-los.
 TESTE "COMENTE": só restou o de 31/12 (FutU-N1J_gI); o Refine não mede mais os três juntos. São os primeiros Shorts com voz e pedido incisivo: entram na medição da regra de 01/01 (REGRAS_GERAIS).
 Narração não escutada.
 
