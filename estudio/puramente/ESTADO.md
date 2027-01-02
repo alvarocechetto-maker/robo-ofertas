@@ -67,6 +67,12 @@ Três Shorts com voz (estilo dos campeões) na fórmula "situação com outra pe
 - SEG 18/01 19:00 "Gritaram com você? Baixe a voz" XarizLzAwsU
 Próxima data livre: 19/01 (14/01 continua reservada ao Short de controle com voz).
 
+## DATAS RESERVADAS: 23/01 (sáb 11:00), 24/01 (dom 18:00) e 25/01/2027 (seg 19:00) — TESTE "CARTA" (para ser enviado a alguém)
+Pedido do dono em 02/01/2027 ("Esse modelo de vídeo as pessoas compartilham com mais facilidade"; aprovou os três vídeos: "Achei muito bom"). NENHUMA tarefa cria outro Short nessas três datas. Próxima data livre: 26/01.
+- Formato: papel claro, só texto (sem voz), completo desde o 1º quadro, marca-texto numa frase, versículo, "Mande para..." e o botão padrão; 17 s. Gerador: estudio/puramente/carta/carta.py. O dono viu e aprovou os dois pedidos juntos (mandar + botão), só neste teste.
+- SÁB 23/01 "Para quem anda cansado" (Mateus 11:28) · DOM 24/01 "Para um amigo de verdade" (Provérbios 17:17) · SEG 25/01 "Segunda, 25 de janeiro" (Mateus 6:34; o único com data)
+- Hipótese: texto que acolhe é mais enviado que texto que acusa. Medida: compartilhamentos por 1.000 views dos três somados, 7 dias cada um. Base: 58 em 9.633 views até 13/12 (6,0) e 2 em 6.387 de 14 a 30/12 (0,3). Acima de 6 = vaga fixa; abaixo de 2 = descartar; no meio = mais três. Ler em 04/02/2027. Não contar no teste confissão x campeões.
+
 ## DATAS SUGERIDAS: 20/01 (qua 19:00), 21/01 (qui 19:00) e 22/01/2027 (sex 19:00) — PRONTOS EM saida/, AGUARDANDO O OK DO DONO PARA PROGRAMAR
 Pedido do dono em 02/01/2027 ("faça um compilado entre eles e produza novos vídeos" e "Vamos fazer"): três Shorts que juntam inteligência emocional, fé cristã e estoicismo, com ganchos vistos em virais estrangeiros. NENHUMA tarefa envia estes arquivos nem cria outro Short nessas três datas até o dono responder. Próxima data livre: 23/01.
 - QUA 20/01 "Cuspiram no rosto dele. Ele não gritou" (Sêneca, Sobre a ira 3.38 + 1 Pedro 2:23)
