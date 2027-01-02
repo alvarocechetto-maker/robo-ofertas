@@ -69,3 +69,6 @@ select net.http_post(
 ## 4. Fim
 - Atualize ESTADO.md (data, tema, título, duração, clipes, link/ID, horário) e dê push.
 - Resumo curto ao dono com SendUserMessage (e PushNotification se algo travou).
+
+## Vídeo do topo da página do canal (02/01/2027)
+Função `canal-destaque` (código em supabase-functions/canal-destaque.ts), chamada como a yt-ajuste. {channel_id, acao:"ler"} consulta; {channel_id, acao:"trocar", video_id} troca; video_id "" tira. Só aparece se a guia "Início" do canal estiver ligada no Studio, e isso a função não liga. A leitura logo depois da troca ainda pode mostrar o vídeo antigo: conferir de novo 1 min depois.

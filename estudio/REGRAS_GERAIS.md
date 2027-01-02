@@ -32,8 +32,8 @@ Palavras dele: "Seja mais incisivo nos pedidos de inscrição nos próximos". Va
 4. NA DESCRIÇÃO, a linha do pedido também é direta: "🔔 Inscreva-se agora: <o que vem a seguir>." (canal estrangeiro: "🔔 Subscribe now: <what comes next>.").
 5. Variar as palavras de um vídeo para o outro. Modelos:
    - Curiosidades Curiosas: "Se inscreve agora: amanhã às 18h tem outro."
-   - PuraMente: "Se inscreve agora, antes que você volte pro automático." · Série: "Se inscreve agora. A próxima prisão é <tema>."
-   - Manual do Dia a Dia (só depois do teste, ver abaixo): "Se inscreve agora, antes do próximo problema aparecer."
+   - PuraMente: "Se inscreve agora, antes que você volte pro automático." · "Se inscreve agora: o próximo é pra quem também está tentando mudar." · Série: "Se inscreve agora. A próxima prisão é <tema>."
+   - Manual do Dia a Dia (só depois do teste, ver abaixo): "Se inscreve agora, antes do próximo problema aparecer." · "Se inscreve agora, antes de pagar alguém pra consertar."
    - Paz Diária: "Inscreva-se agora: não perca a palavra de amanhã."
    - Refúgio de Louvor: "Se inscreve agora: amanhã tem <tema do próximo quiz>."
    - Sunset Lounge (inglês): "Subscribe now, before the next sunset."

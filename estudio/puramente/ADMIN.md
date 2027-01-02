@@ -135,3 +135,6 @@ Fontes: Supabase (diários até 26/12; totais públicos de 29/12). CTR: yt_reach
 - Versões "-claro" (29/12 em diante): engajadas ÷ views contra a semana anterior.
 - 31/12 "Você manda em tudo, menos em você" (campeões, final "Comente"): comentários e inscritos.
 - Compartilhamentos continuam em zero? CTR chegou? TikTok conectado?
+
+## 02/01/2027 — página do canal (sim do dono, no chat)
+- vídeo do topo da página (para quem não é inscrito) trocado de cqgxlad9V0I (1 inscrito) para 6PHS3PR1334 "Quem não domina a si mesmo vira escravo" (13 inscritos, o que mais trouxe). Conferido na página pública.

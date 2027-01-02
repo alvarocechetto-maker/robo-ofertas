@@ -201,3 +201,6 @@ Fontes: ficha técnica Wavin do anel de vedação, em.com.br (07/2025), homeserv
 Para desfazer: antes de 05/01 19:00, tirar o agendamento no Studio e deixar privado.
 ### 01/01/2027, 23h30 — realismo nível 2
 O dono disse "Boa" ao estilo realista e "se der pra melhorar, melhore". Diferença principal: luz de ambiente real + sol de janela; mofo, pano, escova, tambor furado, serpentina do split, planta, papel, espuma e rótulos refeitos em manual/kit3d.py e pecas3d.py. Os temas já escritos continuam funcionando e saem melhores se forem renderizados de novo. Nada já programado foi trocado no canal sem o dono decidir.
+
+## 02/01/2027 — página do canal (sim do dono, no chat)
+- vídeo do topo gravado: wgvTEXZZjUk, vírus de propaganda (5 inscritos, o que mais trouxe). AINDA NÃO APARECE: a guia "Início" está desligada e a página abre em Shorts. Não ligar sem o sim do dono. As falas do TESTE DO PEDIDO não mudaram.

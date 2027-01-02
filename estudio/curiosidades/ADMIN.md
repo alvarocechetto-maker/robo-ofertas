@@ -213,3 +213,6 @@ Fonte: YouTube Analytics (Windsor e nosso app), dados até 26/12 no fuso do YouT
 - Champanhe (31/12) e melaço (01/01), temas "no passado": confirmar se ficam abaixo de 500.
 - Público aos 40% do vídeo nos Shorts feitos com o item 15 (base 69%).
 - Inscritos por 1.000 views engajadas com o pacote de 30/12 (base 8,0 na semana; 10,0 em 28 dias).
+
+## 02/01/2027 — página do canal (sim do dono, no chat)
+- vídeo do topo gravado: i5LlhWGVN7M, tubarão de 400 anos (10 inscritos, 20 por 1.000 views engajadas). AINDA NÃO APARECE: a guia "Início" está desligada e a página abre em Shorts. Não ligar sem o sim do dono.
