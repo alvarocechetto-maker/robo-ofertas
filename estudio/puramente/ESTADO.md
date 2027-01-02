@@ -17,6 +17,17 @@ Vale para os Shorts NOVOS (a próxima data livre é 19/01). Os já programados f
 7. BUSCA: só 84 de 3.483 views (2,4%) vieram da busca; os termos do próprio nicho são "estoicismo" (40 na semana) e "o que é estoicismo". Manter "estoicismo" no título e usar a palavra também na 1ª frase normal da descrição (depois da linha do livro).
 8. COMPARTILHAMENTOS: zero de 17 a 26/12 (eram 30 em 07–13/12). Não acrescentar pedido falado (regra do dono: um pedido só). Só observar; se o zero continuar, o próximo administrador decide.
 
+## PEDIDO DO DONO (02/01/2027): PRÓXIMO VÍDEO LONGO = DOMÍNIO PRÓPRIO — vale para a tarefa "PuraMente - vídeo longo de 15 min" (próxima execução 06/01)
+Autorizado pelo dono ("Faça todas as recomendações"). O tema INVEJA, prometido antes, passa para o longo SEGUINTE. Não muda nenhum Short nem data.
+- Por quê: os Shorts mais vistos do canal são todos sobre mandar em si mesmo: "Quem não domina a si mesmo vira escravo" (2.260 views), "Quem te irrita, te controla" (1.600), "Você vive preso e nem percebe" (1.438), "Sua língua manda em você" (1.020), "Você manda em tudo, menos em você" (854). O único longo público fez 43 views, com 35% assistido: o tema não tinha público provado no canal.
+- Uma ideia só, do começo ao fim: quem não manda em si entrega o comando para outra pessoa. Cada bloco é um "dono" que dá para ver: (1) quem te irrita; (2) a língua; (3) o dinheiro e a parcela; (4) o celular e o desejo; (5) a culpa do que já fez. Fechar com UMA prática para amanhã de manhã.
+- Costurar com uma história bíblica em partes, para segurar até o fim: Sansão (Juízes 13 a 16: vencia um leão e não vencia o próprio desejo) contra José (Gênesis 39: escravo por fora, dono de si por dentro). O desfecho de José só no último bloco.
+- Apoios para conferir na fonte antes de usar: Provérbios 16:32 e 25:28; Tiago 3:3-6; 1 Coríntios 9:25-27; Gálatas 5:22-23; Epicteto, Manual 1, 20 e 34; Sêneca, Sobre a ira. Nada de citação sem obra e número.
+- Primeiros 30 s: uma cena concreta (alguém estraga o seu dia com uma frase e vai dormir tranquilo), a promessa e o primeiro "dono". Sem apresentação do canal. Não reaproveitar frases inteiras dos Shorts.
+- Títulos para escolher (no longo, sem a fórmula "<substantivo> manda em você"): "Quem não domina a si mesmo vira escravo: 5 donos que você nem percebe" · "Ele te irritou e foi dormir. Você ficou acordado" · "Domínio próprio: o que Sansão não tinha e José tinha".
+- Livro: este tema permite a chamada do O Império da Mente (ver a regra do livro). Pedido de inscrição único, no fecho.
+- Ponte: depois de publicado, pôr o longo como vídeo relacionado nos 5 Shorts acima. Meta para repetir a receita: passar de 43 views e de 35% assistido em 14 dias.
+
 ## VERSÕES "-inscreva" (01/01/2027) — pedido do dono: "Solicitar inscrição no canal ao final dos videos"
 Os 18 Shorts programados (01 a 19/01) foram conferidos pelo quadro final: 12 já pediam inscrição; 03, 04, 09 e 10/01 terminavam em "Manda no WhatsApp" e 06 e 08/01 em "Comente" (troca destes dois: "sim" do dono, 01/01 14h39). Os 6 foram refeitos: só mudam a fala e a tela finais ("Se inscreve agora..." + botão) e a linha da descrição; o de 08/01 também ficou com a fala um pouco mais rápida, para não passar de 40 s. Mesmo título, dia e hora. NENHUMA tarefa envia estes arquivos, republica os antigos nem cria outro Short nessas datas.
 Novo (antigo): 03/01 18h hr17xxuDerA (AhbnQ3QUvZQ) · 04/01 19h EhtwSqtzTbw (H6ut6ceIgH4) · 06/01 19h J5toTRPbP90 (d-Q3fcXg8Hw) · 08/01 19h 0MMRMHJNKd0 (-v0FC4SGXWE) · 09/01 11h -eHC2sg-py8 (t5xYHDwHuX8) · 10/01 18h EyalkRVmv1I (Tb9fmAfExiA).
@@ -288,7 +299,7 @@ gratidão (Marco Aurélio / 1 Ts 5:18), recomeçar (Sêneca / Lamentações 3:22
 | Data | Tema | Pasta | Títulos sugeridos | Status | Clipes Pexels |
 |---|---|---|---|---|---|
 | 2026-12-11 | Más companhias (Sêneca Carta 7, Epicteto Manual 33, Marco Aurélio 1/6.48/5.16; Pv 13:20, 1Co 15:33, Sl 1:1, Pv 27:17; Roboão 1Rs 12, Rute) | longos/2026-12-11_mas_companhias | "Quem anda com você está decidindo quem você vai ser" / "As pessoas ao seu redor estão te afundando (e você não vê)" / "Más companhias: o que os estoicos e a Bíblia ensinam" | SÓ ROTEIRO + publicação. Sem narração: ElevenLabs com 661 créditos (precisa ~11.500; renova 05/01/2027); créditos guardados para os Shorts. Sem clipes: a tarefa não tem acesso a ~/Downloads (só à puramente_pipeline). | nenhum |
-- Próximo tema prometido no fechamento do roteiro: INVEJA. Roteiro "Ouça mais, fale menos" (video_longo_15min) continua disponível para um longo futuro.
+- Próximo longo: DOMÍNIO PRÓPRIO (pedido do dono, 02/01/2027, ver o topo); INVEJA fica para o seguinte. Roteiro "Ouça mais, fale menos" (video_longo_15min) continua disponível para um longo futuro.
 - Para a próxima execução: se houver créditos, narrar parte1..parte6.txt desta pasta (não reescrever) e montar; precisa do acesso a Downloads para trazer os mp3/clipes.
 
 ## Execução sáb 12/12 (09:23 BRT) — NÃO PUBLICADA
