@@ -174,3 +174,23 @@ Corrigido junto: duas funções `_corte` com o mesmo nome em cenas.py faziam o "
 
 ### 01/01/2027, 11h15 — visual realista
 O dono viu o visual novo desenhado, pediu "melhorar mais" e depois "algo mais condizente com a realidade". Criados manual/real.py, render3d.py, kit3d.py, pecas3d.py e cenas3d/ (campo `"visual": 3`). Vaso entupido refeito inteiro só como exemplo, não publicado. Deixei prontas as peças 3D dos nº 3 e 4 (split e máquina de lavar). Não há no Pexels filmagem de vaso cheio nem de desentupidor (procurado em 01/01).
+
+## Rodada 01/01/2027 (sexta, noite) — administrador na nuvem
+**Números (nosso app; totais 01/01, por dia até 29/12):** 19 públicos, ~8.900 views no total. Canal: 368, 344 e 239 views em 27, 28 e 29/12. Inscritos 27 a 29/12: +1 / -0. Compartilhamentos: 1.
+- MELHOR: vírus wgvTEXZZjUk: 2.645 views, 97% assistida, 1.679 da BUSCA (era 1.096 em 29/12, ~190 por dia). Seguido pelo nº 4 YacLA0nV5V0: 219, 163% assistida, 142 da busca. Os dois resolvem um problema que a pessoa digita.
+- PIOR recente: vaso entupido zga3RwpYKCc (nº 1 do teste): 52 views em ~1 dia. Não é o tema (vaso vazando fez 636): o feed parou de dar pico a vídeo novo desde 26/12 (DNS 74, menu 79, Circule 72, mofo 127 em 2 dias).
+- Ajustes anteriores: descrição com termo de busca → mantida (busca do vírus +583 em 3 dias). Teste SÓ CASA → mantido sem mexer (só 1 vídeo com dado). Série de curiosidade de celular → segue parada.
+
+**Concorrência:** vidIQ com 4 créditos (pesquisa custa 5; renova 17/01), sem medição. Busca na web: "ar condicionado pingando" no YouTube tem no topo vídeos longos de técnicos e poucos Shorts.
+**Demanda:** termos do canal: "como tirar virus do celular" 351 + "vírus" 98, "como tirar anuncios do celular" 83 (2 vídeos). Guardado para o par de celular (nº 9 e 10).
+
+**AÇÕES (4):**
+1. Fórmula: AJUSTES DA SEMANA (01/01), placar e tabela do teste em estudio/manual/ESTADO.md. Motivo: vaso entupido 52 views em ~1 dia contra 245 a 1.188 dos de casa de 18 a 25/12; busca do vírus 1.096 → 1.679.
+2. Produção nº 3 (final A): "Ar-condicionado pingando dentro de casa? Olhe o filtro" (28,4 s), 1º vídeo no VISUAL REALISTA, tudo em 3D (manual/cenas3d/ar_pingando.py). Capa/1º quadro = split pingando na poça; filtro sujo aparece aos ~9 s. Só filtro e trecho visível da mangueira; disjuntor só com quadro seco; dreno, gás e nível = técnico. Fonte: midea.com.br/blog/climatizacao/ar-condicionado-pingando-causas-e-como-agir-com-seguranca. Botão mudo na cena 3, botao_y 470.
+3. Produção nº 4 (final B): "Máquina de lavar com mau cheiro? Limpe estes 2 lugares" (27,5 s, 3D, manual/cenas3d/maquina_cheiro.py). Capa/1º quadro = mofo preto na borracha; o pano limpa aos ~8 s. Tomada e torneira antes; nunca água sanitária com vinagre. Fonte: midea.com.br/blog/lavanderia/como-limpar-maquina-de-lavar-e-evitar-o-mau-cheiro. Nenhuma palavra de inscrição nas falas (conferido por script). Botão mudo na cena 3.
+4. Envio pelo app: nº 3 em 02/01 12:00 (C0ZhxsF8Xgk) e nº 4 em 03/01 12:00 (X1kngWYsRF0). Capa recusada de novo (403, canal sem verificação por telefone); o 1º quadro de cada um é a cena da capa. O app não tem o campo "conteúdo alterado ou sintético": o dono pode marcar no Studio, se quiser.
+Obs.: esperar um render com `pgrep -f "render.py <slug>"` dentro de `sh -c` encontra o próprio sh e trava; usar `pgrep -f "python3 manual/render.py <slug>"`.
+Nenhum vídeo publicado editado (nenhum com número fraco e mais de 48 h que ainda não tenha descrição com termo de busca).
+Pexels: bloqueado pela rede da nuvem (403 no proxy); as rodadas do admin fazem o visual realista só em 3D.
+
+**Conferir em 05/01 (terça):** vaso (nº 1) e ralo (nº 2) com 3 dias; ar (nº 3) nas primeiras horas, % assistida do 3D contra o desenho; produzir nº 5 (A) e nº 6 (B) para 06 e 07/01 às 19:00 (05/01 fica vazio).

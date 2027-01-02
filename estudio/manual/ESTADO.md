@@ -78,8 +78,8 @@ Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engaj
 |---|---|---|---|---|---|---|
 | 1 | 1 | casa | A | 31/12 19:00 | manual/2026-12-31-vaso-entupido (vaso entupido, 28,0 s) | zga3RwpYKCc |
 | 2 | 1 | casa | B | 01/01 19:00 | manual/2027-01-01-ralo-mau-cheiro (ralo com cheiro de esgoto, 28,5 s; troca do chuveiro) | USPDndsvyp0 |
-| 3 | 2 | casa | A | 02/01 12:00 | | |
-| 4 | 2 | casa | B | 03/01 12:00 | | |
+| 3 | 2 | casa | A | 02/01 12:00 | manual/2027-01-02-ar-pingando (ar pingando, 28,4 s, 3D) | C0ZhxsF8Xgk |
+| 4 | 2 | casa | B | 03/01 12:00 | manual/2027-01-03-maquina-cheiro (máquina com mau cheiro, 27,5 s, 3D) | X1kngWYsRF0 |
 | 5 | 3 | casa | A | às 19:00 | | |
 | 6 | 3 | casa | B | às 19:00 | | |
 | 7 | 4 | casa | A | às 12:00 | | |
@@ -123,7 +123,19 @@ Números (28 dias até 24/12): 10 inscritos em 1.790 views engajadas = 5,6 por 1
 3. TESTE DA VEZ (mudou em 27/12: o dono quer o pedido em todos os vídeos, então acabou a comparação com vídeos sem pedido): MOMENTO do pedido. Tema de celular = botão no meio, logo depois da entrega; faça você mesmo = botão no fim. Avaliar em 24/01/2027 por inscritos por 1.000 views engajadas. O tema também muda entre os dois grupos: serve de pista, não de prova.
 Mínimo para concluir (regra geral v6): inscritos = 4 vídeos e ~2.000 views engajadas de cada lado; gancho (views engajadas ÷ views) = ~1.000 views de cada lado.
 
-## AJUSTES DA SEMANA (29/12)
+## AJUSTES DA SEMANA (01/01/2027)
+Valem acima dos de 29/12 para vídeos NOVOS; os testes do topo (SÓ CASA e PEDIDO NA ÚLTIMA FALA) e o VISUAL REALISTA valem acima destes. Base: nosso app (totais 01/01; por dia até 29/12).
+
+1. **O feed parou de dar o pico do 1º dia a vídeo novo, em qualquer tema.** Vaso entupido (zga3RwpYKCc, nº 1): 52 views em ~1 dia; mofo (_inzVGBtvJY) 127 em 2 dias; DNS 74, menu 79, Circule 72. Os de casa de 18 a 25/12 fizeram 245 a 1.188 no 1º dia. Canal: 239 views em 29/12, contra 981 em 20/12.
+   → O teste SÓ CASA continua igual (não mexer no meio), mas a linha de 384 views em 3 dias pode ficar alta para todos por causa da queda geral: na leitura, comparar também com o mofo (127 em 2 dias), o vídeo de casa mais recente fora do teste.
+2. **Busca segue crescendo e é o que sustenta o canal.** Vírus (wgvTEXZZjUk): busca 1.096 → 1.679 views em 3 dias (~190 por dia), 2.645 no total. nº 4 (YacLA0nV5V0): 142 das 219 views pela busca, 163% assistida.
+   → Mantido: título e 1ª frase da descrição com o termo exato. Termos do canal agora: "como tirar virus do celular" 351, "como tirar vírus do celular" 98, "como tirar anuncios do celular" 83.
+3. **Visual realista começa nos nº 3 e 4 (02 e 03/01), 100% em 3D.** A nuvem não acessa o Pexels (bloqueado pela rede da sessão), então nada de filmagem nas rodadas do admin: tudo em cena 3D. Render de ~28 s leva cerca de 1 h 10 com 2 núcleos: um vídeo de cada vez.
+   Leitura: % assistida e queda nos segundos 3 a 10 dos nº 3 e 4 (3D) contra nº 1 e 2 (desenho), em 7 dias. É pista, não prova (tema muda junto).
+4. **Concorrência (ar pingando):** o topo da busca do YouTube para "ar condicionado pingando dentro de casa" é de vídeos longos de técnicos; há poucos Shorts. Chance de ficar na busca com o termo exato no título. vidIQ com 4 créditos (pesquisa custa 5; renova 17/01): sem volume medido.
+5. **Fila:** 02, 03 e 04/01 ocupados; 05/01 fica vazio (a regra de 2 vídeos por rodada não deixa cobrir). Rodada de 05/01: produzir nº 5 (A) e nº 6 (B) para 06 e 07/01 às 19:00.
+
+## AJUSTES DA SEMANA (29/12) — mantidos, exceto onde os de 01/01 mudam
 Valem acima dos ajustes de 25/12, para vídeos NOVOS; o teste SÓ PROBLEMA DE CASA (topo) vale acima destes. Base: nosso app (totais e tráfego 29/12 09:17; por dia até 26/12).
 
 1. **Hipótese "celular no estilo novo repete o vírus" CAIU.** Backup do WhatsApp (eM19VpiZkyA): 148 views em 48 h (92 + 56), abaixo da linha de 300. Série de curiosidade sem termo de busca: Circule para Pesquisar (qribSmnQTag) 61 views em ~1,5 dia, menu escondido (NqFu_872tf0) 28 em ~14 h.
@@ -228,21 +240,22 @@ Volume de busca do vidIQ não foi conferido (saldo de créditos zerado; renova e
 - Wt11Oue5xZ4: "Como escanear documento no iPhone (grátis, sem app) #shorts #iphone"
 - vVGCNxH1eLU (sai 19/12): "Como desentupir a pia pelo sifão, sem encanador #shorts #dicasdecasa"
 
-## Placar por tema (acumulado até 29/12) — DADOS AINDA INSUFICIENTES (nenhum tema com 8 vídeos; canal com 16 dias)
-Só vídeos públicos com dado. Fonte: nosso app (totais e tráfego 29/12 09:17; % assistida, compartilhamentos e inscritos por dia até 26/12).
-| Tema | Vídeos | Views médias | % assistida | Busca (% das views) | Compart. | Inscritos |
+## Placar por tema (acumulado até 01/01/2027) — DADOS AINDA INSUFICIENTES (nenhum tema com 8 vídeos; canal com 19 dias)
+Só vídeos públicos com dado. Fonte: nosso app (totais 01/01; % assistida, compartilhamentos e inscritos por dia até 29/12; busca = último período de tráfego).
+| Tema | Vídeos | Views médias | % assistida | Busca (views) | Compart. | Inscritos |
 |---|---|---|---|---|---|---|
-| 1 iPhone/iOS | 1 | 48 (16 dias) | 101% | 54% | 0 | 0 |
-| 2 Golpes | 2 | 64 | 43% a 63% | 11% | 0 | 0 |
+| 1 iPhone/iOS | 1 | 53 (19 dias) | 26% | 28 | 0 | 0 |
+| 2 Golpes | 2 | 64 | 35% a 52% | 19 | 0 | 0 |
 | 3 Serviços e governo pelo celular | 0 | — | — | — | — | — |
-| 4 Casa, dinheiro e consumo | 2 (air fryer, geladeira) | 256 | 57% a 62% | 8% | 1 | 1 |
-| 5 Faça você mesmo | 5 (ar, pia, vaso vazando, broca, furo) | 810 | 56% a 102% | 5% | 1 | 6 |
-| 6 Celular/Android | 5 (vírus, backup, nº 3, nº 4, nº 5) | 530 (vírus 2.189; os outros 28 a 211) | 83% a 139% | 47% (vírus, backup, nº 4) | 4 | 5 |
+| 4 Casa, dinheiro e consumo | 3 (air fryer, geladeira, etanol de hoje) | 256 (sem o etanol) | 11% a 53% | 40 | 1 | 1 |
+| 5 Faça você mesmo / casa | 7 (ar, pia, vaso vazando, broca, furo, mofo, vaso entupido) | 606 (mofo 127 e vaso entupido 52 ainda novos) | 29% a 147% | 234 | 1 | 7 |
+| 6 Celular/Android | 6 (vírus, backup, Circule, anúncio site, menu, DNS) | 545 (vírus 2.645; os outros 72 a 219) | 43% a 163% | 1.975 | 5 | 6 |
 | 7 Outros | 0 | — | — | — | — | — |
 
 Semanas seguidas com iPhone à frente (≥ 2x views e % assistida igual ou maior): 0 de 4 (iPhone pausado).
 
 ## Histórico de ajustes
+- 01/01: feed parou de dar pico a vídeo novo (vaso entupido 52 em ~1 dia); busca do vírus 1.096 → 1.679. Par 2 (ar A, máquina B) no visual realista 3D; Pexels bloqueado na nuvem.
 - 29/12: backup do WhatsApp abaixo de 300 em 48 h (148): hipótese do estilo cai; o motor é a busca (vírus 601 → 1.096). Par 1 do teste (vaso A, ralo B) programado; chuveiro trocado por ralo (risco elétrico).
 - 25/12: descrição com termos de busca confirmada (busca do vírus 395 → 601; ar 70 → 102) e vira regra. Golpe solto sai da fila (63 views médias, 43% a 65%). Nº 6 (DNS privado) nasce dos termos de busca; mofo testa o faça você mesmo com resultado no 1º quadro.
 - 22/12: retenção confirma o estilo celular (73% até o fim x 21-26%). Busca vira fonte de pauta. Faça você mesmo volta como os 2 em 10, abrindo no estrago. Descrições do vírus e do ar com termos de busca.
