@@ -28,11 +28,11 @@ def grupo(f):
 @grupo
 def detergente(p,k="12833F"):
     """origem na altura do meio; deitar com rotation y negativa despeja para a esquerda"""
-    m=mat("det",k,.12,coat=.6,sss=.1);b=mat("detb","C9241E",.3)
+    m=mat("det",k,.12,coat=.6,sss=.1);b=mat("detb","A3201A",.3)
     torno(curva_perfil([(.24,-.5),(.27,-.46),(.27,-.1),(.235,.05),(.27,.2),(.24,.36),(.12,.46),(.10,.5)]),(0,0,0),m,(1,.62,1),pai=p)
     torno([(.13,.48),(.13,.60),(.07,.64),(.05,.76),(0,.77)],(0,0,0),b,pai=p)
     torno([(.276,-.36),(.276,-.08)],(0,0,0),mat("rotulo","F4F1E6",.45),(1,.63,1),pai=p)
-    letreiro("DET",(0,-.185,-.22),.17,mat("tinta","0B2F3A",.5),p)
+    letreiro_curvo("DETERGENTE" if k=="12833F" else "ÁGUA SANITÁRIA",.276,-.19,.072 if k=="12833F" else .050,mat("tinta","0B2F3A",.5),p,(1,.63,1));letreiro_curvo("NEUTRO" if k=="12833F" else "USO DOMÉSTICO",.276,-.28,.040 if k=="12833F" else .030,mat("tinta","0B2F3A"),p,(1,.63,1))
 @grupo
 def jarra(p):
     v=mat("vidro","EAF7FC",.03,trans=.92,ior=1.2);torno(curva_perfil([(.28,-.42),(.31,-.38),(.33,0),(.36,.36),(.38,.42)])+curva_perfil([(.36,.42),(.335,.36),(.305,0),(.28,-.34)]),(0,0,0),v,pai=p)
@@ -62,23 +62,28 @@ def chave(p):
     m=mat("aco","C9D2D8",.22,1);r=mat("caboR","E23B33",.3,coat=.4);caixa(.13,.07,.75,(0,0,-.1),r,.035,p);caixa(.1,.06,.4,(0,0,.38),m,.02,p)
     caixa(.34,.08,.14,(.06,0,.62),m,.03,p);caixa(.12,.08,.26,(-.08,0,.76),m,.03,p);caixa(.12,.08,.2,(.19,0,.74),m,.03,p);torno([(.07,-.05),(.07,.05)],(.04,0,.5),mat("cromo","DDE3E8",.12,1),pai=p).rotation_euler=(1.57,0,0)
 def bolhas(n):
-    r=random.Random(5);m=mat("espuma","F6F8F5",.05,coat=1,trans=.55,ior=1.15);o=[]
-    for i in range(n): a=r.uniform(0,6.28);q=r.random()**.6;s=r.uniform(.008,.03);b=bola(1,(0,0,-30),m);b["d"]=(a,q,s,r.random());o.append(b)
+    """espuma: muitas bolhas transparentes de tamanhos variados, em montinhos"""
+    r=random.Random(5);m=mat("espuma","F3F5F2",.12,coat=1,sss=.35);o=[];ce=[(r.uniform(0,6.28),r.random()**.6) for _ in range(9)];base=bola(1,(0,0,-30),m)
+    for i in range(int(n*4)):
+        c=r.choice(ce);x=c[1]*math.cos(c[0])+r.gauss(0,.17);y=c[1]*math.sin(c[0])+r.gauss(0,.17);a=math.atan2(y,x);q=min(.98,math.hypot(x,y));s=.006+.017*r.random()**2.6;b=base.copy();bpy.context.scene.collection.objects.link(b);b["d"]=(a,q,s,r.random());o.append(b)
     return o
 def poe_bolhas(bs,p,z,t):
     for i,b in enumerate(bs):
         a,q,s,f=b["d"];k=max(0,min(1,(p*1.3-f)*4))
         if k<=0: b.location=(0,0,-30);continue
-        s*=k*(1+.08*math.sin(t*4+i));b.scale=(s,s,s*.8);b.location=(.34*q*math.cos(a+t*.15),.12+.42*q*math.sin(a+t*.15),z+s*.25)
+        s*=k;b.scale=(s,s,s*.85);b.location=(.36*q*math.cos(a+t*.12),.12+.44*q*math.sin(a+t*.12),z+s*.3)
 def planta(x,y,s=1):
-    p=vazio("planta",(x,y,0));p.scale=(s,s,s);torno([(.2,0),(.28,.42),(.31,.42),(.31,.5),(.27,.5),(.26,.44),(0,.44)],(0,0,0),mat("barro","E0714A",.55),pai=p);m=mat("folha","2F6B3A",.38,coat=.15);r=random.Random(2)
-    for i in range(15):
-        a=i*2.4;ab=.35+.5*r.random();L=.7+.35*r.random();q=vazio("f");q.parent=p;q.location=(0,0,.44);q.rotation_euler=(0,ab,a)
-        me=bpy.data.meshes.new("folha");n=10;vs=[];fs=[]
+    p=vazio("planta",(x,y,0));p.scale=(s,s,s);torno(curva_perfil([(.19,0),(.21,.03),(.27,.40)])+[(.31,.41),(.315,.50),(.275,.505),(.265,.43),(0,.43)],(0,0,0),textura(mat("barro","9C5537",.85),22,.35,.5,"C9B6A2",3),pai=p)
+    retalho((0,0,.45),.25,textura(mat("terra","2A1C13",1),60,1),3,.05,.05,pai=p)
+    m=textura(mat("folha","24552B",.42,coat=.1,sss=.08),7,.25,.55,"5E8A3A",4);r=random.Random(2)
+    for i in range(20):
+        a=i*2.4;ab=.15+.75*r.random()**.8;L=.75+.5*r.random();q=vazio("f");q.parent=p;q.location=(.06*math.cos(a),.06*math.sin(a),.42);q.rotation_euler=(0,ab,a);to=r.uniform(-.5,.5);cai=r.uniform(.25,.7)
+        me=bpy.data.meshes.new("folha");n=18;vs=[];fs=[];uv=(-1,-.5,0,.5,1)
         for j in range(n+1):
-            u=j/n;w=.11*math.sin(math.pi*min(1,u*.93+.07))**.8;z=u*L;c=.35*u*u
-            vs+=[(c,-w,z),(c-.03,0,z),(c,w,z)]
-            if j<n: b=j*3;fs+=[(b,b+1,b+4,b+3),(b+1,b+2,b+5,b+4)]
+            u=j/n;w=.075*math.sin(math.pi*min(1,u**.75*.94+.05))**.75*(.5+.5*min(1,u*6));z=u*L*(1-.18*u*cai);c=cai*L*u**2.2
+            for e in uv: t=to*u;vs.append((c-.022*(1-abs(e))*math.sin(math.pi*u)+e*w*math.sin(t)+.006*math.sin(u*23+i)*abs(e),e*w*math.cos(t),z))
+            if j<n:
+                for g in range(4): b0=j*5+g;fs.append((b0,b0+1,b0+6,b0+5))
         me.from_pydata(vs,[],fs);me.update();o=bpy.data.objects.new("folha",me);bpy.context.scene.collection.objects.link(o);me.materials.append(m);me.shade_smooth();o.parent=q
 def banheiro_real():
     """banheiro neutro, com luz de janela: combina com filmagem de verdade"""
@@ -87,7 +92,7 @@ def banheiro_real():
     for x,h,k in ((1.2,.40,"E9E4DA"),(1.45,.30,"B9A27F"),(1.68,.36,"6F8F84")):
         torno(curva_perfil([(.09,0),(.10,.02),(.10,h*.8),(.045,h)]),(x,1.68,2.03),mat("fr"+k,k,.25,coat=.3));torno([(.045,0),(.045,.08),(0,.085)],(x,1.68,2.03+h),mat("tampinha","2B2B2B",.3))
     r=torno(curva_perfil([(.055,-.13),(.16,-.13),(.165,0),(.16,.13),(.055,.13)]),(-.98,1.62,1.25),textura(mat("papel","F2EFEA",.95),60,.5));r.rotation_euler=(0,1.57,0)
-    luz((-3.2,-1.2,4.6),(0,.2,.9),300,1.1,(1,.93,.82));luz((2.6,-2.8,3.6),(0,.3,1),55,2.6,(.82,.91,1))
+    sol((-3.4,-2.6,4.6),(.35,1.2,1.0));luz((-3.2,-1.2,4.6),(0,.2,.9),120,1.6,(1,.95,.88));luz((2.6,-2.8,3.6),(0,.3,1),50,2.6,(.86,.93,1))
 def banheiro():
     planta(-1.25,1.1,1.0)
     caixa(1.0,.36,.06,(-1.25,1.68,2.35),mat("madeira","C98A4B",.4,coat=.3),.02)
@@ -111,6 +116,9 @@ class ar_split:
     def __init__(s,z=3.3,y=1.9):
         L=textura(mat("plast","F1F0EC",.28,coat=.2),12,.02);E=mat("escuro","1E2124",.5);s.z,s.y=z,y
         caixa(2.5,.40,.70,(0,y-.22,z),L,.07);caixa(2.25,.05,.44,(0,y-.425,z+.05),E,.01)
+        al=mat('serp','9AA3A8',.35,.9)
+        for i in range(74): caixa(.008,.03,.40,(-1.08+i*.0296,y-.452,z+.05),al,0)
+        for i in range(4): caixa(2.2,.012,.012,(0,y-.462,z-.10+i*.10),mat('cobre','A8643C',.3,1),0)
         s.p=vazio("painel",(0,y-.44,z+.31));caixa(2.44,.05,.47,(0,-.02,-.235),L,.022,s.p);letreiro("24°",(.92,-.05,-.36),.075,mat("led","8FE3FF",.3,emis=2.5),s.p)
         caixa(2.2,.10,.05,(0,y-.40,z-.285),E,.01);s.al=vazio("aleta",(0,y-.43,z-.27));caixa(2.2,.02,.13,(0,-.01,-.05),L,.008,s.al);s.al.rotation_euler=(-.7,0,0)
         s.f=vazio("filtro",(0,0,-30));q=mat("moldura","3C5A70",.45);s.tela=textura(mat("tela","8C8375",.95),70,.9,.8,"4B443A",5)
@@ -137,29 +145,60 @@ class lavadora:
         caixa(1.1,.03,.24,(.22,f-.005,1.94),E,.012);letreiro("0:45",(.50,f-.03,1.94),.11,mat("led","8FE3FF",.3,emis=2.5));k=torno(curva_perfil([(.095,0),(.09,.07),(.07,.085),(0,.085)]),(.02,f-.02,1.94),C);k.rotation_euler=(1.5708,0,0)
         s.g=vazio("gaveta",(-.60,f,1.94));caixa(.44,.05,.24,(0,-.01,0),L,.02,s.g);caixa(.38,.6,.03,(0,.3,-.08),mat("gav","D9DCDD",.4),.005,s.g)
         for dx in (-.19,0,.19): caixa(.012,.6,.12,(dx,.3,-.03),mat("gav","D9DCDD"),.003,s.g)
-        s.b=mat("borr","8C8F90",.5);b=torno(curva_perfil([(.52,0),(.54,.06),(.50,.11),(.44,.08),(.42,.0),(.45,-.08),(.50,-.14)]),(0,f+.03,cz),s.b,anel=True);b.rotation_euler=(1.5708,0,0)
-        s.mo=[bola(1,(0,0,-30),mat("mofo","20231C",.95)) for _ in range(90)];r=random.Random(8)
-        for q in s.mo: a=-1.57+r.gauss(0,.75);R=r.uniform(.425,.50);t=r.uniform(.006,.022);q["p"]=(R*math.cos(a),f-.055+r.uniform(-.01,.03),cz+R*math.sin(a),t,r.random())
-        s.d=vazio("tambor",(0,f+.15,cz));I=mat("inox","A9AEB1",.28,1);d=torno([(.50,0),(.56,-.05),(.56,-.9),(0,-.92)],(0,0,0),I,pai=s.d);d.rotation_euler=(1.5708,0,0)
+        s.pgav=manchas(M["gav"],"6B5638",16,.52)
+        for q in s.g.children: zona(q,lambda x,y,z:.97)
+        s.b=mat("borr","8C8F90",.5);b=torno(curva_perfil([(.52,0),(.54,.06),(.50,.11),(.44,.08),(.42,.0),(.45,-.08),(.50,-.14)]),(0,f+.03,cz),s.b,anel=True);b.rotation_euler=(1.5708,0,0);s.mo=[]
+        textura(s.b,35,.12,.3,"5E605C",3);s.pmofo=manchas(s.b,"1B1C14",30,.585);s.bor=b
+        # x,y locais = plano da boca; mais mofo embaixo, onde a água fica parada
+        zona(b,lambda x,y,z:(.5+.5*(-y)/max(.01,math.hypot(x,y)))**1.4*1.12)
+        s.d=vazio("tambor",(0,f+.15,cz));I=mat("inox","A9AEB1",.28,1);d=torno([(.50,0),(.56,-.05),(.56,-.86),(.53,-.90),(.48,-.915),(0,-.92)],(0,0,0),I,pai=s.d,anel=2);d.rotation_euler=(1.5708,0,0)
         fu=mat("furo","2A2C2E",.8)
         for i in range(24):
             for j in range(5): a=i*.2618;bola(.012,(.555*math.cos(a),.14+j*.15,.555*math.sin(a)),fu,s.d)
+        for R0,n0 in ((.10,8),(.20,14),(.30,20),(.40,26)):
+            for i in range(n0): a=i*6.283/n0;bola(.014,(R0*math.cos(a),.912,R0*math.sin(a)),fu,s.d)
         for i in range(3): a=i*2.094;q=caixa(.10,.75,.14,(.50*math.cos(a),.48,.50*math.sin(a)),I,.04,s.d);q.rotation_euler=(0,-a,0)
         s.p=vazio("porta",(-.60,f-.03,cz));an=rosca(.49,.085,(.60,-.05,0),C,(1,1,.7),s.p,(1.5708,0,0));v=torno(curva_perfil([(.45,-.03),(.38,-.16),(.22,-.24),(0,-.26)]),(.60,-.05,0),mat("vidrop","BFC9CC",.02,trans=.9,ior=1.15),pai=s.p);v.rotation_euler=(1.5708,0,0)
     def porta(s,a): s.p.rotation_euler=(0,0,-1.9*a)
     def gaveta(s,a): s.g.location.y=s.y-.72-.45*a
     def gira(s,a): s.d.rotation_euler=(0,a,0)
     def mofo(s,p):
-        for q in s.mo: x,y,z,t,f=q["p"];v=max(0,min(1,(p*1.2-f)*5));q.location=(x,y,z) if v>0 else (0,0,-30);q.scale=(t*v,t*.5*v,t*v)
+        """0 = borracha limpa, 1 = tomada de mofo"""
+        s.pmofo(p)
+    def crosta(s,p): s.pgav(p)  # gaveta do sabão: 1 = com crosta, 0 = limpa
+    def mofo_ate(s,a):
+        """limpa da esquerda até o ângulo a (o pano passando): -3.14 = tudo sujo, 0 = metade de baixo limpa"""
+        o=s.bor;v=[]
+        for q in o.data.vertices: x,y,z=q.co;g=math.atan2(y,x);b=(.5+.5*(-y)/max(.01,math.hypot(x,y)))**1.4*1.12;v.append(0. if (g<a if g<0 else a>-2.6) else min(1.,b))
+        o.data.attributes["zona"].data.foreach_set("value",v);o.data.update()
+def _tecido(tam,n,bola_r,sem,quadros=20):
+    """solta um pano quadrado sobre uma mão fechada invisível e congela as dobras"""
+    bm=bmesh.new();bmesh.ops.create_grid(bm,x_segments=n,y_segments=n,size=tam);r=random.Random(sem)
+    for v in bm.verts: v.co.z=.02*math.sin(v.co.x*9+sem)+r.uniform(0,.004)
+    me=bpy.data.meshes.new("pano");bm.to_mesh(me);bm.free();o=bpy.data.objects.new("pano",me);S=bpy.context.scene;S.collection.objects.link(o);o.location=(0,0,bola_r+.05);o.rotation_euler=(0,0,.5)
+    c=bola(bola_r,(0,0,0),None,esc=(1.3,.9,.55));c.modifiers.new("c","COLLISION");c.collision.thickness_outer=.01;m=o.modifiers.new("t","CLOTH");m.settings.quality=6;m.settings.mass=.2;m.settings.bending_stiffness=.9;m.collision_settings.use_self_collision=True;m.collision_settings.self_distance_min=.008;m.point_cache.frame_end=quadros
+    for f in range(1,quadros+1): S.frame_set(f)
+    bpy.context.view_layer.update();q=bpy.data.meshes.new_from_object(o.evaluated_get(bpy.context.evaluated_depsgraph_get()));q.transform(o.matrix_world);bpy.data.objects.remove(o);bpy.data.objects.remove(c);S.frame_set(1);return q
 @grupo
-def pano(p,k="E8C84A"):
-    o=retalho((0,0,0),.24,textura(mat("pano"+k,k,.95),80,.8),9,.05,.3,pai=p)
+def pano(p,k="D9B93A"):
+    """pano de limpeza com dobras de tecido; a face de cima (z) fica para fora"""
+    m=textura(mat("pano"+k,k,.97,sss=.05),150,.35);me=_tecido(.30,48,.17,2);o=bpy.data.objects.new("pano",me);bpy.context.scene.collection.objects.link(o);me.materials.clear();me.materials.append(m);me.shade_smooth();o.parent=p
+    o.modifiers.new("e","SOLIDIFY").thickness=.008;q=o.modifiers.new("s","SUBSURF");q.levels=q.render_levels=1
+@grupo
+def escova(p,k="2F5F8F"):
+    """escovinha: cabo no eixo x para a direita, cerdas para baixo"""
+    c=mat("cabo"+k,k,.3,coat=.3);tubo([(-.16,0,0),(0,0,.005),(.2,0,.02),(.42,0,.05),(.62,0,.045)],.026,c,p);caixa(.30,.085,.04,(-.06,0,-.005),c,.018,p);m=mat("cerda","EDEDE6",.5,sss=.2);r=random.Random(3);cu=bpy.data.curves.new("cerdas","CURVE");cu.dimensions="3D";cu.bevel_depth=.0028;cu.bevel_resolution=1;cu.materials.append(m)
+    for i in range(26):
+        for j in range(7):
+            x=-.19+i*.0104;y=-.03+j*.01;s=cu.splines.new("POLY");s.points.add(2);a,b=r.gauss(0,.010),r.gauss(0,.010)
+            for q,(h,f) in zip(s.points,((-.02,0),(-.07,.4),(-.115,1))): q.co=(x+a*f,y+b*f,h,1)
+    o=bpy.data.objects.new("cerdas",cu);bpy.context.scene.collection.objects.link(o);o.parent=p
 @grupo
 def vinagre(p):
-    torno(curva_perfil([(.17,-.45),(.19,-.42),(.19,.10),(.15,.22),(.07,.34),(.065,.45)]),(0,0,0),mat("vin","E9E3C4",.04,trans=.75,ior=1.2),pai=p);torno([(.075,.44),(.075,.54),(0,.55)],(0,0,0),mat("tampav","B5261E",.35),pai=p)
-    torno([(.193,-.30),(.193,.02)],(0,0,0),mat("rotulo","F4F1E6",.45),pai=p);letreiro("VINAGRE",(0,-.205,-.14),.062,mat("tintav","244A2C",.5),p)
+    torno(curva_perfil([(.17,-.45),(.19,-.42),(.19,.10),(.15,.22),(.07,.34),(.065,.45)]),(0,0,0),mat("vin","E9E3C4",.04,trans=.75,ior=1.2),pai=p);torno([(.075,.44),(.075,.54),(0,.55)],(0,0,0),mat("tampav","9C211A",.35),pai=p)
+    torno([(.193,-.30),(.193,.02)],(0,0,0),mat("rotulo","F4F1E6",.45),pai=p);letreiro_curvo("VINAGRE",.193,-.10,.066,mat("tintav","244A2C",.5),p);letreiro_curvo("DE ÁLCOOL",.193,-.18,.030,mat("tintav","244A2C"),p)
 def luz_sala():
-    luz((-3.4,-2.2,4.8),(0,1,2.2),380,1.3,(1,.93,.82));luz((3,-3.2,3.4),(0,.8,1.5),90,2.8,(.82,.91,1))
+    sol((-3.6,-3.2,4.9),(.5,1.6,1.5));luz((-3.4,-2.2,4.8),(0,1,2.2),150,1.8,(1,.95,.88));luz((3,-3.2,3.4),(0,.8,1.5),80,2.8,(.86,.93,1))
 def molhado():
     """poça de água limpa: escurece o piso e reflete a luz"""
     m=mat("molhado","2A211A",.02,coat=1);m.node_tree.nodes["Principled BSDF"].inputs["Alpha"].default_value=.38;return m

@@ -31,7 +31,7 @@ class Fonte:
     def __init__(s,P,q,pasta,dur): s.P,s.q,s.i,s.p=P,q,-1,None;s.rng=np.random.default_rng(1);s.grao=[(s.rng.normal(0,1.8,(H//2,W//2,1)).repeat(2,0).repeat(2,1)).astype(np.float32) for _ in range(5)];s.n=0;yy,xx=np.mgrid[0:H,0:W];s.vin=(1-.18*np.clip(np.hypot((xx-540)/760,(yy-900)/1180)-.45,0,1))*(1-.28*np.clip((520-yy)/520,0,1)-.22*np.clip((yy-1320)/380,0,1));s.vin=s.vin[...,None].astype(np.float32)
     def _abre(s,a,b,f):
         if f=="3d":
-            k0=int(a*FPS3);n=int(b*FPS3)+2-k0;vf=f"minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:.45,eq=gamma=1.12:contrast=1.06:saturation=1.05";e=["-framerate",str(FPS3),"-start_number",str(k0),"-i",str(s.q/"%05d.png"),"-frames:v",str(n*2)];e=["-framerate",str(FPS3),"-start_number",str(k0),"-i",str(s.q/"%05d.png")]
+            k0=int(a*FPS3);n=int(b*FPS3)+2-k0;vf=f"minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1,scale={W}:{H}:flags=lanczos,unsharp=5:5:.45,eq=gamma=1.02:contrast=1.05:saturation=1.03";e=["-framerate",str(FPS3),"-start_number",str(k0),"-i",str(s.q/"%05d.png"),"-frames:v",str(n*2)];e=["-framerate",str(FPS3),"-start_number",str(k0),"-i",str(s.q/"%05d.png")]
             s.t0=k0/FPS3
         else:
             z=f.get("zoom",1);v=f.get("vel",1);vf=f"setpts=(PTS-STARTPTS)/{v},fps=30,scale={int(W*z)}:{int(H*z)}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}:(iw-{W})*{f.get('x',.5)}:(ih-{H})*{f.get('y',.5)}"+(","+f["cor"] if f.get("cor") else "");e=["-ss",str(f.get("ini",0)),"-i",str(_clipe(f["pexels"]))];s.t0=a

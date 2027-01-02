@@ -199,3 +199,5 @@ Pexels: bloqueado pela rede da nuvem (403 no proxy); as rodadas do admin fazem o
 "Cheiro de esgoto no banheiro? Pode ser a vedação do vaso" (2TKvgta5Zr4), 05/01/2027 19:00. Domingo 03/01 já tinha o nº 4, por isso a terça. Cena 3D nova: manual/cenas3d/vedacao_vaso.py (vaso que sobe e balança, anel, cheiro, ralo). manual/render.py: campo novo "fim": ["linha 1","linha 2"] troca o texto da cena final.
 Fontes: ficha técnica Wavin do anel de vedação, em.com.br (07/2025), homeserve.com. Fora dos 16 (marca 'Fora do teste' = '2' no Refine) e dos 8 de casa.
 Para desfazer: antes de 05/01 19:00, tirar o agendamento no Studio e deixar privado.
+### 01/01/2027, 23h30 — realismo nível 2
+O dono disse "Boa" ao estilo realista e "se der pra melhorar, melhore". Diferença principal: luz de ambiente real + sol de janela; mofo, pano, escova, tambor furado, serpentina do split, planta, papel, espuma e rótulos refeitos em manual/kit3d.py e pecas3d.py. Os temas já escritos continuam funcionando e saem melhores se forem renderizados de novo. Nada já programado foi trocado no canal sem o dono decidir.
