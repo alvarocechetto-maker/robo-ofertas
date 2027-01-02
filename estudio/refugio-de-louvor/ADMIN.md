@@ -1,5 +1,17 @@
 # Refúgio de Louvor — diário do administrador
 
+## TESTE PLANEJADO (anotado em 02/01/2027; começa no lote 3, de 10/01 em diante): pedido de inscrição no meio
+Origem: o Alvaro perguntou em 02/01 se dá para pedir inscrição nos Shorts sem exagero; desenho sugerido pelo coordenador do projeto.
+- **Situação:** nos quizzes 1 a 14 o pedido só existe no final (1 a 7 sem o botão padrão novo; 8 a 14 com ele e a fala "Se inscreve agora: ..."). Nada no meio. Os já programados não mudam.
+- **Motivo:** leitura do coordenador em yt_video_retention, quizzes 1 a 4: no ponto em que o botão aparece restam 14% a 33% da audiência, contra 59% a 82% na metade. Refazer essa leitura na rodada.
+- **Hipótese:** pedir na metade, para mais gente, rende mais inscritos por mil views engajadas sem derrubar a retenção.
+- **Versão TESTE:** logo depois da resposta 3, ~2 s, sem parar o quiz (a folha já rola para a pergunta 4): botão pequeno, longe dos botões do Shorts e sem cobrir opções nem gravura; fala "Se inscreve agora: amanhã tem mais." (variar; só dizer "amanhã" com vídeo programado). A fala "Acertou as três? Se inscreve..." foi adaptada porque a REGRA DO DONO manda a ordem vir primeiro. No final: "Quantas você acertou? Comenta o número!" e o botão só na imagem, sem fala.
+- **Versão CONTROLE:** como os quizzes 8 a 14 (pedido falado só no final).
+- **Divisão:** lote 3 com 4 TESTE e 3 CONTROLE, alternados, com os mesmos formatos dos dois lados para não misturar com o teste de formato.
+- **Métricas:** inscritos por mil engajadas; retenção no ponto do pedido e 3 s depois, contra o mesmo ponto no controle; % assistida; comentários.
+- **Concluir só com** 4 vídeos e ~2.000 engajadas de cada lado (provável depois do lote 4). **Parar antes** se a queda no ponto do pedido for claramente maior que no controle em 3 vídeos.
+- **Falta fazer:** opção no estudio/quiz_biblia.py (ex.: campo "pedido_meio" no roteiro), hoje o botão só é desenhado no fim. Conferir em quadros antes de enviar.
+
 ## Rodada de 01/01/2027 (1ª leitura do quiz)
 Totais lidos em 01/01, 6h17; dados analíticos (engajadas, % assistida, inscritos) só até 29/12. Os quizzes 4 e 5 ainda não têm esses dados.
 
