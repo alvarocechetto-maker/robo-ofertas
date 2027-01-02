@@ -6,6 +6,18 @@
 Todo vídeo NOVO do YouTube mostra o botão nas cores do YouTube: vermelho com letra branca, clique, INSCRITO e sininho. Os já programados ficam como estão. Conferir nos quadros finais antes de enviar.
 - Automático na abertura e no final (quiz_escolha.py e quiz_sombra.py): a Geleia aperta o botão vermelho e, no último toque, ele vira INSCRITO com sininho.
 
+## PEDIDO DO DONO (02/01/2027): APOSTAR EM JOGOS EDUCATIVOS — vale acima do item 2 da ordem de 27/12
+Palavras dele: "O vídeo do quiz jogo da memória foi o mais assistido. Talvez apostar mais em jogos educativos seja a saída para poucas visualizações".
+Números em 02/01 de manhã (views; impressões de capa): O que sumiu? (31/12) 20 views, 1.146 impressões só no 1º dia, 1,5% de clique · mansão 50 rodadas (28/12) 5; 235 ·
+beliche (27/12) 3; 3 · férias (29/12) 1; 19 · presentes (01/01) 1; sem dado · sombra (30/12) 0; 1. Inscritos: 0.
+Leitura: o YouTube distribuiu muito mais o jogo da memória, mas a sombra, também educativa, quase não foi mostrada: é pista sobre a MEMÓRIA, ainda não prova de "educativo" em geral.
+Programação nova (até a leitura de 24/01/2027):
+- Segunda (sai terça) e sexta (sai sábado): "O que sumiu?", episódio novo, sem repetir rodadas. Título sempre com "jogo da memória".
+- Quarta (sai quinta): outro jogo educativo, um tipo por vez. Começar por "Qual é o diferente?" (07/01); depois contar, cores e formas, sequência.
+- "Escolha seu..." e presentes: pausados até 24/01. "O que você acha?" de 03/01 sai como programado. Sombra: volta só se os números subirem.
+- Medir em cada um: impressões e clique nas primeiras 48 h (yt_reach_daily), % média assistida (yt_video_daily, demora uns 2 a 3 dias), inscritos.
+- Clique de 1,5% é baixo: abertura e rodadas do próximo devem funcionar melhor como capa (menos itens, maiores, e o "?" bem grande).
+
 ## ORDEM DO ADMINISTRADOR GERAL (27/12) — foco em inscritos; vale junto com AJUSTES DA SEMANA (em conflito, REGRAS e PEDIDOS DO DONO e AJUSTES vencem)
 Números: canal novo; 1º quiz no ar desde 27/12 10:00. Ainda não há o que medir.
 1. PADRÃO: ainda não existe. Até haver dado, seguir o formato pedido pelo dono ("Escolha seu...", 3 cartas).
