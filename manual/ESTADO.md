@@ -30,7 +30,7 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 | 01/01 19:00 | Ralo com cheiro de esgoto (2027-01-01-ralo-mau-cheiro), teste nº 2, final B | programado em 29/12 pelo app, ID USPDndsvyp0 (capa recusada; 1º quadro = capa) |
 | 01/01 manhã | EXTRA: etanol ou gasolina (2027-01-01-etanol-gasolina), pedido do dono, fora dos testes | publicado na hora pelo app, ID jayBeKmzRFM (sem capa enviada; 1º quadro = capa) |
 | 02/01 12:00 | Ar-condicionado pingando (2027-01-02-ar-pingando), teste nº 3, final A, 1º no visual realista 3D | programado em 02/01 00:10 UTC pelo app, ID C0ZhxsF8Xgk (capa recusada; 1º quadro = capa) |
-| 03/01 12:00 | Máquina de lavar com mau cheiro (2027-01-03-maquina-cheiro), teste nº 4, final B, 3D | programado em 02/01 pelo app, ID X1kngWYsRF0 (capa recusada; 1º quadro = capa) |
+| 03/01 12:00 | Máquina de lavar com mau cheiro (2027-01-03-maquina-cheiro), teste nº 4, final B, 3D | programado em 02/01 pelo app na versão mais realista (arquivo -v2), ID dFhGRzWFXPg (sem capa enviada; 1º quadro = capa). O antigo X1kngWYsRF0 ficou privado, sem programação |
 | 04/01 19:00 | EXTRA: anúncio que aparece do nada, permissão de sobreposição (2027-01-04-anuncio-do-nada, estilo celular), fora dos testes | programado em 31/12 pelo app, ID xLwnsF2lO6k (sem capa enviada; 1º quadro = capa) |
 | 05/01 19:00 | EXTRA: vedação do vaso (2027-01-05-vedacao-vaso), continuação do ralo, 3D, fora dos testes | programado em 01/01 à noite pelo app, ID 2TKvgta5Zr4 (sem capa enviada; 1º quadro = capa) |
 

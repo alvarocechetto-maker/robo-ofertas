@@ -87,7 +87,7 @@ Pergunta: terminar pedindo inscrição traz mais inscritos por 1.000 views engaj
 | 1 | 1 | casa | A | 31/12 19:00 | manual/2026-12-31-vaso-entupido (vaso entupido, 28,0 s) | zga3RwpYKCc |
 | 2 | 1 | casa | B | 01/01 19:00 | manual/2027-01-01-ralo-mau-cheiro (ralo com cheiro de esgoto, 28,5 s; troca do chuveiro) | USPDndsvyp0 |
 | 3 | 2 | casa | A | 02/01 12:00 | manual/2027-01-02-ar-pingando (ar pingando, 28,4 s, 3D) | C0ZhxsF8Xgk |
-| 4 | 2 | casa | B | 03/01 12:00 | manual/2027-01-03-maquina-cheiro (máquina com mau cheiro, 27,5 s, 3D) | X1kngWYsRF0 |
+| 4 | 2 | casa | B | 03/01 12:00 | manual/2027-01-03-maquina-cheiro-v2 (máquina com mau cheiro, 27,5 s, 3D nível 2) | dFhGRzWFXPg (trocado em 02/01 com o sim do dono; o antigo X1kngWYsRF0 ficou privado, não reprogramar) |
 | 5 | 3 | casa | A | às 19:00 | | |
 | 6 | 3 | casa | B | às 19:00 | | |
 | 7 | 4 | casa | A | às 12:00 | | |
