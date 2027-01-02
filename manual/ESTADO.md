@@ -32,9 +32,10 @@ Produção: manual/roteiros/*.json -> push -> workflow "Manual do Dia a Dia (nar
 | 02/01 12:00 | Ar-condicionado pingando (2027-01-02-ar-pingando), teste nº 3, final A, 1º no visual realista 3D | programado em 02/01 00:10 UTC pelo app, ID C0ZhxsF8Xgk (capa recusada; 1º quadro = capa) |
 | 03/01 12:00 | Máquina de lavar com mau cheiro (2027-01-03-maquina-cheiro), teste nº 4, final B, 3D | programado em 02/01 pelo app, ID X1kngWYsRF0 (capa recusada; 1º quadro = capa) |
 | 04/01 19:00 | EXTRA: anúncio que aparece do nada, permissão de sobreposição (2027-01-04-anuncio-do-nada, estilo celular), fora dos testes | programado em 31/12 pelo app, ID xLwnsF2lO6k (sem capa enviada; 1º quadro = capa) |
+| 05/01 19:00 | EXTRA: vedação do vaso (2027-01-05-vedacao-vaso), continuação do ralo, 3D, fora dos testes | programado em 01/01 à noite pelo app, ID 2TKvgta5Zr4 (sem capa enviada; 1º quadro = capa) |
 
 **De 31/12 em diante: 16 vídeos do TESTE DO PEDIDO NA ÚLTIMA FALA** (finais A e B alternados; os 8 primeiros são só problema de casa, metade 19:00 e metade 12:00, teste aprovado em 29/12; regras e tabela no topo de `estudio/manual/ESTADO.md`).
-Fila acaba em 04/01; 05/01 vazio. Rodada de terça (05/01): produzir o par 3 (nº 5 A e nº 6 B, 06/01 e 07/01 às 19:00; porta rangendo e torneira pingando). Fila abaixo de 5 dias: a regra permite só 2 por rodada. Visual realista na nuvem = só 3D (Pexels bloqueado), ~1 h de render por vídeo, um de cada vez.
+Fila acaba em 05/01. Rodada de terça (05/01): produzir o par 3 (nº 5 A e nº 6 B, 06/01 e 07/01 às 19:00; porta rangendo e torneira pingando). Fila abaixo de 5 dias: a regra permite só 2 por rodada. Visual realista na nuvem = só 3D (Pexels bloqueado), ~1 h de render por vídeo, um de cada vez.
 Fontes Poppins ExtraBold/SemiBold não vêm na máquina da nuvem: baixar de raw.githubusercontent.com/google/fonts/main/ofl/poppins/ para ~/.fonts antes do render.py.
 
 Limite diário de envios do Studio travou em 15/12 12:27 e já tinha liberado às 15:48; os 6 entraram.

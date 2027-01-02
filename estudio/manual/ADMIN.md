@@ -194,3 +194,8 @@ Nenhum vídeo publicado editado (nenhum com número fraco e mais de 48 h que ain
 Pexels: bloqueado pela rede da nuvem (403 no proxy); as rodadas do admin fazem o visual realista só em 3D.
 
 **Conferir em 05/01 (terça):** vaso (nº 1) e ralo (nº 2) com 3 dias; ar (nº 3) nas primeiras horas, % assistida do 3D contra o desenho; produzir nº 5 (A) e nº 6 (B) para 06 e 07/01 às 19:00 (05/01 fica vazio).
+
+## 01/01/2027 (noite) — continuação do ralo (aprovada pelo dono às 22h36; data às 22h38)
+"Cheiro de esgoto no banheiro? Pode ser a vedação do vaso" (2TKvgta5Zr4), 05/01/2027 19:00. Domingo 03/01 já tinha o nº 4, por isso a terça. Cena 3D nova: manual/cenas3d/vedacao_vaso.py (vaso que sobe e balança, anel, cheiro, ralo). manual/render.py: campo novo "fim": ["linha 1","linha 2"] troca o texto da cena final.
+Fontes: ficha técnica Wavin do anel de vedação, em.com.br (07/2025), homeserve.com. Fora dos 16 (marca 'Fora do teste' = '2' no Refine) e dos 8 de casa.
+Para desfazer: antes de 05/01 19:00, tirar o agendamento no Studio e deixar privado.

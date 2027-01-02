@@ -59,7 +59,7 @@ Por quê: o feed entregou 613 a 1.188 views aos vídeos de 17 a 21/12 e no máxi
 Fatos conferidos em 01/01/2027: gasolina comum E32 desde 01/08/2026; média do Inmetro nos flex = 70%, faixa de cerca de 65% a 73%; 73% a 75% é estimativa de especialistas, não dado oficial.
 
 ## SHORT EXTRA EM 05/01/2027, 19:00 (aprovado pelo dono em 01/01/2027, 22h36; data escolhida por ele às 22h38)
-"Cheiro de esgoto no banheiro? Pode ser a vedação do vaso" (manual/roteiros/2027-01-05-vedacao-vaso), continuação do ralo (USPDndsvyp0). FORA dos 8 de casa e dos 16 do pedido: não entra na tabela nem muda a ordem A/B. Feito e enviado pela thread do Refine: a rodada do admin NÃO deve refazê-lo, nem pôr outro vídeo em 05/01. Os nº 5 e 6 seguem em 06 e 07/01 às 19:00.
+"Cheiro de esgoto no banheiro? Pode ser a vedação do vaso" (manual/roteiros/2027-01-05-vedacao-vaso), continuação do ralo (USPDndsvyp0). PROGRAMADO, ID 2TKvgta5Zr4 (31,4 s, 3D, botão mudo, final aponta para o vídeo do ralo). Leitura em 08/01: views em 48 h contra a mediana do canal (127, sete vídeos de 24 a 30/12). FORA dos 8 de casa e dos 16 do pedido: não entra na tabela nem muda a ordem A/B. Feito e enviado pela thread do Refine: a rodada do admin NÃO deve refazê-lo, nem pôr outro vídeo em 05/01. Os nº 5 e 6 seguem em 06 e 07/01 às 19:00.
 
 ## TESTE DO PEDIDO NA ÚLTIMA FALA (aprovado pelo dono em 27/12/2026, 18h13) — vale acima de tudo sobre a última fala e o momento do pedido
 Vale para os próximos 16 vídeos NOVOS (a partir de 31/12). Não refazer os já programados (27 a 30/12). É teste, não conclusão.
