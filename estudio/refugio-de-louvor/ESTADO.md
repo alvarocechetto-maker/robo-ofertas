@@ -10,7 +10,7 @@ Um louvor original por semana, aos sábados, 12h07 de Brasília (o quiz continua
 
 | Data | Louvor | Tema | Base | Link |
 |---|---|---|---|---|
-| 02/01/2027 | Fica com a Gente, Senhor | família/lar | Lc 24:29, Js 24:15 | programado |
+| 02/01/2027 | Fica com a Gente, Senhor | família/lar | Lc 24:29, Js 24:15 | https://youtu.be/7AefIdaRff0 (sai 02/01, 12h07) |
 
 ## ATENÇÃO (27/12): O ESTADO ATUAL DESTE CANAL ESTÁ NO RAMO `claude/project-thread-xgpqqe`
 Não produzir nem enviar quiz pelo main. A seção "ONDE PAROU" abaixo está VENCIDA: os quizzes 1 a 7 já foram enviados e estão programados de 27/12 a 02/01, às 19:00 (conferido em yt_uploads em 27/12). Ler o atual com `git show origin/claude/project-thread-xgpqqe:estudio/refugio-de-louvor/ESTADO.md`. Produzir por aqui duplicaria os vídeos.
