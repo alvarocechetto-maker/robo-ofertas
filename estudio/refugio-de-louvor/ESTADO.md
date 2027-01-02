@@ -1,5 +1,17 @@
 # Refúgio de Louvor — ESTADO
 
+## LOUVOR NOVO TODA SEMANA (pedido do dono, 02/01/2027)
+Um louvor original por semana, aos sábados, 12h07 de Brasília (o quiz continua às 19h). Vale junto com o quiz; tudo no ramo `claude/project-thread-xopmgv`.
+1. Letra própria com base bíblica conferida; tema na ordem: casa/família, gratidão, adoração/Espírito Santo, deserto/fé. Suno v6.1: gerar 2 versões, ouvir (audio-listen) e escolher pela dicção.
+2. Exportar sem crédito: suno.com/studio no navegador embutido do app Claude → Edit Your Song → Open → Single-track (nunca Multi-track, custa 50) → Export → Full Song; a música entra na biblioteca com id NOVO e o audio-download em wav desse id não cobra. Precisa do PC ligado com o app aberto. Nunca comprar créditos.
+3. Letra com tempos: audio-lyrics-alignment → louvores/<slug>.letra.json. Roteiro: louvores/<slug>.json. Render: `python3 estudio/louvor.py roteiro.json audio.wav saida` (pip install fonttools; ~6 min; mp4 abaixo de 90 MB).
+4. Clipes grátis do Pexels, com gente, sem vinho/garrafas/taças nem bandeira de outro país. Ver a folha de quadros do vídeo inteiro e a capa antes de enviar.
+5. Enviar por yt-upload (categoria 10) e reaplicar a capa por yt-ajuste ~5 min depois.
+
+| Data | Louvor | Tema | Base | Link |
+|---|---|---|---|---|
+| 02/01/2027 | Fica com a Gente, Senhor | família/lar | Lc 24:29, Js 24:15 | programado |
+
 ## ATENÇÃO (27/12): O ESTADO ATUAL DESTE CANAL ESTÁ NO RAMO `claude/project-thread-xgpqqe`
 Não produzir nem enviar quiz pelo main. A seção "ONDE PAROU" abaixo está VENCIDA: os quizzes 1 a 7 já foram enviados e estão programados de 27/12 a 02/01, às 19:00 (conferido em yt_uploads em 27/12). Ler o atual com `git show origin/claude/project-thread-xgpqqe:estudio/refugio-de-louvor/ESTADO.md`. Produzir por aqui duplicaria os vídeos.
 
