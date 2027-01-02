@@ -48,6 +48,7 @@ select net.http_post(
    - enviado: pronto; link https://youtube.com/shorts/<video_id>. Se `error` falar só da capa, o vídeo está certo.
    - enviando por mais de 5 min, ou incerto: o vídeo PODE ter subido. NÃO repita nem use o vidIQ; avise o dono.
    - erro: não subiu. Corrija e repita com o mesmo slug, ou use 3B. Se nem criou linha, veja o motivo em net._http_response.
+   LIMITE DE DURAÇÃO (02/01/2027): canal sem telefone verificado (o sinal é o erro 403 da capa: Pipo, Quiz Geleia, Tonelada) só aceita vídeo de ATÉ 15 min. Acima disso o app diz "enviado", mas o YouTube descarta (yt-ajuste responde "nao encontrado"). Sempre conferir com yt-ajuste "consultar" depois de enviar vídeo longo.
 4. Consultar agenda ou trocar capa de vídeo já enviado: mesma chamada para `functions/v1/yt-ajuste` com body
    `{"channel_id": "<ID>", "consultar": ["<video_id>"]}` (devolve privacidade e publishAt) ou
    `{"channel_id": "<ID>", "capas": [{"id": "<video_id>", "url": "<jpg público até 2 MB>"}]}`. Resposta em net._http_response.

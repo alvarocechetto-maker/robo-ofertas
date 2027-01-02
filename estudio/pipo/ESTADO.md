@@ -6,7 +6,7 @@
 - Motivo: ~20 views reais nos 5 episódios; conteúdo infantil rende pouco e tirava foco do Tonelada. Revisar em ~20/02/2027: se algum vídeo crescer sozinho, propor a volta ao dono.
 - Código, voz e episódios continuam em estudio/pipo/ para retomar.
 
-- EXCEÇÃO ÚNICA (02/01/2027, pedido do dono: "Faça todas as recomendações"): COLETÂNEA de 15min38 com os 5 episódios (Supermercado, Arco-Íris, Poça de Lama, Frutas Coloridas, Estrela de Natal), abertura nova com 3 cenas, sem falas, eps. 1 e 2 com o som novo (sem "ai") e botão de inscrição no fim: https://youtu.be/qtNYJgYGfMQ, PROGRAMADA para DOM 03/01/2027 10:00 (slug pipo/2027-01-03-coletanea-15min; não reenviar). O canal CONTINUA PAUSADO: nenhuma tarefa religada.
+- EXCEÇÃO ÚNICA (02/01/2027, pedido do dono: "Faça todas as recomendações"): COLETÂNEA de 14min53 com os 5 episódios (Supermercado, Arco-Íris, Poça de Lama, Frutas Coloridas, Estrela de Natal), abertura nova com 3 cenas, sem falas, eps. 1 e 2 com o som novo (sem "ai") e botão de inscrição no fim: https://youtu.be/io43h2xuiM8, PROGRAMADA para DOM 03/01/2027 10:00 e já na playlist (slug pipo/2027-01-03-coletanea-14min53; não reenviar). O 1º envio, com 15min38 (qtNYJgYGfMQ), foi recusado pelo YouTube: canal sem telefone verificado só aceita vídeo de até 15 min. O canal CONTINUA PAUSADO: nenhuma tarefa religada.
   Arquivo: episodios/Pipo_Coletanea_15min.mp4. Ler em 17/01/2027: passou de 655 views (recorde do canal) em 14 dias = propor outra coletânea ao dono; não passou = nada mais. Atenção: a leitura de 17/01 do título do Supermercado (MOs001rALx0) pode sofrer efeito da coletânea; dizer isso no resultado.
 
 > Leia também estudio/REGRAS_GERAIS.md (vale para todos os canais; AJUSTES DA SEMANA deste canal vale acima dela).
