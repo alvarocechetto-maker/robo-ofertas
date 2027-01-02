@@ -1,6 +1,21 @@
 {
-  "proximo_codigo": 122,
+  "proximo_codigo": 123,
   "ofertas": [
+    {
+      "id": "22491618254",
+      "nome": "Fone Bluetooth Sem Fio De Ouvido  P9 TWS Macaron Headphone Fone de Ouvido  Envio Imediato",
+      "preco": 22.99,
+      "preco_original": 58.95,
+      "desconto": 61,
+      "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lomqjeb9ouk2cc",
+      "link": "https://s.shopee.com.br/8KsJrn3LO9",
+      "vendas": 8314,
+      "nota": 4.7,
+      "loja": "lojamegas",
+      "tema": "fone bluetooth",
+      "codigo": 122,
+      "data": "2027-01-02T06:09:39"
+    },
     {
       "id": "58219972030",
       "nome": "Kit 2 Óleos Extraordinário Elseve 100ml Nutrição Profunda e Anti-Frizz",
